@@ -23,7 +23,7 @@ const LOCKED_TERMS = ["Bit Jarvis", "Jarvis", "Ollama", "Matrix", "Tuwunel", "Ap
 function flattenKeys(obj, prefix = "", out = new Map()) {
   for (const [key, value] of Object.entries(obj || {})) {
     const full = prefix ? `${prefix}.${key}` : key;
-    if (value && typeof value === "object" && !Array.isArray(value)) {
+    if (value && typeof value === "object") {
       flattenKeys(value, full, out);
     } else {
       out.set(full, value);
@@ -36,10 +36,11 @@ function setNested(obj, dotPath, value) {
   const keys = dotPath.split(".");
   let cursor = obj;
   for (let i = 0; i < keys.length - 1; i++) {
-    if (typeof cursor[keys[i]] !== "object" || cursor[keys[i]] === null) {
-      cursor[keys[i]] = {};
+    const key = keys[i];
+    if (typeof cursor[key] !== "object" || cursor[key] === null) {
+      cursor[key] = /^\d+$/.test(keys[i + 1]) ? [] : {};
     }
-    cursor = cursor[keys[i]];
+    cursor = cursor[key];
   }
   cursor[keys[keys.length - 1]] = value;
 }
@@ -111,10 +112,26 @@ async function translateBatch(entries, targetLanguage) {
   if (typeof content !== "string") throw new Error("translate endpoint returned no content");
   const jsonText = content.trim().replace(/^```(?:json)?/i, "").replace(/```$/, "").trim();
   const translated = JSON.parse(jsonText);
-  return payload.map(({ key, tokens }) => ({
-    key,
-    text: restorePlaceholders(translated[key], tokens),
-  }));
+  if (!translated || typeof translated !== "object" || Array.isArray(translated)) {
+    throw new Error("translate endpoint returned a non-object JSON payload");
+  }
+  return payload.map(({ key, text: sourceText, tokens }) => {
+    const value = translated[key];
+    if (typeof value !== "string") {
+      throw new Error(`translate endpoint returned no string for ${key}`);
+    }
+    const actualSentinels = value.match(/⟦\d+⟧/g) || [];
+    const expectedSentinels = tokens.map((_, index) => `⟦${index}⟧`);
+    if (actualSentinels.length !== expectedSentinels.length
+      || expectedSentinels.some((token) => !actualSentinels.includes(token))) {
+      throw new Error(`translate endpoint changed protected tokens for ${key}`);
+    }
+    const restored = restorePlaceholders(value, tokens);
+    if (String(sourceText).trim() && !restored.trim()) {
+      throw new Error(`translate endpoint returned an empty translation for ${key}`);
+    }
+    return { key, text: restored };
+  });
 }
 
 async function translateEntries(entries, targetLanguage) {
@@ -129,7 +146,7 @@ async function translateEntries(entries, targetLanguage) {
 }
 
 function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf-8").replace(/^﻿/, ""));
+  return JSON.parse(fs.readFileSync(filePath, "utf-8").replace(/^\uFEFF/, ""));
 }
 
 async function syncDesktopLocales() {

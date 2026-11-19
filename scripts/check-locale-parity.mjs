@@ -8,7 +8,7 @@ const strict = process.argv.includes("--strict");
 function flattenKeys(obj, prefix = "", out = new Map()) {
   for (const [key, value] of Object.entries(obj || {})) {
     const full = prefix ? `${prefix}.${key}` : key;
-    if (value && typeof value === "object" && !Array.isArray(value)) {
+    if (value && typeof value === "object") {
       flattenKeys(value, full, out);
     } else {
       out.set(full, value);
@@ -23,7 +23,7 @@ function placeholdersOf(text) {
 }
 
 function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf-8").replace(/^﻿/, ""));
+  return JSON.parse(fs.readFileSync(filePath, "utf-8").replace(/^\uFEFF/, ""));
 }
 
 let errors = 0;
