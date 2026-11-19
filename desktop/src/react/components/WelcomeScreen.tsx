@@ -9,6 +9,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useStore } from '../stores';
 import { jarvisFetch } from '../hooks/use-jarvis-fetch';
+import { OnboardingGuide } from './OnboardingGuide';
 import { useI18n } from '../hooks/use-i18n';
 import { loadModels } from '../utils/ui-helpers';
 import {
@@ -132,6 +133,7 @@ function WelcomeInner() {
         cwdHistory={cwdHistory}
       />
       <MemoryToggle enabled={memoryEnabled} masterEnabled={memoryMasterEnabled} t={t} />
+      <OnboardingGuide />
     </div>
   );
 }

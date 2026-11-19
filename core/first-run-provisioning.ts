@@ -1,0 +1,137 @@
+import fs from "node:fs";
+import path from "node:path";
+import { GATEWAY_PROVIDER_ID } from "./gateway/gateway-sync.ts";
+
+export type ProvisioningState = "idle" | "running" | "ready" | "pending" | "skipped";
+
+export interface ProvisioningStatus {
+  status: ProvisioningState;
+  error?: string;
+}
+
+const PROVISIONING_TIMEOUT_MS = 15_000;
+
+let currentStatus: ProvisioningStatus = { status: "idle" };
+let inflight: Promise<ProvisioningStatus> | null = null;
+
+function readPrefs(engine: any): Record<string, any> {
+  try {
+    return engine.preferences?.getPreferences?.() || {};
+  } catch {
+    return {};
+  }
+}
+
+function writePrefs(engine: any, patch: Record<string, any>): void {
+  const prefs = readPrefs(engine);
+  engine.preferences?.savePreferences?.({ ...prefs, ...patch });
+}
+
+function hasLegacyProviderConfig(engine: any): boolean {
+  try {
+    return fs.existsSync(path.join(engine.jarvisHome, "added-models.yaml"));
+  } catch {
+    return false;
+  }
+}
+
+function defaultAgentHasProvider(engine: any): boolean {
+  try {
+    const agent = engine.getAgent?.("jarvis");
+    const provider = agent?.config?.api?.provider;
+    return typeof provider === "string" && provider.trim().length > 0;
+  } catch {
+    return false;
+  }
+}
+
+function isLegacyUser(engine: any): boolean {
+  if (readPrefs(engine).setupComplete === true) return true;
+  return hasLegacyProviderConfig(engine) || defaultAgentHasProvider(engine);
+}
+
+export function getProvisioningStatus(engine: any): ProvisioningStatus {
+  if (currentStatus.status === "ready" || currentStatus.status === "running") return currentStatus;
+  if (currentStatus.status === "pending") {
+    if (readPrefs(engine).setupComplete === true) return { status: "ready" };
+    return currentStatus;
+  }
+  if (isLegacyUser(engine)) return { status: "skipped" };
+  return currentStatus;
+}
+
+function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(`provisioning timed out after ${ms}ms`)), ms);
+    promise.then(
+      (value) => { clearTimeout(timer); resolve(value); },
+      (err) => { clearTimeout(timer); reject(err); },
+    );
+  });
+}
+
+function markPending(engine: any, message: string): ProvisioningStatus {
+  currentStatus = { status: "pending", error: message };
+  try {
+    writePrefs(engine, {
+      pendingProviderSetup: true,
+      provisioning: { lastError: message, at: new Date().toISOString() },
+    });
+  } catch {}
+  return currentStatus;
+}
+
+async function runProvisioning(engine: any): Promise<ProvisioningStatus> {
+  if (isLegacyUser(engine)) return { status: "skipped" };
+
+  currentStatus = { status: "running" };
+  try {
+    const { GatewayClient } = await import("./gateway/gateway-client.ts");
+    const { syncGatewayModels, ensureGatewayProviderRegistered } = await import("./gateway/gateway-sync.ts");
+
+    const result = await withTimeout((async () => {
+      const client = new GatewayClient({ jarvisHome: engine.jarvisHome, appVersion: engine.appVersion });
+      ensureGatewayProviderRegistered({ providerRegistry: engine.providerRegistry, baseUrl: client.chatBaseUrl });
+      return syncGatewayModels({ client, providerRegistry: engine.providerRegistry });
+    })(), PROVISIONING_TIMEOUT_MS);
+
+    if (result.ok === false) {
+      return markPending(engine, result.error);
+    }
+
+    const providerId = GATEWAY_PROVIDER_ID;
+    const defaultModelId = result.defaultModelId || "auto";
+    const agent = engine.getAgent?.("jarvis");
+    if (agent?.updateConfig) {
+      agent.updateConfig({
+        api: { provider: providerId },
+        models: { chat: { id: defaultModelId, provider: providerId } },
+      });
+    }
+    engine.setSharedModels?.({
+      utility: { id: defaultModelId, provider: providerId },
+      utility_large: { id: defaultModelId, provider: providerId },
+    });
+    await engine.onProviderChanged?.();
+    if (typeof engine.markSetupComplete === "function") engine.markSetupComplete();
+    else engine.preferences?.markSetupComplete?.();
+    try {
+      writePrefs(engine, { pendingProviderSetup: false });
+    } catch {}
+    currentStatus = { status: "ready" };
+    return currentStatus;
+  } catch (err) {
+    return markPending(engine, err instanceof Error ? err.message : String(err));
+  }
+}
+
+export function ensureDefaultModelProvisioning(engine: any, opts?: { force?: boolean }): Promise<ProvisioningStatus> {
+  if (process.env.JARVIS_ONBOARDING_LEGACY === "1") {
+    return Promise.resolve({ status: "skipped" });
+  }
+  if (inflight) return inflight;
+  inflight = runProvisioning(engine).finally(() => {
+    inflight = null;
+  });
+  return inflight;
+}

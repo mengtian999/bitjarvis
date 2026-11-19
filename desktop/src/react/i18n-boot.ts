@@ -63,7 +63,7 @@ export async function resolveBootLocale(): Promise<string> {
   const shellLocale = await readLocaleFromShell();
   if (shellLocale) return shellLocale;
   const systemLocale = typeof navigator !== 'undefined' ? navigator.language : '';
-  return systemLocale || 'zh-CN';
+  return systemLocale || 'en';
 }
 
 /** 把已加载的语言同步进 store（locale 变化 → 整棵树重渲染）。 */
@@ -128,7 +128,7 @@ export function bootstrapI18n(timeoutMs = I18N_BOOT_TIMEOUT_MS): Promise<string 
  * 不再重复拉一次语言包；不同则重新加载并由 store.locale 驱动重渲染。
  */
 export async function syncLocale(locale: string | null | undefined): Promise<void> {
-  const target = locale && locale.trim() ? locale.trim() : 'zh-CN';
+  const target = locale && locale.trim() ? locale.trim() : 'en';
   const i18n = window.i18n;
   if (!i18n || typeof i18n.load !== 'function') return;
 

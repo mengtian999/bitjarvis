@@ -18,6 +18,55 @@ const RUNTIME_DEAD_EXTENSIONS = new Set([".ts", ".mts", ".cts", ".map", ".md"]);
  */
 const PROTECTED_PREFIX_PATTERN = /^(license|licence|copying|notice)/i;
 
+const DOC_BASENAME_PATTERN = /^(readme|changelog|changes|history|authors|contributors|contributing|code_of_conduct|maintainers)(\.|$)/i;
+
+const PRUNABLE_DIR_NAMES = new Set([
+  "docs",
+  "doc",
+  "test",
+  "tests",
+  "__tests__",
+  "example",
+  "examples",
+  "coverage",
+]);
+
+export function shouldPruneDocFile(fileName) {
+  if (PROTECTED_PREFIX_PATTERN.test(fileName)) return false;
+  return DOC_BASENAME_PATTERN.test(fileName);
+}
+
+export function shouldPruneDirName(dirName) {
+  return PRUNABLE_DIR_NAMES.has(dirName.toLowerCase());
+}
+
+function measureTree(rootDir) {
+  let files = 0;
+  let size = 0;
+  const stack = [rootDir];
+  while (stack.length > 0) {
+    const dir = stack.pop();
+    let entries;
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        stack.push(full);
+      } else if (entry.isFile()) {
+        files++;
+        try {
+          size += fs.statSync(full).size || 0;
+        } catch {}
+      }
+    }
+  }
+  return { files, size };
+}
+
 /**
  * Pure predicate: does this file basename represent dead weight that the
  * server bundle can never load at runtime from within node_modules?
@@ -45,6 +94,8 @@ export function pruneRuntimeDeadFiles(nmDir) {
   let removedFiles = 0;
   let removedSize = 0;
 
+  const stripDocsAndTests = process.env.JARVIS_SKIP_NM_STRIP !== "1";
+
   function walk(dir) {
     let entries;
     try {
@@ -56,6 +107,17 @@ export function pruneRuntimeDeadFiles(nmDir) {
     for (const entry of entries) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) {
+        if (stripDocsAndTests && shouldPruneDirName(entry.name)) {
+          const stats = measureTree(full);
+          try {
+            fs.rmSync(full, { recursive: true, force: true });
+            removedFiles += stats.files;
+            removedSize += stats.size;
+          } catch {
+            // Best-effort: directory may be locked or already gone; not fatal.
+          }
+          continue;
+        }
         walk(full);
         try {
           const remaining = fs.readdirSync(full);
@@ -65,7 +127,10 @@ export function pruneRuntimeDeadFiles(nmDir) {
           // concurrent process; not fatal to the prune pass.
         }
       } else if (entry.isFile() || entry.isSymbolicLink()) {
-        if (shouldPruneRuntimeDeadFile(entry.name)) {
+        if (
+          shouldPruneRuntimeDeadFile(entry.name) ||
+          (stripDocsAndTests && shouldPruneDocFile(entry.name))
+        ) {
           try {
             const size = entry.isFile() ? (fs.statSync(full).size || 0) : 0;
             fs.unlinkSync(full);

@@ -10,6 +10,19 @@ declare global {
   interface Window {
     // ── i18n ──
     t: (path: string, vars?: Record<string, string | number>) => string;
+    JarvisLocaleMap?: {
+      LOCALE_DEFINITIONS: {
+        key: string;
+        endonym: string;
+        englishName: string;
+        region: string;
+        rtl?: boolean;
+        aliases?: string[];
+      }[];
+      RTL_LOCALES: Set<string>;
+      resolveLocaleKey: (locale?: string) => string;
+      isRtlLocale: (key: string) => boolean;
+    };
 
     // ── Platform bridge（preload 注入） ──
     platform: PlatformApi;

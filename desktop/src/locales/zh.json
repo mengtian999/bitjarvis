@@ -590,6 +590,20 @@
     "commandTimeout": "命令超时（>{ms}ms）"
   },
   "welcome": {
+    "guide": {
+        "title": "快速上手",
+        "itemChat": "描述你的任务，Agent 会调用模型与工具自动完成。",
+        "itemModels": "内置模型开箱即用，也可在设置中接入自己的 API 或本地模型。",
+        "itemWorkspace": "选择文件夹作为 Agent 的工作目录。",
+        "start": "开始体验",
+        "dismiss": "不再显示",
+        "modelSetupTitle": "配置模型以开始对话",
+        "modelSetupBody": "内置模型暂未就绪（可能离线或网关不可达）。可重试、接入自己的 API，或使用本地模型。",
+        "modelSetupAction": "打开模型设置",
+        "modelSetupDismiss": "知道了",
+        "privacyNotice": "对话由当前模型供应商处理，可在设置中更换供应商。",
+        "privacyOk": "知道了"
+    },
     "messages": [
       "要做什么，交给 {name} 吧",
       "今天想聊点什么？",
@@ -2598,6 +2612,7 @@
     }
   },
   "onboarding": {
+    "providerOnly": { "skip": "跳过，稍后再配置" },
     "error": "操作失败，请重试",
     "welcome": {
       "title": "你好，我是 {name} ✿",
@@ -3854,5 +3869,13 @@
     "binding": "正在绑定设备...",
     "bound": "已绑定 {userId}",
     "bindFailed": "绑定失败，请重试"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "检测到启动较慢",
+    "slowBootHintBody": "可能是 Windows Defender 实时扫描导致。将应用目录加入排除项通常可显著改善。请在管理员 PowerShell 中运行以下命令：",
+    "slowBootCopy": "复制排除命令",
+    "slowBootCopied": "已复制",
+    "slowBootDismiss": "不再提示",
+    "slowBootClose": "关闭"
   }
 }

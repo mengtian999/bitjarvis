@@ -19,16 +19,16 @@ import {
   type ServerConnection,
 } from '../services/server-connection';
 
-interface OnboardingAppProps { preview: boolean; skipToTutorial: boolean }
-export function OnboardingApp({ preview, skipToTutorial }: OnboardingAppProps) {
+interface OnboardingAppProps { preview: boolean; skipToTutorial: boolean; providerOnly?: boolean }
+export function OnboardingApp({ preview, skipToTutorial, providerOnly = false }: OnboardingAppProps) {
   const [serverConnection, setServerConnection] = useState<ServerConnection | null>(null);
   const [agentId, setAgentId] = useState('');
   const [initError, setInitError] = useState('');
-  const [step, setStep] = useState(skipToTutorial ? 5 : 0);
+  const [step, setStep] = useState(providerOnly ? 2 : skipToTutorial ? 5 : 0);
   const [stepKey, setStepKey] = useState(0);
   const [agentName, setAgentName] = useState('Jarvis');
   const [avatarSrc, setAvatarSrc] = useState('assets/Jarvis.png');
-  const [locale, setLocale] = useState('zh-CN');
+  const [locale, setLocale] = useState('en');
   const [i18nReady, setI18nReady] = useState(false);
 
   // Provider info passed from ProviderStep to ModelStep
@@ -57,11 +57,30 @@ export function OnboardingApp({ preview, skipToTutorial }: OnboardingAppProps) {
     toastTimer.current = setTimeout(() => setToastMsg(''), 3000);
   }, []);
 
+  const finishProviderOnly = useCallback(async () => {
+    if (preview) return;
+    try {
+      await window.jarvis.onboardingComplete?.();
+    } catch (err) {
+      console.error('[onboarding] provider-only completion failed:', err);
+    }
+  }, [preview]);
+
   const goToStep = useCallback((index: number) => {
+    if (providerOnly) {
+      if (index >= 4) {
+        void finishProviderOnly();
+        return;
+      }
+      if (index < 2) return;
+      setStepKey(k => k + 1);
+      setStep(index);
+      return;
+    }
     if (index < 0 || index >= TOTAL_STEPS) return;
     setStepKey(k => k + 1);
     setStep(index);
-  }, []);
+  }, [providerOnly, finishProviderOnly]);
 
   const onLocaleChange = useCallback(async (loc: string) => {
     const seq = localeLoadSeq.current + 1;
@@ -110,7 +129,7 @@ export function OnboardingApp({ preview, skipToTutorial }: OnboardingAppProps) {
         if (!connection) throw new Error('Local server connection is unavailable');
         setServerConnection(connection);
         const splashInfo = await window.jarvis.getSplashInfo?.();
-        const loc = splashInfo?.locale || 'zh-CN';
+        const loc = splashInfo?.locale || 'en';
         const name = splashInfo?.agentName || 'Jarvis';
         setLocale(loc);
         setAgentName(name);
@@ -132,7 +151,7 @@ export function OnboardingApp({ preview, skipToTutorial }: OnboardingAppProps) {
       } catch (err) {
         console.error('[onboarding] init failed:', err);
         if (!localeLoaded) {
-          try { await i18n.load('zh-CN'); } catch { /* keep the visible fallback below */ }
+          try { await i18n.load('en'); } catch { /* keep the visible fallback below */ }
         }
         setInitError(err instanceof Error ? err.message : String(err));
         setI18nReady(true);
@@ -146,11 +165,13 @@ export function OnboardingApp({ preview, skipToTutorial }: OnboardingAppProps) {
 
   return (
     <div className="onboarding">
-      <div className="onboarding-progress">
-        {Array.from({ length: TOTAL_STEPS }, (_, i) => (
-          <div key={`dot-${i}`} className={`onboarding-dot${i === activeStep ? ' active' : ''}${i < activeStep ? ' done' : ''}`} />
-        ))}
-      </div>
+      {!providerOnly && (
+        <div className="onboarding-progress">
+          {Array.from({ length: TOTAL_STEPS }, (_, i) => (
+            <div key={`dot-${i}`} className={`onboarding-dot${i === activeStep ? ' active' : ''}${i < activeStep ? ' done' : ''}`} />
+          ))}
+        </div>
+      )}
 
       {activeStep === 0 && <LocaleStep key={`step-0-${stepKey}`} preview={preview} jarvisFetch={jarvisFetch} agentId={agentId} verificationPlan={verificationPlan} avatarSrc={avatarSrc} initialLocale={locale} goToStep={goToStep} showError={showError} onLocaleChange={onLocaleChange} onConnectLanServer={connectLanServer} />}
       {activeStep === 1 && <NameStep key={`step-1-${stepKey}`} preview={preview} jarvisFetch={jarvisFetch} agentId={agentId} verificationPlan={verificationPlan} goToStep={goToStep} showError={showError} />}
@@ -158,6 +179,14 @@ export function OnboardingApp({ preview, skipToTutorial }: OnboardingAppProps) {
       {activeStep === 3 && <ModelStep key={`step-3-${stepKey}`} preview={preview} jarvisFetch={jarvisFetch} agentId={agentId} verificationPlan={verificationPlan} providerName={providerName} providerUrl={providerUrl} providerApi={providerApi} apiKey={apiKey} goToStep={goToStep} showError={showError} />}
       {activeStep === 4 && <WorkspaceStep key={`step-4-${stepKey}`} preview={preview} jarvisFetch={jarvisFetch} agentId={agentId} verificationPlan={verificationPlan} goToStep={goToStep} showError={showError} backStep={skippedModelStep ? 2 : 3} />}
       {activeStep === 5 && <TutorialStep key={`step-5-${stepKey}`} preview={preview} jarvisFetch={jarvisFetch} agentId={agentId} verificationPlan={verificationPlan} showError={showError} />}
+
+      {providerOnly && (
+        <div style={{ textAlign: 'center', marginTop: 12 }}>
+          <button className="ob-btn ob-btn-secondary" onClick={() => void finishProviderOnly()}>
+            {t('onboarding.providerOnly.skip')}
+          </button>
+        </div>
+      )}
 
       {visibleError && (
         <div style={{ position: 'fixed', bottom: 20, left: '50%', transform: 'translateX(-50%)', background: 'var(--coral, #c66)', color: '#fff', padding: '8px 20px', borderRadius: 8, fontSize: '0.82rem', zIndex: 999 }}>

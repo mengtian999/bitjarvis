@@ -75,7 +75,9 @@
     "postinstall": "node scripts/patch-pi-sdk.cjs",
     "stage:sherpa": "node scripts/download-sherpa-onnx.mjs",
     "stage:sherpa:models": "node scripts/download-sherpa-onnx.mjs --models",
-    "stage:sherpa:optional": "node scripts/download-sherpa-onnx.mjs"
+    "stage:sherpa:optional": "node scripts/download-sherpa-onnx.mjs",
+    "locale:parity": "node scripts/check-locale-parity.mjs",
+    "locale:sync": "node scripts/sync-locales.mjs"
   },
   "dependencies": {
     "@codemirror/lang-markdown": "^6.5.0",

@@ -2446,5 +2446,34 @@
     "appDescription": "你們的對話，只有你們能讀，沒有第三雙眼睛。",
     "@appDescription": {
         "description": "Home page tagline."
+    },
+  
+    "authErrorInvalidCredentials": "使用者名稱或密碼不正確，請重試。",
+    "authErrorUsernameTaken": "該使用者名稱已被註冊，換一個試試。",
+    "authErrorInvalidUsername": "使用者名稱僅限小寫字母、數字和 _ - . =",
+    "authErrorWeakPassword": "密碼強度不足，請按下方要求設定。",
+    "authErrorRateLimited": "操作太頻繁，請 {seconds} 秒後重試。",
+    "authErrorNetwork": "無法連接伺服器，請檢查網路後重試。",
+    "authErrorTls": "安全連線建立失敗，請檢查系統時間後重試。",
+    "authErrorServerUnavailable": "伺服器暫時不可用，請稍後重試。",
+    "authErrorRegistrationDisabled": "目前伺服器未開放註冊，請聯絡管理員。",
+    "authErrorCaptchaRequired": "伺服器要求人機驗證，目前版本暫不支援。",
+    "authErrorUnknown": "出了點問題，請重試。",
+    "authErrorRetry": "重試",
+    "authErrorDetails": "詳細資訊",
+    "authErrorCopyDetails": "複製錯誤資訊",
+    "authErrorCopied": "已複製",
+    "authErrorGoToLogin": "直接登入",
+    "authRegisterSuccess": "註冊成功，正在進入…",
+    "authUsernameRuleHint": "小寫字母、數字和 _ - . =",
+    "authPasswordRuleLength": "至少 8 個字元",
+    "authPasswordRuleMixed": "包含字母和數字",
+    "@authErrorRateLimited": {
+      "description": "Shown when the homeserver rate-limits login/registration.",
+      "placeholders": {
+        "seconds": {
+          "type": "int"
+        }
+      }
     }
-}
+  }

@@ -64,6 +64,13 @@ contextBridge.exposeInMainWorld("jarvis", {
     return () => ipcRenderer.removeListener("train-fallback-notice", handler);
   },
   ackTrainFallbackNotice: () => ipcRenderer.invoke("train-fallback-notice-ack"),
+  onSlowBootHint: (cb) => {
+    const handler = (_, payload) => cb(payload);
+    ipcRenderer.on("diagnostics/slow-boot-hint", handler);
+    return () => ipcRenderer.removeListener("diagnostics/slow-boot-hint", handler);
+  },
+  dismissSlowBootHint: () => ipcRenderer.invoke("slow-boot-hint-dismiss"),
+  copyText: (text) => ipcRenderer.invoke("copy-text", text),
   onImOpen: (cb) => {
     const handler = (_, data) => cb(data);
     ipcRenderer.on("im/open", handler);

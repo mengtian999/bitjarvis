@@ -1,3 +1,5 @@
+globalThis.__jarvisBootT0 = Date.now();
+
 const {
   enableWindowsSystemCaForCurrentProcess,
 } = require("./src/shared/windows-system-ca.cjs");

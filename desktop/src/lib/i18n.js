@@ -17,6 +17,8 @@ const i18n = {
   /** 全局语言包数据 */
   _data: {},
 
+  _fallbackData: {},
+
   /** Per-agent 局部覆盖（同 locale JSON 结构的子集） */
   _agentOverrides: {},
 
@@ -91,26 +93,41 @@ const i18n = {
   async load(locale) {
     const key = this._resolveKey(locale);
     this.locale = key;
-    try {
-      this._data = await this._fetchJson(`./locales/${key}.json`);
+    const [targetData, fallbackData] = await Promise.all([
+      this._fetchJson(`./locales/${key}.json`).catch((err) => {
+        console.error(`[i18n] Failed to load locale "${key}":`, err);
+        return null;
+      }),
+      key !== "en" ? this._fetchJson("./locales/en.json").catch(() => null) : Promise.resolve(null),
+    ]);
+    this._fallbackData = key !== "en" ? (fallbackData || {}) : {};
+    if (targetData) {
+      this._data = targetData;
       this.loadedLocale = key;
-    } catch (err) {
-      console.error(`[i18n] Failed to load locale "${key}":`, err);
-      if (key !== "en") {
-        try {
-          this._data = await this._fetchJson("./locales/en.json");
-          // 数据是英文包：标记成 en，避免同一次启动里对同一个目标反复重试。
-          this.loadedLocale = "en";
-        } catch { this._data = {}; }
-      } else {
-        this._data = {};
-      }
+    } else if (key !== "en" && fallbackData) {
+      this._data = fallbackData;
+      this.loadedLocale = "en";
+    } else {
+      this._data = targetData || {};
+      if (key === "en") this.loadedLocale = targetData ? "en" : null;
     }
+    this._applyDirection();
+  },
+
+  _applyDirection() {
+    if (typeof document === "undefined") return;
+    const key = this.locale || "en";
+    const rtl = typeof window !== "undefined" && window.JarvisLocaleMap?.isRtlLocale
+      ? window.JarvisLocaleMap.isRtlLocale(key)
+      : ["ar", "he", "fa", "ur"].includes(key);
+    document.documentElement.dir = rtl ? "rtl" : "ltr";
   },
 
   /** locale 字符串 → JSON 文件名 key */
   _resolveKey(locale) {
-    if (!locale) return "zh";
+    const resolver = typeof window !== 'undefined' && window.JarvisLocaleMap?.resolveLocaleKey;
+    if (resolver) return resolver(locale);
+    if (!locale) return "en";
     if (locale === "zh-TW" || locale === "zh-Hant") return "zh-TW";
     if (locale.startsWith("zh")) return "zh";
     if (locale.startsWith("ja")) return "ja";
@@ -151,7 +168,11 @@ const i18n = {
     const keys = path.split(".");
     const override = keys.reduce((obj, k) => obj?.[k], this._agentOverrides);
     if (override !== undefined && override !== null) return override;
-    return keys.reduce((obj, k) => obj?.[k], this._data);
+    const value = keys.reduce((obj, k) => obj?.[k], this._data);
+    if (value !== undefined && value !== null) return value;
+    const fbExact = this._fallbackData?.[path];
+    if (fbExact !== undefined && fbExact !== null) return fbExact;
+    return keys.reduce((obj, k) => obj?.[k], this._fallbackData);
   },
 
   /**

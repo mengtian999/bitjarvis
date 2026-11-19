@@ -590,6 +590,20 @@
     "commandTimeout": "Délai dépassé pour la commande (>{ms} ms)"
   },
   "welcome": {
+    "guide": {
+        "title": "Prise en main",
+        "itemChat": "Décrivez votre tâche et l'agent utilisera modèles et outils pour la réaliser.",
+        "itemModels": "Les modèles intégrés fonctionnent immédiatement. Vous pouvez aussi connecter votre propre API ou des modèles locaux dans les paramètres.",
+        "itemWorkspace": "Choisissez un dossier comme répertoire de travail de l'agent.",
+        "start": "Commencer",
+        "dismiss": "Ne plus afficher",
+        "modelSetupTitle": "Configurez un modèle pour discuter",
+        "modelSetupBody": "Le modèle intégré n'est pas encore prêt (hors ligne ou passerelle injoignable). Réessayez, connectez votre propre API ou utilisez un modèle local.",
+        "modelSetupAction": "Ouvrir les paramètres du modèle",
+        "modelSetupDismiss": "Compris",
+        "privacyNotice": "Les conversations sont traitées par le fournisseur de modèle actuel. Vous pouvez changer de fournisseur dans les paramètres.",
+        "privacyOk": "Compris"
+    },
     "messages": [
       "De quoi avez-vous besoin ? Laissez {name} s'en occuper",
       "Qu'avez-vous en tête aujourd'hui ?",
@@ -2598,6 +2612,7 @@
     }
   },
   "onboarding": {
+    "providerOnly": { "skip": "Passer pour le moment" },
     "error": "Quelque chose s'est mal passé. Réessayez.",
     "welcome": {
       "title": "Salut, je suis {name} ✿",
@@ -3854,5 +3869,14 @@
     "binding": "Liaison de l'appareil...",
     "bound": "Lié à {userId}",
     "bindFailed": "Échec de la liaison, veuillez réessayer"
-  }
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Démarrage lent détecté",
+    "slowBootHintBody": "L'analyse en temps réel de Windows Defender peut ralentir le démarrage. Ajouter les dossiers de l'application à la liste d'exclusion améliore généralement la situation. Exécutez la commande ci-dessous dans un PowerShell administrateur :",
+    "slowBootCopy": "Copier la commande d'exclusion",
+    "slowBootCopied": "Copié",
+    "slowBootDismiss": "Ne plus afficher",
+    "slowBootClose": "Fermer"
+  },
+  "error.fetchTimeout": "Délai de requête dépassé"
 }

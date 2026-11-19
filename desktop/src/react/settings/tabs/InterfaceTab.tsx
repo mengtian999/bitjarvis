@@ -283,14 +283,21 @@ export function InterfaceTab() {
       .catch(() => { /* 读取失败时保持默认 follow */ });
     return () => { cancelled = true; };
   }, []);
-  const locale = settingsConfig?.locale || 'zh-CN';
-  const localeVal = ['zh-CN', 'zh-TW', 'ja', 'ko', 'en', 'fr', 'de'].includes(locale) ? locale
-    : locale.startsWith('zh') ? 'zh-CN'
-    : locale.startsWith('ja') ? 'ja'
-    : locale.startsWith('ko') ? 'ko'
-    : locale.startsWith('fr') ? 'fr'
-    : locale.startsWith('de') ? 'de'
-    : 'en';
+  const locale = settingsConfig?.locale || 'en';
+  const localeMap = window.JarvisLocaleMap;
+  const localeVal = localeMap?.resolveLocaleKey?.(locale) || 'en';
+  const localeOptions = (localeMap?.LOCALE_DEFINITIONS || [])
+    .map(def => ({ value: def.key, label: def.endonym }));
+  localeOptions.sort((a, b) => (a.value === localeVal ? -1 : b.value === localeVal ? 1 : 0));
+  const languageOptions = localeOptions.length > 0 ? localeOptions : [
+    { value: 'zh-CN', label: t('settings.locale.zhCN') },
+    { value: 'zh-TW', label: t('settings.locale.zhTW') },
+    { value: 'ja', label: t('settings.locale.ja') },
+    { value: 'ko', label: t('settings.locale.ko') },
+    { value: 'en', label: t('settings.locale.en') },
+    { value: 'fr', label: t('settings.locale.fr') },
+    { value: 'de', label: t('settings.locale.de') },
+  ];
 
   // 时区
   const browserTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -558,15 +565,7 @@ export function InterfaceTab() {
           hint={t('settings.locale.languageHint')}
           control={
             <SelectWidget
-              options={[
-                { value: 'zh-CN', label: t('settings.locale.zhCN') },
-                { value: 'zh-TW', label: t('settings.locale.zhTW') },
-                { value: 'ja', label: t('settings.locale.ja') },
-                { value: 'ko', label: t('settings.locale.ko') },
-                { value: 'en', label: t('settings.locale.en') },
-                { value: 'fr', label: t('settings.locale.fr') },
-                { value: 'de', label: t('settings.locale.de') },
-              ]}
+              options={languageOptions}
               value={localeVal}
               onChange={async (val) => {
                 await autoSaveConfig({ locale: val }, { silent: true });

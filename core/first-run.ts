@@ -20,6 +20,7 @@ import { createModuleLogger } from "../lib/debug-log.ts";
 import { USER_PROFILE_FILENAME } from "../lib/user-profile-store.ts";
 import { isValidAgentId } from "../shared/agent-id.ts";
 import { normalizePromptLang, resolveTemplatePath } from "../shared/prompt-locale.ts";
+import { defaultAgentDisplayName, resolveSystemLocale } from "../shared/agent-identity.ts";
 
 const log = createModuleLogger("first-run");
 
@@ -202,6 +203,11 @@ function seedDefaultAgent(agentsDir, productDir, userDir) {
     ...(raw.memory || {}),
     enabled: true,
   };
+  raw.locale = typeof raw.locale === "string" && raw.locale.trim() ? raw.locale : resolveSystemLocale();
+  raw.agent = { ...(raw.agent || {}) };
+  if (typeof raw.agent.name !== "string" || !raw.agent.name.trim() || raw.agent.name === "Jarvis") {
+    raw.agent.name = defaultAgentDisplayName(raw.locale);
+  }
   writeSecretFileSync(cfgDest, YAML.dump(raw, { indent: 2, lineWidth: -1, sortKeys: false, quotingType: '"' }));
 
 

@@ -7,6 +7,7 @@ import 'dart:async';
 
 import 'package:bitjarvis/config/app_config.dart';
 import 'package:bitjarvis/l10n/l10n.dart';
+import 'package:bitjarvis/utils/auth_error_mapper.dart';
 
 import 'package:bitjarvis/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
 import 'package:bitjarvis/widgets/adaptive_dialogs/show_text_input_dialog.dart';
@@ -30,10 +31,48 @@ class Login extends StatefulWidget {
 class LoginController extends State<Login> {
   final TextEditingController usernameController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
+  final FocusNode passwordFocusNode = FocusNode();
   String? usernameError;
   String? passwordError;
+  AuthError? formError;
   bool loading = false;
   bool showPassword = false;
+
+  void onUsernameChanged() {
+    if (usernameError == null && formError == null) return;
+    setState(() {
+      usernameError = null;
+      formError = null;
+    });
+  }
+
+  void onPasswordChanged() {
+    if (passwordError == null && formError == null) return;
+    setState(() {
+      passwordError = null;
+      formError = null;
+    });
+  }
+
+  void _handleLoginError(Object exception) {
+    final mapped = mapAuthError(exception, flow: AuthFlow.login, l10n: L10n.of(context));
+    setState(() {
+      loading = false;
+      formError = mapped.target == AuthErrorTarget.formBanner ? mapped : null;
+      usernameError = mapped.target == AuthErrorTarget.usernameField ? mapped.message : null;
+      passwordError = mapped.target == AuthErrorTarget.passwordField ? mapped.message : null;
+    });
+    if (mapped.kind == AuthErrorKind.invalidCredentials) {
+      passwordFocusNode.requestFocus();
+      passwordController.selection = TextSelection(
+        baseOffset: 0,
+        extentOffset: passwordController.text.length,
+      );
+    }
+    if (mapped.kind == AuthErrorKind.rateLimited && mapped.retryAfter != null) {
+      _startCooldown(mapped.retryAfter!);
+    }
+  }
 
   void toggleShowPassword() =>
       setState(() => showPassword = !loading && !showPassword);
@@ -55,7 +94,10 @@ class LoginController extends State<Login> {
       return;
     }
 
-    setState(() => loading = true);
+    setState(() {
+      loading = true;
+      formError = null;
+    });
 
     _coolDown?.cancel();
 
@@ -75,17 +117,43 @@ class LoginController extends State<Login> {
         context.go('/backup');
       }
     } on MatrixException catch (exception) {
-      setState(() => passwordError = exception.errorMessage);
-      return setState(() => loading = false);
+      _handleLoginError(exception);
+      return;
     } catch (exception) {
-      setState(() => passwordError = exception.toString());
-      return setState(() => loading = false);
+      _handleLoginError(exception);
+      return;
     }
 
     if (mounted) setState(() => loading = false);
   }
 
   Timer? _coolDown;
+  DateTime? _cooldownUntil;
+  int cooldownSeconds = 0;
+
+  void _startCooldown(Duration duration) {
+    _cooldownUntil = DateTime.now().add(duration);
+    _coolDown?.cancel();
+    setState(() => cooldownSeconds = duration.inSeconds);
+    _coolDown = Timer.periodic(const Duration(seconds: 1), (timer) {
+      if (!mounted) {
+        timer.cancel();
+        return;
+      }
+      final until = _cooldownUntil;
+      final remaining = until == null ? 0 : until.difference(DateTime.now()).inSeconds;
+      if (remaining <= 0) {
+        timer.cancel();
+        setState(() {
+          cooldownSeconds = 0;
+          _cooldownUntil = null;
+          formError = null;
+        });
+      } else {
+        setState(() => cooldownSeconds = remaining);
+      }
+    });
+  }
 
   Future<void> passwordForgotten() async {
     final l10n = L10n.of(context);
@@ -173,8 +241,10 @@ class LoginController extends State<Login> {
 
   @override
   void dispose() {
+    _coolDown?.cancel();
     usernameController.dispose();
     passwordController.dispose();
+    passwordFocusNode.dispose();
     super.dispose();
   }
 

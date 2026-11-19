@@ -590,6 +590,20 @@
     "commandTimeout": "명령 시간 초과 (>{ms}ms)"
   },
   "welcome": {
+    "guide": {
+        "title": "빠른 시작",
+        "itemChat": "작업을 입력하면 Agent가 모델과 도구를 사용해 자동으로 완료합니다.",
+        "itemModels": "내장 모델은 바로 사용할 수 있으며, 설정에서 자체 API 또는 로컬 모델을 연결할 수도 있습니다.",
+        "itemWorkspace": "Agent의 작업 디렉터리로 사용할 폴터를 선택하세요.",
+        "start": "시작하기",
+        "dismiss": "다시 표시하지 않음",
+        "modelSetupTitle": "대화를 시작하려면 모델을 설정하세요",
+        "modelSetupBody": "내장 모델이 아직 준비되지 않았습니다(오프라인 또는 게이트웨이 연결 불가). 재시도하거나, 자체 API를 연결하거나, 로컬 모델을 사용하세요.",
+        "modelSetupAction": "모델 설정 열기",
+        "modelSetupDismiss": "확인",
+        "privacyNotice": "대화는 현재 모델 공급자가 처리합니다. 설정에서 공급자를 변경할 수 있습니다.",
+        "privacyOk": "확인"
+    },
     "messages": [
       "무엇이 필요하세요? {name}에게 맡겨 주세요",
       "오늘 무슨 생각을 하고 있어요?",
@@ -2598,6 +2612,7 @@
     }
   },
   "onboarding": {
+    "providerOnly": { "skip": "걸러뛰기(나중에 설정)" },
     "error": "작업에 실패했습니다. 다시 시도해 주세요",
     "welcome": {
       "title": "안녕하세요, 저는 {name}이에요 ✿",
@@ -3848,5 +3863,13 @@
     "binding": "Binding device...",
     "bound": "Bound to {userId}",
     "bindFailed": "Binding failed, please retry"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "느린 시작 감지됨",
+    "slowBootHintBody": "Windows Defender 실시간 검사로 인해 시작이 느려질 수 있습니다. 앱 디렉터리를 제외 목록에 추가하면 일반적으로 개선됩니다. 관리자 PowerShell에서 다음 명령을 실행하세요:",
+    "slowBootCopy": "제외 명령 복사",
+    "slowBootCopied": "복사됨",
+    "slowBootDismiss": "다시 표시하지 않음",
+    "slowBootClose": "닫기"
   }
 }

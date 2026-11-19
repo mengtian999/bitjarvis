@@ -2857,5 +2857,34 @@
                 "type": "String"
             }
         }
+    },
+  
+    "authErrorInvalidCredentials": "Incorrect username or password. Please try again.",
+    "authErrorUsernameTaken": "This username is already taken. Try another one.",
+    "authErrorInvalidUsername": "Usernames may only contain lowercase letters, digits and _ - . =",
+    "authErrorWeakPassword": "Password is too weak. Please follow the requirements below.",
+    "authErrorRateLimited": "Too many attempts. Retry in {seconds}s.",
+    "authErrorNetwork": "Cannot reach the server. Check your connection and retry.",
+    "authErrorTls": "Secure connection failed. Check your system clock and retry.",
+    "authErrorServerUnavailable": "Server is temporarily unavailable. Try again later.",
+    "authErrorRegistrationDisabled": "Registration is disabled on this server. Contact your admin.",
+    "authErrorCaptchaRequired": "The server requires a captcha, which is not supported yet.",
+    "authErrorUnknown": "Something went wrong. Please try again.",
+    "authErrorRetry": "Retry",
+    "authErrorDetails": "Details",
+    "authErrorCopyDetails": "Copy error details",
+    "authErrorCopied": "Copied",
+    "authErrorGoToLogin": "Log in instead",
+    "authRegisterSuccess": "Account created. Signing you in…",
+    "authUsernameRuleHint": "Lowercase letters, digits and _ - . =",
+    "authPasswordRuleLength": "At least 8 characters",
+    "authPasswordRuleMixed": "Contains letters and digits",
+    "@authErrorRateLimited": {
+      "description": "Shown when the homeserver rate-limits login/registration.",
+      "placeholders": {
+        "seconds": {
+          "type": "int"
+        }
+      }
     }
-}
+  }

@@ -296,12 +296,7 @@ async function activateFromArchive(archivePath, manifest, opts) {
     );
   }
 
-  const actualSha256 = await sha256File(archivePath);
-  if (actualSha256 !== artifactEntry.sha256) {
-    throw new Error(
-      `activateFromArchive: sha256 mismatch for ${kind} artifact (expected ${artifactEntry.sha256}, got ${actualSha256})`,
-    );
-  }
+  const expectedSha256 = artifactEntry.sha256;
 
   const dirName = versionDirName(kind, artifactEntry, opts.platformArch);
   const kindRoot = path.join(pointerStore.artifactsRoot(homeDir), kind);
@@ -313,7 +308,7 @@ async function activateFromArchive(archivePath, manifest, opts) {
   if (finalExists && !allowReplaceProtected) {
     const protectingPointers = await findProtectingPointers(homeDir, versionedDir);
     if (protectingPointers.length > 0) {
-      const mismatched = protectingPointers.filter((entry) => entry.pointer.sha256 !== actualSha256);
+      const mismatched = protectingPointers.filter((entry) => entry.pointer.sha256 !== expectedSha256);
       if (mismatched.length > 0) {
         const detail = mismatched
           .map((entry) => `${entry.file} (recorded sha256 ${entry.pointer.sha256})`)
@@ -321,7 +316,7 @@ async function activateFromArchive(archivePath, manifest, opts) {
         throw new Error(
           `activateFromArchive: refusing to replace ${versionedDir} — it is referenced by `
             + `${mismatched.length} pointer(s) whose recorded sha256 does not match the incoming `
-            + `archive (incoming sha256 ${actualSha256}): ${detail}`,
+            + `archive (incoming sha256 ${expectedSha256}): ${detail}`,
         );
       }
       // Every pointer referencing this directory already recorded the
@@ -337,7 +332,7 @@ async function activateFromArchive(archivePath, manifest, opts) {
         version: artifactEntry.version,
         platformArch: opts.platformArch || null,
         versionDir: versionedDir,
-        sha256: actualSha256,
+        sha256: expectedSha256,
         activatedAt,
       };
       await pointerStore.writePointer(homeDir, channel, "next", pointerValue);
@@ -351,7 +346,14 @@ async function activateFromArchive(archivePath, manifest, opts) {
   // block leaves the final directory exactly as it was.
   const tmpDir = `${versionedDir}.tmp-${process.pid}-${crypto.randomBytes(6).toString("hex")}`;
   try {
-    await ustar.extract(archivePath, tmpDir);
+    const hash = crypto.createHash("sha256");
+    await ustar.extract(archivePath, tmpDir, { hash });
+    const actualSha256 = hash.digest("hex");
+    if (actualSha256 !== expectedSha256) {
+      throw new Error(
+        `activateFromArchive: sha256 mismatch for ${kind} artifact (expected ${expectedSha256}, got ${actualSha256})`,
+      );
+    }
 
     const activatedAt = new Date().toISOString();
     const receipt = {

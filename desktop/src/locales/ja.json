@@ -590,6 +590,20 @@
     "commandTimeout": "コマンドがタイムアウトしました（>{ms}ms）"
   },
   "welcome": {
+    "guide": {
+        "title": "クイックスタート",
+        "itemChat": "タスクを入力すると、Agent がモデルとツールを使って自動で実行します。",
+        "itemModels": "内蔵モデルはすぐに使えます。設定で独自の API やローカルモデルも接続できます。",
+        "itemWorkspace": "Agent の作業ディレクトリとしてフォルダーを選択します。",
+        "start": "はじめる",
+        "dismiss": "今後表示しない",
+        "modelSetupTitle": "会話を始めるにはモデルを設定",
+        "modelSetupBody": "内蔵モデルはまだ準備できていません（オフラインまたはゲートウェイ未到達）。再試行、独自 API の接続、またはローカルモデルをご利用ください。",
+        "modelSetupAction": "モデル設定を開く",
+        "modelSetupDismiss": "了解",
+        "privacyNotice": "会話は現在のモデルプロバイダーが処理します。設定でプロバイダーを変更できます。",
+        "privacyOk": "了解"
+    },
     "messages": [
       "なにかあれば {name} にお任せください",
       "今日はなにを考えていますか？",
@@ -2598,6 +2612,7 @@
     }
   },
   "onboarding": {
+    "providerOnly": { "skip": "スキップ（後で設定）" },
     "error": "操作に失敗しました。もう一度お試しください",
     "welcome": {
       "title": "こんにちは、{name} です ✿",
@@ -3848,5 +3863,13 @@
     "binding": "Binding device...",
     "bound": "Bound to {userId}",
     "bindFailed": "Binding failed, please retry"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "起動の遅延を検出しました",
+    "slowBootHintBody": "Windows Defender のリアルタイムスキャンが原因で起動が遅くなっている可能性があります。アプリのフォルダーを除外リストに追加すると通常改善されます。管理者の PowerShell で次のコマンドを実行してください：",
+    "slowBootCopy": "除外コマンドをコピー",
+    "slowBootCopied": "コピーしました",
+    "slowBootDismiss": "今後表示しない",
+    "slowBootClose": "閉じる"
   }
 }

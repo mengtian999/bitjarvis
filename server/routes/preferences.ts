@@ -469,6 +469,51 @@ export function createPreferencesRoute(engine: any, options: Record<string, any>
     }
   });
 
+  route.get("/preferences/provisioning-status", async (c) => {
+    try {
+      const { getProvisioningStatus } = await import("../../core/first-run-provisioning.ts");
+      return c.json(getProvisioningStatus(engine));
+    } catch (err) {
+      return c.json({ error: err.message }, 500);
+    }
+  });
+
+  route.post("/preferences/provisioning-retry", async (c) => {
+    try {
+      const { ensureDefaultModelProvisioning } = await import("../../core/first-run-provisioning.ts");
+      const result = await ensureDefaultModelProvisioning(engine, { force: true });
+      return c.json(result);
+    } catch (err) {
+      return c.json({ error: err.message }, 500);
+    }
+  });
+
+  route.get("/preferences/onboarding-ui", async (c) => {
+    try {
+      const prefs = engine.preferences?.getPreferences?.() || {};
+      return c.json({ onboardingUi: prefs.onboardingUi || {} });
+    } catch (err) {
+      return c.json({ error: err.message }, 500);
+    }
+  });
+
+  route.put("/preferences/onboarding-ui", async (c) => {
+    try {
+      const body = await safeJson(c);
+      if (!body || typeof body !== "object") return c.json({ error: "invalid JSON body" }, 400);
+      const allowed = ["tutorialSeen", "privacyNoticeSeen", "modelSetupGuideDismissed"];
+      const prefs = engine.preferences?.getPreferences?.() || {};
+      const current = { ...(prefs.onboardingUi || {}) };
+      for (const key of allowed) {
+        if (typeof body[key] === "boolean") current[key] = body[key];
+      }
+      engine.preferences?.savePreferences?.({ ...prefs, onboardingUi: current });
+      return c.json({ ok: true, onboardingUi: current });
+    } catch (err) {
+      return c.json({ error: err.message }, 500);
+    }
+  });
+
   route.get("/preferences/workspace-ui-state", async (c) => {
     try {
       const workspace = normalizeWorkspacePath(c.req.query("workspace"));

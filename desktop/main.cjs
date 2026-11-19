@@ -8,7 +8,7 @@
  * 4. 关闭 splash，显示主窗口
  * 5. 优雅关闭
  */
-const { app, BrowserWindow, WebContentsView, globalShortcut, ipcMain, dialog, session, shell, nativeTheme, Tray, Menu, nativeImage, systemPreferences, Notification, webContents, screen, powerSaveBlocker } = require("electron");
+const { app, BrowserWindow, WebContentsView, globalShortcut, ipcMain, dialog, session, shell, nativeTheme, Tray, Menu, nativeImage, systemPreferences, Notification, webContents, screen, powerSaveBlocker, clipboard } = require("electron");
 const os = require("os");
 const path = require("path");
 const crypto = require("crypto");
@@ -133,6 +133,13 @@ const APP_USER_MODEL_ID = "com.jarvis.app"; // Keep in sync with package.json bu
 // macOS/Linux: Electron 从 Dock/Finder 启动时 PATH 只有系统默认值，
 // Homebrew、npm global 等路径全部丢失。用登录 shell 解析完整 PATH。
 // 异步执行，避免阻塞 Electron 事件循环启动（login shell 可能需要 1~3 秒）。
+function minSplashBudgetMs() {
+  const override = Number(process.env.JARVIS_SPLASH_MIN_MS);
+  if (Number.isFinite(override) && override >= 0) return override;
+  const firstBoot = app.isPackaged && _bootUsedSeedActivation;
+  return firstBoot ? 3000 : 1000;
+}
+
 function resolveLoginShellPath() {
   if (process.platform === "win32") return Promise.resolve();
   return new Promise((resolve) => {
@@ -628,6 +635,20 @@ let _currentContentVersion = null;
 // 下一次真实发生的崩溃回退会重新赋值。
 let _crashFallbackNotice = null;
 
+let _pendingSlowBootHint = null;
+
+function diagnosticsUiStatePath() {
+  return path.join(jarvisHome, "user", "diagnostics-ui.json");
+}
+
+function readSlowBootHintDismissed() {
+  try {
+    return JSON.parse(fs.readFileSync(diagnosticsUiStatePath(), "utf-8")).defenderHintDismissed === true;
+  } catch {
+    return false;
+  }
+}
+
 /**
  * 当前产品版本访问器：一切面向用户的版本显示（贴纸、设置页、升级后首启
  * 公告的书签比较）都必须经这里读，禁止再各自调用 `app.getVersion()`。
@@ -1030,6 +1051,26 @@ async function migrateSetupCompleteViaServerIfNeeded() {
   await submitOnboardingCompleteIntent({ serverPort, serverToken });
   console.log("[desktop] 检测到老用户（已有 agent 配置），已通过 server 标记 setupComplete");
   return true;
+}
+
+async function waitForProvisioningOutcome(timeoutMs = 20_000) {
+  if (process.env.JARVIS_ONBOARDING_LEGACY === "1") return { status: "legacy" };
+  const deadline = Date.now() + timeoutMs;
+  while (Date.now() < deadline) {
+    try {
+      const res = await fetch(`http://127.0.0.1:${serverPort}/api/preferences/provisioning-status`, {
+        headers: { Authorization: `Bearer ${serverToken}` },
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && (data.status === "ready" || data.status === "pending" || data.status === "skipped")) {
+          return data;
+        }
+      }
+    } catch { }
+    await new Promise(r => setTimeout(r, 500));
+  }
+  return { status: "pending", error: "provisioning-status poll timeout" };
 }
 
 // ── 启动 Server ──
@@ -2151,6 +2192,11 @@ async function _spawnServerOnce(serverInfoPath, artifactBootContext) {
   // 可行动的引导进诊断日志（不弹窗、不自动改用户安全配置）。
   if (spawnToReadyMs > 20_000) {
     console.warn(`[desktop] slow boot detected (spawnToReadyMs=${spawnToReadyMs}ms). If this machine runs Windows Defender real-time protection, adding the install directory and JARVIS_HOME (${jarvisHome}) to the exclusion list usually removes the delay. See diagnostics/desktop-launch/ logs.`);
+    if (process.platform === "win32" && app.isPackaged && !readSlowBootHintDismissed()) {
+      const installDir = path.dirname(process.execPath);
+      const command = `Add-MpPreference -ExclusionPath "${installDir}", "${jarvisHome}"`;
+      _pendingSlowBootHint = { spawnToReadyMs, installDir, jarvisHome, command };
+    }
   }
 }
 
@@ -5397,6 +5443,29 @@ wrapIpcHandler("train-fallback-notice-ack", () => {
   return { ok: true };
 });
 
+wrapIpcHandler("slow-boot-hint-dismiss", () => {
+  try {
+    fs.mkdirSync(path.dirname(diagnosticsUiStatePath()), { recursive: true });
+    let state = {};
+    try {
+      state = JSON.parse(fs.readFileSync(diagnosticsUiStatePath(), "utf-8"));
+    } catch {}
+    state.defenderHintDismissed = true;
+    fs.writeFileSync(diagnosticsUiStatePath(), JSON.stringify(state, null, 2), "utf-8");
+  } catch (err) {
+    console.warn("[desktop] failed to persist slow-boot hint dismissal:", err?.message || err);
+  }
+  _pendingSlowBootHint = null;
+  return { ok: true };
+});
+
+wrapIpcHandler("copy-text", (_event, text) => {
+  if (typeof text === "string" && text.length > 0) {
+    clipboard.writeText(text);
+  }
+  return { ok: true };
+});
+
 // 手动检查：跟后台自动检查共用 checkOnce，同样绝不下载/写指针，只拉清单、
 // 验签、过闸门、把发现的结果写进 ota-state.json 并原样返回给渲染进程。
 wrapIpcHandler("train-update-check", async () => {
@@ -6282,6 +6351,9 @@ wrapIpcBestEffortHandler("app-ready", (event) => {
     senderUrl: event?.sender?.getURL?.() || "",
     mainWindowVisible: mainWindow && !mainWindow.isDestroyed() ? mainWindow.isVisible() : false,
   });
+  if (globalThis.__jarvisBootT0) {
+    console.log(`[desktop] boot-summary: appReadyTotalMs=${Date.now() - globalThis.__jarvisBootT0}`);
+  }
   if (process.platform === "win32") {
     markGpuStartupReady({
       jarvisHome,
@@ -6293,6 +6365,11 @@ wrapIpcBestEffortHandler("app-ready", (event) => {
 
   if (mainWindow && !_startHiddenAtLogin) {
     mainWindow.show();
+  }
+
+  if (_pendingSlowBootHint && mainWindow && !mainWindow.isDestroyed()) {
+    mainWindow.webContents.send("diagnostics/slow-boot-hint", _pendingSlowBootHint);
+    _pendingSlowBootHint = null;
   }
 
   // 首次启动时请求通知权限（macOS）
@@ -6402,7 +6479,7 @@ app.whenReady().then(async () => {
       if (bootHandle?.rendererReady) await bootHandle.rendererReady;
       // splash 最短展示预算在建窗前消费（server 冷启动继续并行）
       const elapsedEarly = Date.now() - splashShownAt;
-      const minSplashMsEarly = 3000;
+      const minSplashMsEarly = minSplashBudgetMs();
       if (splashWindow && elapsedEarly < minSplashMsEarly) {
         await new Promise(r => setTimeout(r, minSplashMsEarly - elapsedEarly));
       }
@@ -6448,7 +6525,7 @@ app.whenReady().then(async () => {
     if (!earlyMainWindow) {
       // 3. 确保 splash 至少显示 3 秒；登录项后台启动没有 splash，也不需要等待
       const elapsed = Date.now() - splashShownAt;
-      const minSplashMs = 3000;
+      const minSplashMs = minSplashBudgetMs();
       if (splashWindow && elapsed < minSplashMs) {
         await new Promise(r => setTimeout(r, minSplashMs - elapsed));
       }
@@ -6496,24 +6573,54 @@ app.whenReady().then(async () => {
         });
       }
     } else {
-      // 全新用户：完整 onboarding 向导
-      console.log("[desktop] 首次启动，显示 Onboarding 向导");
-      if (process.platform === "win32") {
-        markGpuStartupPhase({
-          jarvisHome,
-          platform: process.platform,
-          phase: "onboarding-window-starting",
-          startupId: desktopStartupId,
-        });
-      }
-      createOnboardingWindow();
-      if (process.platform === "win32") {
-        markGpuStartupPhase({
-          jarvisHome,
-          platform: process.platform,
-          phase: "onboarding-window-created",
-          startupId: desktopStartupId,
-        });
+      const outcome = await waitForProvisioningOutcome();
+      if (outcome.status === "ready") {
+        console.log("[desktop] 首启自动 provisioning 完成，直接进入主窗口");
+        if (process.platform === "win32") {
+          markGpuStartupPhase({
+            jarvisHome,
+            platform: process.platform,
+            phase: "main-window-starting",
+            startupId: desktopStartupId,
+          });
+        }
+        createMainWindow();
+        registerQuickChatShortcutBestEffort();
+        if (process.platform === "win32") {
+          markGpuStartupPhase({
+            jarvisHome,
+            platform: process.platform,
+            phase: "main-window-created",
+            startupId: desktopStartupId,
+          });
+        }
+      } else {
+        if (outcome.status === "pending") {
+          console.log(`[desktop] 首启 provisioning 未完成（${outcome.error || "unknown"}），显示精简供应商配置页`);
+        } else {
+          console.log("[desktop] 首次启动，显示 Onboarding 向导");
+        }
+        if (process.platform === "win32") {
+          markGpuStartupPhase({
+            jarvisHome,
+            platform: process.platform,
+            phase: "onboarding-window-starting",
+            startupId: desktopStartupId,
+          });
+        }
+        if (outcome.status === "pending") {
+          createOnboardingWindow({ providerOnly: "1" });
+        } else {
+          createOnboardingWindow();
+        }
+        if (process.platform === "win32") {
+          markGpuStartupPhase({
+            jarvisHome,
+            platform: process.platform,
+            phase: "onboarding-window-created",
+            startupId: desktopStartupId,
+          });
+        }
       }
       }
     } // end if (!earlyMainWindow)

@@ -590,6 +590,20 @@
     "commandTimeout": "Zeitlimit des Befehls überschritten (>{ms} ms)"
   },
   "welcome": {
+    "guide": {
+        "title": "Schnellstart",
+        "itemChat": "Beschreiben Sie Ihre Aufgabe – der Agent erledigt sie mit Modellen und Werkzeugen.",
+        "itemModels": "Integrierte Modelle funktionieren sofort. In den Einstellungen können Sie auch eigene APIs oder lokale Modelle verbinden.",
+        "itemWorkspace": "Wählen Sie einen Ordner als Arbeitsverzeichnis des Agenten.",
+        "start": "Loslegen",
+        "dismiss": "Nicht mehr anzeigen",
+        "modelSetupTitle": "Richten Sie ein Modell ein, um zu chatten",
+        "modelSetupBody": "Das integrierte Modell ist noch nicht bereit (offline oder Gateway nicht erreichbar). Wiederholen Sie den Vorgang, verbinden Sie Ihre eigene API oder verwenden Sie ein lokales Modell.",
+        "modelSetupAction": "Modelleinstellungen öffnen",
+        "modelSetupDismiss": "Verstanden",
+        "privacyNotice": "Chats werden vom aktuellen Modellanbieter verarbeitet. Sie können den Anbieter in den Einstellungen ändern.",
+        "privacyOk": "Verstanden"
+    },
     "messages": [
       "Was brauchst du? Überlass es {name}",
       "Was beschäftigt dich heute?",
@@ -2598,6 +2612,7 @@
     }
   },
   "onboarding": {
+    "providerOnly": { "skip": "Vorerst überspringen" },
     "error": "Etwas ist schiefgelaufen. Versuche es erneut.",
     "welcome": {
       "title": "Hi, ich bin {name} ✿",
@@ -3854,5 +3869,14 @@
     "binding": "Gerät wird gebunden...",
     "bound": "An {userId} gebunden",
     "bindFailed": "Bindung fehlgeschlagen, bitte erneut versuchen"
-  }
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Langsamer Start erkannt",
+    "slowBootHintBody": "Die Echtzeitüberprüfung von Windows Defender kann den Start verlangsamen. Das Hinzufügen der App-Verzeichnisse zur Ausschlussliste hilft in der Regel. Führen Sie den folgenden Befehl in einer Administrator-PowerShell aus:",
+    "slowBootCopy": "Ausschlussbefehl kopieren",
+    "slowBootCopied": "Kopiert",
+    "slowBootDismiss": "Nicht mehr anzeigen",
+    "slowBootClose": "Schließen"
+  },
+  "error.fetchTimeout": "Zeitüberschreitung der Anfrage"
 }

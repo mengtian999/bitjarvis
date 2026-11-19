@@ -649,6 +649,9 @@ export interface PlatformApi {
   onTrainFallbackNotice?(callback: (payload: CrashFallbackNotice) => void): (() => void) | void;
   /** 用户点掉崩溃回退提示卡片后调用，清空主进程内存里的一次性状态。 */
   ackTrainFallbackNotice?(): Promise<{ ok: boolean }>;
+  onSlowBootHint?(callback: (payload: { spawnToReadyMs: number; installDir: string; jarvisHome: string; command: string }) => void): (() => void) | void;
+  dismissSlowBootHint?(): Promise<{ ok: boolean }>;
+  copyText?(text: string): Promise<{ ok: boolean }>;
   /** 关于页更新历史：在线最近五个已发布版本；网络失败时显式返回包内备份来源。 */
   getUpdateDigestHistory?(): Promise<UpdateDigestHistoryResult>;
   getAutoLaunchStatus?(): Promise<AutoLaunchStatus>;

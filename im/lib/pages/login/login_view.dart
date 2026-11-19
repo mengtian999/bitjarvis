@@ -4,6 +4,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:bitjarvis/l10n/l10n.dart';
+import 'package:bitjarvis/widgets/auth_error_banner.dart';
 import 'package:bitjarvis/widgets/layouts/login_scaffold.dart';
 import 'package:flutter/material.dart';
 
@@ -52,13 +53,18 @@ class LoginView extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 16),
+                if (controller.formError != null)
+                  AuthErrorBanner(
+                    error: controller.formError!,
+                    onRetry: controller.loading ? null : controller.login,
+                  ),
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 24.0),
                   child: TextField(
                     readOnly: controller.loading,
                     autocorrect: false,
                     autofocus: true,
-                    onChanged: controller.loading ? null : (text) {},
+                    onChanged: controller.loading ? null : (_) => controller.onUsernameChanged(),
                     controller: controller.usernameController,
                     textInputAction: TextInputAction.next,
                     keyboardType: TextInputType.text,
@@ -68,7 +74,7 @@ class LoginView extends StatelessWidget {
                     decoration: InputDecoration(
                       prefixIcon: const Icon(Icons.account_box_outlined),
                       errorText: controller.usernameError,
-                      errorStyle: const TextStyle(color: Colors.orange),
+                      errorStyle: TextStyle(color: theme.colorScheme.error),
                       hintText: L10n.of(context).pleaseEnterYourUsername,
                       labelText: L10n.of(context).matrixId,
                     ),
@@ -84,13 +90,15 @@ class LoginView extends StatelessWidget {
                         ? null
                         : [AutofillHints.password],
                     controller: controller.passwordController,
+                    focusNode: controller.passwordFocusNode,
                     textInputAction: TextInputAction.go,
                     obscureText: !controller.showPassword,
+                    onChanged: controller.loading ? null : (_) => controller.onPasswordChanged(),
                     onSubmitted: (_) => controller.login(),
                     decoration: InputDecoration(
                       prefixIcon: const Icon(Icons.lock_outlined),
                       errorText: controller.passwordError,
-                      errorStyle: const TextStyle(color: Colors.orange),
+                      errorStyle: TextStyle(color: theme.colorScheme.error),
                       suffixIcon: IconButton(
                         onPressed: controller.toggleShowPassword,
                         icon: Icon(
@@ -113,10 +121,12 @@ class LoginView extends StatelessWidget {
                       backgroundColor: theme.colorScheme.primary,
                       foregroundColor: theme.colorScheme.onPrimary,
                     ),
-                    onPressed: controller.loading ? null : controller.login,
+                    onPressed: (controller.loading || controller.cooldownSeconds > 0) ? null : controller.login,
                     child: controller.loading
                         ? const LinearProgressIndicator()
-                        : Text(L10n.of(context).login),
+                        : controller.cooldownSeconds > 0
+                            ? Text('${controller.cooldownSeconds}s')
+                            : Text(L10n.of(context).login),
                   ),
                 ),
                 const SizedBox(height: 16),

@@ -590,6 +590,20 @@
     "commandTimeout": "Command timed out (>{ms}ms)"
   },
   "welcome": {
+    "guide": {
+        "title": "Quick start",
+        "itemChat": "Describe your task and the agent will use models and tools to complete it.",
+        "itemModels": "Built-in models work out of the box. You can also connect your own API or local models in Settings.",
+        "itemWorkspace": "Pick a folder as the agent's working directory.",
+        "start": "Get started",
+        "dismiss": "Don't show again",
+        "modelSetupTitle": "Set up a model to start chatting",
+        "modelSetupBody": "The built-in model is not ready yet (offline or gateway unreachable). Retry, connect your own API, or use a local model.",
+        "modelSetupAction": "Open model settings",
+        "modelSetupDismiss": "Got it",
+        "privacyNotice": "Chats are processed by the current model provider. You can change providers in Settings.",
+        "privacyOk": "Got it"
+    },
     "messages": [
       "What do you need? Leave it to {name}",
       "What's on your mind today?",
@@ -2598,6 +2612,7 @@
     }
   },
   "onboarding": {
+    "providerOnly": { "skip": "Skip for now" },
     "error": "Something went wrong. Try again.",
     "welcome": {
       "title": "Hi, I'm {name} ✿",
@@ -3854,5 +3869,13 @@
     "binding": "Binding device...",
     "bound": "Bound to {userId}",
     "bindFailed": "Binding failed, please retry"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Slow startup detected",
+    "slowBootHintBody": "Windows Defender real-time scanning may be slowing down startup. Adding the app directories to the exclusion list usually helps. Run the command below in an administrator PowerShell:",
+    "slowBootCopy": "Copy exclusion command",
+    "slowBootCopied": "Copied",
+    "slowBootDismiss": "Don't show again",
+    "slowBootClose": "Close"
   }
 }

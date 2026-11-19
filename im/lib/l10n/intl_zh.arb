@@ -2801,5 +2801,34 @@
                 "type": "String"
             }
         }
+    },
+  
+    "authErrorInvalidCredentials": "用户名或密码不正确，请重试。",
+    "authErrorUsernameTaken": "该用户名已被注册，换一个试试。",
+    "authErrorInvalidUsername": "用户名仅限小写字母、数字和 _ - . =",
+    "authErrorWeakPassword": "密码强度不足，请按下方要求设置。",
+    "authErrorRateLimited": "操作太频繁，请 {seconds} 秒后重试。",
+    "authErrorNetwork": "无法连接服务器，请检查网络后重试。",
+    "authErrorTls": "安全连接建立失败，请检查系统时间后重试。",
+    "authErrorServerUnavailable": "服务器暂时不可用，请稍后重试。",
+    "authErrorRegistrationDisabled": "当前服务器未开放注册，请联系管理员。",
+    "authErrorCaptchaRequired": "服务器要求人机验证，当前版本暂不支持。",
+    "authErrorUnknown": "出了点问题，请重试。",
+    "authErrorRetry": "重试",
+    "authErrorDetails": "详细信息",
+    "authErrorCopyDetails": "复制错误信息",
+    "authErrorCopied": "已复制",
+    "authErrorGoToLogin": "直接登录",
+    "authRegisterSuccess": "注册成功，正在进入…",
+    "authUsernameRuleHint": "小写字母、数字和 _ - . =",
+    "authPasswordRuleLength": "至少 8 个字符",
+    "authPasswordRuleMixed": "包含字母和数字",
+    "@authErrorRateLimited": {
+      "description": "Shown when the homeserver rate-limits login/registration.",
+      "placeholders": {
+        "seconds": {
+          "type": "int"
+        }
+      }
     }
-}
+  }

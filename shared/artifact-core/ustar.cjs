@@ -275,11 +275,15 @@ function closeFile(stream) {
  * @param {string} destDir
  * @returns {Promise<void>}
  */
-async function extract(archivePath, destDir) {
+async function extract(archivePath, destDir, options = {}) {
   const resolvedDest = path.resolve(destDir);
   await fsp.mkdir(resolvedDest, { recursive: true });
 
-  const source = fs.createReadStream(archivePath).pipe(zlib.createGunzip());
+  const readStream = fs.createReadStream(archivePath);
+  if (options.hash) {
+    readStream.on("data", (chunk) => options.hash.update(chunk));
+  }
+  const source = readStream.pipe(zlib.createGunzip());
 
   let buf = Buffer.alloc(0);
   /** @type {{ out: import('fs').WriteStream, remainingData: number, remainingPad: number, path: string } | null} */
