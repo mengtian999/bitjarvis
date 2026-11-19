@@ -535,3 +535,33 @@ M3（PR-5 → PR-6）：IM 体验，完全独立，可与 M1/M2 并行
 4. **仓库 tests/ 目录未随 main 分支导出**（vitest setup 引用的 `tests/setup-auto-updater.ts 不存在`），无法运行仓库既有 vitest 套件（artifact-boot 等），已用自包含 fixture 覆盖关键路径；CI 有完整测试时应跑全量。
 5. `package-lock.json` 因本地 `npm install` 产生 16+/43- 环境性变化，提交前可评估是否还原。
 6. 本方案 PR-3 的 provider-only 复用 ProviderStep/ModelStep 原组件（goToStep 拦截实现），未新做三卡片式 UI；如需方案 §2.4 的卡片式精简页可作为后续 UI 迭代。
+
+---
+
+## §8 后续修复（2026-11-19，本地 npm run start:dev 实测反馈）
+
+### 8.1 现象与根因
+
+| 现象 | 根因 |
+|---|---|
+| 中文界面下「设置-界面-语言和地区」的语言框显示 English | 首启不再播种 locale 后 agent config 无 `locale` 字段，`InterfaceTab` 选择器回退硬编码 `'en'`。该区块标题/标签在 zh 包中本就有中文（`settings.locale.*`），并非缺翻译 |
+| 启动后模型框要手动再选一次 | provisioning 旧实现只 `agent.updateConfig(models.chat)` 持久化配置，不更新 `ModelManager._defaultModel`，`/api/models` 因此没有 `isCurrent`，`ModelSelector` 显示未选择 |
+| 新增语言选择后全英文 | 53 个新语言包仍是骨架（§7.3 第 2 条）：每包仅 `meta`，按当前数组展开规则缺 3212 条界面文案，由 en 双驻留兜底。需要翻译端点跑 `locale:sync`，不是代码缺陷 |
+
+### 8.2 改动
+
+- `InterfaceTab.tsx`：选择器 locale 回退改为 `settingsConfig.locale → i18n.locale → navigator.language → 'en'`；已保存的显式选择仍优先。
+- `app-init.ts`：主窗口 `syncLocale` 回退由硬编码 `'zh-CN'` 改为 `navigator.language → 'en'`，与设置窗口、系统语言一致。
+- `first-run-provisioning.ts`：`onProviderChanged()` 刷新可用模型后改走 `engine.setDefaultModel(defaultModelId, providerId, { agentId: 'jarvis' })`，同时写 agent config 和运行时默认模型指针；失败进入 pending/provider-only，允许重试，不再误报 ready。
+- `sync-locales.mjs`：数组按元素展开并恢复，校验响应 key、字符串类型、占位符哨兵和空译文，避免结构破坏及静默写入空值；parity 同步支持数组元素检查。
+- 回归测试：`core/__tests__/first-run-provisioning.test.ts`（4 项）、`desktop/src/react/settings/__tests__/InterfaceTab.locale.test.tsx`（3 项）；补齐并单独放开 `tests/setup-auto-updater.ts`，其余 `tests/` 内容仍忽略。
+
+### 8.3 验证
+
+- `npm run typecheck` 三套全绿；`npm run build:renderer` 通过；`npm run locale:parity` 0 错误 / 127 警告（均为预期缺失回退）。
+- 两项回归套件共 7 项全部通过；模拟 OpenAI 兼容端点验证翻译脚本 12 项断言全部通过（数组结构、占位符、缺 key/哨兵异常时不写半包）；语言脚本 ESLint 0 错误。
+- 本环境 Node 22.11 低于仓库要求的 24.12，构建有版本警告但已通过；jsdom 套件需 `NODE_OPTIONS=--experimental-require-module` 规避依赖的 `ERR_REQUIRE_ESM`。
+
+### 8.4 仍待办：53 语言实际翻译
+
+配置 `JARVIS_TRANSLATE_ENDPOINT`（OpenAI 兼容 /v1/chat/completions）、`JARVIS_TRANSLATE_MODEL`、可选 `JARVIS_TRANSLATE_API_KEY` 后执行 `npm run locale:sync`（增量、占位符/术语保护、数组结构保护）。总量约 53 × 3212 条，可按语言分批，例如 `npm run locale:sync -- --desktop-only --locales=es,ru,pt,ar`；`--dry-run` 只统计缺失不翻译。翻译完成前这些语言继续以 en 兜底显示，选择器仍显示各语言本地名。
