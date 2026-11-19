@@ -25,6 +25,9 @@ im/.flutter-plugins-dependencies
 
 # Tests
 tests/
+!tests/
+tests/*
+!tests/setup-auto-updater.ts
 
 # Environment & secrets
 .env*

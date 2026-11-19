@@ -123,17 +123,13 @@ async function runProvisioning(engine: any): Promise<ProvisioningStatus> {
     const providerId = GATEWAY_PROVIDER_ID;
     const defaultModelId = result.defaultModelId || "auto";
     const agent = engine.getAgent?.("jarvis");
-    if (agent?.updateConfig) {
-      agent.updateConfig({
-        api: { provider: providerId },
-        models: { chat: { id: defaultModelId, provider: providerId } },
-      });
-    }
+    await engine.onProviderChanged?.();
+    await engine.setDefaultModel(defaultModelId, providerId, { agentId: "jarvis" });
     engine.setSharedModels?.({
       utility: { id: defaultModelId, provider: providerId },
       utility_large: { id: defaultModelId, provider: providerId },
     });
-    await engine.onProviderChanged?.();
+    agent?.updateConfig?.({ api: { provider: providerId } });
     if (typeof engine.markSetupComplete === "function") engine.markSetupComplete();
     else engine.preferences?.markSetupComplete?.();
     try {

@@ -283,7 +283,7 @@ export function InterfaceTab() {
       .catch(() => { /* 读取失败时保持默认 follow */ });
     return () => { cancelled = true; };
   }, []);
-  const locale = settingsConfig?.locale || 'en';
+  const locale = settingsConfig?.locale || i18n?.locale || navigator.language || 'en';
   const localeMap = window.JarvisLocaleMap;
   const localeVal = localeMap?.resolveLocaleKey?.(locale) || 'en';
   const localeOptions = (localeMap?.LOCALE_DEFINITIONS || [])

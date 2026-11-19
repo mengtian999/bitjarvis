@@ -234,7 +234,7 @@ export async function initApp(): Promise<void> {
     // 3. 对齐语言包
     //    首屏（main.tsx → i18n-boot.ts）已经预加载过一次，语言没变时这里只同步
     //    store，不再重复拉一次 ~180KB 的语言包；服务端 locale 变了才重新加载。
-    await syncLocale(globalConfig.locale || 'zh-CN');
+    await syncLocale(globalConfig.locale || navigator.language || 'en');
     markRendererLaunch('i18n-synced', i18n.locale);
 
     // 4. 应用 agent 身份
