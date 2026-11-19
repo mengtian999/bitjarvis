@@ -63,7 +63,7 @@ export function createMobileStaticRoute(options: MobileStaticRouteOptions) {
   const packedImDir = desktopResources
     ? path.join(desktopResources, "im-web")
     : null;
-  const imDistDir = (packedImDir && fs.existsSync(packedImDir))
+  const imDistDir = (packedImDir && fs.existsSync(path.join(packedImDir, "index.html")))
     ? packedImDir
     : path.resolve(process.cwd(), "im", "build", "web");
   if (fs.existsSync(imDistDir)) {

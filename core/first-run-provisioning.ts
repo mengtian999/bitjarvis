@@ -29,7 +29,10 @@ function writePrefs(engine: any, patch: Record<string, any>): void {
 
 function hasLegacyProviderConfig(engine: any): boolean {
   try {
-    return fs.existsSync(path.join(engine.jarvisHome, "added-models.yaml"));
+    const modelsPath = path.join(engine.jarvisHome, "added-models.yaml");
+    if (!fs.existsSync(modelsPath)) return false;
+    const content = fs.readFileSync(modelsPath, "utf-8");
+    return /api_key:\s*["']?[^"'\s]+/.test(content);
   } catch {
     return false;
   }
@@ -58,6 +61,24 @@ export function getProvisioningStatus(engine: any): ProvisioningStatus {
   }
   if (isLegacyUser(engine)) return { status: "skipped" };
   return currentStatus;
+}
+
+export function migrateSeededLocaleOnce(engine: any): void {
+  const prefs = readPrefs(engine);
+  if (prefs.localeMigratedFromSeed === true) return;
+  const systemLocale = (process.env.JARVIS_SYSTEM_LOCALE || "").trim();
+  try {
+    if (systemLocale && !/^en([-_]|$)/i.test(systemLocale)) {
+      const agent = engine.getAgent?.("jarvis");
+      const current = agent?.config?.locale;
+      if (typeof current === "string" && /^en([-_]|$)/i.test(current.trim())) {
+        agent?.updateConfig?.({ locale: systemLocale });
+      }
+    }
+  } catch {}
+  try {
+    writePrefs(engine, { localeMigratedFromSeed: true });
+  } catch {}
 }
 
 function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {

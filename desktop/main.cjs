@@ -1984,6 +1984,7 @@ async function _spawnServerOnce(serverInfoPath, artifactBootContext) {
   ) {
     serverEnv.JARVIS_DESKTOP_RESOURCES_PATH = process.resourcesPath;
   }
+  serverEnv.JARVIS_SYSTEM_LOCALE = app.getLocale();
   // The server receives every ordinary desktop environment variable, but it
   // must not inherit Pi's global agent directory. Jarvis supplies all SDK paths
   // explicitly so a host-level Pi installation cannot redirect Jarvis's data.
@@ -5814,7 +5815,7 @@ wrapIpcHandler("get-avatar-path", (_event, role) => {
 wrapIpcHandler("get-splash-info", () => {
   try {
     const agentId = getCurrentAgentId();
-    if (!agentId) return { agentName: null, locale: "zh-CN", yuan: "jarvis" };
+    if (!agentId) return { agentName: null, locale: app.getLocale() || "en", yuan: "jarvis" };
     const configPath = path.join(jarvisHome, "agents", agentId, "config.yaml");
     const text = fs.readFileSync(configPath, "utf-8");
     // 统一换行符，避免 CRLF/LF 差异导致正则匹配失败
@@ -5828,7 +5829,7 @@ wrapIpcHandler("get-splash-info", () => {
       yuan: yuanMatch?.[1]?.trim() || "jarvis",
     };
   } catch {
-    return { agentName: null, locale: "zh-CN", yuan: "jarvis" };
+    return { agentName: null, locale: app.getLocale() || "en", yuan: "jarvis" };
   }
 });
 
@@ -6610,6 +6611,9 @@ app.whenReady().then(async () => {
         }
         if (outcome.status === "pending") {
           createOnboardingWindow({ providerOnly: "1" });
+        } else if (outcome.status === "skipped") {
+          console.log("[desktop] 检测到已有 provider 配置，进入老用户教程路径");
+          createOnboardingWindow({ skipToTutorial: "1" });
         } else {
           createOnboardingWindow();
         }

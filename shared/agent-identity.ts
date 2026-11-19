@@ -22,6 +22,8 @@ const AGENT_NAME_BY_LANGUAGE: Record<string, string> = {
 
 export function resolveSystemLocale(rawLocale?: string): string {
   if (rawLocale && rawLocale.trim()) return rawLocale.trim();
+  const injected = typeof process !== "undefined" ? process.env.JARVIS_SYSTEM_LOCALE : "";
+  if (injected && injected.trim()) return injected.trim();
   try {
     return Intl.DateTimeFormat().resolvedOptions().locale || "en";
   } catch {

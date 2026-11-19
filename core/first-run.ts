@@ -203,10 +203,9 @@ function seedDefaultAgent(agentsDir, productDir, userDir) {
     ...(raw.memory || {}),
     enabled: true,
   };
-  raw.locale = typeof raw.locale === "string" && raw.locale.trim() ? raw.locale : resolveSystemLocale();
   raw.agent = { ...(raw.agent || {}) };
   if (typeof raw.agent.name !== "string" || !raw.agent.name.trim() || raw.agent.name === "Jarvis") {
-    raw.agent.name = defaultAgentDisplayName(raw.locale);
+    raw.agent.name = defaultAgentDisplayName();
   }
   writeSecretFileSync(cfgDest, YAML.dump(raw, { indent: 2, lineWidth: -1, sortKeys: false, quotingType: '"' }));
 
@@ -232,7 +231,7 @@ function seedDefaultAgent(agentsDir, productDir, userDir) {
       }
     } catch { }
   }
-  const promptLang = normalizePromptLang(locale || "en");
+  const promptLang = normalizePromptLang(locale || resolveSystemLocale());
 
   // identity.md / ishiki.md 不再在首启播种时落盘（惰性材料化）：缺失时运行时
   // 按 agent.resolveLocale() 现选 lib 模板（core/persona-source.ts 的

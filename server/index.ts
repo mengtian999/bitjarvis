@@ -1270,13 +1270,14 @@ export async function startServer(root: CompositionRoot = {}): Promise<void> {
       void backgroundInit.catch((err) => log.error(`background init failed: ${err?.message || err}`));
     }
 
-    void import("../core/first-run-provisioning.ts").then(({ ensureDefaultModelProvisioning }) =>
-      ensureDefaultModelProvisioning(engine).then((result) => {
+    void import("../core/first-run-provisioning.ts").then(({ ensureDefaultModelProvisioning, migrateSeededLocaleOnce }) => {
+      migrateSeededLocaleOnce(engine);
+      return ensureDefaultModelProvisioning(engine).then((result) => {
         if (result.status === "ready" || result.status === "pending") {
           log.log(`default model provisioning: ${result.status}${result.error ? ` (${result.error})` : ""}`);
         }
-      })
-    ).catch((err) => log.error(`default model provisioning failed: ${err?.message || err}`));
+      });
+    }).catch((err) => log.error(`default model provisioning failed: ${err?.message || err}`));
 
     // Bridge 平台依赖不属于 HTTP readiness 的前置条件。先让桌面端拿到
     // server-info，再在后台加载外部平台 adapter，避免 Windows 上依赖加载

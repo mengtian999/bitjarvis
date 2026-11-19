@@ -333,10 +333,10 @@ async function initSettings() {
     try {
       const cfgRes = await jarvisFetch('/api/config');
       const cfg = await cfgRes.json();
-      const locale = cfg.locale || 'zh-CN';
+      const locale = cfg.locale || navigator.language || 'en';
       await i18n.load(locale);
     } catch {
-      try { await i18n.load('zh-CN'); } catch { /* i18n fallback failed, continue */ }
+      try { await i18n.load(navigator.language || 'en'); } catch { /* i18n fallback failed, continue */ }
     }
 
     // agents
