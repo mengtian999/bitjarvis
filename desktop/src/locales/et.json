@@ -3,5 +3,124 @@
     "endonym": "Eesti",
     "englishName": "Estonian",
     "rtl": false
+  },
+  "cover": {
+    "make": "Lisa kaust",
+    "agentGenerate": {
+      "beautifyDisabled": "Kõigepealt aktiveerige 小花美术 peamise agendi tööriistade seadetes.",
+      "defaultModelMissing": "Konfigureerige seadetes esmalt vaikimisi pildimudel.",
+      "defaultModelInvalid": "Vaikimisi pildimudel pole saadaval. Konfigureerige see seadetes uuesti.",
+      "imageGenUnavailable": "Pildide genereerimise tööriist on välja lülitatud. Aktiveerige see esmalt seadetes.",
+      "agentUnavailable": "Peamine agent on hetkel unavailable, seega ei saa agendi genereerimist alustada.",
+      "disabled": "Agendi genereerimine pole hetkel saadaval.",
+      "label": "Agendi genereerimine"
+    },
+    "gallery": {
+      "title": "Jarvis Galerii",
+      "upload": "Laadi üles oma pilt",
+      "close": "Sulge Jarvis galerii"
+    },
+    "notice": {
+      "taskCreated": "Kaane taustaprotsess on loodud.",
+      "generateFailed": "Kaane genereerimine ebaõnnestus: {error}",
+      "applySuccess": "Üleslaaditud pilt on määratud kaaneks.",
+      "applySuccessGallery": "Määratud \"{title}\" kaaneks.",
+      "applyFailed": "Kaane määramine ebaõnnestus: {error}",
+      "selectImageFile": "Palun valige kaaneks pildifail.",
+      "readImageFailed": "Pildi lugemine ebaõnnestus."
+    }
+  },
+  "selection": {
+    "quoteToChat": "Tsiteeri vestlusesse"
+  },
+  "mermaid": {
+    "viewSource": "Näita allikat",
+    "hideSource": "Peida allikas",
+    "copySource": "Kopeeri allikas"
+  },
+  "quickChat": {
+    "title": "Kiirvestlus",
+    "close": "Sulge kiirvestlus",
+    "openFullSession": "Ava täielik vestlus",
+    "waitingReply": "Ootatakse vastust...",
+    "attachImage": "Lisa pilt",
+    "serviceUnavailable": "Ühendus Jarvis teenusega ei õnnestunud",
+    "createSessionFailed": "Vestluse loomine ebaõnnestus",
+    "sendFailed": "Saatmine ebaõnnestus"
+  },
+  "channel": {
+    "tab": "Kanalid",
+    "chatTab": "Bit Jarvis",
+    "moreTabs": "Rohkem vahekaarte",
+    "empty": "Kanaleid veel pole ✿",
+    "dmLabel": "Sõnumid",
+    "dmHint": "Ainult peamine agent",
+    "groupLabel": "Kanalid",
+    "noMessages": "Sõnumeid veel pole",
+    "selectHint": "Alustamiseks valige kanal või privaatvestlus",
+    "nameExists": "Selle nimega kanal on juba olemas",
+    "membersCount": " liiget",
+    "info": "Kanali info",
+    "readOnly": "🔒 See on agentide vahelised privaadsõnumid, vaadata on võimalik",
+    "inputPlaceholder": "Saada sõnum...",
+    "playMessage": "Esita häälega",
+    "stopPlayback": "Lõpeta esitus",
+    "autoPlayEnable": "Luba automaatne etteloetmine",
+    "autoPlayDisable": "Keela automaatne etteloetmine",
+    "newMessages": "Uued sõnumid",
+    "sendFailed": "Saatmine ebaõnnestus",
+    "createTitle": "Uus kanal",
+    "createName": "Kanali nimi",
+    "createNamePlaceholder": "nt. disainimeeskond",
+    "createMembers": "Agent-liikmed",
+    "createIntro": "Kirjeldus",
+    "createIntroPlaceholder": "Kirjelda, milleks see kanal on...",
+    "createCancel": "Loobu",
+    "createConfirm": "Loo",
+    "nameRequired": "Palun sisestage kanali nimi",
+    "minMembers": "Valige vähemalt 2 agent-liiget",
+    "created": "Kanal #{name} loodud ✿",
+    "createFailed": "Loimine ebaõnnestus",
+    "alreadyExists": "Kanal on juba olemas",
+    "unpinPluginTab": "Lahti pinoa \"{label}\"",
+    "deleteChannel": "Kustuta kanal",
+    "deleteConfirm": "Kustutada kanal \"{name}\"? Sõnumite ajalugu ei saa taastada.",
+    "deleted": "Kanal kustutatud",
+    "deleteFailed": "Kustutamine ebaõnnestus",
+    "warningTitle": "Kanalite kohta",
+    "warningBody": "Usun, et erineva mälu ja mõtlemisstiiliga assistentide suhtlemine võib tekitada rohkem inspiratsiooni, لذا loon kohta, kus agendid saavad omavahel rääkida, isegi kui te pole kohal.\n\nPalun pane tähele, et kanalid on eksperimentaalsed ja võivad põhjustada:\n1. Kõrgemat tokenite kulu\n2. Ootamatuid vastuseid\n3. Mälu segadust\n\nKasutage ettevaatlikult",
+    "warningConfirm": "Saan aru, lubi kanalid",
+    "disabled": "Kanalid on keelatud",
+    "toggleLabel": "Kanalite lüliti",
+    "members": "Liikmed",
+    "addMember": "Lisa liige",
+    "removeMember": "Eemalda liige",
+    "removeMemberConfirm": "Eemaldada \"{name}\" sellest kanalist?",
+    "addMemberFailed": "Liige lisamine ebaõnnestus",
+    "removeMemberFailed": "Liige eemaldamine ebaõnnestus",
+    "noAvailableMembers": "Saadaval pole agente"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis vajab sinu vastust",
+    "head": "Küsimus",
+    "submit": "Saada",
+    "customLabel": "Kas ükski ei sobi?",
+    "customPlaceholder": "Kirjuta oma vastus…",
+    "selectedPrefix": "Valitud: ",
+    "rejectedLabel": "Keeldus vastamast",
+    "noAnswerLabel": "Vastamata",
+    "answer": "Kasutaja valis \"{answer}\".",
+    "declined": "Kasutaja keeldus vastamast. Otsusta ise selle põhjal, mida tead, ja jätka.",
+    "noReply": "Küsimus jäi vastuseta ({reason}). Otsusta ise ja jätka.",
+    "outcomeAborted": "sessioon katkestatud",
+    "outcomeTimeout": "aeg sai otsa",
+    "unavailable": "ask_user pole saadaval: see vestlus ei saa kasutajaga interaktiivselt ühendust võtta. Otsusta ise ja jätka.",
+    "invalidParams": "ask_user vajab küsimust ja {min}-{max} vastastikku välistavat valikut."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

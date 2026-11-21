@@ -146,7 +146,7 @@
   "sidebar": {
     "im": "Messages",
     "cyberEgg": "Cyber Egg",
-    "cyberEggHint": "Open Cyber Egg in your browser",
+    "cyberEggHint": "Open Cyber Egg in the in-app browser window",
     "title": "Chats",
     "newChat": "New Chat",
     "collapse": "Collapse sidebar",
@@ -3779,6 +3779,23 @@
       "available": "A new Jarvis version is ready",
       "reload": "Refresh"
     }
+  },
+  "askUser": {
+    "cardTitle": "Jarvis needs your input",
+    "head": "Question",
+    "submit": "Submit",
+    "customLabel": "None of these fit?",
+    "customPlaceholder": "Type your answer…",
+    "selectedPrefix": "Selected: ",
+    "rejectedLabel": "Declined to answer",
+    "noAnswerLabel": "Not answered",
+    "answer": "The user chose \"{answer}\".",
+    "declined": "The user declined to answer. Decide on your own based on what you know and continue.",
+    "noReply": "The question went unanswered ({reason}). Decide on your own based on what you know and continue.",
+    "outcomeAborted": "session aborted",
+    "outcomeTimeout": "timed out",
+    "unavailable": "ask_user is unavailable: this conversation cannot reach the user interactively. Decide on your own and continue.",
+    "invalidParams": "ask_user needs a question and {min}-{max} mutually exclusive options."
   },
   "approval": {
     "toolAction": {

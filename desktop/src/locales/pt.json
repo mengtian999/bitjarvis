@@ -3878,5 +3878,22 @@
     "slowBootCopied": "Copiado",
     "slowBootDismiss": "Não mostrar novamente",
     "slowBootClose": "Fechar"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis precisa da sua resposta",
+    "head": "Pergunta",
+    "submit": "Enviar",
+    "customLabel": "Nenhuma destas opções serve?",
+    "customPlaceholder": "Escreva a sua resposta…",
+    "selectedPrefix": "Selecionado: ",
+    "rejectedLabel": "Recusou-se a responder",
+    "noAnswerLabel": "Sem resposta",
+    "answer": "O utilizador escolheu \"{answer}\".",
+    "declined": "O utilizador recusou-se a responder. Decida por conta própria com base no que sabe e continue.",
+    "noReply": "A pergunta ficou sem resposta ({reason}). Decida por conta própria com base no que sabe e continue.",
+    "outcomeAborted": "sessão abortada",
+    "outcomeTimeout": "tempo esgotado",
+    "unavailable": "ask_user indisponível: esta conversa não consegue contactar o utilizador de forma interativa. Decida por conta própria e continue.",
+    "invalidParams": "ask_user precisa de uma pergunta e {min}-{max} opções mutuamente exclusivas."
   }
 }

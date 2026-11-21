@@ -3,5 +3,84 @@
     "endonym": "Gaeilge",
     "englishName": "Irish",
     "rtl": false
+  },
+  "cover": {
+    "make": "Cuir cover",
+    "agentGenerate": {
+      "beautifyDisabled": "Cuir 小花美术 snaid saตั้งu iompairteoirí an phríomh-ghníomhaire ar dtús.",
+      "defaultModelMissing": "Múnla íomhánna bunrighne a chur i bhprátiúlacht sna socruithe ar dtús.",
+      "defaultModelInvalid": "Níl an múnla íomhánna bunrighne ar fáil. Athchuir i bhprátiúlacht sna socruithe.",
+      "imageGenUnavailable": "Tá an uirlis giniúna íomhánna dímhIsEnabled. Cuir i bhIsEnabled i socruithe ar dtús.",
+      "agentUnavailable": "Níl an príomh-ghníomhaire ar fáil faoi láthair, mar sin ní féidir giniúna Gníomhaire a thosú.",
+      "disabled": "Níl giniúna Gníomhaire ar fáil faoi láthair.",
+      "label": "Giniúna Gníomhaire"
+    },
+    "gallery": {
+      "title": "Gailearaí Jarvis",
+      "upload": "Uaslódáil an t-uigeach",
+      "close": "Dún Gailearaí Jarvis"
+    },
+    "notice": {
+      "taskCreated": "Tasc cúlra cover cruthaithe.",
+      "generateFailed": "Éirigh sciath giniúna cover: {error}",
+      "applySuccess": "Cuir íomhá uaslóidithe i bhfeidhm mar cover.",
+      "applySuccessGallery": "Cuir \"{title}\" i bhfeidhm mar cover.",
+      "applyFailed": "Éirigh sciath cover a chur i bhfeidhm: {error}",
+      "selectImageFile": "Roghnaigh comhad íomhánna don cover, le do thoil.",
+      "readImageFailed": "Éirigh sciath an íomhánna a léamh."
+    }
+  },
+  "selection": {
+    "quoteToChat": "Imeacht go comhrá"
+  },
+  "mermaid": {
+    "viewSource": "Féach an curate",
+    "hideSource": "Cuir an curate i bhfolach",
+    "copySource": "Cóipeáil an curate"
+  },
+  "quickChat": {
+    "title": "Comhrá Tapa",
+    "close": "Dún Comhrá Tapa",
+    "openFullSession": "Oscail an comhrá iomlán",
+    "waitingReply": "Ag fanacht ar fhreagra...",
+    "attachImage": "Íomhá a chur leis",
+    "serviceUnavailable": "Ní raibh féidir le ceangal leis an tseirbhís Jarvis",
+    "createSessionFailed": "Éirigh sciath comhrá a chruthú",
+    "sendFailed": "Éirigh sciath seoladh"
+  },
+  "channel": {
+    "tab": "Cainéil",
+    "chatTab": "Bit Jarvis",
+    "moreTabs": "Tuilleadh tabanna",
+    "empty": "Níl aon chainéil ann fós ✿",
+    "dmLabel": "Teachtaireachtaí",
+    "dmHint": "Príomh-ghníomhaire amháin",
+    "groupLabel": "Cainéil",
+    "noMessages": "Níl aon theachtaireachtaí ann fós",
+    "selectHint": "Roghnaigh cainéal nó DM chun tosú",
+    "nameExists": "Tá ant ainm seo ar an gcainéal seo cheana féin"
+  },
+  "askUser": {
+    "cardTitle": "Teastaíonn freagra ó Jarvis",
+    "head": "Ceist",
+    "submit": "Seol",
+    "customLabel": "Nach bhfuil aon cheann acu ceart?",
+    "customPlaceholder": "Clóscríobh do fhreagra…",
+    "selectedPrefix": "Roghnaithe: ",
+    "rejectedLabel": "Dhiúltaigh freagairt",
+    "noAnswerLabel": "Gan freagra",
+    "answer": "Roghnaigh an úsáideoir \"{answer}\".",
+    "declined": "Dhiúltaigh an úsáideoir freagairt. Déan do chuid cinntí féin bunaithe ar a bhfuil ar eolas agat agus lean ar aghaidh.",
+    "noReply": "Níor freagraíodh an cheist ({reason}). Déan do chuid cinntí féin agus lean ar aghaidh.",
+    "outcomeAborted": "seisiún curtha ar ceal",
+    "outcomeTimeout": "am istigh",
+    "unavailable": "Níl ask_user ar fáil: ní féidir leis an gcomhrá seo teagmháil a dhéanamh leis an úsáideoir ar bhealach idirghníomhach. Déan do chuid cinntí féin agus lean ar aghaidh.",
+    "invalidParams": "Teastaíonn ceist agus {min}-{max} rogha fritháirimh ó ask_user."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

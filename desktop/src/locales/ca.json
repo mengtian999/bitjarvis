@@ -3878,5 +3878,22 @@
     "slowBootCopied": "Copiat",
     "slowBootDismiss": "No ho tornis a mostrar",
     "slowBootClose": "Tanca"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis necessita la teva resposta",
+    "head": "Pregunta",
+    "submit": "Envia",
+    "customLabel": "Cap d'aquestes opcions no encaixa?",
+    "customPlaceholder": "Escriu la teva resposta…",
+    "selectedPrefix": "Seleccionat: ",
+    "rejectedLabel": "Ha declinat respondre",
+    "noAnswerLabel": "Sense resposta",
+    "answer": "L'usuari ha triat \"{answer}\".",
+    "declined": "L'usuari ha declinat respondre. Decideix pel teu compte segons el que saps i continua.",
+    "noReply": "La pregunta no ha estat resposta ({reason}). Decideix pel teu compte segons el que saps i continua.",
+    "outcomeAborted": "sessió avortada",
+    "outcomeTimeout": "temps esgotat",
+    "unavailable": "ask_user no està disponible: aquesta conversa no pot arribar a l'usuari de manera interactiva. Decideix pel teu compte i continua.",
+    "invalidParams": "ask_user necessita una pregunta i {min}-{max} opcions mútuament excloents."
   }
 }

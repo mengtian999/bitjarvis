@@ -3878,5 +3878,22 @@
     "slowBootCopied": "نُسخ",
     "slowBootDismiss": "عدم الإظهار مجددًا",
     "slowBootClose": "إغلاق"
+  },
+  "askUser": {
+    "cardTitle": "جارفيس يحتاج إلى ردك",
+    "head": "سؤال",
+    "submit": "إرسال",
+    "customLabel": "لا يناسبك أي من هذه الخيارات؟",
+    "customPlaceholder": "اكتب إجابتك…",
+    "selectedPrefix": "المختار: ",
+    "rejectedLabel": "رفض الإجابة",
+    "noAnswerLabel": "بدون إجابة",
+    "answer": "اختار المستخدم \"{answer}\".",
+    "declined": "رفض المستخدم الإجابة. قرر بنفسك بناءً على ما تعرفه وتابع.",
+    "noReply": "بقي السؤال بلا إجابة ({reason}). قرر بنفسك بناءً على ما تعرفه وتابع.",
+    "outcomeAborted": "أُلغيت الجلسة",
+    "outcomeTimeout": "انتهت المهلة",
+    "unavailable": "ask_user غير متاح: لا يمكن لهذه المحادثة الوصول إلى المستخدم تفاعليًا. قرر بنفسك وتابع.",
+    "invalidParams": "يحتاج ask_user إلى سؤال و{min}-{max} خيارات لا يجتمع اثنان منها."
   }
 }

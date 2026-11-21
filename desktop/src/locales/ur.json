@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "یہ تصویر پریویو اپگریڈ کیا گیا ہے۔ نئے ویور میں کھولنے کے لیے کلک کریں۔",
   "preview.coverLayoutSaveFailed": "کور لے آؤٹ محفوظ کرنے میں ناکامی۔ فائل بیرونی طور پر تبدیل ہو سکتی ہے۔",
   "preview.coverDeleted": "کور ہٹا دیا گیا۔",
-  "preview.coverDeleteFailed": "کور ہٹانے میں ناکامی۔ فائل بیرونی طور پر تبدیل ہو سکتی ہے۔"
+  "preview.coverDeleteFailed": "کور ہٹانے میں ناکامی۔ فائل بیرونی طور پر تبدیل ہو سکتی ہے۔",
+  "askUser": {
+    "cardTitle": "جرویس کو آپ کے جواب کی ضرورت ہے",
+    "head": "سوال",
+    "submit": "بھیجیں",
+    "customLabel": "ان میں سے کوئی مناسب نہیں؟",
+    "customPlaceholder": "اپنا جواب لکھیں…",
+    "selectedPrefix": "منتخب: ",
+    "rejectedLabel": "جواب دینے سے انکار",
+    "noAnswerLabel": "غیر جواب شدہ",
+    "answer": "صارف نے \"{answer}\" منتخب کیا۔",
+    "declined": "صارف نے جواب دینے سے انکار کیا۔ اپنی معلومات کی بنیاد پر خود فیصلہ کریں اور آگے بڑھیں۔",
+    "noReply": "سوال بغیر جواب کے رہ گیا ({reason})۔ خود فیصلہ کریں اور آگے بڑھیں۔",
+    "outcomeAborted": "سیشن منسوخ",
+    "outcomeTimeout": "وقت ختم",
+    "unavailable": "ask_user دستیاب نہیں: یہ گفتگو صارف تک تعاملی طریقے سے نہیں پہنچ سکتی۔ خود فیصلہ کریں اور آگے بڑھیں۔",
+    "invalidParams": "ask_user کو ایک سوال اور {min}-{max} باہم متصادم آپشنز کی ضرورت ہے۔"
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

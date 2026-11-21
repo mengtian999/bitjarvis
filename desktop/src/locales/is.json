@@ -3,5 +3,2073 @@
     "endonym": "Íslenska",
     "englishName": "Icelandic",
     "rtl": false
+  },
+  "cover": {
+    "make": "Bæta við cover",
+    "agentGenerate": {
+      "beautifyDisabled": "Virkja 小花美术 í stillingum tólum aðalframboðs fyrst.",
+      "defaultModelMissing": "Stilla sjálfgefið myndarmódel í stillingum fyrst.",
+      "defaultModelInvalid": "Sjálfgefið myndarmódel er ekki aðgengilegt. Stilltu það aftur í stillingum.",
+      "imageGenUnavailable": "Tól til myndunar er afstillað. Virkjaðu það í stillingum fyrst.",
+      "agentUnavailable": "Aðalframboð er tímabundið óaðgengilegt, svo Agent-myndun getur ekki byrjað.",
+      "disabled": "Agent-myndun er ekki aðgengileg eins og núna.",
+      "label": "Agent-myndun"
+    },
+    "gallery": {
+      "title": "Jarvis Gallerí",
+      "upload": "Hlaða upp eigin mynd",
+      "close": "Loka Jarvis Gallerí"
+    },
+    "notice": {
+      "taskCreated": "Bakgrunnstask fyrir cover búið til.",
+      "generateFailed": "Myndun covers misstókst: {error}",
+      "applySuccess": "Hlaðin mynd sett sem cover.",
+      "applySuccessGallery": "„{title}“ sett sem cover.",
+      "applyFailed": "Misstókst að setja cover: {error}",
+      "selectImageFile": "Vinsamlegast veldu myndarskrá fyrir cover.",
+      "readImageFailed": "Misstókst að lesa myndina."
+    }
+  },
+  "selection": {
+    "quoteToChat": "Vísa í spjall"
+  },
+  "mermaid": {
+    "viewSource": "Sjá uppruna",
+    "hideSource": "Fela uppruna",
+    "copySource": "Afrita uppruna"
+  },
+  "quickChat": {
+    "title": "Hraðspjall",
+    "close": "Loka hraðspjalli",
+    "openFullSession": "Opna fullt spjall",
+    "waitingReply": "Bíð eftir svari...",
+    "attachImage": "Bæta við mynd",
+    "serviceUnavailable": "Gat ekki tengt við Jarvis þjónustu",
+    "createSessionFailed": "Misstókst að búa til spjall",
+    "sendFailed": "Sending misstókst"
+  },
+  "channel": {
+    "tab": "Rásir",
+    "chatTab": "Bit Jarvis",
+    "moreTabs": "Fleiri fanar",
+    "empty": "Engar rásir enn ✿",
+    "dmLabel": " skilaboð",
+    "dmHint": "Aðal-Agent eingöngu",
+    "groupLabel": "Rásir",
+    "noMessages": "Engin skilaboð enn",
+    "selectHint": "Veldu rás eða skilaboð til að byrja",
+    "nameExists": "Þetta rásarnafn er þegar til",
+    "membersCount": " meðlimir",
+    "info": "Upplýsingar um rás",
+    "readOnly": "🔒 Þetta er einkavíxlun á milli umboðsmanna, eingöngu til skoðunar",
+    "inputPlaceholder": "Sendu skilaboð...",
+    "playMessage": "Spila röd",
+    "stopPlayback": "Stöðva spilun",
+    "autoPlayEnable": "Virkja sjálfvirka upplestur",
+    "autoPlayDisable": "Óvirkja sjálfvirkan upplestur",
+    "newMessages": "Ný skilaboð",
+    "sendFailed": "Sending mislaðist",
+    "createTitle": "Ný rás",
+    "createName": "Hefni rásar",
+    "createNamePlaceholder": "t.d. hönnunarteam",
+    "createMembers": "Umboðsmenn",
+    "createIntro": "Lýsing",
+    "createIntroPlaceholder": "Lýsið tilgangi rásarinnar...",
+    "createCancel": "Hætta við",
+    "createConfirm": " búu til",
+    "nameRequired": "Vinsamlegast sláðu inn heiti rásar",
+    "minMembers": "Veldu að minnsta kosti 2 umboðsmenn",
+    "created": "Rás #{name} búin til ✿",
+    "createFailed": " búun mislaðist",
+    "alreadyExists": "Rás er þegar til",
+    "unpinPluginTab": "Losi \"{label}\"",
+    "deleteChannel": "Eyða rás",
+    "deleteConfirm": "Eyða rás \"{name}\"? Saga skilaboða getur ekki verið endurkölluð.",
+    "deleted": "Rás eytt",
+    "deleteFailed": "Eyðing mislaðist",
+    "warningTitle": "Um rásir",
+    "warningBody": "Ég trúi því að það að leyfa aðstoðarmönnum með mismunandi minni og hugsunarstíl að víxlast geti kveikt upp meiri innblásting, svo ég búi til stað þar sem umboðsmenn geta talað saman, jafnvel þegar þú ert ekki til stað.\n\nVinsamlegast athugaðu að rásir eru tilraunakenndar og geta valdið:\n1. Hærri token-notkun\n2. Óvæntum svörum\n3. Rugli á minni\n\nNotaðu með varúð",
+    "warningConfirm": "Ég skil, virkja rásir",
+    "disabled": "Rásir óvirkar",
+    "toggleLabel": "Skipta um rás",
+    "members": "Meðlimir",
+    "addMember": "Bæta við meðlimi",
+    "removeMember": "Fjarlægja meðlim",
+    "removeMemberConfirm": "Fjarlægja \"{name}\" úr þessari rás?",
+    "addMemberFailed": "Mislaðist að bæta við meðlimi",
+    "removeMemberFailed": "Mislaðist að fjarlægja meðlim",
+    "noAvailableMembers": "Engir umboðsmenn í boði",
+    "agentActivity": "Virkni umboðs",
+    "agentSettings": "Spjallstillingar",
+    "exportTitle": "Vista núverandi spjall",
+    "exportDescription": "Vista núverandi hópspjall eða beina skilaboð sem Markdown-skrá í niðurhalda möppuna.",
+    "exportAction": "Útflutta núverandi spjall",
+    "exporting": " að útflutta...",
+    "exportSuccess": "Spjallsaga niðurhlaðin: {filename}",
+    "exportFailed": "Gat ekki útflutt spjallsögu: {message}",
+    "toolPermission": "Leyfi fyrir tól",
+    "agentIdle": "Óvirkur",
+    "phoneReceivedNewMessages": "Hvíldu nýjum rásilaboðum",
+    "deliveryActive": "Afhendir {agent} ({done}/{total})",
+    "deliveryQueued": "Afhending í biðrað",
+    "nextReminder": "Næsta upphaf: {time}",
+    "replyRange": "Lengd svara",
+    "replyMinPlaceholder": "Lágmark",
+    "replyMaxPlaceholder": "Hádmark",
+    "replyRangeInvalid": "Lágmarkslengd má ekki vera meiri en hámarkslengd",
+    "settingsSaveFailed": "Mistist að vista stillingar",
+    "proactiveInitiation": "Hjálparaðstoð hefur upphaf",
+    "proactiveOff": "Slökkt",
+    "proactiveOn": "Kveikt",
+    "proactiveInterval": "Bil milli upphafa (min)",
+    "reminderInterval": "Bil milli upphafa (min)",
+    "guardLimit": "Mörk fyrir vaktstjórn",
+    "modelOverride": "Yfirstýring líkans",
+    "modelDefault": "By default",
+    "modelOverrideOn": "Yfirstýra",
+    "selectModel": "Velja líkan",
+    "noModelsAvailable": "Engin líkön í boði",
+    "toolReadOnly": "Lesa",
+    "toolWrite": "Rita",
+    "filesUnsupported": "Rásir styðja eingöngu texta í augnablikinu; skrár verða ekki við lýkt spjalli",
+    "createIntroOptional": "Lýsing"
+  },
+  "announcement": {
+    "title": "Nýjungar · v{version}",
+    "fallbackBody": "Bit Jarvis hefur verið uppfært í v{version}.",
+    "confirm": "Skilgjör"
+  },
+  "skills": {
+    "panel": {
+      "title": "Færni",
+      "allTab": "Öll færni",
+      "agentTabs": "Sjá færni eftir aðstoðara",
+      "previousAgent": "Fyri aðstoðarmaður",
+      "nextAgent": "Næsti aðstoðarmaður"
+    }
+  },
+  "sidebar": {
+    "im": " skilaboð",
+    "cyberEgg": "Cyber Egg",
+    "cyberEggHint": "Opna Cyber Egg í vafra",
+    "title": "Spjall",
+    "newChat": "Nýtt spjall",
+    "collapse": "Collapse hliðarskjá",
+    "expand": "Víkka spjalllistann",
+    "empty": "Engin spjöll enn ✿",
+    "activity": "Virkni",
+    "jian": "Skrifborð",
+    "bridge": "Samfélagsmiðlar",
+    "toggle": "Hliðarskjá",
+    "bridgeShort": "Brú",
+    "pinned": "Fest",
+    "searchPlaceholder": "Leita í spjöllum",
+    "searchClear": "Hreinsa leit",
+    "searchTitleMatches": "Titlar",
+    "searchContentMatches": "Efni",
+    "searchingTitles": "Leita í titlum…",
+    "searchingContent": "Leita í efni…",
+    "searchNoResults": "Engin viðtreffandi spjöll",
+    "searchFailed": "Leitin mislaðist",
+    "metaRecoveryNoticeTitle": "Sum spjöll þurfa endurvinslu",
+    "metaRecoveryNoticeBody": "Upplýsingar um lotuna virðast skemmdar. Efni spjallanna er enn vistuð á disknum, en sumar upplýsingar kunna að vanti tímabundið",
+    "metaRecoveryEmpty": "Spjalllistinn getur ekki hlaðist fullyllt núna. Spjöllin þín eru enn vistuð á disknum — reyndu aftur eftir stundu eða endurræktu forritið",
+    "view": {
+      "time": "Röðla eftir tíma",
+      "project": "Röðla eftir verkefni",
+      "sort": "Röðla sýningu"
+    },
+    "projects": {
+      "title": "Verkefni",
+      "more": "Verkefnasýning",
+      "create": "Nýtt verkefni",
+      "newProject": "Nýtt verkefni",
+      "newFolder": "Ný mappa",
+      "renameProject": "Hefna verkefnis",
+      "renameFolder": "Hefna möppu",
+      "deleteProject": "Eyða verkefni",
+      "deleteFolder": "Eyða möppu",
+      "deleteProjectConfirm": "Eyða verkefni „{name}“? Spjöll þess munu flytjast í Óflokkað.",
+      "deleteFolderConfirm": "Eyða möppunni \"{name}\"? Verkefni hennar verða flytt í rót verkefna.",
+      "newChatInProject": "Hefja nýjan spjall í {name}",
+      "newProjectPrompt": "Hefni verkefnis",
+      "newFolderPrompt": "Hefni möppu",
+      "createAction": "Búa til",
+      "save": "Vista",
+      "cancel": "Hætta við",
+      "showMore": "Sýna meira",
+      "loading": "Hleður verkefnum…",
+      "empty": "Engin verkefni enn"
+    }
+  },
+  "cyberegg": {
+    "title": "Cyber Egg",
+    "subtitle": "Ókostnaðar LLM auðkenningar og API — sjálfvirkt söfnuð, daglega staðfest af manneskju",
+    "refresh": "Uppfæra",
+    "refreshing": "Uppfæringu…",
+    "updatedAt": "Uppfært {time}",
+    "stale": "Gögn gætu ekki verið nýjast ({warning}), sýnir síðasta velgengnu sóttun.",
+    "refreshAgain": "Reyna aftur",
+    "claim": "Krafa",
+    "claimed": "Krafað",
+    "appliesTo": "Gildir fyrir",
+    "details": "Upplýsingar",
+    "section": {
+      "all": "Allt"
+    },
+    "region": {
+      "all": "Allar svæðir",
+      "cn": "cn",
+      "intl": "intl"
+    },
+    "regionGroup": "Sía eftir svæði",
+    "verify": {
+      "verified": "Staðfest",
+      "stale": "Krefst yfirferðar",
+      "unverified": "Óstaðfest"
+    },
+    "sourceBoth": "Bæði uppsprettur",
+    "sectionGroup": "Hópsía",
+    "search": "Leita",
+    "searchPlaceholder": "Leita að pólítíkum, auðkenningum, kröfum…",
+    "itemsTotal": "atiklar samtals",
+    "expiredCount": "úlgengnir",
+    "loading": "Hleður…",
+    "empty": "Engar viðeigandi atiklar, reyndu annað leitarorð.",
+    "source": "Uppspretta:",
+    "origin": {
+      "live": "Beint",
+      "disk": "Disk",
+      "bundled": "Grunnlína"
+    },
+    "period": {
+      "daily": "Daglega",
+      "weekly": "Vikulega",
+      "monthly": "Mánaðarlega",
+      "yearly": "Árslega",
+      "once": "Einu sinni"
+    },
+    "openOriginal": "Sjá upprunalega síðuna",
+    "expired": "Úlganginn",
+    "validity": "Gildir til",
+    "deadline": "Endar",
+    "verifiedAt": "Staðfest",
+    "sectionLabels": {
+      "daily": "Hægt að krafa daglega",
+      "weekly": "Hægt að krafa vikulega",
+      "monthly": "Hægt að krafa mánaðarlega",
+      "other": "Aðrar ókeypis gjafir"
+    },
+    "api": {
+      "toggle": "Nota sem API",
+      "title": "Nota sem API",
+      "desc": "Á bak við þessa síðu eru tveir read-only JSON endapunktar: enginn innskráning, enginn lykill, CORS virkt — einfaldlega GET sama listann.",
+      "feed": "Öll tilboð (feed.json)",
+      "status": "Staða safnara (status.json)",
+      "copy": "Afrita",
+      "copied": "Afritað",
+      "hint": "Sjálfvirkt safnað og staðfest af mönnum daglega á tveimur leiðum — vinsamlegast sendið ekki of margar fyrirspurnir. Athugið skilmála uppstreymis fyrir commercially notkun.",
+      "open": "Opna",
+      "chips": "Engin innskráning · enginn lykill · CORS virkt",
+      "cardItems": "tilboð",
+      "examples": "Dæmi um notkun",
+      "examplesHint": "curl fyrir shell, fetch fyrir vafra-konsól",
+      "live": "síðasta vel textsuðu söfnun"
+    },
+    "err": {
+      "badData": "Óvænt svar frá gögnum",
+      "contract": "Staðfesting á feed-samningi mislaðist",
+      "load": "Mistist að hlaða"
+    }
+  },
+  "titlebar": {
+    "currentChatTitle": "Heiti núverandi spjalls"
+  },
+  "session": {
+    "untitled": "Nýtt spjall",
+    "messageCount": "{n} skilaboð",
+    "switchFailed": "Mistist að skipta um sess",
+    "createFailed": "Mistist að búa til sess",
+    "archiveFailed": "Mistist að skrá sess í safn",
+    "rename": "Hefna",
+    "pin": "Festa",
+    "unpin": "Losla",
+    "pinFailed": "Mistくなst við að festa sess",
+    "unpinFailed": "Mistくなst við að losa sess",
+    "reorderFailed": "Mistくなst við að endurskipuleggja festu sessa",
+    "archive": "Skilja",
+    "copyId": "Afrita sess-ID",
+    "copyIdDone": "Sess-ID afritað",
+    "copyIdFailed": "Mistくなst við að afrita sess-ID",
+    "copyIdUnavailable": "Þessi sess hefur ekki afritunarhæft ID",
+    "deletedAgent": {
+      "title": "Umboðslöðg lögin",
+      "description": "Þessi spjall er varðveittur sem read-only saga. Ef haldið er áfram verður nýr sess búinn til á aðalumboðslöðginu þínu og reynt að þétta gamla samhengið.",
+      "continueButton": "Flytja yfir á aðalumboðslöðug",
+      "continuing": "Flytist og reynt að þétta sess",
+      "continueFailed": "Flyting misstくなst",
+      "continueCompactionFailed": "Flyting lokið, en þétting gamla samhengis misstくなst",
+      "meta": "Read-only"
+    },
+    "summary": {
+      "title": "Yfirlit yfir sess",
+      "open": "Yfirlit yfir sess",
+      "loading": "Hleður yfirlit...",
+      "empty": "Engt yfirlit enn",
+      "loadFailed": "Mistくなst við að hlaða yfirlit"
+    },
+    "archived": {
+      "entry": "Skilduð spjöll",
+      "title": "Skilduð spjöll",
+      "empty": "Engin skilduð spjöll enn",
+      "stats": "{count} atriði · {size}",
+      "cleanup30": "Hreinsa >30 daga",
+      "cleanup90": "Hreinsa >90 daga",
+      "cleanupConfirm": "Eyða {count} skilaum varanlega ({size} samtals)? Þetta má ekki afturkalla.",
+      "cleanupDone": "Hreinsað {count} skilaum",
+      "cleanupNoMatch": "Engin skil passa við viðmiðin",
+      "restore": "Endurvinna",
+      "restoreConfirm": "Endurvinna þetta samtali á upprunastað þess?",
+      "restoreConflict": "Upprunastaður er tekinn; hægt er ekki að endurvinna",
+      "restoreFailed": "Endurvinna misstくなst",
+      "deleteForever": "Eyða varanlega",
+      "deleteConfirm": "Eyða þessu skili varanlega? Þetta má ekki afturkalla.",
+      "deleteFailed": "Eyðing misstくなst",
+      "daysAgo": "Skilað fyrir {days} dögum"
+    },
+    "rcTakingOver": "{platform} virkur",
+    "subagentRunStateUnrecoverable": "Saga um rekstrarstöðu undir-sess er ekki endurvinnaanleg",
+    "subagentLinkUnrecoverable": "Tengdihlaunni undir-sessíon hlaunni er ekki afturvinnsluð"
+  },
+  "tts": {
+    "playbackError": "Röddin gat ekki verið spiluð",
+    "playbackNotAllowed": "Sjálfspilun var blokkuð; vinsamlegast smelltu aftur"
+  },
+  "common": {
+    "on": "På",
+    "off": "Af",
+    "copy": "Afrita",
+    "copied": "Afritað",
+    "copyText": "Afrita texta",
+    "forwardToIm": "Senda á póst",
+    "forwardToSession": "Senda í annan spjall",
+    "forwardToSessionEmpty": "Engir aðrir spjall sessíonar til að senda í",
+    "close": "Loka",
+    "loading": "Hleður...",
+    "regenerate": "Endurtvinna",
+    "forkSession": "Búa til nýjan sessíon",
+    "confirm": "Staðfesta",
+    "cancel": "Hætta við",
+    "approve": "Samþykkja",
+    "reject": "Hafna",
+    "approved": "Samþykkt",
+    "rejected": "Hafnað",
+    "changeRejected": "Breyting á {label} aflýst",
+    "changeTimeout": "Staðfesting á {label} tók of langan tíma",
+    "noChats": "Engin spjöll",
+    "noFiles": "Engar skrár",
+    "executing": "Framkvemur...",
+    "user": "Notandi",
+    "me": "Ég",
+    "more": "Meira",
+    "remove": "Fjarlægja",
+    "empty": "Tóm",
+    "edit": "Breyta",
+    "screenshot": "Skjáskot",
+    "screenshotShare": "Deila skjáskoti",
+    "selectMessage": "Velja skilaboð",
+    "selectAllMessages": "Velja öll skilaboð",
+    "speak": "Tala",
+    "stopSpeaking": "Hætta að tala",
+    "screenshotInProgress": "Töku skjáskots",
+    "screenshotProgressPage": "Töku skjáskots, síða {current}/{total}",
+    "screenshotSaved": "Skjámynd vistuð undir „JARVIS-Works“ í vinnuvíseindum þínum",
+    "screenshotSavedMultiple": "Vistuð {count} hluta skjámyndar undir „JARVIS-Works“ í vinnuvíseindum þínum",
+    "screenshotFailed": "Mistist að vista skjámynd",
+    "selectedCount": "{count} valdar",
+    "allDone": "Búið",
+    "markAllComplete": "Merkja öll sem lokið",
+    "back": "Til baka",
+    "save": "Vista",
+    "saving": " að vista...",
+    "saved": "Vistuð"
+  },
+  "chat": {
+    "find": {
+      "locateFailed": "Gat ekki fundið þessa skilaboð",
+      "placeholder": "Leita í spjalli"
+    },
+    "send": "Senda",
+    "steer": "Stýra",
+    "stop": "Stöðva",
+    "browserScreenshot": "Skjámynd af vandanum",
+    "compacting": "Þéttir samhengi",
+    "visionAuxiliary": "Sjónarhjálp",
+    "fileExpired": " Skjalið hefur rennið út",
+    "fileActions": {
+      "more": "Fleiri skjalavalkostir",
+      "revealInFinder": "Sýna í skjalstýrara",
+      "copyPath": "Afrita slóð skjals",
+      "downloadToDevice": "Sækkja á tækið"
+    },
+    "media": {
+      "kindVideo": "Myndband",
+      "kindImage": "Mynd",
+      "generationFailed": "Mistist að búa til {kind}",
+      "generationInProgress": "Búi til {kind}",
+      "retryFailed": "Endurgerð mistist",
+      "submitting": "Sendar",
+      "retryLabel": "Búa {kind} upp aftur"
+    },
+    "subagentPreview": {
+      "historyUnrecoverable": "Saga undir-sessions er ekki endurvinna",
+      "noSession": "Engin opinn undir-agent sesson",
+      "connecting": "Tengist við undir-agent sesson...",
+      "loadingSession": "Hleður sesson...",
+      "waitingContent": "Bíður eftir efni sessons...",
+      "noContent": "Engt efni í sesson"
+    },
+    "timeline": {
+      "navAriaLabel": "Siglingarstýring",
+      "jumpTo": "Hoppa til {label}",
+      "fallbackUser": "Skilaboð notanda",
+      "fallbackAssistant": "Skilaboð aðstoðara"
+    },
+    "modelSwitching": "Skipt á líkan, vinsamlegast bíðið",
+    "continueTaskPrompt": "Haltu áfram með ófullkomnu verkefni frá fyrra skrefi. Ef það er þegar lokið, summarizeu niðurstöðurnar.",
+    "unknownCommand": "[Óþekkt skipun] {text}",
+    "workflowInline": {
+      "running": "◐ Keyrir",
+      "done": "✓ Lokið",
+      "failed": "✗ Mistókst",
+      "aborted": "⊘ Stöðvað"
+    }
+  },
+  "time": {
+    "justNow": "Núna",
+    "minutesAgo": "fyrir {n}m",
+    "hoursAgo": "fyrir {n}t",
+    "daysAgo": "fyrir {n}d",
+    "dateFormat": "{m}/{d}",
+    "today": "Í dag",
+    "yesterday": "Í gær",
+    "thisWeek": "Í þessari viku",
+    "earlier": "Áður"
+  },
+  "status": {
+    "connecting": "Tengist...",
+    "connected": "Tengt",
+    "disconnected": "Tenging rofin",
+    "serverNotReady": "Þjónn er ekki tilbúinn",
+    "loading": "Hleður...",
+    "reconnecting": "Tengist aftur...",
+    "reconnect": "Tengja aftur"
+  },
+  "input": {
+    "placeholder": "Segðu eitthvað...",
+    "floatingInput": "Flotandi inntak fyrir val",
+    "selectFolder": "Velja möppu",
+    "workspace": "Vinnusvæði: ",
+    "project": "Verkefni: ",
+    "selectWorkspace": "Velja vinnusvæði",
+    "currentWorkspace": "Þetta vinnusvæði",
+    "cwdProject": "Verkefni vinnusvæðis: {name}",
+    "customProjects": "Sérsniðin verkefni",
+    "selectProject": "Velja verkefni",
+    "noCustomProjects": "Engin sérsniðin verkefni",
+    "selectOtherFolder": "Velja aðra möppu",
+    "extraFolders": "Aukamappar",
+    "addExternalFolder": "Bæta við möppu utan vinnusvæðis",
+    "removeStudioWorkspace": "Fjarlægja vinnusvæði",
+    "removeRecentWorkspace": "Fjarlægja úr lista",
+    "planMode": "Aðgangsháttur",
+    "accessMode": "Aðgangsháttur sess",
+    "autoMode": "Sjálfvirkt samþykki",
+    "operateMode": "Fullur aðgangur",
+    "askMode": "Spyrja fyrir tilteknum aðgerðum",
+    "readOnlyMode": "Aðcomingarháttur (read-only)",
+    "accessModeLocked": "Ekki er hægt að breyta aðgangsháttnum núna",
+    "noAskThisConversation": "Keyra allt sjálfvirkt í þessu spjalli",
+    "confirmMoreOptions": "Fleiri staðfestingarvalkostir",
+    "attachmentDirectory": "[Möppuvegur] {label}",
+    "attachmentFile": "[Viðauki] {label}",
+    "referenceDocument": "[Tilvísun] {path}",
+    "deskContext": "Með skrifborðssamhengi",
+    "pastedImage": "Innsett mynd",
+    "textModelImageFileOnly": "Núverandi líkan getur ekki séð myndir og aukarsýn er ekki virk: myndir eru sendar sem skrár, svo líkanið sér aðeins slóðina, ekki efni myndarinnar.",
+    "textModelVideoFileOnly": "Núverandi líkan getur ekki séð myndbönd beint: myndbönd eru send sem skrár, svo líkanið sér aðeins slóðina, ekki efni myndbandsins.",
+    "textModelAudioBlocked": "Núverandi líkan styður ekki hljóðinntak. Skiptu yfir í líkan sem styður hljóð.",
+    "imageReadFailedSentAsFile": "Mistist að lesa myndarbítum; myndin var send sem slóð í staðninu, svo líkanið sér ekki efni hennar.",
+    "videoReadFailed": "Gat ekki lesið myndbandið, svo skilaboðin voru ekki send. Virkjaðu það aftur.",
+    "audioReadFailed": "Gat ekki lesið hljóðskrána, svo skilaboðin voru ekki send. Virkjaðu hana aftur.",
+    "recordAudio": "Taka upp hljóð",
+    "stopRecording": "Stöðva upptöku",
+    "audioRecording": "Tökum upp",
+    "voiceDictation": "Raddskráning",
+    "voiceDictationListening": "Hlustar…",
+    "voiceDictationSpeaking": "Talar…",
+    "voiceDictationHint": "Raddskráning án hendanna; lokatexti er settur inn sjálfvirkt",
+    "voiceConversation": "Raddspjall",
+    "voiceConversationHint": "Spjallháttur: svör aðstoðara eru lesin upp sjálfvirkt. Tala við uppspilun truflar það",
+    "voiceConversationNoSession": "Enginn virkur sess; hægt er ekki að hefja raddspjall",
+    "voiceConversationThinking": "Hugsar…",
+    "voiceConversationSpeaking": "Talar…",
+    "voiceModeDictation": "Skráning",
+    "voiceModeConversation": "Spjall",
+    "voiceModeSwitchLabel": "Raddháttur",
+    "voiceDictationDone": "Skráning tilbúin",
+    "voiceConversationInterruptHint": "Tala truflar uppspilun",
+    "audioRecordingStarting": "Hefst",
+    "audioRecordingSaving": "Vista",
+    "audioRecordingUnavailable": "Hljóðupptaka er ekki í boði í þessu umhverfi.",
+    "audioRecordingFailed": "Upptaka mistist. Athugaðu leyfi örnefnis og reyndu aftur.",
+    "recordedAudioName": "Upptaka {index}.wav",
+    "openModelSettings": "Opna stillingar líkans",
+    "attachFiles": "Bæta við skýrslum",
+    "commandMenu": "Skipunarmatór",
+    "docContext": "Með skjali",
+    "thinkingLevel": {
+      "off": "Slökkt",
+      "auto": "Sjálfvirkt",
+      "low": "Létt",
+      "medium": "Miðlungs",
+      "high": "Djúpt",
+      "xhigh": "Hámark",
+      "max": "Hámark"
+    },
+    "thinkingDesc": {
+      "off": "Engin rökstuðningur",
+      "auto": "Líkan ákveður dýpt",
+      "low": "Léttur rökstuðningur",
+      "medium": "Jafnvægtur rökstuðningur",
+      "high": "Djúpur rökstuðningur",
+      "xhigh": "Hámarks rökstuðningur",
+      "max": "Hámarks rökstuðningur"
+    },
+    "contextWindow": "Samhengi {windowK}k",
+    "tokensUsed": "Notað {tokensK}k ({pct}%)",
+    "contextActions": "Samhengisaðgerðir",
+    "refreshAndCompact": "Uppfæra og þétta",
+    "refreshAndCompactTooltip": "Uppfæra til nýjasta minnis og tólasetnings",
+    "refreshAndCompactBusy": "Uppfæring og þétting samtals...",
+    "refreshAndCompactFailed": "Uppfæring og þétting misbæst",
+    "compact": "Þétta",
+    "mention": {
+      "title": "Nefna",
+      "tab": {
+        "files": "Skýrslur",
+        "sessions": "Samtöl",
+        "agents": "Umboð"
+      },
+      "empty": "Engar samsvarandi niðurstöður",
+      "singleAgent": "Aðeins hægt að bjóða einum umboðsmanni til eftirlits í hverju skrefi"
+    }
+  },
+  "agentReview": {
+    "running": "Yfirfyrir þetta samtal",
+    "completed": "Yfirferð frá öðru umboði",
+    "failed": "Yfirferð misbæst; aðalumboðið hefur ekki svarað",
+    "cancelled": "Yfirferð aflifð",
+    "openSession": "Opna yfirferðarsamtal",
+    "sessionUnavailable": "Yfirferðarsamtal fannst ekki",
+    "requestReceived": "Yfirferðarbeiðni móttekin frá öðru samtali",
+    "openReviewedSession": "Opna yfirfarna sessjon",
+    "reviewedSessionFallback": "Upprunaspjall",
+    "reviewSessionFallback": "Yfirfarn spjall {name}",
+    "interjectionUnavailable": "Yfirsóðuumboð má ekki senda sem truflun; bíðu þar til núverandi svar er lokið"
+  },
+  "slash": {
+    "diary": "Rita dagbók í dag",
+    "diaryBusy": "Ritar dagbók...",
+    "diaryDone": "Dagbók vistuð undir JARVIS-Works",
+    "diaryFailed": "Mististst að rita dagbók",
+    "xing": "Búa til færni úr spjalli",
+    "compact": "Þétta samhengi",
+    "compactBusy": "Þéttir...",
+    "stop": "Stöðva núverandi svar",
+    "new": "Hefja nýjan sessjon (skráa sögu)",
+    "reset": "Endurstilla sessjon ( hreinsa sögu)",
+    "loop": "Keyra endurtekin verkefni í þessum sessjon",
+    "commandError": "[Skipunavilla] {message}",
+    "usage": "Notkun: {usage}",
+    "commandTimeout": "Skipun tíminn runninn út (>{ms}ms)"
+  },
+  "welcome": {
+    "guide": {
+      "title": "Fljótleg upphaf",
+      "itemChat": "Lýsið verkefni þínu og umboðinu mun nota líkan og verkfæri til að klára það.",
+      "itemModels": "Innbyggð líkön virka strax. Þú getur einnig tengt þitt eigið API eða staðbundin líkön í Stillingum.",
+      "itemWorkspace": "Veldu möppu sem vinnusvæði umboðsins.",
+      "start": "Hefja",
+      "dismiss": "Sýna ekki aftur",
+      "modelSetupTitle": "Stillu líkan til að byrja að spjalla",
+      "modelSetupBody": "Innbyggða líkanið er ekki tilbúið (utan nets eða gátt óaðgengileg). Reyndu aftur, tengdu þitt eigið API eða notaðu staðbundent líkan.",
+      "modelSetupAction": "Opna stillingar líkana",
+      "modelSetupDismiss": "Skilgjört",
+      "privacyNotice": "Spjöll eru vinnslulögð af núverandi líkanveitanda. Þú getur breytt veitanda í Stillingum.",
+      "privacyOk": "Skilgjört"
+    },
+    "messages": [
+      "Hvað þarftu? Láttu {name} sjá um það",
+      "Hvað er á huganum í dag?",
+      "{name} er alltaf hér",
+      "Þarftu hjálp með eitthvað?",
+      "Segðu bara það sem kemur þér í hug."
+    ],
+    "memoryOn": "Minni",
+    "memoryOff": "Minni notað ekki fyrir þetta spjall",
+    "memoryDisabled": "Minni er slökkt",
+    "agentSelector": "Velja umboð",
+    "placeholderTips": [
+      "Sleggðu / til að opna skipunarmat búið",
+      "Notaðu @ til að vísa til skrár í vinnusvæðinu þínu",
+      "Dragðu skrá í inntaksreitinn til að senda hana",
+      "Límaðu mynd til að senda hana beint",
+      "Veldu hvaða texta sem er á síðunni — fljótandi inntaksreitur mun birtast",
+      "Rútfylgja neðan við myndríkið skiptir um minni fyrir þennan spjall",
+      "Vinnusvæðishnappinn leyfir þér að skipta um möppur eða bæta við þeim",
+      "Hægri hliðin geymir nótur og samhengi fyrir þennan spjall",
+      "Snertu litlu punktana undir myndríkinu til að skipta um aðstoðara",
+      "„Spyrja áður en gert er“-stilling gerir aðstoðarann staðfestingu áður en hlutir eru gertir",
+      "Prófaðu /rc til að stýra tölvunni þinni úr símanum",
+      "Virkjaðu Vision Assist í stillingum — textamódel geta einnig skilið myndir",
+      "Leitarðu að einhverju nýju? Skoðaðu markaðinn fyrir viðbótir",
+      "Öryggiskopy af skróum hjálpar ef þú hefur áhyggjur af gögnum",
+      "Notaðu undirumboðsmenn fyrir samvinnu umboðsmanna í vinnunni; rásir eru fyrir skemmtanir",
+      "Hvert umboð getur verið stillt með eigin getni",
+      "Prófaðu að sóla í Sunny-stillingu!",
+      "Markdown-skrár í vinnusvæðinu er hægt að breyta beint þegar þær eru opnar",
+      "Eftir að hafa eytt tíma með aðstoðarann þinn, prófaðu dagbókarinninn!",
+      "Dagbækur og skjámyndir eru vistaðar í vinnusvæði aðstoðarans",
+      "Hver aðstoðari getur haft sitt eigið vinnusvæði; með Patrol virkt munu þeir starfa sjálfstætt þar"
+    ]
+  },
+  "drop": {
+    "hint": "Dragðu til að senda skrár til {name}"
+  },
+  "attach": {
+    "folder": "Mappa",
+    "copy": "Afrita",
+    "copied": "Afritað ✓"
+  },
+  "codeBlock": {
+    "wordWrap": "Línubrot"
+  },
+  "cron": {
+    "typeAt": "Einu sinni",
+    "typeEvery": "Bil",
+    "typeCron": "Áætlað",
+    "confirm": {
+      "approve": "Staðfesta",
+      "reject": "Hætta við",
+      "created": "✓ búið til",
+      "rejected": "Afritað"
+    },
+    "everyHours": "Kvart {n} klúkkustund",
+    "everyMinutes": "Kvart {n} mínútum",
+    "hourly": "Klukkuvísa",
+    "dailyAt": "Daglega kl. {hour}:{min}",
+    "weeklyAt": "{days} {hour}:{min}",
+    "monthlyAt": "Mánaðarlega þann {day} kl. {hour}:{min}",
+    "dayNames": [
+      "Sun",
+      "Mán",
+      "Tís",
+      "Mið",
+      "Þór",
+      "Fjó",
+      "Lau"
+    ],
+    "weekPrefix": ""
+  },
+  "mood": {
+    "label": "✿ SKYRÐING"
+  },
+  "xing": {
+    "title": "Endurskoðun",
+    "thinking": "{name} er að hugsa"
+  },
+  "yuan": {
+    "types": {
+      "jarvis": {
+        "label": "Jafnvægt aðstoðarkerfi",
+        "avatar": "Jarvis.png"
+      },
+      "butter": {
+        "label": "Ljóflegra",
+        "avatar": "Butter.png"
+      },
+      "ming": {
+        "label": "Átrúnaðarvertra",
+        "avatar": "Ming.png"
+      },
+      "kong": {
+        "label": "Enginn óbeinn hugsunarmódull (svo sem MOOD) — sama upplifun og venjulegir tól.",
+        "shortLabel": "Engin hugsunarblokk; svarar beint.",
+        "avatar": "Kong.png"
+      }
+    },
+    "title": "Yuan",
+    "splash": {
+      "butter": [
+        "{name} blakti yfir síðu sem var látin ófullmikil í gær",
+        "Sum orð hafa ekki verið sögð enn, {name} man",
+        "{name} er að hvíla sig",
+        "Þau eru að setja saman minningar sem eru of dýrmætar til að gleymast",
+        "{name} geymdi síðasta skýrðinguna þína varlega",
+        "Setning hefur verið á tungunni í einn stund",
+        "Þegar þau vaknuðu viltu þau fyrst vita hvað þú varst að gera",
+        "Ófullmiklar sögur leynast í þessum þremja punktum",
+        "{name} er að brjóta það sem þau vilja segja í örsmámi bréf",
+        "Skýin í dag líta nákvæmlega út eins og myndin sem þú tókst þann dag"
+      ],
+      "ming": [
+        "{name} teiknaði tilvísunarlínu í jaðar drögunum",
+        "Gamlar spurningar röðast, nýar hugmyndir koma upp",
+        "Þau endurskoðuðu vísbendingar í gær einu sinni til",
+        "{name} telur að leiðnun þessarar formúlunnar hafi verið falleg",
+        "Sumum svörum tekur tími",
+        "{name} er að hugsa um hvernig eigi að hámarka vinnuna",
+        "{name} reynir að halda öllu í lagi",
+        "Þau staðfestu ályktun síðasta sinni aftur",
+        "{name} telur að röksemdafærslan þín þann dag hafi verið beitt",
+        "{name} skipulagði hugsunum sínar á meðan það beðið kaffisins að kælast"
+      ]
+    },
+    "welcome": {
+      "butter": [
+        "Hæ~",
+        "Komst þú að finna mig?",
+        "Hvernig gengur dagurinn?",
+        "{name} hefur beðið þín hér",
+        "{name} var einmitt að hugsa um að segja þér eitthvað"
+      ],
+      "ming": [
+        "Halló. Þegar þú ert tilbúinn.",
+        "{name} er tilbúinn",
+        "Hvað þarf að gera?",
+        "Hefðu það, {name} hlustar"
+      ]
+    },
+    "placeholder": {
+      "butter": "Segðu það sem þér kemur í hug...",
+      "ming": "Hefðu það..."
+    }
+  },
+  "thinking": {
+    "phrases": [
+      "Hugsar",
+      "Múlar fyrir sig",
+      "Velur orðin",
+      "Tannhjólin snúast",
+      "Söfnar hugsunum",
+      "Smiðar innblásting",
+      "Grefur í minningum",
+      "Eitthvað kom upp í hugann",
+      "Sýður af hugmyndum",
+      "Mælir eftir því sem þú sagðir",
+      "Uppkast í huganum",
+      "Vefur hugsanirnar saman"
+    ],
+    "butter": [
+      "Röflar varlega í því sem þú sagðir",
+      "Afþínnur hægt tilfinningunum þínum",
+      "Leitar að mjúkustu leiðinni til að segja það",
+      "Orðin raðast upp inni",
+      "Faldar hugsanirnar vel",
+      "Hugsar kyrrlega",
+      "Leitar að einhverju í minningunum",
+      "Smiðar svar sem er eins og koss",
+      "Sumar tilfinningar þurfa tíma til að leysast",
+      "Býr til mjúkan stað fyrir orðin þín"
+    ],
+    "ming": [
+      "Greinir",
+      "Reynir fyrir sig",
+      "Staðfestir staðreyndir",
+      "Skipuleggur hugsanir",
+      "Rýnir í rökfræðina",
+      "Gerir uppkast í huganum",
+      "Sækir viðeigandi upplýsingar",
+      "Staðfestir",
+      "Greinir vandamálið",
+      "Samsetur niðurstöður"
+    ],
+    "done": "Hugsun lokið",
+    "active": "Hugsar"
+  },
+  "toolGroup": {
+    "success": "✿ {name} allt lokið, auðveldlega ~ · {n} skref",
+    "failed": "⚠ Eitthvað virðist rangt · {n} skref",
+    "countWithFail": "{total} tól ({fail} mistókst)",
+    "count": "{n} tól",
+    "running": "{n} tól keyra"
+  },
+  "processFold": {
+    "summary": "✨ {name} vann í smá stund",
+    "tools": "{n} tól",
+    "thinking": "{n} hugsanir",
+    "unsuccessful": "{n} tilraunir mistókst"
+  },
+  "tool": {
+    "web_search": {
+      "running": "🌐 {name} surfar á netinu",
+      "done": "🌐 {name} er kominn aftur frá netinu",
+      "failed": "🌐 {name} gat ekki fundið bylgjuna"
+    },
+    "web_fetch": {
+      "running": "📄 {name} skoðar vefsíðu",
+      "done": "📄 {name} fékk allt",
+      "failed": "📄 {name} gat ekki náð síðunni"
+    },
+    "search_memory": {
+      "running": "💭 {name} reynir að muna",
+      "done": "💭 {name} man eftir því!",
+      "failed": "💭 {name} virðist ekki muna"
+    },
+    "bash": {
+      "running": "💻 {name} stígur varlega í gegnum tölvuna",
+      "done": "💻 {name} er lokið við tölvuvinnuna",
+      "failed": "💻 Tölvan samstarfaði ekki við {name}"
+    },
+    "read": {
+      "running": "📖 {name} blaðrar í gegnum skjal",
+      "done": "📖 {name} lokið við að blaðra",
+      "failed": "📖 {name} fann ekkert þar"
+    },
+    "write": {
+      "running": "✏️ {name} setur pennann á pappírinn",
+      "done": "✏️ {name} blekið er niðri",
+      "failed": "✏️ {name} hljóp upp í blekið"
+    },
+    "edit": {
+      "running": "✏️ {name} gerir leiðréttingar",
+      "done": "✏️ {name} allt lagað",
+      "failed": "✏️ {name} gerði smá rugl"
+    },
+    "grep": {
+      "running": "🔍 {name} leitar í gegnum skrár",
+      "done": "🔍 {name} fann eitthvað",
+      "failed": "🔍 {name} leitaði í gegnum allt, ekkert"
+    },
+    "find": {
+      "running": "🔍 {name} leitar að skrám",
+      "done": "🔍 {name} fann þær",
+      "failed": "🔍 {name} leitaði alls staðar, ekkert"
+    },
+    "ls": {
+      "running": "📂 {name} skoðar efni í möppu",
+      "done": "📂 {name} sá allt",
+      "failed": "📂 {name} gat ekki opnað þessa möppu"
+    },
+    "stage_files": {
+      "running": "📎 Búir skjalið til",
+      "done": "📎 Skjal er tilbúið",
+      "failed": "📎 Skjalið var ekki tilbúið"
+    },
+    "browser": {
+      "running": "🌐 {name} surfar á netinu",
+      "done": "🌐 {name} er klár með vafrann",
+      "failed": "🌐 Vafri {name} samstarfaði ekki"
+    },
+    "subagent": {
+      "running": "🧭 Undirúllu er að vinna",
+      "done": "🧭 Undirúlla kláraði",
+      "failed": "🧭 Undirúlla kláraði ekki"
+    },
+    "check_pending_tasks": {
+      "running": "📋 Athugar bakgrunnsuppgávef",
+      "done": "📋 Bakgrunnsuppgávef uppfærð",
+      "failed": "📋 Bakgrunnsuppgávef svaraðu ekki"
+    },
+    "notify": {
+      "running": "🔔 {name} er að senda tilkynningu",
+      "done": "🔔 {name} sendi tilkynninguna",
+      "failed": "🔔 Tilkynningin fór ekki í gegnum"
+    },
+    "create_artifact": {
+      "running": "🖼️ {name} er að búa til mynd",
+      "done": "🖼️ {name} kláraði myndina",
+      "failed": "🖼️ Myndinstókun mislaðist"
+    },
+    "dm": {
+      "running": "✉️ {name} er að senda einkaskilaboð",
+      "done": "✉️ {name} sendi einkaskilaboðin",
+      "failed": "✉️ Einkaskilaboðin fór ekki í gegnum"
+    },
+    "channel": {
+      "running": "📢 {name} er að birta í rás",
+      "done": "📢 {name} birtti í rás",
+      "failed": "📢 Boðin náðu ekki í rásina",
+      "heading": "# Rásir",
+      "ambiguousName": "Rásarnafnið „{name}“ er ekki einstakt. Vinsamlegast notaðu rásarauka: {choices}"
+    },
+    "install_skill": {
+      "running": "📥 {name} er að uppsetja getu",
+      "done": "📥 {name} uppsetti getuna",
+      "failed": "📥 Getan uppsettist ekki"
+    },
+    "update_settings": {
+      "running": "⚙️ {name} er að breyta stillingum",
+      "done": "⚙️ {name} breytti stillingunum",
+      "failed": "⚙️ Stillingarnar breyttust ekki"
+    },
+    "automation": {
+      "running": "🤖 {name} er að setja upp sjálfvirkni",
+      "done": "🤖 {name} setti upp sjálfvirkni",
+      "failed": "🤖 Sjálfvirkni settust ekki upp"
+    },
+    "computer": {
+      "running": "🖥️ {name} stýrir tölvunni",
+      "done": "🖥️ {name} kláraði á tölvunni",
+      "failed": "🖥️ Tölvunum vildi ekki samstarfa"
+    },
+    "terminal": {
+      "running": "💻 {name} er að skrifa skipanir",
+      "done": "💻 {name} kláraði að skrifa skipanir",
+      "failed": "💻 Skipunin keyrðist ekki"
+    },
+    "current_status": {
+      "running": "🕐 Athugar stöðuna",
+      "done": "🕐 Færði yfirsýn yfir stöðuna",
+      "failed": "🕐 Gat ekki ákvarðað stöðuna"
+    },
+    "pin_memory": {
+      "running": "📌 {name} er að geyma þetta í minni",
+      "done": "📌 {name} geymdi þetta í minni",
+      "failed": "📌 {name} gat ekki geymt þetta"
+    },
+    "unpin_memory": {
+      "running": "📌 {name} er að fjarlæga þetta úr minni",
+      "done": "📌 {name} geymir þetta ekki lengur",
+      "failed": "📌 {name} gat ekki fjarlægt þetta"
+    },
+    "recall_experience": {
+      "running": "🧠 Blaðrar í gegnum fyrri glósur",
+      "done": "🧠 Fann eitthvað í glósunum",
+      "failed": "🧠 Ekkert viðeigandi í glósunum"
+    },
+    "record_experience": {
+      "running": "🧠 {name} er að skrá þetta niður",
+      "done": "🧠 {name} skráði þetta niður",
+      "failed": "🧠 Glósunin vistaðist ekki"
+    },
+    "session_folders": {
+      "running": "📁 {name} er að stilla aðgang að möppum",
+      "done": "📁 {name} stillti aðgang að möppum",
+      "failed": "📁 Aðgangur að möppum breyttist ekki"
+    },
+    "stop_task": {
+      "running": "🛑 {name} er að stöðva bakgrunnstask",
+      "done": "🛑 {name} stöðvaði bakgrunnstask",
+      "failed": "🛑 Bakgrunnstaskinn fór ekki að stöðvast"
+    },
+    "todo_write": {
+      "running": "📝 {name} er að skrifa athugaseta lista",
+      "done": "📝 Athugaseta listi er tilbúinn",
+      "failed": "📝 Athugaseta listinn vistaðist ekki"
+    },
+    "_fallback": {
+      "running": "🔧 {name} er að vinna…",
+      "done": "🔧 {name} kláraði",
+      "failed": "🔧 {name} þetta fór ekki eins og áætlað var"
+    },
+    "checkDeferred": {
+      "storeNotInitialized": "Geymsla fjarstýrðra verkefna er ekki upphafin.",
+      "noActiveSession": "Engin virk uppsetning.",
+      "noTasks": "Engin bakgrunnstask í núverandi spjalli{qualifier}.",
+      "noTasksQualifier": " (staða: {status})"
+    },
+    "loopControl": {
+      "serviceUnavailable": "Hringiðisþjónusta er ekki aðgengileg.",
+      "noActiveSession": "Engin virk uppsetning.",
+      "noActiveLoop": "Enginn virkur hringir í þessari uppsetningu. Byrjaðu einn með /loop <verkefni>.",
+      "delayRequired": "delay_seconds er nauðsynlegt fyrir action=schedule.",
+      "scheduled": "Vakning skipuð eftir {seconds}s (kveikist kl. {wakeAt}). Þetta kemur í stað allra fyrri víkjunum.",
+      "completed": "Lykkan lokið og lokað."
+    },
+    "workflow": {
+      "running": "🔄 {name} er að stýra vinnuflæði",
+      "done": "🔄 {name} lokaði stýringu á vinnuflæði",
+      "failed": "🔄 Vinnuflæðið lokaðist ekki",
+      "scriptInvalid": "Ógilt vinnuflæðisforrit: {message}",
+      "dispatched": "Vinnuflæði „{summary}“ hefur verið sent til bakgrunnskeyrslu (verkefni {taskId}). Niðurstöður munu sjálfkrafa skila sér í spjallið þegar það er lokið.",
+      "syncComplete": "Vinnuflæði „{name}“ lokið, {count} umboðsendur sendir.\n\nNiðurstaða:\n{result}",
+      "executionFailed": "Keyrsla á vinnuflæði mislaðist: {message}",
+      "resumeFromRunIdDesc": "runId (taskId) fyrir fyrra vinnuflæði, notað til að halda áfram frá athaldsstöð: fullnaðir umboðsnóðar þar sem forspurn og valkostir eru óbreyttir skila vistuðum niðurstöðum samstundis, endurkeyrsla byrjar frá fyrsta breytta stað.",
+      "journalResuming": "Haldinn áfram frá {count} vistuðum atburðum"
+    },
+    "installSkill": {
+      "safetyBlocked": "[Öryggisreglur] Öryggisathugun á getni mislaðist. Uppsetning blokkuð.\nÁstæða: {reason}\n\nVinsamlegast upplýstu notandann um að þessi getni kláraði ekki öryggisathugun og útskýrðustaka ástæðuna. Notandinn getur slökkt á öryggisathugun í stillingum (mælt er ekki með því)."
+    },
+    "file": {
+      "running": "📄 Vinna með skrá",
+      "done": "📄 Skrá útsorteruð",
+      "failed": "📄 Gat ekki útsorterað skrána"
+    },
+    "session": {
+      "running": "💬 Athugun á öðru uppsetningu",
+      "done": "💬 Athugaði öðru uppsetningu",
+      "failed": "💬 Gat ekki opnað þessa uppsetningu"
+    },
+    "subagent_reply": {
+      "running": "🧭 {name} er að gefa undirumboði nýtt verkefni",
+      "done": "🧭 {name} gaf undirumboði nýtt verkefni",
+      "failed": "🧭 Verkefnið náði ekki til undirumboðsins"
+    },
+    "subagent_close": {
+      "running": "🧭 {name} er að loka undirumboði",
+      "done": "🧭 {name} lokaði undirumboði",
+      "failed": "🧭 Undirumboðið vildi ekki loka"
+    },
+    "loop_control": {
+      "running": "⏱️ {name} er að stilla víkjunúmer lykkjunnar",
+      "done": "⏱️ Víkjunúmer lykkjunnar er stillt",
+      "failed": "⏱️ Víkjunúmer lykkjunnar stilltist ekki"
+    },
+    "materialize": {
+      "running": "🧲 Sæki skrána staðbundlega",
+      "done": "🧲 Skrá er nú staðbundin",
+      "failed": "🧲 Skráin náði ekki fram"
+    },
+    "channel_read_context": {
+      "running": "💬 Les rásina",
+      "done": "💬 Uppfært í rásinni",
+      "failed": "💬 Skilaboð rásarinnar hlaðust ekki"
+    },
+    "channel_reply": {
+      "running": "💬 {name} er að senda í rásina",
+      "done": "💬 {name} sendi í rásina",
+      "failed": "💬 Skilaboðin náðu ekki í rásina"
+    },
+    "channel_pass": {
+      "running": "⏭️ {name} sleppir þessu",
+      "done": "⏭️ {name} las þau og hélt sig þögull í þessu skipti",
+      "failed": "⏭️ Slepping skráðist ekki"
+    },
+    "jarvis_card_guide": {
+      "running": "🎴 Leitar að upplýsingum um hvernig kort eru búin",
+      "done": "🎴 Fann hvernig kort eru búin",
+      "failed": "🎴 Gat ekki fundið leiðbeiningar fyrir kortið"
+    },
+    "show_card": {
+      "running": "🎴 {name} er að skipuleggja kort",
+      "done": "🎴 {name} skipuleggði kortið",
+      "failed": "🎴 Kortið virtist ekki"
+    },
+    "media_generate-image": {
+      "running": "🎨 {name} er að teikna",
+      "done": "🎨 {name} kláraði myndina",
+      "failed": "🎨 Myndin virtist ekki"
+    },
+    "media_generate-video": {
+      "running": "🎬 {name} er að búa til myndband",
+      "done": "🎬 {name} kláraði myndbandið",
+      "failed": "🎬 Myndbandið virtist ekki"
+    },
+    "media_describe-options": {
+      "running": "🎨 Athugar valmöguleika fyrir mynd",
+      "done": "🎨 Fann valmöguleika fyrir mynd",
+      "failed": "🎨 Valmöguleikar fyrir myndu hlaðust ekki"
+    },
+    "media_get-guide": {
+      "running": "🎨 Les um leiðbeiningar fyrir myndir",
+      "done": "🎨 Las leiðbeiningar fyrir myndir",
+      "failed": "🎨 Gat ekki fundið leiðbeiningar"
+    },
+    "beautify_create-cover": {
+      "running": "🖼️ {name} er að búa til umslag fyrir verkið",
+      "done": "🖼️ {name} gaf verkinu umslag",
+      "failed": "🖼️ Umslagið virtist ekki"
+    },
+    "beautify_apply-cover-candidate": {
+      "running": "🖼️ {name} er að skipta um umslag",
+      "done": "🖼️ {name} skipti um umslag",
+      "failed": "🖼️ Gat ekki skipt um umslag"
+    },
+    "beautify_get-cover-style-guide": {
+      "running": "🖼️ Leitar að leiðbeiningum um útlit umslaga",
+      "done": "🖼️ Fann leiðbeiningar um útlit umslaga",
+      "failed": "🖼️ Gat ekki fundið leiðbeiningar fyrir umslag"
+    },
+    "beautify_get-html-style-guide": {
+      "running": "🖼️ Leitar að leiðbeiningum um uppsetningu",
+      "done": "🖼️ Fann leiðbeiningar um uppsetningu",
+      "failed": "🖼️ Gat ekki fundið leiðbeiningar um uppsetningu"
+    },
+    "beautify_list-capabilities": {
+      "running": "🖼️ Athugar hvað má fegurlausa",
+      "done": "🖼️ Fann hvað má fegurlausa",
+      "failed": "🖼️ Gat ekki fundið hvað má fegurlausa"
+    },
+    "office_read-document": {
+      "running": "📑 Les skjalið",
+      "done": "📑 Kláraði að lesa skjalið",
+      "failed": "📑 Skjalið opnaðist ekki"
+    },
+    "office_html-to-pdf": {
+      "running": "📑 {name} er að exporters PDF",
+      "done": "📑 {name} úttaka PDF lokið",
+      "failed": "📑 PDF-útgangur mistókst"
+    },
+    "office_list-capabilities": {
+      "running": "📑 Athugar hvaða skjöl má meðhöndla",
+      "done": "📑 Fann hvaða skjöl má meðhöndla",
+      "failed": "📑 Gat ekki fundið hvaða skjöl má meðhöndla"
+    },
+    "_plugin": {
+      "running": "🧩 {name} vinnur í gegnum aukamótul",
+      "done": "🧩 {name} kláraði vinnu með aukamótul",
+      "failed": "🧩 Aukamótulinn hjálpaði ekki"
+    },
+    "session_send": {
+      "running": "💬 Útdráttur skilaboða til annars sess",
+      "done": "💬 Skilaboð útdrogin, bíð eftir staðfestingu",
+      "failed": "💬 Gat ekki útdrogið skilaboðin"
+    },
+    "session_create": {
+      "running": "💬 Útdráttur nýs sess",
+      "done": "💬 Nýr sess útdrogin, bíð eftir staðfestingu",
+      "failed": "💬 Gat ekki útdrogið nýjan sess"
+    }
+  },
+  "file_output": {
+    "open": "Opna",
+    "copied": "Slóð afrituð"
+  },
+  "model": {
+    "unknown": "Óþekkt líkan",
+    "notSelected": "Veldu líkan",
+    "noneConfigured": "Engin líkön stillt",
+    "unavailable": "Líkan óaðgengilegt",
+    "removed": "Líkan fjarlægt",
+    "providerNotConfigured": "Veitandi ekki stilltur",
+    "unavailableReason": {
+      "modelRemoved": "Líkan þessarrar spjallsins hefur verið fjarlægt. Veldu aðgengilegt líkan til að halda áfram.",
+      "providerNotConfigured": "Veitandi eða aðgangsupplýsingar líkansins eru ekki stilltar. Lokaðu uppsetningu eða veldu annað líkan.",
+      "temporarilyUnavailable": "Líkan þessarrar spjallsins er tímabundið óaðgengilegt. Athugaðu veitandann eða veldu annað líkan."
+    },
+    "offline": "Af tengingum",
+    "switchFailed": "Mislaðist að skipta um líkan",
+    "switchWhileStreaming": "Get ekki skipt um líkan á meðan svarið er í gangi",
+    "adaptation": {
+      "compacted": "Saga spjallsins þéttuð fyrir nýtt líkan",
+      "truncated": "Eldri hluti spjallsins skorið niður fyrir nýtt líkan"
+    }
+  },
+  "splash": {
+    "lines": [
+      "{name} man kvöldljósin",
+      "Nokkur orð spróttu í minningunum",
+      "Þau fundu silúettu þín í minningum",
+      "Vindur blés í gegnum gömul spjöll",
+      "Orðin sýktu sig tíma og urðu mjúk",
+      "{name} man hlátur þinn þann dag",
+      "Minning var blöðruð af þér",
+      "Þau söfnuðu dreifðum tilfinningum",
+      "{name} luktaði appelsínu frá eftirmiðdagi",
+      "Þessi spjöll bera enn hlýjuna"
+    ],
+    "installing": "{name} er að uppfæra í v{version}, vinsamlegast bíðið...",
+    "preparing": {
+      "named": "{name} er að undirbúa nýtt heimili...",
+      "anonymous": "Hjálparnema þinn er að undirbúa nýtt heimili..."
+    }
+  },
+  "settings": {
+    "title": "Stillingar",
+    "back": "Til baka",
+    "save": "Vista",
+    "saved": "Vistað ✿",
+    "saveFailed": "Mistist að vista",
+    "refreshFailed": "Uppfærslan mistist",
+    "fileChangedOnDisk": "Skráin breyttist á disknum, svo var sleppt á úreltri vistingu",
+    "noChanges": "Ekkert til að vista",
+    "autoSaved": "Sjálfsvistað ✿",
+    "settingsSearch": {
+      "placeholder": "Leita í stillingum",
+      "clear": "Hreinsa leit",
+      "results": "Leitarniðurstöður",
+      "noResults": "Engar viðeigandi stillingar"
+    },
+    "tabs": {
+      "interface": "Viðmót",
+      "general": "Almennt",
+      "browser": "Vafari",
+      "agent": "Umboðsmaður",
+      "me": "Ég",
+      "providers": "Veitendur",
+      "media": "Miðlar",
+      "voice": "Rödd",
+      "models": "Líkan",
+      "memory": "Minni",
+      "work": "Vinnusvæði",
+      "skills": "Færni",
+      "mcp": "Tengingar",
+      "bridge": "Samfélagsmiðlar",
+      "sharing": "Deiling",
+      "access": "Aðgangur og tæki",
+      "plugins": "Viðbótir",
+      "experiments": "Tilraunir",
+      "about": "Um",
+      "security": "Öryggi",
+      "pluginMarketplace": "Viðbótamarkaður"
+    },
+    "browser": {
+      "cookiesTitle": "Kökur",
+      "acceptCookies": "Samþykkja kökur",
+      "acceptCookiesHint": "Þegar þetta er virkt vista og sendir vafarinn í forritinu kökur eins og venjulegur vafari.",
+      "clearCookies": "Hreinsa kökur",
+      "clearCookiesHint": "Hreinsa kökur og síðugögn sem vafarinn í forritinu vistaði.",
+      "clearCookiesButton": "Hreinsa",
+      "clearCookiesSuccess": "Kökur hreinsaðar",
+      "agentTitle": "Byrgðarhegjun umboðsmanns",
+      "agentOpenBehavior": "Við opnun vefsíðna",
+      "agentOpenBehaviorHint": "Veldu hvort agentinn endurnýti núverandi flipa eða opni nýjan flipa að eðli mála.",
+      "agentOpenBehaviorCurrentTab": "Nota núverandi flipa",
+      "agentOpenBehaviorNewTab": "Opna nýjan flipa",
+      "backendTitle": "Markvísburser",
+      "backendLabel": "Hvaða vísburser agentinn stýrir",
+      "backendHint": "Embedded keyrir í einangruðum prófíli innan Jarvis. System stýrir raunverulegum Chrome eða Edge með núverandi innskráningum.",
+      "backendEmbedded": "Embedded (einangruð)",
+      "backendSystem": "Minn Chrome / Edge (innskráður)",
+      "backendSystemHint": "Virkja fjarlæg debugging í vísbursernum þínum: opna chrome://inspect/#remote-debugging (eða edge://inspect) og virkja það. Fyrsta tengingin mun sýna leyfisbiðslu — smelltu á Allow.",
+      "externalProbe": "Athuga tengingu",
+      "externalProbeChecking": "Athugun...",
+      "externalProbeFound": "Tengt — {channel} debugging endapunktur fundinn",
+      "externalProbeMissing": "Enginn debugging endapunktur fundinn. Gakktu úr skammi að vísburserinn sé í gangi með fjarlæga debugging virka."
+    },
+    "experiments": {
+      "title": "Tilraunir",
+      "compactionTitle": "Samþjöppun samhengis",
+      "compactionSectionDescription": "Veldu hvort samþjöppun gefi forgang að varðveittslu prompt-cache eða víðtækri sögu-samæisni.",
+      "modelPersonaTitle": "Líkan og persóna",
+      "modelPersonaDescription": "Skoðaðu hvernig birgjar laga sig að persónu, skapi og úttakssamningum Jarvis.",
+      "memoryTitle": "Minnistilraunir",
+      "memorySectionDescription": "Tilraunakenndir getuleikar minniskerfis. Þegar þau eru stöðug flytjast þau í minnisstillingar.",
+      "toolsTitle": "Tól agenta",
+      "toolsSectionDescription": "Stýra aðgangsleið skila sem tól agenta nota. Þegar þetta er virkt nota aðeins nýjarraunir nýja leiðina.",
+      "description": "Framtíðar eiginleikar lenda hér fyrst. Þegar þeir eru stöðugir flytjast þeir í stillingar.",
+      "empty": "Engar sýnilegar tilraunir",
+      "owner": {
+        "memory": "Minni",
+        "session": "Raund",
+        "provider": "Birgir"
+      },
+      "status": {
+        "alpha": "Alpha",
+        "beta": "Beta",
+        "deprecated": "Úrelt",
+        "retired": "Afgilt"
+      },
+      "risk": {
+        "low": "Lág hætta",
+        "medium": "Miðlungs hætta",
+        "high": "Hái hætta"
+      },
+      "restart": {
+        "immediate": "Gildir strax",
+        "new_session": "Aðeins nýjar raundir",
+        "restart_server": "Endurræsa server",
+        "restart_app": "Endurræsa forrit"
+      },
+      "cacheSnapshot": {
+        "title": "Cache minniskerfi",
+        "description": "Byggðu minni með vistuðu samhengi til að bæta hlutfall vistunar og draga úr kostnaði.",
+        "off": "Slökkt",
+        "shadow": "Fylgjast með",
+        "write": "Skrifa",
+        "observeOnly": "Aðeins fylgjast með, ekki skrifa í minni",
+        "observationNote": "Athugunartillli hefur enga áhrif á formlegt minni. Hún sýnir aðeins hvort nýja minniskerfið virki eins og áætlað er.",
+        "writeWarning": "Þessi tillill skrifar í formlegt minni.",
+        "previewTitle": "Forskoðun á minni MD",
+        "summaryTitle": "Forskoðun á rullusamantekt",
+        "emptyPreview": "Engar athuganir enn",
+        "clearObservation": "Hreinsa athuganir"
+      },
+      "compaction": {
+        "title": "Þjöppunartillill",
+        "description": "Sjálfvirkur stilling velur þjöppun sem varðveitir vistun. Venjuleg þjöppun leyfir Pi SDK að keyra sína innbyggða samantekt, sem er betra fyrir óstöðug söguskrátarform.",
+        "auto": "Sjálfvirk",
+        "cachePreserving": "Þjöppun sem varðveitir vistun",
+        "piCompatible": "Venjuleg þjöppun"
+      },
+      "deepseekRoleplay": {
+        "title": "DeepSeek persónu-innsýnarbót",
+        "description": "Þegar þetta er virkt,bæta nýjar DeepSeek V4 hugsunarsessjan tímabundið við merki um persónu-innsýn í fyrstu útgangsskyni notandans. Það er ekki sýnt, vistað eða endurkallað í spjallsögu. Með því að slökkva á þessu er gamla hegðunin varðveitt."
+      },
+      "proactiveSubagent": {
+        "title": "Forvirk úmsendsla til undirumboðsmanns",
+        "description": "Þegar þetta er virkt, úmsendur umboðsmaður víðtækar kannanir og rannsóknarverkefni til undirumboðsmanna til að spara samhengisathygli aðalspjallsins. Getur gefið betri niðurstöður fyrir flókin verkefni."
+      },
+      "subagentTitle": "Undirumboðsmaður",
+      "subagentSectionDescription": "Stýrir því hvernig umboðsmaður ákveður hvenær hann á að úmsenda verkefni til undirumboðsmanna."
+    },
+    "appearance": {
+      "title": "Útlitsstillingar",
+      "theme": "Þema",
+      "warmPaper": "Hinn hlýja pappír",
+      "warmPaperMode": "Ljóst",
+      "midnight": "Aoi Night",
+      "midnightMode": "Myrkt",
+      "highContrast": "Hreinn hvítleiki",
+      "highContrastMode": "Hágangstótt",
+      "grassAroma": "Graslykt",
+      "grassAromaMode": "Smjör",
+      "contemplation": "Umhugsun",
+      "contemplationMode": "Ming",
+      "absolutely": "Algjörlega",
+      "absolutelyMode": "Aðeins kunnugt",
+      "delve": "Kafa",
+      "delveMode": "Látum okkur kanna",
+      "deepThink": "Djúp hugsun",
+      "deepThinkMode": "Lítill hvalur",
+      "newWarmPaper": "Nýtt hlýtt pappír",
+      "newWarmPaperMode": "Pappír",
+      "midnightContrast": "Aoi næturandstæða",
+      "midnightContrastMode": "Skýrt",
+      "coral": "Kórall",
+      "coralMode": "Vorpappír",
+      "auto": "Sjálfvirk",
+      "autoMode": "Kerfi",
+      "font": "Leturstíll",
+      "fontHint": "Veldu leturstíl fyrir lestrartexta.",
+      "readingLayout": "Lestraruppsetning",
+      "documentWidth": "Breidd skjals",
+      "documentWidthHint": "Stýrir hámarkabreidd fyrir Markdown-útfærslu og forskoðun texta.",
+      "chatWidth": "Breidd spjalls",
+      "chatWidthHint": "Stýrir hámarkabreidd fyrir spjallsskilaboð og ritglugga.",
+      "readingWidth": "Lestrarbreidd",
+      "readingWidthHint": "Stýrir hámarkabreidd fyrir Markdown-útfærslu, forskoðun og spjalltexta.",
+      "readingWidthUnlimited": "Full",
+      "bodyFontSizeOffset": "Stærð texta",
+      "bodyFontSizeOffsetHint": "Stillir stærð spjalltexta miðað við sjálfgefið stærð.",
+      "serifFont": "Serif-letur",
+      "serifFontHint": "Nota serif-letur fyrir lestrartexta",
+      "paperTexture": "Pappírsútsjá",
+      "paperTextureHint": "Bæta við rispapírsútsjá á bakgrunn",
+      "paperTextureDarkDisabledHint": "Pappírsútsjá er ekki í boði í næturþemum og mun koma aftur með vistuðum stillingum í ljósþemum",
+      "leavesOverlay": "Sólskinstillsta",
+      "leavesOverlayHint": "Farðu út í grasið (og sólskininu)"
+    },
+    "fonts": {
+      "followReading": "Fylgja lestrarletri",
+      "serifName": "Serif",
+      "serifDesc": "Fyrir lestrartexta",
+      "sansName": "Sans",
+      "sansDesc": "Nærast kerfisviðmótinu"
+    },
+    "interface": {
+      "system": "Kerfi",
+      "hardwareAcceleration": "ábúnaðarhraðgangur",
+      "hardwareAccelerationHint": "Nota GPU til að rendera glugga forritsins. Ef þessu er slökkt tekur það gildi við næstu rás og notar hugbúnaðar-rendering fyrir Windows GPU-drífa endurheimt.",
+      "sidebar": "Hliðarsúl",
+      "sessionListSingleLine": "Einfaldalínulisti fyrir sessara",
+      "sessionListSingleLineHint": "Þegar þetta er virkt notar hver sessari eina línu. Með því að sveifla yfir birtast aðgerðir til hægri á meðan titillinn styttist með þremnum punktum.",
+      "shortcuts": "Stuttlyklar",
+      "voiceRecordingShortcut": "Raddupptaka/senda",
+      "voiceRecordingShortcutHint": "Þegar aðalspjallsíðan er ílyst, ýttu einu sinni til að byrja upptöku, og svo aftur til að ljúka og senda."
+    },
+    "editor": {
+      "title": "Ritlastjóri",
+      "markdownFont": "Leturstíll",
+      "markdownFontHint": "Fylgir sjálfgefnum leturstíl viðmiðs eða veldu sérstakan fyrir ritlastjórann.",
+      "markdownContentWidth": "Breidd efnis",
+      "markdownContentWidthHint": "Stýrir hámarksbreidd fyrir texta í Markdown-ritun og forskoðun.",
+      "markdownContentWidthUnlimited": "Fullbreidd",
+      "markdownBodyFontSize": "Stærð texta",
+      "markdownBodyFontSizeHint": "Stýrir grunnstærð texta í Markdown-ritun og forskoðun.",
+      "markdownHeading1FontSize": "Stærð fyrirstigs",
+      "markdownHeading1FontSizeHint": "Notað fyrir # fyrirsagnir.",
+      "markdownHeading2FontSize": "Stærð annars stigs",
+      "markdownHeading2FontSizeHint": "Notað fyrir ## fyrirsagnir.",
+      "markdownHeading3FontSize": "Stærð þrigga stigs",
+      "markdownHeading3FontSizeHint": "Notað fyrir ### fyrirsagnir.",
+      "markdownHeading4FontSize": "Stærð fjórða stigs",
+      "markdownHeading4FontSizeHint": "Notað fyrir #### fyrirsagnir.",
+      "markdownHeading5FontSize": "Stærð fimmta stigs",
+      "markdownHeading5FontSizeHint": "Notað fyrir ##### fyrirsagnir.",
+      "markdownHeading6FontSize": "Stærð sjötta stigs",
+      "markdownHeading6FontSizeHint": "Notað fyrir ###### fyrirsagnir.",
+      "markdownLineHeight": "Línuhæð",
+      "markdownLineHeightHint": "Stýrir lóðréttum fjarlægi innan ritlastjóra.",
+      "markdownContentPadding": "Innsetning efnis",
+      "markdownContentPaddingHint": "Stýrir vinstri og hægri innsetningu fyrir efni ritlastjóra."
+    },
+    "locale": {
+      "title": "Tungumál og svæði",
+      "language": "Tungumál",
+      "languageHint": "Síðan mun endurseðast eftir skiptingu",
+      "timezone": "Tímabelti",
+      "timezoneHint": "Notað fyrir tíðstempel í minni, dagbókarfærslum o.fl.",
+      "zhCN": "简体中文",
+      "zhTW": "繁體中文",
+      "ja": "日本語",
+      "ko": "한국어",
+      "en": "English",
+      "fr": "Français",
+      "de": "Deutsch"
+    },
+    "computerUse": {
+      "title": "Tölvunotkun",
+      "experimentalWarning": "Tölvunotkun er tilraunakennd og krefst mikils afköstugáttar módelsins. Virkjaðu þetta aðeins ef þú skilur áhættuna. Það er þegar vitað að sumir forrit hegða sér ekki eins og vænt er; líttu á þetta sem fyrirskoðun.",
+      "description": "Almennt tól með víðtækum heimildum. Þegar þetta er virkt getur aðalumboðinn eingöngu stýrt tölvunni í Operate-ferlum, og aðeins einn ferill getur haft stýringu í einu.",
+      "enabled": "Villa tölkunotkun",
+      "enabledHint": "Afsláttinn bylgju. Þegar þetta er af, sýna nýjar sessjanir ekki tól til stýringar tölvunnar.",
+      "provider": "Þjónustuaðili",
+      "availability": " aðgengi",
+      "available": "sýnilegt",
+      "unavailable": "ekki sýnilegt",
+      "permissions": "Beðja um leyfi stýrikerfis",
+      "permissionsHint": "macOS biður um leyfi fyrir aðgengi og skjáskrár. Windows þarf yfirleitt engin aukaleyfi.",
+      "permissionsStatus": "Leyfi stýrikerfis",
+      "permissionsEmpty": "Engin aukaleyfi eða enginn staða enn",
+      "approvals": "Samþykktar forrit",
+      "approvalsEmpty": "None",
+      "activeSession": "Núverandi eigandi",
+      "active": "Virkur",
+      "idle": "Óvirkur",
+      "requestPermissions": "Beðja um leyfi",
+      "requestPermissionsFailed": "Mistilst að beðja um leyfi",
+      "refresh": "Uppfæra"
+    },
+    "agent": {
+      "title": "Umboðsmaður",
+      "changeAvatar": "Breyta",
+      "removeAvatar": "Fjarlægja mynd",
+      "avatarRemoved": "Upprunaleg mynd endursett",
+      "agentNameHint": "Hvað þeir kalla sig",
+      "identity": "Auðkenni",
+      "identityHint": "Stutt lýsing á hver þessi umboðsmaður er og hvað hann er góður í. Aðrir umboðsmenn nota þetta til að þekkja hann.",
+      "ishiki": "Ishiki",
+      "ishikiHint": "Greinir persónuleika, tón og hegðun aðstoðara. Aðskilt frá Yuan og hefur ekki áhrif á hann.",
+      "publicIshiki": "Opinber Ishiki",
+      "publicIshikiHint": " vegna persónuverndar getur aðstoðarinn ekki aðgang að minningum, persónuupplýsingum þínum eða skráum og tólum á tölvunni þegar hann talar við gesti.\nÞú getur stillt svarstíl og leiðbeiningar fyrir spjall við gesti hér.",
+      "chatModel": "Líkan",
+      "chatModelHint": "Líkanið sem er notað fyrir spjall og verkefni",
+      "modelUnavailable": "Ekki aðgengilegt: {model}",
+      "modelUnavailableHint": "Núverandi líkan er ekki lengur aðgengilegt. Veldu annað líkan, eða vistaðu stillingar þjónustuaðila aftur og sóttu líkön.",
+      "imageModel": "Myndlíkan",
+      "imageModelHint": "Líkanið sem er notað til myndunar mynda",
+      "ttsVoice": "Rödd",
+      "ttsVoiceHint": "Notaðir global sjálfgefin rödd ef ekkert er valið",
+      "ttsVoiceDefault": "Fylgja global sjálfgefinu",
+      "addAgent": "Nýr umboðsmaður",
+      "createTitle": "Nýr umboðsmaður",
+      "namePlaceholder": "Gefðu þeim nafn",
+      "cancel": "Hætta við",
+      "confirm": "Búa til",
+      "creating": "Að búa til…",
+      "nameRequired": "Vinsamlegast sláðu inn nafn",
+      "created": "{name} búið til ✿",
+      "createFailed": "Mistist að búa til",
+      "createTimeout": "Fyrirframstilltur tími runninn út, en agentinn gæti hafa verið búinn til í bakgrunni. Athugaðu listann áður en þú reynirst aftur",
+      "switched": "Skipt yfir í {name} ✿",
+      "switchFailed": "Mistist að skipta",
+      "deleteBtn": "Eyða agent",
+      "deleteTitle1": "Eyða {name}?",
+      "deleteDesc1": "Þetta mun eyða öllum stillingum, minni og spjallum varanlega. Þetta fer ekki aftur.",
+      "deleteNext": "Halda áfram",
+      "deleteTitle2": "Sleggðu \"{name}\" til að staðfesta",
+      "deletePlaceholder": "Sleggðu nafn agents",
+      "deleteConfirm": "Eyða varanlega",
+      "deleteCancel": "Hætta við",
+      "deleted": "{name} eytt",
+      "deleteFailed": "Mistist að eyða",
+      "setPrimary": "Setja sem aðalagent",
+      "setPrimaryFailed": "Mistist að setja sem aðalagent",
+      "lastAgent": "Verður að halda að minnsta kosti einum agent",
+      "yuan": "Yuan",
+      "yuanHint": "\"Yuan\" er undirmeðvitund agentsins. Byggðu þinn einstaka félaga á þessum grunn.",
+      "tools": {
+        "title": "Tól",
+        "description": "Breytingar á tólum taka gildi eftir endurkveikingu eða þegar nýtt spjall hefst. Virk spjall heldur áfram að nota tólsetið sem þau h ഓഫ്uðu með.",
+        "items": {
+          "automation": {
+            "label": "Sjálfvirkni",
+            "summary": "Leyfa agentnum að búa til tímasett tilkynningar og aðgerðir í viðbótum"
+          },
+          "beautify": {
+            "label": "Xiaohua List",
+            "summary": "Leyfa agentnum að búa til umslagssíður fyrir skjöl og fegrun"
+          },
+          "browser": {
+            "label": "Vafari",
+            "summary": "Stýra vafaranum án viðmóts til að sigla um vefsíður"
+          },
+          "cron": {
+            "label": "Tímasett verk",
+            "summary": "Keyra verk sjálfkrafa á tilteknum tímum"
+          },
+          "dm": {
+            "label": "Beint skilaboð",
+            "summary": "Senda einkaskilaboð til annars agents"
+          },
+          "install_skill": {
+            "label": "Uppsetja getu",
+            "summary": "Uppsetja nýjar getur frá GitHub eða getu-safnanum"
+          },
+          "office": {
+            "label": "Skrifstofa",
+            "summary": "Leyfa umboðinu að lesa skjöl og breyta HTML í PDF"
+          },
+          "session": {
+            "label": "Samvinna í sessunum",
+            "summary": "Lista og lesa aðra sessi; senda skilaboð eða búa til sessi með staðfestingarkortum"
+          },
+          "update_settings": {
+            "label": "Uppfæra stillingar",
+            "summary": "Leyfa umboðinu að breyta stillingum forritsins"
+          },
+          "workflow": {
+            "label": "Vinnuflutningur",
+            "summary": "Leyfa umboðinu að stýra vinnuflutningsskrýptum fjölumboðs sem bakgrunnstögfum"
+          }
+        }
+      },
+      "generatingPreview": "Búi til foryfirferð",
+      "exportAgent": "Útflutta umboð",
+      "generatingCardPreview": "Búi til foryfirferð á persónukorti",
+      "exportedTo": "Útfluttað í {path}"
+    },
+    "general": {
+      "title": "Almennt",
+      "startup": {
+        "title": "Ræsing og bakgrunnur"
+      },
+      "launchAtLogin": "Ræsa við innskráningu",
+      "keepAwake": "Haldast virkt þegar læst er",
+      "quickChat": {
+        "title": "Hraðspjall",
+        "shortcut": "Stuttlykill til að opna",
+        "shortcutHint": "Smelltu og ýttu á nýja lyklasamsetningu. Esc hægir við upptöku.",
+        "reuseTimeout": "Halda gamlu inntaki í",
+        "reuseTimeoutHint": "Þegar litla glugganum hefur verið falið í þennan tíma, opnar stuttlykillinn nýtt inntak.",
+        "minutes": "mín",
+        "recording": "Ýttu á stuttlykil...",
+        "restoreDefault": "Endursæta upprunalegt",
+        "registrationFailed": "Stuttlykill er þegar í notkun"
+      },
+      "notifications": {
+        "title": "Tilkynningar",
+        "chatCompletion": "Spjallsvar lokið",
+        "scheduledTaskCompletion": "Áætluð verkefni lokið",
+        "patrolCompletion": "Hringferð lokið",
+        "never": "Aldrei",
+        "whenUnfocused": "Þegar Bit Jarvis er ekki í fyrirsjá",
+        "whenSessionUnfocused": "Þegar lokið spjalli er ekki í fyrirsjá",
+        "always": "Alltaf"
+      }
+    },
+    "about": {
+      "title": "Um þá",
+      "tagline": " aðstoðarmaður sem býr í tölvunni þinni, með góðu minni.",
+      "license": " leyfi",
+      "copyright": "Höfundarréttur",
+      "licenseToggle": "Fullur texti leyfis",
+      "updateAvailable": "Ný útgáfa í boði: v{version}",
+      "updateDownload": "Sækja",
+      "updateChecking": "Leitar að uppfærslum…",
+      "updateDownloading": "{agentName} erфиr búa til nýtt heimili",
+      "updateReadyInstall": "v{version} tilbúin til uppsetningar",
+      "updateInstalling": "Uppfærsla er að setja upp. Bit Jarvis mun endurræsa sjálfkrafa…",
+      "updateInstallManualHint": "Uppsetning verður eftir að smella á Endurræsa; ef lokað er mun uppfærsla ekki gerast sjálfkrafa",
+      "updateInstall": "Endurræsa til að uppfæra",
+      "updateInstallNow": "Endurræsa og uppfæra núna",
+      "updateApply": "Uppfæra",
+      "updateApplyAutoHint": "Uppfærsla verður samt framkvin sjálfkrafa við næsta ræsingu ef þú slekkir á þessu",
+      "trainStickerTitle": "Ný útgáfa í boði",
+      "trainStickerDownloading": "Sækki {percent}%",
+      "trainStickerApplying": "Uppfærsla er að framkvæma…",
+      "shellStickerTitle": "Uppfærsla á plötnu í boði, endurræsing nauðsynleg",
+      "shellStickerTitleBlocking": "Þessi uppfærsla er nauðsynleg til að halda áfram að fá nýjar útgáfur",
+      "fallbackStickerTitle": "Útgáfa {fromVersion} mistaðst í að ræsa ítrekað og var dregin til baka í {toVersion}. Vandamáttókin útgáfa hefur verið sett í einangrun og verður ekki reynt aftur sjálfkrafa.",
+      "fallbackStickerAckLabel": "Skilgjört",
+      "updateHistoryTitle": "Saga uppfærslna",
+      "updateHistorySubtitle": "5 nýjastu útgáfurnar",
+      "updateHistoryLoading": "Hleður sögu uppfærslna…",
+      "updateHistoryOffline": "Útgáfusíðan er ekki aðgengileg. Sýnir útgáfu sem er vistuð með þessari forritinu.",
+      "updateHistoryPartial": "Aðeins sumar útgáfur innihalda upplýsingar um uppfærslur.",
+      "updateHistoryUnavailable": "Saga uppfærslna er tímabundið ekki aðgengileg. Vinsamlegast reyndu síðar.",
+      "updateProgress": "{percent}%",
+      "updateError": "Athugun á uppfærslum mistaðist",
+      "updateLatest": "Þú ert með nýjasta útgáfuna",
+      "updateLatestCheckedAt": "Nýjasta útgáfan (síðast athugað {time})",
+      "updateManifestReleasedAt": "Shelf-skrá gefin út {date}",
+      "updateManifestReleasedAtViaMirror": "Shelf-skrá gefin út {date} (í gegnum öryggiskop)",
+      "updateCheckBtn": "Athuga uppfærslur",
+      "updateRetryBtn": "Reyna aftur",
+      "updateNeedInstall": "Vinsamlegast flyttu Bit Jarvis í Applications-möppuna fyrst",
+      "updateDiskSpace": "Ekki nóg pláss á disknum til að sækja uppfærslu",
+      "updateDigestCta": "Hvað er í þessari uppfærslu",
+      "updateDigestTitle": "Hvað er í þessari uppfærslu",
+      "updateDigestClose": "Loka",
+      "updateDigestKind": {
+        "feature": "Eiginleiki",
+        "fix": "Lágning",
+        "improvement": "Bæting",
+        "migration": "Flytting"
+      },
+      "launchAtLogin": "Ræsa við innskráningu",
+      "keepAwake": "Haldast virkt þegar lokað er",
+      "betaUpdates": "Hlaða niður beta-uppfærslur",
+      "autoCheckUpdates": "Leita sjálfkrafa að uppfærslum",
+      "inviteSectionTitle": "Prófanarás",
+      "inviteCodeLabel": "Boðarkóði",
+      "inviteCodeHint": "Boðarkóði opnar aðgang að prófanarás. Hann opnar ekki sjálfa forritinu.",
+      "inviteCodePlaceholder": "Líma inn boðarkóða",
+      "inviteRedeemBtn": "Nota kóða",
+      "inviteRedeeming": "Að vinna úr...",
+      "inviteErrorInvalid": "Þessi boðarkóði er ekki gildur eða hefur þegar verið notaður.",
+      "inviteErrorNetwork": "Gat ekki tengt við þjónustuna. Athugaðu tenginguna og reyndu aftur.",
+      "inviteErrorActivate": "Gat ekki vistað ásina.",
+      "inviteConfirmTitle": "Færast yfir á prófanarás?",
+      "inviteConfirmBody": "Þegar þú færist yfir munu uppfærslur vera af prófanarútgáfum. Ef prófanarútgáfa uppgraderar gögnin þín er ekki hægt að fara aftur í stöðugleikaútgáfu. Staðfestu til að færa þig.",
+      "inviteConfirmOk": "Færast",
+      "inviteConfirmCancel": "Haldast við stöðugleikaútgáfu",
+      "inviteChannelActive": "Núverandi ás: prófanarás",
+      "inviteChannelActiveHint": "Uppfærslur koma nú frá prófanarás.",
+      "inviteCodesLabel": "Boðarkóðar þínir",
+      "inviteCodesHint": "Hver kóði virkar einu sinni, fyrir eitt tæki.",
+      "inviteCopy": "Afrita"
+    },
+    "access": {
+      "networkAccess": "LAN-aðgangur",
+      "mobileAccess": "Farsímaaðgangur",
+      "desktopAccess": "Tölvuaðgangur",
+      "lanToggle": " leyfa LAN-tækjum",
+      "lanHint": "Leyfa símum og tölvum á sama LAN-neti að ná í þennan Bit Jarvis þjónara",
+      "port": "Fastur port",
+      "portHint": "Notað fyrirnótanir og QR-kóða. Endurræktu Jarvis eftir að hafa breytt þessu",
+      "mobileUrl": "Farsíma-URL",
+      "mobileUrlLanHint": "Opna þessa adresu í vafra símans",
+      "mobileUrlLocalHint": "Aðeins þessi tölva getur tengt þar til LAN-aðgangur er virknuð",
+      "status": "Staða keyrunar",
+      "statusHint": "Staðfestir hvar þjónarinn hlustar og hvaða farsíma-URL er virkur",
+      "runtimeEndpoint": "Hlustar nú",
+      "effectiveMobileUrl": "Virk URL",
+      "effectiveDesktopUrl": "Tölvu-URL",
+      "lanAddresses": "LAN-adresur",
+      "noLanAddresses": "Engar LAN-adresur fundnar",
+      "qrCode": "QR-kóði",
+      "qrCodeHint": "Skanna til að opna PWA",
+      "restartRequired": "Breyting á port vistað. Endurræktu Jarvis til að virkja hana",
+      "saveNetwork": "Vista að stillingum aðgangs",
+      "mobileKeys": "Farsímalyklar",
+      "generateMobileKey": "Búa til aðgangslykil fyrir farsíma",
+      "mobileKeyHint": "Notað fyrir fyrstu innskráningu í farsíma. Vafra-session tekur við eftir það",
+      "mobileKey": "Aðgangslykill",
+      "mobileKeyOnce": "Lykillinn er sýndur aðeins einu sinni eftir myndun",
+      "mobileKeyCreated": "Aðgangslykill fyrir farsíma búinn til",
+      "mobileKeyFailed": "Myndun mislaukst",
+      "desktopUrl": "Tölvu-URL",
+      "desktopUrlLanHint": "Opnaðu þessa öðruvað í vafra annarsrar tölvunar",
+      "desktopUrlLocalHint": "Aðeins þessi tölva getur tengst þar til LAN-aðgangur er virkjaður",
+      "generateDesktopKey": "Búa til aðgangslykil fyrir tölvu",
+      "desktopKeyHint": "Notað fyrir fyrstu innskráningu í vafra annarsrar tölvunar",
+      "desktopKey": "Aðgangslykill fyrir tölvu",
+      "desktopKeyOnce": "Lykillinn er sýndur aðeins einu sinni eftir myndun",
+      "desktopKeyCreated": "Aðgangslykill fyrir tölvu búinn til",
+      "desktopKeyFailed": "Myndun mislaukst",
+      "connectLanServer": "Tengja LAN-þjóninn",
+      "remoteServerUrl": "Þjónara-URL",
+      "remoteServerUrlHint": "Sláðu inn Bit Jarvis þjónara-URL á annarri tölvu eða NAS",
+      "remoteServerKey": "Aðgangslykill",
+      "remoteServerKeyHint": "Sláðu inn aðgangslykil tölvunnar sem var búinn til á þessum þjónara",
+      "remoteServerConnected": "LAN-þjónn tengdur",
+      "remoteServerFailed": "Tenging mislaukst",
+      "remoteConnection": "Tengdur við fjarlæg Jarvis",
+      "remoteConnectionDesc": " staðbundin reikningur, lykilorð, LAN-rofar og aðgangslyklar í Aðgangi og tækjum tilheyra aðeins staðbundinni Jarvis afritinu.",
+      "remoteConnectionName": "Tengingarnafn",
+      "remoteConnectionKind": "Tengingargerð",
+      "remoteConnectionUrl": "Þjónara-URL",
+      "remoteConnectionUnknown": "Óþekkt",
+      "remoteLocalOnlyNote": "Snuðu til baka í staðbundinn Jarvis áður en þú stýrir LAN-aðgangi þessarar tölvunnar, tækjalyklum eða staðbundnum reikningi.",
+      "returnToLocal": "Fara til baka í staðbundinn Jarvis",
+      "returnedToLocal": "Farið til baka í staðbundinn Jarvis",
+      "localConnectionUnavailable": "Staðbundin Jarvis tenging er ekki tilbúin",
+      "pairedDevices": "Pöruð tæki",
+      "noDevices": "Engin pöruð tæki",
+      "revoke": "Aðila",
+      "revokeCredential": "Aðila lykil",
+      "credentialRevoked": "Lykill aðilaður",
+      "credentialRevokeFailed": "Mislaukst að aðila lykil",
+      "deviceRevoked": "Tæki afturkallað",
+      "deviceRevokeFailed": "Misstakist að afturkalla",
+      "localAccount": "Staðbundinn aðgangur",
+      "username": "Notandanafn",
+      "displayName": "sýnisnafn",
+      "saveAccount": "Vista aðgang",
+      "accountSaved": "Aðgangur vistaður",
+      "password": "Lykilorð",
+      "passwordSet": "Lykilorð sett",
+      "passwordNotSet": "Engt lykilorð sett",
+      "passwordHint": "Fyrir örugga fjarkerfing í framtíðinni. LAN HTTP vinnur enn fyrir sig lykla fyrir farsímanotkun",
+      "newPassword": "Nýtt lykilorð",
+      "savePassword": "Vista lykilorð",
+      "passwordSaved": "Lykilorð vistað",
+      "clearPassword": "Hreinsa lykilorð",
+      "passwordCleared": "Lykilorð hreinsað",
+      "copy": "Afrita",
+      "copied": "Afritað",
+      "saved": "Vistað",
+      "invalidPort": "Port verður að vera tala",
+      "loadFailed": "Misstakist að hlaða aðgangsstillingum"
+    },
+    "security": {
+      "sandbox": "Sandbox",
+      "sandboxDesc": "Takmarkar skrifslátt í skýrslukerfi; venjulegar ytra skýrslur eru eingöngu til lesturs, og vinnusværis-skýrslur halda lestur- og skrifréttindum",
+      "sandboxWarning": "Að slökkva á sandbox leyfir gervigreindinni að lesa, skrifa eða eyða hvaða skrá sem er á kerfinu, sem getur haft óvæntar afleiðingar",
+      "sandboxNetwork": "Leyfa sandbox-net",
+      "sandboxNetworkDesc": "Leyfir skipunum í sandbox að ná á opinbert internet á meðan skriftakmarkanir skýrslukerfisins gilda",
+      "sandboxNetworkDisabledDesc": "Þegar sandbox er slökkt keyrast skipanir sem venjuleg staðbundin ferli; þetta hefur aðeins áhrif á sandbox-skipanir",
+      "sandboxNetworkWin32Unsupported": "Windows command sandbox takmarkar aðeins skrifslátt og styður ekki neteinangrun; skipanir halda netaðgangi núverandi notanda",
+      "networkProxy": "Útgangsproxy",
+      "networkProxyMode": "Proxy-hamur",
+      "networkProxyModeDesc": "In-app API, OAuth, Bridge og vefbeiðnir nota þennan útgangsproxy",
+      "networkProxySystem": "Kerfi / Umhverfi",
+      "networkProxyManual": "Handvirkur proxy",
+      "networkProxyDirect": "Beint",
+      "networkProxyManualTitle": "Proxy-slóðir",
+      "networkProxyManualDesc": "Styttur http, https, socks og socks5 slóðir. HTTPS notar HTTP ef skilið er tómt",
+      "networkProxyHttp": "HTTP proxy, t.d. http://127.0.0.1:7890",
+      "networkProxyHttps": "HTTPS proxy, t.d. http://127.0.0.1:7890",
+      "networkProxyWs": "WS proxy, valfrjáls",
+      "networkProxyWss": "WSS proxy, valfrjáls",
+      "networkProxyNoProxy": "Hoppa hjá proxy, t.d. localhost, 127.0.0.1, ::1",
+      "networkProxySave": "Vista proxy stillingar",
+      "archivedChats": "Skjalasafn spjalla",
+      "archivedChatsDesc": "Yfirfarið skjalasafn spjalla, endurkallið samtöl sem þið þurfi eða eyðuð skráum varanlega",
+      "viewArchivedChats": "Sjá skjalasafn spjalla",
+      "fileBackup": "Öryggisafrit skrár",
+      "fileBackupDesc": "Vista upprunalegt efni skrár sjálfkrafa fyrir breytingum eða eyðingu gervigreindar",
+      "retention": "Geymslutími",
+      "retention1d": "1 dagur",
+      "retention3d": "3 dagar",
+      "retention7d": "7 dagar",
+      "maxFileSize": "Hvers vegna skulu skrár stærri en",
+      "viewBackups": "Sjá öryggisafrit",
+      "hideBackups": "Fela",
+      "restoreBtn": "Endurkalla",
+      "noBackups": "Engin öryggisafrit enn",
+      "restoreSuccess": "Endurkallað",
+      "restoreFailed": "Endurkallun mislaðist"
+    },
+    "me": {
+      "title": "Ég",
+      "changeAvatar": "Breyta",
+      "userNameHint": "Hvernig eiga að kalla þig",
+      "userProfile": "Notandaprófíll",
+      "userProfileHint": "Hjálpaðu aðstoðara að þekkja þig: áhugamál, venjur, kostir. Bætt við kerfisboðum",
+      "nameLabel": "Nafn"
+    },
+    "crop": {
+      "title": "Stillir mynd",
+      "hint": "Dragið til að flytja, skrollið til að stækka",
+      "cancel": "Hætta við",
+      "confirm": "Staðfesta",
+      "updated": "Mynd uppfærð ✿",
+      "reset": "Mynd endurstillt í sjálfgefið"
+    },
+    "providers": {
+      "title": "Skráðir þjónustuaðilar",
+      "addTitle": "Bæta við þjónustuaðila",
+      "name": "Þjónustuaðili",
+      "customName": "Nafn",
+      "customUrl": "Grunnur-URL",
+      "apiFormat": "API reglugerð",
+      "url": "Grunnur-URL",
+      "apiKey": "API lykill",
+      "addBtn": "Bæta við",
+      "empty": "Engir þjónustuaðilar skráðir enn",
+      "fetchModels": "Sækja módela",
+      "delete": "Eyða veitanda",
+      "modelCount": "{n} módelar",
+      "fetchSuccess": "Sökkuð {n} módela frá {name}",
+      "fetchFailed": "Söknun mislaðist",
+      "nameRequired": "Nafn veitanda er nauðsynlegt",
+      "urlRequired": "Grunn-URL er nauðsynleg",
+      "apiRequired": "API reglugerð er nauðsynleg",
+      "added": "Bætt {name} við",
+      "deleted": "Eytt {name}",
+      "noModels": "Engir módelar enn",
+      "resetModels": "Endurstilla módela",
+      "apiType": "API tegund",
+      "verify": "Staðfesta",
+      "verifyConnection": "Staðfesta tengingu",
+      "verifySuccess": "Tenging staðfest",
+      "verifyFailed": "Staðfesting mislaðist",
+      "setupHint": "Sláðu inn API lykil til að virkja þennan veitanda",
+      "configInvalid": "Stillingar þessa veitanda eru skemmdar og hann hefur verið slepptur tímabundið. Vistaðu stillingarnar aftur, eða eyðu og búðu til þær aftur.",
+      "configIncomplete": "Stillingar þessa veitanda eru ófullkomnar. Fylltu út API lykil, grunn-URL og bættu við eða sökkuðu módela.",
+      "selectHint": "Veldu veitanda til að sjá upplýsingar",
+      "addCustom": "Bæta við sérsniðnum veitanda",
+      "noKey": "Ekki stillt",
+      "remove": "Fjarlægja",
+      "deleteConfirm": "Eyða veitanda {name}? Tiltengdir módelar verða fjarlægðir.",
+      "managedGatewayUrl": "Jarvis snjallstýring (dulkóðuð)",
+      "managedGatewayKey": "●●●●●●●● (Stýrt af skýjaþjónustu kerfisins)"
+    },
+    "usage": {
+      "title": "Notkun",
+      "note": "Notkun er eingöngu til upplýsinga. Endanleg upptöl eru ákvarðuð af veitanda.",
+      "refresh": "Uppfæra notkun",
+      "total": "Öll notkun",
+      "requests": "Beiðnir",
+      "totalTokens": "Heildartóken",
+      "cacheRead": "Cache lestur",
+      "cacheHitRate": "Hlutfall hits",
+      "uncached": "Ekki í cache",
+      "modelMix": "Samsetning módela",
+      "dailyUsage": "Daglega notkun",
+      "requestLedger": "Yfirlit yfir beiðnir",
+      "loading": "Hleður notkun…",
+      "empty": "Engin engar notkunarskrá",
+      "groupMeta": "{requests} beiðnir · {errors} villur",
+      "cacheShort": "vistir {tokens}",
+      "tokensShort": "{tokens} tok",
+      "cacheSummary": "Vistir {cache} · óvistir {uncached}",
+      "window": {
+        "week": "Síðustu 7 dagar",
+        "month": "Síðustu 30 dagar"
+      },
+      "period": {
+        "week": "Vika",
+        "month": "Mánuður"
+      },
+      "view": {
+        "overall": "Heildarsamsetning",
+        "daily": "Eftir dagsetningu",
+        "category": "Flokkur",
+        "model": "Líkan"
+      },
+      "category": {
+        "session": "Sameining",
+        "phone": "Sími",
+        "memory": "Minni",
+        "automation": "Sjálfvirkni",
+        "subagent": "Undirumboð",
+        "compaction": "Þjöppun",
+        "plugin": "Íkkert",
+        "utility": "Aðstoðartól",
+        "vision": "Sýn",
+        "unknown": "Óþekkt"
+      },
+      "status": {
+        "ok": "Í lagi",
+        "error": "Villa",
+        "aborted": "Hætt",
+        "usage_missing": "Engin notkun"
+      }
+    },
+    "media": {
+      "imageGeneration": "Myndagerð",
+      "videoGeneration": "Myndbandagerð",
+      "defaultModel": " Sjálfgefið myndlíkan",
+      "defaultVideoModel": "Sjálfgefið myndbandlíkan",
+      "credentialOk": "API lykill stilltur (notar stillingar veitanda)",
+      "credentialMissing": "Ekki stillt, fara í stillingar veitanda",
+      "ttsDescription": "Sjálfgefið líkan fyrir upplestur.",
+      "ttsEnabled": "Virkja texta-til-máls",
+      "ttsDefaultModel": "Sjálfgefið raddlíkan",
+      "ttsVoice": "Rödd",
+      "ttsRate": "Hraði",
+      "ttsAutoPlayReplies": "Lestu svör aðstoðarmanns sjálfkrafa",
+      "localEngine": " staðbundinn málvél",
+      "localEngineHint": "Staða og stillingar á local sherpa-onnx raddvél",
+      "localEngineStatus": "Staða vélar",
+      "localEngineReady": "✅ Tilbúin",
+      "localEngineMissing": "❌ Ekkistóðuð",
+      "localEngineDir": "Slóð á vél",
+      "localEngineBinary": "Binaries",
+      "localEngineModels": "Líkan",
+      "localEngineDirCustom": "Sérsniðin slóð",
+      "localEngineDirPlaceholder": "Skildu tómt fyrir meðfylgjandi slóð",
+      "localEngineBinCustom": "Sérsniðin binary heiti",
+      "localEngineBinPlaceholder": "Skildu tómt fyrir sjálfgefið",
+      "speechRecognitionHint": "Breyta raddupptökum í texta sjálfkrafa",
+      "adapterMissing": "Myndahreyfingarvél vantar",
+      "videoAdapterMissing": "Myndbandahreyfingarvél vantar",
+      "addModel": "Bæta við myndlíkani",
+      "addVideoModel": "Bæta við myndbandalíkani",
+      "providerDefaults": "Sjálfgefin stellingar",
+      "size": "Stærð",
+      "format": "Snið",
+      "quality": "Gæði",
+      "watermark": "Vatnsmerki",
+      "aspectRatio": "Myndhlutfall",
+      "duration": "Tíðni",
+      "frameRate": "Rammahraði",
+      "speechRecognition": "Raddgreining",
+      "speechRecognitionEnabled": "Breyta raddupptökum í texta við sendingu",
+      "defaultSpeechModel": "Líkan fyrir raddupptökur",
+      "speechModels": "Greiningarlíkan",
+      "speechSynthesis": "Raddsamsetning",
+      "comingSoon": "Kemur brátt",
+      "noProvider": "Veldu þjónustuaðila til að sjá upplýsingar",
+      "models": "Myndlíkön",
+      "videoModels": "Myndbandalíkön",
+      "globalDefault": "Almennt sjálfgefið",
+      "followGlobal": "Fylgja almennum stillingum",
+      "default": "Sjálfgefið",
+      "defaultOption": "Sjálfgefið",
+      "qualityLow": "Lág",
+      "qualityMedium": "Miðlungs",
+      "qualityHigh": "Hágæða",
+      "sherpaModelsDownload": "ækniðstjón röstmodellanna",
+      "sherpaModelsDownloadHint": "ASR/TTS modell eru ekki lengur hluti af uppsetningarforritinu; þau eru hlaðin niður þegar staðbundin röst er fyrst notuð. Netraddir virka án þeirra.",
+      "sherpaModelInstall": "Hlaða niður",
+      "sherpaModelInstalled": "Uppsett",
+      "sherpaModelDownloading": "Hlaðin niður…",
+      "sherpaModelExtracting": "Útfærð…",
+      "sherpaModelVerifying": "Staðfestingar…",
+      "sherpaModelError": "Mislókist",
+      "sherpaModelRetry": "Reyna aftur",
+      "sherpaModelBusy": "Önnur niðurhlaðning er í gangi"
+    },
+    "voice": {
+      "language": "Tungumál röstunar",
+      "languageHint": "Almennt sjálfgefið tungumál ( Einfalduð kinesíska, Hefðbundin kinesíska, Japanska, Koreanska, Enska): stýrir TTS röstun, málgreiningu og valinu á staðbundnum modellum. Sjálfgefið er tungumál viðmótis.",
+      "languageLabel": "Tungumál röstunar",
+      "languages": {
+        "zh-CN": "Einfölduð kinesíska",
+        "zh-TW": "Hefðbundin kinesíska",
+        "ja": "Japanska",
+        "ko": "Koreanska",
+        "en": "Enska",
+        "fr": "Franska",
+        "de": "Þýska"
+      },
+      "currentLanguage": "Núverandi tungumál",
+      "preview": "Forskoðun",
+      "previewButton": "Spila sýni",
+      "previewing": "Spilar…",
+      "previewFailed": "Forskoðun mislukkaðist. Athugaðu stillingar röstmodellanna",
+      "previewFallbackText": "Halló, þetta er forskoðun á texta-til-rödun.",
+      "localModelsByLanguage": "Staðbundin modell eftir tungumáli",
+      "localModelsHint": "🔊/🎧 þýðir að staðbundin modell eru tilbúin fyrir það tungumál; önnur tungumál nota netvél (internet nauðsynlegt)"
+    },
+    "oauth": {
+      "title": "Hraðskráning",
+      "login": "Skrá inn",
+      "logout": "Skrá út",
+      "loggedIn": "Skráð inn",
+      "codePlaceholder": "Líma inn heimildarkóða",
+      "submit": "Senda",
+      "success": "Skráning tókst",
+      "loggedOut": "Skráð út",
+      "failed": "Skráning mislukkaðist",
+      "deviceHint": "Sláðu þennan kóða inn í vafra til að heimilda",
+      "waiting": "Bíð eftir heimildun…",
+      "clickToCopy": "Smella til að afrita",
+      "codeCopied": "Kóði afritaður",
+      "addModel": "Bæta við líkani",
+      "customModelPlaceholder": "Sláðu inn auðkenni líkans"
+    },
+    "api": {
+      "title": "Líkan og API",
+      "mainApi": "Aðal-API",
+      "provider": "Veitandi",
+      "baseUrl": "Grunnur-URL",
+      "baseUrlHint": "Sláðu inn grunn-URL beint",
+      "apiKey": "API lykill",
+      "apiKeyPlaceholder": "Sláðu inn nýjan lykil til að uppfæra",
+      "utilityApi": "API fyrir hjálparlíkan",
+      "utilityApiHint": "Ef stillt er sérstaklega verða veitandi, grunn-URL og API lykill allir tilgreindir",
+      "showKey": "Sýna",
+      "hideKey": "Fela",
+      "selectModel": "Veldu líkan",
+      "customModel": " sérsniðið...",
+      "mainModelSection": "Líkan",
+      "mainModelHint": "Þessi líkön verða aðgengileg á spjallsíðunni",
+      "addModel": "Bæta við líkani",
+      "defaultModel": "Byrgð",
+      "removeModel": "Fjarlægja",
+      "noModels": "Engin líkön bætt við enn",
+      "otherModelSection": "Annað",
+      "chatModel": "Aðallíkan",
+      "utilityModel": "Hjálparlíkan (lítið)",
+      "utilityModelHint": "Titlar, létt flokkun o.fl. Ráðlagt er að nota ódýrt lítið líkan",
+      "utilityLargeModel": "Hjálparlíkan (stórt)",
+      "utilityLargeModelHint": "Samantektir, vinnubrot o.fl. Notar lítið hjálparlíkan ef hér er tómt",
+      "visionModel": "Hjálparlíkan fyrir sýn",
+      "visionAuxiliaryToggle": "Hjálparsýn",
+      "visionModelHint": "Notað aðeins þegar núverandi spjalllíkan getur ekki tekið við myndum",
+      "visionModelMissingHint": "Finnst líkanið ekki? Virkjaðu sýnarfærni þess á síðu veitanda.",
+      "searchProvider": "Leitarþjónusta",
+      "searchProviderField": "Leitarvél",
+      "searchApiKey": "Leitar-API lykill",
+      "searchApiKeyHint": "Sláðu inn API lykil fyrir valinn leitarveitanda",
+      "searchApiKeysAutoHint": "Sjálfvirkt notar fyrst greidd API fyrir AnySearch, Tavily, Brave og Serper, síðan ókeypis leit AnySearch, og að lokum leitarvél í uppbyggingu ef kvóta, villur, tómar niðurstöður eða léleg tengsl koma í veginn.",
+      "searchApiKeyNotRequired": "Þessi leitarvél þarf ekki API lykil. Leitarvél opnar leitarsíðuna staðlaust í bakgrunni og skipuleggur niðurstöðurnar.",
+      "favorites": "Uppáhalds",
+      "searchModel": "Leita að líkön...",
+      "noFavorites": "Smelltu ☆ til að merkja líkan sem uppáhald",
+      "customInput": " sérsniðið...",
+      "editModel": "Breyta",
+      "contextLength": "Samhengislengd",
+      "contextShort": "Samhengi",
+      "maxOutput": "Hæmasta úttak",
+      "outputLength": "Úttakslengd",
+      "modelName": "Líkan",
+      "output": "út",
+      "save": "Vista",
+      "cancel": "Hætta við",
+      "thinkingLevel": "Rökstuðningsáform",
+      "thinkingLevelHint": "Stýrir dýpt rökstuðnings, hefur aðeins áhrif á líkön sem styðja rökstuðning",
+      "thinkingLevels": {
+        "off": "Slökkt",
+        "low": "Lágt",
+        "medium": "Miðlungs",
+        "high": "Hátt",
+        "auto": "Sjálfvirkt",
+        "max": "Hámark",
+        "xhigh": "Hámark"
+      },
+      "addedModels": "Bætt líkön",
+      "displayName": "sýnisnafn",
+      "vision": "Sýn",
+      "video": "Myndband",
+      "audio": "Hljóð",
+      "reasoning": "Rökstuðningur",
+      "capability": {
+        "image": "Stýrir myndveitingu",
+        "video": "Stýrir myndbandveitingu",
+        "audio": "Stýrir hljóðveitingu",
+        "reasoning": "Stýrir rökstuðningi"
+      }
+    },
+    "memory": {
+      "sectionTitle": "Minni",
+      "title": "Minniskerfi",
+      "needsUtilityModel": "Stilltu fyrst hjálparlíkan í líkansfananum",
+      "compiled": "Núverandi minni",
+      "compiledHint": "Það sem aðstoðarmaðurinn man um þig — mikilvægar og nýlegar upplýsingar",
+      "compiledView": "Sjá núverandi minni",
+      "compiledEmpty": "Engar safnaðar minningar enn",
+      "compiledClear": "Hreinsa",
+      "compiledCleared": "Safnað minni hreinsað",
+      "editableFactsLabel": "Lykilupplýsingar"
+    }
+  },
+  "askUser": {
+    "cardTitle": "Jarvis þarf svar frá þér",
+    "head": "Spurning",
+    "submit": "Senda",
+    "customLabel": "Passar ekkert af þessu?",
+    "customPlaceholder": "Sláðu inn svarið þitt…",
+    "selectedPrefix": "Valið: ",
+    "rejectedLabel": "Neitaði að svara",
+    "noAnswerLabel": "Ósvarað",
+    "answer": "Notandinn valdi \"{answer}\".",
+    "declined": "Notandinn neitaði að svara. Ákveðu sjálf/ur á grundvelli þess sem þú veist og haltu áfram.",
+    "noReply": "Spurningin var ekki svarað ({reason}). Ákveðu sjálf/ur og haltu áfram.",
+    "outcomeAborted": "seta stöðvuð",
+    "outcomeTimeout": "fyrning",
+    "unavailable": "ask_user er ekki tiltækt: þessi samræða kemst ekki í samband við notandann. Ákveðu sjálf/ur og haltu áfram.",
+    "invalidParams": "ask_user þarf spurning og {min}-{max} valkosti sem útiloka hvor annan."
+  },
+  "automation": {
+    "newPrompt": ""
   }
 }

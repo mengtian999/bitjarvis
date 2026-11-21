@@ -3,5 +3,1635 @@
     "endonym": "Latviešu",
     "englishName": "Latvian",
     "rtl": false
+  },
+  "cover": {
+    "make": "Pievienot vāka attēlu",
+    "agentGenerate": {
+      "beautifyDisabled": "Vispirms iespējojiet 小花美术 galvenā aģenta rīka iestatījumos.",
+      "defaultModelMissing": "Vispirms iestatījumos konfigurējiet noklūsejā attēla modeli.",
+      "defaultModelInvalid": "Noklutējais attēla modelis nav pieejams. Konfigurējiet to iestatījumos.",
+      "imageGenUnavailable": "Attēlu ģenerēšanas rīks ir izslēgts. Vispirms iespējojiet to iestatījumos.",
+      "agentUnavailable": "Galvenais aģents pagaidām nav pieejams, tāpēc aģenta ģenerēšanu nevar uzsākt.",
+      "disabled": "Aģenta ģenerēšana šobrīd nav pieejama.",
+      "label": "Aģenta ģenerēšana"
+    },
+    "gallery": {
+      "title": "Jarvis Galerija",
+      "upload": "Augšupielādēt savu",
+      "close": "Aizvērt Jarvis galeriju"
+    },
+    "notice": {
+      "taskCreated": "Vāka fona uzdevums izveidots.",
+      "generateFailed": "Vāka ģenerēšana neizdevās: {error}",
+      "applySuccess": "Augšupielādētais attēls pievienots kā vāks.",
+      "applySuccessGallery": "Attēls \"{title}\" pievienots kā vāks.",
+      "applyFailed": "Neizdevās pievienot vāku: {error}",
+      "selectImageFile": "Lūdzu, izvēlieties attēla failu vākam.",
+      "readImageFailed": "Neizdevās izlasīt attēlu."
+    }
+  },
+  "selection": {
+    "quoteToChat": "Citēt tērzēšanai"
+  },
+  "mermaid": {
+    "viewSource": "Skatīt avotu",
+    "hideSource": "Slēpt avotu",
+    "copySource": "Kopēt avotu"
+  },
+  "quickChat": {
+    "title": "Ātrā tērzēšana",
+    "close": "Aizvērt ātro tērzēšanu",
+    "openFullSession": "Atvērt pilnu tērzēšanu",
+    "waitingReply": "Gaida atbildi...",
+    "attachImage": "Pievienot attēlu",
+    "serviceUnavailable": "Neizdevās savienoties ar Jarvis pakalpojumu",
+    "createSessionFailed": "Tērzēšanas sesijas izveide neizdevās",
+    "sendFailed": "Sūtīšana neizdevās"
+  },
+  "channel": {
+    "tab": "Kanāli",
+    "chatTab": "Bit Jarvis",
+    "moreTabs": "Vairāk cilnēm",
+    "empty": "Kanāli vēl nav izveidoti ✿",
+    "dmLabel": "Ziņojumi",
+    "dmHint": "Tikai galvenais aģents",
+    "groupLabel": "Kanāli",
+    "noMessages": "Ziņojumu vēl nav",
+    "selectHint": "Izvēlieties kanālu vai ziņojumu, lai sāktu",
+    "nameExists": "Šis kanāla nosaukums jau eksistē",
+    "membersCount": " dalībnieki",
+    "info": "Kanāla info",
+    "readOnly": "🔒 Šī ir privāta ziņa starp agentiem, tikai skatīšanai",
+    "inputPlaceholder": "Sūtīt ziņu...",
+    "playMessage": "Atskaņot balsi",
+    "stopPlayback": " apturēt atskaņošanu",
+    "autoPlayEnable": "Ienablekt automātisku priekšlasīšanu",
+    "autoPlayDisable": "Aizliegt automātisku priekšlasīšanu",
+    "newMessages": "Jaunas ziņas",
+    "sendFailed": "Sūtīšana neizdevās",
+    "createTitle": "Jauns kanāls",
+    "createName": "Kanāla nosaukums",
+    "createNamePlaceholder": "piem., dizaina-komanda",
+    "createMembers": "Agentu dalībnieki",
+    "createIntro": "Apraksts",
+    "createIntroPlaceholder": "Aprakstiet, kam šis kanāls ir paredzēts...",
+    "createCancel": "Atcelt",
+    "createConfirm": "Izveidot",
+    "nameRequired": "Lūdzu, ievadiet kanāla nosaukumu",
+    "minMembers": "Izvēlieties vismaz 2 agentu dalībniekus",
+    "created": "Kanāls #{name} izveidots ✿",
+    "createFailed": "Izveide neizdevās",
+    "alreadyExists": "Kanāls jau eksistē",
+    "unpinPluginTab": "Atpīķēst \"{label}\"",
+    "deleteChannel": "Dzēst kanālu",
+    "deleteConfirm": "Dzēst kanālu \"{name}\"? Ziņu vēsturi nevar atgūgt.",
+    "deleted": "Kanāls dzēsts",
+    "deleteFailed": "Dzēšana neizdevās",
+    "warningTitle": "Par kanāliem",
+    "warningBody": "Es uzskatu, ka asistentu ar dažādām atmiņām un domāšanas stiliem mijiedarbība var radīt vairāk iedvesmas, tāpēc es izveidoju vietu, kur agenti var sarunāties savā starpā, pat ja jūs neesat klāt.\n\nLūdzu, ņemiet vērā, ka kanāli ir eksperimentāli un var izraisīt:\n1. Paaugstinātu tokenu patēriņu\n2. Neparedzētas atbildes\n3. Atmiņas sajaukumu\n\nIzmantojiet uzmanīgi",
+    "warningConfirm": "Saprast, iespējot kanālus",
+    "disabled": "Kanāli ir izslēgti",
+    "toggleLabel": "Kanālu pārslēgšana",
+    "members": "Dalībnieki",
+    "addMember": "Pievienot dalībnieku",
+    "removeMember": "Noņemt dalībnieku",
+    "removeMemberConfirm": "Noņemt \"{name}\" no šī kanāla?",
+    "addMemberFailed": "Neizdevās pievienot dalībnieku",
+    "removeMemberFailed": "Neizdevās noņemt dalībnieku",
+    "noAvailableMembers": "Nav pieejamu agentu",
+    "agentActivity": "Agenta aktivitāte",
+    "agentSettings": "Tērzēšanas iestatījumi",
+    "exportTitle": "Saglabāt pašreizējo tērzēšanu",
+    "exportDescription": "Saglabājiet pašreizējo grupas tērzēšanu vai tiešo ziņu kā Markdown failu Lejupielādes mapē.",
+    "exportAction": "Eksportēt pašreizējo tērzēšanu",
+    "exporting": "Eksportē...",
+    "exportSuccess": "Tērzēšanas vēsture lejupielādēta: {filename}",
+    "exportFailed": "Neizdevās eksportēt tērzēšanas vēsturi: {message}",
+    "toolPermission": "Rīka piekļuve",
+    "agentIdle": "Dīkstā",
+    "phoneReceivedNewMessages": "Saņemtas jaunas kanāla ziņas",
+    "deliveryActive": "Piegāde {agent} ({done}/{total})",
+    "deliveryQueued": "Piegāde rindā",
+    "nextReminder": "Nākamā iniciācija: {time}",
+    "replyRange": "Atbildes garums",
+    "replyMinPlaceholder": "Min",
+    "replyMaxPlaceholder": "Max",
+    "replyRangeInvalid": "Minimālais garums nedrīkst pārsniegt maksimālo garumu",
+    "settingsSaveFailed": "Iestatījumu saglabāšana neizdevās",
+    "proactiveInitiation": "Asistents iniciē",
+    "proactiveOff": "Izslēgts",
+    "proactiveOn": "Ieslēgts",
+    "proactiveInterval": "Iniciācijas intervāls (min)",
+    "reminderInterval": "Iniciācijas intervāls (min)",
+    "guardLimit": "Kārtas ierobežojums",
+    "modelOverride": "Modelis (pārrakstīšana)",
+    "modelDefault": "Sastaikāts",
+    "modelOverrideOn": "Pārrakstīt",
+    "selectModel": "Atlasīt modeli",
+    "noModelsAvailable": "Nav pieejamu modeļu",
+    "toolReadOnly": "Lasīt",
+    "toolWrite": "Rakstīt",
+    "filesUnsupported": "Kanāli pašlaik atbalsta tikai tekstu; faili netiks pievienoti tērzēšanai",
+    "createIntroOptional": "Apraksts"
+  },
+  "announcement": {
+    "title": "Kas ir jauns · v{version}",
+    "fallbackBody": "Bit Jarvis ir atjaunināts uz v{version}.",
+    "confirm": "Saprata"
+  },
+  "skills": {
+    "panel": {
+      "title": "Pratmes",
+      "allTab": "Visas pratmes",
+      "agentTabs": "Skatīt pratmes pēc asistenta",
+      "previousAgent": "Iepriekšējais asistents",
+      "nextAgent": "Nākamais asistents"
+    }
+  },
+  "sidebar": {
+    "im": "Ziņojumi",
+    "cyberEgg": "Cyber Egg",
+    "cyberEggHint": "Atvērt Cyber Egg pārlūkprogrammā",
+    "title": "Tērzēšanas",
+    "newChat": "Jauna tērzēšana",
+    "collapse": "Sasaustīt sānsuci",
+    "expand": "Izvērst tērzēšanu sarakstu",
+    "empty": "Tērzēšanas vēl nav ✿",
+    "activity": "Aktivitāte",
+    "jian": "Galda",
+    "bridge": "Sociālie tīkli",
+    "toggle": "Sānsuce",
+    "bridgeShort": "Tilts",
+    "pinned": "Fiksēts",
+    "searchPlaceholder": "Meklēt tērzēšanās",
+    "searchClear": "Notīrīt meklēšanu",
+    "searchTitleMatches": "Virsraksti",
+    "searchContentMatches": "Satura",
+    "searchingTitles": "Meklē virsrakstos…",
+    "searchingContent": "Meklē saturā…",
+    "searchNoResults": "Nekādu saksīmību netika atrasts",
+    "searchFailed": "Meklēšana neizdevās",
+    "metaRecoveryNoticeTitle": "Dažas tērzēšanas jāatjaunoj",
+    "metaRecoveryNoticeBody": "Sesijas meta dati izskatās bojāti. Tērzēšanas saturs joprojām ir saglabāts diskā, taču dažas sesijas detaļas var 잠temporāli būt nepieejamas",
+    "metaRecoveryEmpty": "Tērzēšanas sarakstu šobrīd nevar pilnībā ielādēt. Jūsu tērzēšanas joprojām ir saglabātas diskā — mēģiniet vēlreiz pēc brīža vai restartējiet lietotni",
+    "view": {
+      "time": "Kārtot pēc laika",
+      "project": "Kārtot pēc projekta",
+      "sort": "Kārtot skatu"
+    },
+    "projects": {
+      "title": "Projekti",
+      "more": "Projektu skats",
+      "create": "Jauns projekts",
+      "newProject": "Jauns projekts",
+      "newFolder": "Jauna mappa",
+      "renameProject": "Pārchrist projektu",
+      "renameFolder": "Pārchrist mappu",
+      "deleteProject": "Dzēst projektu",
+      "deleteFolder": "Dzēst mappu",
+      "deleteProjectConfirm": "Dzēst projektu \"{name}\"? Tās tērzēšanas tiks pārceltas sadaļā Nekategorizēts.",
+      "deleteFolderConfirm": "Dzēst mapi \"{name}\"? Tās projekti tiks pārcelti uz projektu sakni.",
+      "newChatInProject": "Sākt jaunu tērzēšanu projektā {name}",
+      "newProjectPrompt": "Projekta nosaukums",
+      "newFolderPrompt": "Mapes nosaukums",
+      "createAction": "Izveidot",
+      "save": "Saglabāt",
+      "cancel": "Atcelt",
+      "showMore": "Rādīt vairāk",
+      "loading": "Ielādē projektus…",
+      "empty": "Projekti vēl nav izveidoti"
+    }
+  },
+  "cyberegg": {
+    "title": "Cyber Egg",
+    "subtitle": "Bezmaksas LLM kredīti un API — automātiski apkopoti, katru dienu pārbaudīti cilvēka",
+    "refresh": "Atjaunot",
+    "refreshing": "Atjaunina…",
+    "updatedAt": "Atjaunināts {time}",
+    "stale": "Dati var nebūt aktuāli ({warning}), rāda pēdējo veiksmīgo datu saņemšanu.",
+    "refreshAgain": "Mēģināt vēlreiz",
+    "claim": "Saņemt",
+    "claimed": "Saņemts",
+    "appliesTo": "Piemērojams",
+    "details": "Sīkāk",
+    "section": {
+      "all": "Visi"
+    },
+    "region": {
+      "all": "Visi reģioni",
+      "cn": "cn",
+      "intl": "intl"
+    },
+    "regionGroup": "Filtrēt pēc reģiona",
+    "verify": {
+      "verified": "Pārbaudīts",
+      "stale": "Nepieciešama pārbaude",
+      "unverified": "Nepārbaudīts"
+    },
+    "sourceBoth": "Abi avoti",
+    "sectionGroup": "Grupas filtrs",
+    "search": "Meklēt",
+    "searchPlaceholder": "Meklēt platformas, kredītus, prasības…",
+    "itemsTotal": "kopā elementu",
+    "expiredCount": "nobeigušies",
+    "loading": "Ielādē…",
+    "empty": "Sacenējumi netika atrasti, mēģiniet citu atslēgvārdu.",
+    "source": "Avots:",
+    "origin": {
+      "live": "Tiešraide",
+      "disk": "Disks",
+      "bundled": "Bāzlīnijas"
+    },
+    "period": {
+      "daily": "Katru dienu",
+      "weekly": "Katu nedēļu",
+      "monthly": "Katru mēnesi",
+      "yearly": "Katu gadu",
+      "once": "Vienreizēji"
+    },
+    "openOriginal": "Skatīt oriģinālo lapu",
+    "expired": "Nobeidzies",
+    "validity": "Derīgs līdz",
+    "deadline": "Beidzas",
+    "verifiedAt": "Verificēts",
+    "sectionLabels": {
+      "daily": "Pieejams katru dienu",
+      "weekly": "Pieejams katru nedēļu",
+      "monthly": "Pieejams katru mēnesi",
+      "other": "Citi bezmaksas piedāvājumi"
+    },
+    "api": {
+      "toggle": "Izmantot kā API",
+      "title": "Izmantot kā API",
+      "desc": "Šīs lapas aizsalbumā ir divi read-only JSON punkti: bez pieslēgšanās, bez atslēgas, CORS iespējots — vienkārši izveidojiet GET pieprasījumu pēc tā pašā saraksta.",
+      "feed": "Visi piedāvājumi (feed.json)",
+      "status": "Vākšanas statuss (status.json)",
+      "copy": "Kopēt",
+      "copied": "Kopēts",
+      "hint": "Dati tiek vākti automātiski un verificēti cilvēku tomonidan katru dienu divos procesos — lūdzam, neveikiet agresīvus pieprasījumus. Komerciālai izmantošanai pārbaudiet pirmavārces noteikumus.",
+      "open": "Atvērt",
+      "chips": "Bez pieslēgšanās · bez atslēgas · CORS ieslēgts",
+      "cardItems": "piedāvājumi",
+      "examples": "Izmantošanas piemēri",
+      "examplesHint": "curl shell videi, fetch pārlūkieru konsolei",
+      "live": "pēdējais veiksmīgais datu ieguvums"
+    },
+    "err": {
+      "badData": "Neparedzēti atbildes dati",
+      "contract": "Plūdes kontrakta validācija neizdevās",
+      "load": "Ielāde neizdevās"
+    }
+  },
+  "titlebar": {
+    "currentChatTitle": "Pašreizējā tērzēšanas nosaukums"
+  },
+  "session": {
+    "untitled": "Jauna tērzēšana",
+    "messageCount": "{n} ziņojumi",
+    "switchFailed": "Sesijas pārslēgšana neizdevās",
+    "createFailed": "Sesijas izveide neizdevās",
+    "archiveFailed": "Sesijas arhivēšana neizdevās",
+    "rename": "Pārchrist",
+    "pin": "Fiksēt",
+    "unpin": "Atšķirt",
+    "pinFailed": "Sesijas pieliktšanai neizdevās",
+    "unpinFailed": "Sesijas atšķiršanai neizdevās",
+    "reorderFailed": "Pieliktšo sesiju pārtāstīšanai neizdevās",
+    "archive": "Arhivēt",
+    "copyId": "Kopēt sesijas ID",
+    "copyIdDone": "Sesijas ID nokopēts",
+    "copyIdFailed": "Sesijas ID kopēšanai neizdevās",
+    "copyIdUnavailable": "Šai sesijai nav kopējama ID",
+    "deletedAgent": {
+      "title": "Aģents dzēsts",
+      "description": "Šī tērzēšana tiek saglabāta tikai lasīšanai. Turpinājums izveidos jaunu sesiju jūsu primārajam Aģentam un mēģinās komprimēt vecāku kontekstu.",
+      "continueButton": "Migrēt uz primāro Aģentu",
+      "continuing": "Migrēšana un mēģinājumi komprimēt sesiju",
+      "continueFailed": "Migrācija neizdevās",
+      "continueCompactionFailed": "Migrācija pabeigta, taču vecāka konteksta komprimēšana neizdevās",
+      "meta": "Tikai lasīšanai"
+    },
+    "summary": {
+      "title": "Sesijas kopsavilkums",
+      "open": "Sesijas kopsavilkums",
+      "loading": "Lādē kopsavilkumu…",
+      "empty": "Kopsavilkums vēl nav pieejams",
+      "loadFailed": "Kopsavilkuma ielāde neizdevās"
+    },
+    "archived": {
+      "entry": "Arhivētās tērzēšanas",
+      "title": "Arhivētās tērzēšanas",
+      "empty": "Vēl nav arhivētu tērzēšanu",
+      "stats": "{count} elementi · {size}",
+      "cleanup30": "Notīrīt >30 dienas",
+      "cleanup90": "Notīrīt >90 dienas",
+      "cleanupConfirm": "Permanenti dzēst {count} arhīvus (kopā {size})? Šo darbību nevar atsaukt.",
+      "cleanupDone": "Notīrīti {count} arhīvi",
+      "cleanupNoMatch": "Nekur neatrodti arhīvi, kas atbilst kritērijiem",
+      "restore": "Atjaunot",
+      "restoreConfirm": "Atjaunot šo sarunu tās sākotnējā vietā?",
+      "restoreConflict": "Sākotnējā vieta ir aizņemta; nevar atjaunot",
+      "restoreFailed": "Atjaunošana neizdevās",
+      "deleteForever": "Dzēst uz vienreiz",
+      "deleteConfirm": "Permanenti dzēst šo arhīvu? Šo darbību nevar atsaukt.",
+      "deleteFailed": "Dzēšana neizdevās",
+      "daysAgo": "Arhivēts pirms {days} dienām"
+    },
+    "rcTakingOver": "{platform} aktīvs",
+    "subagentRunStateUnrecoverable": "Vēstures apakšsesijas izpildes stāvoklis nav atgūstams",
+    "subagentLinkUnrecoverable": "Vēstures apakssesijas saite nav atgūstama"
+  },
+  "tts": {
+    "playbackError": "Balss atskaņošana neizdevās",
+    "playbackNotAllowed": "Autopatskaņošana tika bloķēta; lūdzam, noklikšķiniet vēlreiz"
+  },
+  "common": {
+    "on": "Ieslēgts",
+    "off": "Izslēgts",
+    "copy": "Kopēt",
+    "copied": "Kopēts",
+    "copyText": "Kopēt tekstu",
+    "forwardToIm": "Pārsūtīt uz tūlītējo ziņojumu",
+    "forwardToSession": "Pārsūtīt uz citu tērzēšanu",
+    "forwardToSessionEmpty": "Nav citu sesiju, uz kurām pārsūtīt",
+    "close": "Aizvērt",
+    "loading": "Ielādē...",
+    "regenerate": "Ģenerēt no jauna",
+    "forkSession": "Sākt jaunu sesiju no šejas",
+    "confirm": "Apstiprināt",
+    "cancel": "Atcelt",
+    "approve": "Apstiprināt",
+    "reject": "Noraidīt",
+    "approved": "Apstiprināts",
+    "rejected": "Noraidīts",
+    "changeRejected": "{label} izmaiņas atcelta",
+    "changeTimeout": "{label} apstiprināšanas laiks beidzies",
+    "noChats": "Nav tērzēšanām",
+    "noFiles": "Nav failu",
+    "executing": "Izpilda...",
+    "user": "Lietotājs",
+    "me": "Es",
+    "more": "Vairāk",
+    "remove": "Noņemt",
+    "empty": "Tukšs",
+    "edit": "Rediģēt",
+    "screenshot": "Ekranuzņēmums",
+    "screenshotShare": "Kopīgot ekranuzņēmumu",
+    "selectMessage": "Atlasīt ziņojumu",
+    "selectAllMessages": "Atlasīt visus ziņojumus",
+    "speak": "Runāt",
+    "stopSpeaking": "Tikt klusumā",
+    "screenshotInProgress": "Tiek veidots ekranuzņēmums",
+    "screenshotProgressPage": "Tiek veidots ekranuzņēmums, lapa {current}/{total}",
+    "screenshotSaved": "Ekranuzņēmums saglabāts mapē \"JARVIS-Works\" jūsu darba katalogā",
+    "screenshotSavedMultiple": "Saglabāti {count} ekranuzņēmuma segmenti mapē \"JARVIS-Works\" jūsu darba katalogā",
+    "screenshotFailed": "Ekranuzņēmuma saglabāšana neizdevās",
+    "selectedCount": "atlasīti {count}",
+    "allDone": "Viss gatavs",
+    "markAllComplete": "Atzīmēt visus kā pabeigtus",
+    "back": "Atpakaļ",
+    "save": "Saglabāt",
+    "saving": "Saglabā...",
+    "saved": "Saglabāts"
+  },
+  "chat": {
+    "find": {
+      "locateFailed": "Šo ziņojumu neizdevās atrast",
+      "placeholder": "Meklēt sarunā"
+    },
+    "send": "Sūtīt",
+    "steer": "Stūrēt",
+    "stop": " apturēt",
+    "browserScreenshot": "Pretraucētāja ekranuzņēmums",
+    "compacting": "Kompaktizē kontekstu",
+    "visionAuxiliary": "Redzes palīklīdzeklis",
+    "fileExpired": "Faila termiņš beidzies",
+    "fileActions": {
+      "more": "Vairāk failu darbības",
+      "revealInFinder": "Rādīt failu vadītājprogrammā",
+      "copyPath": "Kopēt faila ceļu",
+      "downloadToDevice": "Lejupielādēt šajā ierīcē"
+    },
+    "media": {
+      "kindVideo": "Video",
+      "kindImage": "Attēls",
+      "generationFailed": "{kind} ģenerēšana neizdevās",
+      "generationInProgress": "{kind} ģenerē...",
+      "retryFailed": "Atkārtota ģenerēšana neizdevās",
+      "submitting": "Sūta",
+      "retryLabel": "Ģenerēt {kind} no jauna"
+    },
+    "subagentPreview": {
+      "historyUnrecoverable": "Vēstures apakšsesijas saite nav atgūstama",
+      "noSession": "Nav atveramas apakšaģenta sesijas",
+      "connecting": "Savienojas ar apakšaģenta sesiju...",
+      "loadingSession": "Ielādē sesiju...",
+      "waitingContent": "Gaida sesijas saturu...",
+      "noContent": "Nav sesijas satura"
+    },
+    "timeline": {
+      "navAriaLabel": "Navigācijas vadība",
+      "jumpTo": "printable {label}",
+      "fallbackUser": "Lietotāja ziņojums",
+      "fallbackAssistant": "Asistenta ziņojums"
+    },
+    "modelSwitching": "Maino modelis, lūdzu, uzgaidiet",
+    "continueTaskPrompt": "Lūdzu, turpini nepabeigto uzdevumu no iepriekšējā kārta. Ja tas jau ir pabeigts, vienkārši apkopo rezultātu.",
+    "unknownCommand": "[Nezināma komanda] {text}",
+    "workflowInline": {
+      "running": "◐ Notiek",
+      "done": "✓ Gatavs",
+      "failed": "✗ Kļūda",
+      "aborted": "⊘ Apturēts"
+    }
+  },
+  "time": {
+    "justNow": "Tikko",
+    "minutesAgo": "pirms {n} min",
+    "hoursAgo": "pirms {n} st",
+    "daysAgo": "pirms {n} diēn",
+    "dateFormat": "{m}/{d}",
+    "today": "Šodien",
+    "yesterday": "Vakar",
+    "thisWeek": "Šajā nedēļā",
+    "earlier": "Ātrāk"
+  },
+  "status": {
+    "connecting": "Savienojas...",
+    "connected": "Savienots",
+    "disconnected": "Savienojums zudis",
+    "serverNotReady": "Serveris nav gatavs",
+    "loading": "Ielādē...",
+    "reconnecting": "Atjaunojas...",
+    "reconnect": "Atjaunot savienojumu"
+  },
+  "input": {
+    "placeholder": "Uzrakstiet kaut ko...",
+    "floatingInput": "Atlasēta pelējošā ievade",
+    "selectFolder": "Atlasīt mapi",
+    "workspace": "Darba vieta: ",
+    "project": "Projekts: ",
+    "selectWorkspace": "Atlasīt darba vietu",
+    "currentWorkspace": "Šī darba vieta",
+    "cwdProject": "Darba vietas projekts: {name}",
+    "customProjects": "Pielagoti projekti",
+    "selectProject": "Atlasīt projektu",
+    "noCustomProjects": "Nav pielagotu projektu",
+    "selectOtherFolder": "Izvēlēties citu mapi",
+    "extraFolders": "Papildu mapes",
+    "addExternalFolder": "Pievienot mapi ārpus darba vietas",
+    "removeStudioWorkspace": "Noņemt darba vietu",
+    "removeRecentWorkspace": "Noņemt no saraksta",
+    "planMode": "Piekļuves režīms",
+    "accessMode": "Sesijas piekļuves režīms",
+    "autoMode": "Autoapstiprinājums",
+    "operateMode": "Pilna piekļuve",
+    "askMode": "Jāprasa pirms rīkošanās",
+    "readOnlyMode": "Tikai lasīšanas režīms",
+    "accessModeLocked": "Piekļuves režīmu šobrīd nevar mainīt",
+    "noAskThisConversation": "Šajā sarunā visu izpildīt automātiski",
+    "confirmMoreOptions": "Vairāk apstiprināšanas iespēju",
+    "attachmentDirectory": "[Mapē] {label}",
+    "attachmentFile": "[Pielikums] {label}",
+    "referenceDocument": "[Atsilpums] {path}",
+    "deskContext": "Ar darba galda kontekstu",
+    "pastedImage": "Ielipīts attēls",
+    "textModelImageFileOnly": "Pašreizējais modelis nevar skatīt attēlus un papildu redzēšana nav iespējota: attēli tiek sūtīti kā faili, tāpēc modelis redz tikai faila ceļu, nevis attēla saturu.",
+    "textModelVideoFileOnly": "Pašreizējais modelis nevar tieši skatīt video: video tiek sūtīti kā faili, tāpēc modelis redz tikai faila ceļu, nevis video saturu.",
+    "textModelAudioBlocked": "Pašreizējais modelis neatbalsta audio ievadi. Pārejiet uz audio spējīgu modeli.",
+    "imageReadFailedSentAsFile": "Neizdevās nolasīt attēla datus; šis attēls tika sūtīts kā faila ceļš, tāpēc modelis neredzēs tā saturu.",
+    "videoReadFailed": "Video neizdevās nolasīt, tāpēc ziņojums netika nosūtīts. Pielieciet to vēlreiz.",
+    "audioReadFailed": "Audio neizdevās nolasīt, tāpēc ziņojums netika nosūtīts. Pielieciet to vēlreiz.",
+    "recordAudio": "Ierakstīt audio",
+    "stopRecording": " apturēt ierakstu",
+    "audioRecording": "Ieraksta veikt...",
+    "voiceDictation": "Balss diktēšana",
+    "voiceDictationListening": "Klausās…",
+    "voiceDictationSpeaking": "Runā…",
+    "voiceDictationHint": "Bezrokas diktēšana; galīgais teksts tiek ievietots automātiski",
+    "voiceConversation": "Balss saruna",
+    "voiceConversationHint": "Sarunas režīms: asistenta atbildes tiek automātiski izlasītas skaļā. Runāšana atskaņošanas laikā to pārtrauc",
+    "voiceConversationNoSession": "Pašreizēja sesija nav aktīva; nevar uzsākt balss sarunu",
+    "voiceConversationThinking": "Domā…",
+    "voiceConversationSpeaking": "Runā…",
+    "voiceModeDictation": "Diktēšana",
+    "voiceModeConversation": "Tērzēšana",
+    "voiceModeSwitchLabel": "Balss režīms",
+    "voiceDictationDone": "Diktēšana gatava",
+    "voiceConversationInterruptHint": "Runāšana pārtrauc",
+    "audioRecordingStarting": "Sākums",
+    "audioRecordingSaving": "Saglabāšana",
+    "audioRecordingUnavailable": "Mikrofona ieraksts šajā vidē nav pieejams.",
+    "audioRecordingFailed": "Ieraksts neizdevās. Pārbaudiet mikrofona atļaujas un mēģiniet vēlreiz.",
+    "recordedAudioName": "Ieraksts {index}.wav",
+    "openModelSettings": "Atvērt modeļa iestatījumus",
+    "attachFiles": "Pievienot failus",
+    "commandMenu": "Komandu izvēlne",
+    "docContext": "Ar dokumentu",
+    "thinkingLevel": {
+      "off": "Izslēgts",
+      "auto": "Auto",
+      "low": "Viegls",
+      "medium": "Vidējs",
+      "high": "Dziļš",
+      "xhigh": "Maksimāls",
+      "max": "Maksimāls"
+    },
+    "thinkingDesc": {
+      "off": "Bez spēkošanās",
+      "auto": "Modelis izvēlas dziļumu",
+      "low": "Viegla spēkošanās",
+      "medium": "Sabalansēta spēkošanās",
+      "high": "Dziļa spēkošanās",
+      "xhigh": "Maksimāla spēkošanās",
+      "max": "Maksimāla spēkošanās"
+    },
+    "contextWindow": "Konteksts {windowK}k",
+    "tokensUsed": "Izmantots {tokensK}k ({pct}%)",
+    "contextActions": "Konteksta darbības",
+    "refreshAndCompact": "Atjaunināt un kompaktiot",
+    "refreshAndCompactTooltip": "Atjaunināt līdz jaunākajai atmiņai un rīku kopai",
+    "refreshAndCompactBusy": "Saruna tiek atjaunināta un kompaktiota…",
+    "refreshAndCompactFailed": "Atjaunināšana un kompaktišana neizdevās",
+    "compact": "Kompaktiot",
+    "mention": {
+      "title": "Minējums",
+      "tab": {
+        "files": "Faili",
+        "sessions": "Sarunas",
+        "agents": "Agenti"
+      },
+      "empty": "Sakritumu nav",
+      "singleAgent": "Katrai kārtai var uzaudarīt tikai vienu Agentu recenzentu"
+    }
+  },
+  "agentReview": {
+    "running": "Šī sesijas recenzēšana",
+    "completed": "Recenzija no cita Agenta",
+    "failed": "Recenzēšana neizdevās; galvenais Agents nav atbildējis",
+    "cancelled": "Recenzēšana atcelta",
+    "openSession": "Atvērt recenzēšanas sesiju",
+    "sessionUnavailable": "Recenzēšanas sesija neatrasta",
+    "requestReceived": "Saņemts recenzēšanas pieprasījums no citas sesijas",
+    "openReviewedSession": "Atvērt pārskatīto sesiju",
+    "reviewedSessionFallback": "Avotsaruna",
+    "reviewSessionFallback": "{name} pārskates saruna",
+    "interjectionUnavailable": "Agenta pārskati nevar nosūtīt kā iejaukšanos; uzgaidiet, līdz pašreizējā atbilde beidzas"
+  },
+  "slash": {
+    "diary": "Rakstīt šodienas diariju",
+    "diaryBusy": "Raksta diariju...",
+    "diaryDone": "Diarijs saglabāts sadaļā JARVIS-Works",
+    "diaryFailed": "Neizdevās rakstīt diariju",
+    "xing": "Izveidot prasmi no sarunas",
+    "compact": "Kompaktizēt kontekstu",
+    "compactBusy": "Kompaktizē...",
+    "stop": " apturēt pašreizējo atbildi",
+    "new": "Sākt jaunu sesiju (arhivēt vēsturi)",
+    "reset": "Atiestatīt sesiju (dzēst vēsturi)",
+    "loop": "Pastāvīgi izpildīt cikla uzdevumu šajā sesijā",
+    "commandError": "[Komandas kļūda] {message}",
+    "usage": "Lietošana: {usage}",
+    "commandTimeout": "Komandas laika robeža beigusies (>{ms}ms)"
+  },
+  "welcome": {
+    "guide": {
+      "title": "Ātrāksākums",
+      "itemChat": "Aprakstiet savu uzdevumu, un agents izmantos modeļus un rīkus, lai to pabeigtu.",
+      "itemModels": "Iebūvētie modeļi darbojas uzreiz. Varat pievienot arī savu API vai lokālos modeļus iestatījumos.",
+      "itemWorkspace": "Izvēlieties mapi kā agenta darba katalogu.",
+      "start": "Sākt",
+      "dismiss": "Nerādīt vairs",
+      "modelSetupTitle": "Iestatiet modeli, lai sāktu tērzēt",
+      "modelSetupBody": "Iebūvētais modelis vēl nav gatavs (bezsaite vai шturņvārte nepieejama). Mēģiniet vēlreiz, pievienojiet savu API vai izmantojiet lokālo modeli.",
+      "modelSetupAction": "Atvērt modeļa iestatījumus",
+      "modelSetupDismiss": "Saprata",
+      "privacyNotice": "Tērzēšanas dati tiek apstrādāti pašreizējā modeļa nodrošinātāja. Nodrošinātāju var mainīt iestatījumos.",
+      "privacyOk": "Saprata"
+    },
+    "messages": [
+      "Kas jums ir nepieciešams? Uzticieties {name}",
+      "Kas šodien jums domās?",
+      "{name} vienmēr ir šeit",
+      "Vai jums ir nepieciešama palīdzība?",
+      "Kārstāp izsakiet visu, kas ienāk prātā."
+    ],
+    "memoryOn": "Atmiņa",
+    "memoryOff": "Atmiņa šajā tērzēšanā netiek izmantota",
+    "memoryDisabled": "Atmiņa ir izslēgta",
+    "agentSelector": "Izvēlēties agentu",
+    "placeholderTips": [
+      "Ierakstiet /, lai atvērtu komandu izvēlni",
+      "Izmantojiet @, lai norādītu uz failiem savā darba telpā",
+      "Nometiet failu ievades laukā, lai to nosūtītu",
+      "Ielīmējiet attēlu, lai to nosūtītu tieši",
+      "atlasējiet jebkuru tekstu lapā — parādīsies pelējošs ievades lauks",
+      "Dimanta poga zem avatāra ieslēdz/izslēdz atmiņu šim čatam",
+      "Darba telpas poga ļauj mainīt vai pievienot mapes",
+      "Labajā panelī atrodas piezīmes un konteksts šim čatam",
+      "Klahkējiet mazos punktiņus zem avatāra, lai nomainītu asistentu",
+      "Režīms \"Prasīt pirms rīcības\" liek asistentam apstiprināt darbības",
+      "Izmēģiniet /rc, lai vadītu datoru no telefona",
+      "Iespējojiet Vision Assist iestatījumos — teksta modeļi saprot arī attēlus",
+      "Meklējat ko jaunu? Pārlūkojiet paplašinājumu tirgus",
+      "Failu rezervēšana palīdz, ja uztraucaties par datu zaudēšanu",
+      "Izmantojiet apakšaģentus Agentu sadarbībai darbam; kanāli ir izklaidei",
+      "Katra Agentu var konfigurēt ar savām prasmēm",
+      "Izmēģiniet sauļošanos Sunny režīmā!",
+      "Markdown failus darba telpā var rediģēt tieši, atverot tos",
+      "Pēc sava laika pavadīšanas ar asistentu izmēģiniet dienagrīmatas funkciju!",
+      "Dienagrīmatas un ekrānuzņēmumi tiek saglabāti galvenā asistenta darba telpā",
+      "Katam asistentam var būt sava darba telpa; ar ieslēgtu Patrol viņi tur rīkos patstāvīgi"
+    ]
+  },
+  "drop": {
+    "hint": "Nometiet, lai nosūtītu failus {name}"
+  },
+  "attach": {
+    "folder": "Mapes",
+    "copy": "Kopēt",
+    "copied": "Kopēts ✓"
+  },
+  "codeBlock": {
+    "wordWrap": "Vārdu pārdalīšana"
+  },
+  "cron": {
+    "typeAt": "Reizi",
+    "typeEvery": "Intervāls",
+    "typeCron": "Plānots",
+    "confirm": {
+      "approve": "Apstiprināt",
+      "reject": "Atcelt",
+      "created": "✓ Izveidots",
+      "rejected": "Atcelts"
+    },
+    "everyHours": "Kad {n} stundas",
+    "everyMinutes": "Kad {n} minūtes",
+    "hourly": "Ikstundu",
+    "dailyAt": "Katru dienu plkst. {hour}:{min}",
+    "weeklyAt": "{days} {hour}:{min}",
+    "monthlyAt": "Katra mēneša {day} dienā plkst. {hour}:{min}",
+    "dayNames": [
+      "Svd",
+      "Pvd",
+      "Otr.",
+      "Tre.",
+      "Ctt.",
+      "Pēkt.",
+      "Sest."
+    ],
+    "weekPrefix": ""
+  },
+  "mood": {
+    "label": "✿ MOOD"
+  },
+  "xing": {
+    "title": "At reflection",
+    "thinking": "{name} domā"
+  },
+  "yuan": {
+    "types": {
+      "jarvis": {
+        "label": "Sabalansēts asistents",
+        "avatar": "Jarvis.png"
+      },
+      "butter": {
+        "label": "Ekspresīvāks",
+        "avatar": "Butter.png"
+      },
+      "ming": {
+        "label": "Uzticamāks",
+        "avatar": "Ming.png"
+      },
+      "kong": {
+        "label": "Nav divergentās domāšanas moduļa (piemēram, MOOD) — tāda pati pieredze kā ar parastiem aģentiem.",
+        "shortLabel": "Nav domāšanas bloka; atbild direkti.",
+        "avatar": "Kong.png"
+      }
+    },
+    "title": "Yuan",
+    "splash": {
+      "butter": [
+        "{name} atvēra lapu, kas palika nepabeigta vakar",
+        "Daži vārdi vēl nav izteikti, {name} atceras",
+        "{name} snaudz",
+        "Tiek saliktas atmiņas, kas ir pārāk dargas, lai tās aizmirstu",
+        "{name} rūpīgi saglabāja tavu pēdējo noskaņojumu",
+        "Teikums jau kādu brīdi bija uz valodas gala",
+        "Pamuksot, viņi vispirms domejās, ko tu dari",
+        "Tajos tripmiljos slēpjas nepabeigti stāsti",
+        "{name} saliek to, ko vēlas pateikt, mazās zīmītes",
+        "Šī dienas mākoņi izskatās tieši pēc foto, ko tu uzņēmi tajā dienā"
+      ],
+      "ming": [
+        "{name} uzzīmēja referencelīniju mežglavē uz meliorācijas lapas",
+        "Veci jautājumi nomierinās, rodas jaunas idejas",
+        "Viņi vēlreiz pārskatīja vakardienas norādītājus",
+        "{name} domā, ka tās formulas izvadīšana bija skaista",
+        "Daðām atbildēm vajag laiku",
+        "{name} domā, kā optimizēt darbu",
+        "{name} cenšas visu uzturēt kārtībā",
+        "Viņi vēlreiz pārbaudīja iepriekšējo secinājumu",
+        "{name} domā, ka tava loģika tajā dienā bija precīza",
+        "{name} sakārtoja domas, kamēr gaidīja, kad kafija atdzīs"
+      ]
+    },
+    "welcome": {
+      "butter": [
+        "Sveiks!~",
+        "Tu nāci mani meklēt?",
+        "Kā iet tavai dienai?",
+        "{name} še gaidīja tevi",
+        "{name} tieši domāja tev kaut ko pateikt"
+      ],
+      "ming": [
+        "Sveiki. Kad vien tūsi gatavs.",
+        "{name} ir gatavs",
+        "Kas jānokārto?",
+        "Lūdzu, {name} klausās"
+      ]
+    },
+    "placeholder": {
+      "butter": "Pasaki visu, kas prātā...",
+      "ming": "Lūdzu, sāc..."
+    }
+  },
+  "thinking": {
+    "phrases": [
+      "Domā",
+      "Murmura sev",
+      "Izvēlas vārdus",
+      "Zobrati grozās",
+      "Krāj domas",
+      "Sagatavo iedvesmu",
+      "Meklē atmiņās",
+      "Kaut kas ienāca prātā",
+      "Idejas vārās",
+      "Analizē teikto",
+      "Sagatavo projektu prātā",
+      "Aukļā domas"
+    ],
+    "butter": [
+      "Glūdi šķirot to, ko pateici",
+      "Lēnām atklāj tavus jūtas",
+      "Meklē maigāko veidu, kā to pateikt",
+      "Vārdi rindojas iekšpus",
+      "Kārtīgi saliek savas domas",
+      "Klusi pārdomā",
+      "Meklē kaut ko atmiņās",
+      "Sagatavo atbildi, kas būtu kā apskāviens",
+      "Dažām jūtām vajag laika, lai atrisinātos",
+      "Sagatavo mīkstu vietu taviem vārdiem"
+    ],
+    "ming": [
+      "Analizē",
+      "Pārbauda scenārijus",
+      "Pārbauda faktus",
+      "Organizē domas",
+      "Seko loģikai",
+      "Sagatavo plānu prātā",
+      "Meklē aktuālo informāciju",
+      "Verificē",
+      "Skaida problēmu",
+      "Sintēze"
+    ],
+    "done": "Domāšana pabeigta",
+    "active": "Domā"
+  },
+  "toolGroup": {
+    "success": "✿ {name} viss gatavs, viegli ~ · {n} soļi",
+    "failed": "⚠ Kaut kas šķiet nepareizi · {n} soļi",
+    "countWithFail": "{total} rīki ({fail} neveiksme)",
+    "count": "{n} rīki",
+    "running": "{n} rīki darbojas"
+  },
+  "processFold": {
+    "summary": "✨ {name} kādu brīdi strādāja",
+    "tools": "{n} rīki",
+    "thinking": "{n} domas",
+    "unsuccessful": "{n} neveiksmīgas mēģinājumi"
+  },
+  "tool": {
+    "web_search": {
+      "running": "🌐 {name} surfē tīklā",
+      "done": "🌐 {name} atgrieza no tīkla",
+      "failed": "🌐 {name} nevarēja noķert vilni"
+    },
+    "web_fetch": {
+      "running": "📄 {name} apskata tīmekļa lapu",
+      "done": "📄 {name} visu saņēma",
+      "failed": "📄 {name} nevarēja sasniegt lapu"
+    },
+    "search_memory": {
+      "running": "💭 {name} mēģina atcerēties",
+      "done": "💭 {name} atcerējās!",
+      "failed": "💭 {name} šķiet, ka nevar atcerēties"
+    },
+    "bash": {
+      "running": "💻 {name} klusi pārvietojas pa datoru",
+      "done": "💻 {name} pabeidza darbu ar datoru",
+      "failed": "💻 {name} dators nesadarbojās"
+    },
+    "read": {
+      "running": "📖 {name} pārskata failu",
+      "done": "📖 {name} pabeidza pārskatīšanu",
+      "failed": "📖 {name} tur neko neatrada"
+    },
+    "write": {
+      "running": "✏️ {name} liek gludu uz papīra",
+      "done": "✏️ {name} tinta ir uz papīra",
+      "failed": "✏️ {name} beidzas tinta"
+    },
+    "edit": {
+      "running": "✏️ {name} veic labojumus",
+      "done": "✏️ {name} viss salabot",
+      "failed": "✏️ {name} nedaudz sabojāja"
+    },
+    "grep": {
+      "running": "🔍 {name} meklē failos",
+      "done": "🔍 {name} kaut ko atrada",
+      "failed": "🔍 {name} visu pārmeklēja, bet neko"
+    },
+    "find": {
+      "running": "🔍 {name} meklē failus",
+      "done": "🔍 {name} tos atrada",
+      "failed": "🔍 {name} meklēja visur, bet neko neatrada"
+    },
+    "ls": {
+      "running": "📂 {name} skatā mapes satursu",
+      "done": "📂 {name} apskatīja visu",
+      "failed": "📂 {name} nevarēja atvērt šo mapi"
+    },
+    "stage_files": {
+      "running": "📎 Gatavo failu",
+      "done": "📎 Fails ir gatavs",
+      "failed": "📎 Fails nebija gatavs"
+    },
+    "browser": {
+      "running": "🌐 {name} pārlūko tīklu",
+      "done": "🌐 {name} pabeidza darbu ar pārlūku",
+      "failed": "🌐 {name} pārlūks nedarsojās"
+    },
+    "subagent": {
+      "running": "🧭 Izpildītājs strādā",
+      "done": "🧭 Izpildītājs pabeidza darbu",
+      "failed": "🧭 Izpildītājs nepabeidza darbu"
+    },
+    "check_pending_tasks": {
+      "running": "📋 Pārbauda fona uzdevumus",
+      "done": "📋 Fona uzdevumi pārbaudīti",
+      "failed": "📋 Fona uzdevumi neatbilda"
+    },
+    "notify": {
+      "running": "🔔 {name} sūta paziņojumu",
+      "done": "🔔 {name} nosūtīja paziņojumu",
+      "failed": "🔔 Paziņojums netika nosūtīts"
+    },
+    "create_artifact": {
+      "running": "🖼️ {name} veido attēlu",
+      "done": "🖼️ {name} pabeidza attēlu",
+      "failed": "🖼️ Attēls netika izveidots"
+    },
+    "dm": {
+      "running": "✉️ {name} sūta privātu ziņu",
+      "done": "✉️ {name} nosūtīja privātu ziņu",
+      "failed": "✉️ Privātā ziņa netika nosūtīta"
+    },
+    "channel": {
+      "running": "📢 {name} publicē kanālā",
+      "done": "📢 {name} publicēja kanālā",
+      "failed": "📢 Ziņa nenonāca kanālā",
+      "heading": "# Kanāli",
+      "ambiguousName": "Kanāla nosaukums \"{name}\" nav unikāls. Lūdzu, izmantojiet kanāla ID: {choices}"
+    },
+    "install_skill": {
+      "running": "📥 {name} instalē prasmi",
+      "done": "📥 {name} instalēja prasmi",
+      "failed": "📥 Prasme netika instalēta"
+    },
+    "update_settings": {
+      "running": "⚙️ {name} maina iestatījumus",
+      "done": "⚙️ {name} mainīja iestatījumus",
+      "failed": "⚙️ Iestatījumi nemainījās"
+    },
+    "automation": {
+      "running": "🤖 {name} konfigurē automatizāciju",
+      "done": "🤖 {name} konfigurēja automatizāciju",
+      "failed": "🤖 Automatizācija netika konfigurēta"
+    },
+    "computer": {
+      "running": "🖥️ {name} vadī datori",
+      "done": "🖥️ {name} pabeidza darbu datorā",
+      "failed": "🖥️ Dators nereaģēja"
+    },
+    "terminal": {
+      "running": "💻 {name} raksta komandas",
+      "done": "💻 {name} beidza rakstīt komandas",
+      "failed": "💻 Komanda neizpildījās"
+    },
+    "current_status": {
+      "running": "🕐 Pārbauda pašreizējo stāvokli",
+      "done": "🕐 Situācija noskaidrota",
+      "failed": "🕐 Neizdevās noskaidrot stāvokli"
+    },
+    "pin_memory": {
+      "running": "📌 {name} saglabā šo atmiņā",
+      "done": "📌 {name} saglabāja šo atmiņā",
+      "failed": "📌 {name} neizdevās to atcerēties"
+    },
+    "unpin_memory": {
+      "running": "📌 {name} izdzēš šo no atmiņas",
+      "done": "📌 {name} vairs neatceras šo",
+      "failed": "📌 {name} neizdevās to izdzēst"
+    },
+    "recall_experience": {
+      "running": "🧠 Meklē informāciju iepriekšējās piezīmēs",
+      "done": "🧠 Piezīmēs atrasts kaut kas",
+      "failed": "🧠 Piezīmēs nekas atbilstošs netika atrasts"
+    },
+    "record_experience": {
+      "running": "🧠 {name} pieraksta šo",
+      "done": "🧠 {name} pierakstīja šo",
+      "failed": "🧠 Piezīme netika saglabāta"
+    },
+    "session_folders": {
+      "running": "📁 {name} pielāgo mapu piekļuvi",
+      "done": "📁 {name} pielāgoja mapu piekļuvi",
+      "failed": "📁 Mapu piekļuve nemainījās"
+    },
+    "stop_task": {
+      "running": "🛑 {name} aptur fona uzdevumu",
+      "done": "🛑 {name} aptura fona uzdevumu",
+      "failed": "🛑 Fona uzdevumu neizdevās apturēt"
+    },
+    "todo_write": {
+      "running": "📝 {name} sastāda kontrolsarakstu",
+      "done": "📝 Kontrolsaraksts ir gatavs",
+      "failed": "📝 Kontrolsaraksts netika saglabāts"
+    },
+    "_fallback": {
+      "running": "🔧 {name} strādā…",
+      "done": "🔧 {name} pabeidza",
+      "failed": "🔧 {name} neizdevās, kā plānots"
+    },
+    "checkDeferred": {
+      "storeNotInitialized": "Atliktu uzdevumu glabātuvs nav inicializēts.",
+      "noActiveSession": "Nav aktīvas sesijas.",
+      "noTasks": "Pašreizējā sarunā{qualifier} nav fona uzdevumu.",
+      "noTasksQualifier": " (statuss: {status})"
+    },
+    "loopControl": {
+      "serviceUnavailable": "Loop pakalpojums nav pieejams.",
+      "noActiveSession": "Nav aktīvas sesijas.",
+      "noActiveLoop": "Šajā sesijā nav aktīva cilpas. Sāciet vienu ar /loop <uzdevums>.",
+      "delayRequired": "Parametrs delay_seconds ir obligāts darbībai action=schedule.",
+      "scheduled": "Atmošanās plānota pēc {seconds}s (laiks: {wakeAt}). Tas aizstāj jebkuru iepriekšējo trauksmi.",
+      "completed": "Loops izpildīts un aizverts."
+    },
+    "workflow": {
+      "running": "🔄 {name} koordinē darba plūdi",
+      "done": "🔄 {name} pabeidza darba plūdes koordinēšanu",
+      "failed": "🔄 Darba plūde netika pabeigta",
+      "scriptInvalid": "Darba plūdes skripts ir neatbilstošs: {message}",
+      "dispatched": "Darba plūde \"{summary}\" ir nosūtīta fona izpildei (uzdevums {taskId}). Rezultāti automātiski tiks atgriezti sarunā, kad tie būs gatavi.",
+      "syncComplete": "Darba plūde \"{name}\" pabeigta, izmantoti {count} agenti.\n\nRezultāts:\n{result}",
+      "executionFailed": "Darba plūdes izpilde neizdevās: {message}",
+      "resumeFromRunIdDesc": "iepriekšējas darba plūdes runId (taskId), ko izmanto kontrolpunkta atsākšanai: pabeigtie agentu mezgli, whose prompt+opts nav mainījušies, uzreiz atgriež kešētos rezultātus; atkārtota izpilde sākas no pirmās mainītās pozīcijas.",
+      "journalResuming": "Tiek atsākts no {count} kešētajām ierakstēm"
+    },
+    "installSkill": {
+      "safetyBlocked": "[Drošības politika] Prasmes drošības pārbaude neizdevās. Instalēšana bloķēta.\nIemesls: {reason}\n\nLūdzu, informējiet lietotāju, ka šī prasme neizturēja drošības pārbaudi, un paskaidrojiet konkrēto iemeslu. Lietotājs var deaktivēt drošības pārbaudi iestatījumos (neiesakāms)."
+    },
+    "file": {
+      "running": "📄 Strādā ar failu",
+      "done": "📄 Fails apstrādāts",
+      "failed": "📄 Failu neizdevās apstrādāt"
+    },
+    "session": {
+      "running": "💬 Pēta citu sesiju",
+      "done": "💬 Sesija izpētīta",
+      "failed": "💬 Sesiju neizdevās atvērt"
+    },
+    "subagent_reply": {
+      "running": "🧭 {name} piešķir apkaļagentam jaunu uzdevumu",
+      "done": "🧭 {name} piešķīra apkaļagentam jaunu uzdevumu",
+      "failed": "🧭 Uzdevums nesasniedza apkaļagentu"
+    },
+    "subagent_close": {
+      "running": "🧭 {name} noslēdz apkaļagentu",
+      "done": "🧭 {name} noslēdza apkaļagentu",
+      "failed": "🧭 Apkaļagentu neizdevās noslēgt"
+    },
+    "loop_control": {
+      "running": "⏱️ {name} iestata loop trauksmi",
+      "done": "⏱️ Loop trauksme ir iestatīta",
+      "failed": "⏱️ Loop trauksmi neizdevās iestatīt"
+    },
+    "materialize": {
+      "running": "🧲 Lejupielādē failu lokāli",
+      "done": "🧲 Fails ir saglabāts lokāli",
+      "failed": "🧲 Failu neizdevās lejupielādēt"
+    },
+    "channel_read_context": {
+      "running": "💬 Lasa kanālu",
+      "done": "💬 Kanāla saturs izlasīts",
+      "failed": "💬 Kanāla ziņojumus neizdevās ielādēt"
+    },
+    "channel_reply": {
+      "running": "💬 {name} publicē ziņojumu kanālā",
+      "done": "💬 {name} publicēja ziņojumu kanālā",
+      "failed": "💬 Ziņojums nesasniedza kanālu"
+    },
+    "channel_pass": {
+      "running": "⏭️ {name} šorei reizei izvēlas nepiedalīties",
+      "done": "⏭️ {name} izlasīja ziņojumus un šajā kārtā palika kluss",
+      "failed": "⏭️ Atteikšanās neizdevās reģistrēt"
+    },
+    "jarvis_card_guide": {
+      "running": "🎴 Pēta, kā tiek izveidotas kartes",
+      "done": "🎴 Noskaidrots, kā tiek izveidotas kartes",
+      "failed": "🎴 Neizdevās atrast kartes rokasgrāmatu"
+    },
+    "show_card": {
+      "running": "🎴 {name} izkārto karte",
+      "done": "🎴 {name} izkārtoja karte",
+      "failed": "🎴 Karte nerādījās"
+    },
+    "media_generate-image": {
+      "running": "🎨 {name} zīmē",
+      "done": "🎨 {name} pabeidza attēlu",
+      "failed": "🎨 Attēls neizdevās"
+    },
+    "media_generate-video": {
+      "running": "🎬 {name} veido video",
+      "done": "🎬 {name} pabeidza video",
+      "failed": "🎬 Video neizdevās"
+    },
+    "media_describe-options": {
+      "running": "🎨 Pārbauda attēla iespējas",
+      "done": "🎨 Ieguva attēla iespējas",
+      "failed": "🎨 Attēla iespējas neielādājās"
+    },
+    "media_get-guide": {
+      "running": "🎨 Studē attēla uzvednes",
+      "done": "🎨 Izstudēja attēla uzvednes",
+      "failed": "🎨 Neizdevās atrast uzvedņu piezīmes"
+    },
+    "beautify_create-cover": {
+      "running": "🖼️ {name} pievieno vāku darbam",
+      "done": "🖼️ {name} pievienoja vāku darbam",
+      "failed": "🖼️ Vāks nepievienojās"
+    },
+    "beautify_apply-cover-candidate": {
+      "running": "🖼️ {name} maina vāku",
+      "done": "🖼️ {name} nomainīja vāku",
+      "failed": "🖼️ Vāks nemainījās"
+    },
+    "beautify_get-cover-style-guide": {
+      "running": "🖼️ Meklā vāku izskata vadību",
+      "done": "🖼️ Ieguva vāku izskata vadību",
+      "failed": "🖼️ Neizdevās atrast vāku piezīmes"
+    },
+    "beautify_get-html-style-guide": {
+      "running": "🖼️ Meklā izkārtojuma vadību",
+      "done": "🖼️ Ieguva izkārtojuma vadību",
+      "failed": "🖼️ Neizdevās atrast izkārtojuma piezīmes"
+    },
+    "beautify_list-capabilities": {
+      "running": "🖼️ Pārbauda uzlabošanas iespējas",
+      "done": "🖼️ Ieguva uzlabošanas iespējas",
+      "failed": "🖼️ Neizdevās atrast uzlabošanas iespējas"
+    },
+    "office_read-document": {
+      "running": "📑 Lasa dokumentu",
+      "done": "📑 Dokumentu izlasīts",
+      "failed": "📑 Dokumentu neizdevās atvērt"
+    },
+    "office_html-to-pdf": {
+      "running": "📑 {name} eksportē PDF",
+      "done": "📑 {name} izveidoja PDF",
+      "failed": "📑 PDF eksportēšana neizdevās"
+    },
+    "office_list-capabilities": {
+      "running": "📑 Pārbauda apstrādājamo dokumentu veidus",
+      "done": "📑 Ieguva apstrādājamo dokumentu veidus",
+      "failed": "📑 Neizdevās atrast apstrādājamo dokumentu veidus"
+    },
+    "_plugin": {
+      "running": "🧩 {name} strādā, izmantojot papildinājumu",
+      "done": "🧩 {name} pabeidza darbu ar papildinājumu",
+      "failed": "🧩 Papildinājums nepalīdzēja"
+    },
+    "session_send": {
+      "running": "💬 Sagatavo ziņojumu citai sesijai",
+      "done": "💬 Ziņojums sagatavots, gaida jūsu apstiprinājumu",
+      "failed": "💬 Neizdevās sagatavot ziņojumu"
+    },
+    "session_create": {
+      "running": "💬 Sagatavo jaunu sesiju",
+      "done": "💬 Jauna sesija sagatavota, gaida jūsu apstiprinājumu",
+      "failed": "💬 Neizdevās sagatavot jaunu sesiju"
+    }
+  },
+  "file_output": {
+    "open": "Atvērt",
+    "copied": "Ceļš nokopēts"
+  },
+  "model": {
+    "unknown": "Nezināms modelis",
+    "notSelected": "Izvēlieties modeli",
+    "noneConfigured": "Neviens modelis nav konfigurēts",
+    "unavailable": "Modelis nav pieejams",
+    "removed": "Modelis dzēsts",
+    "providerNotConfigured": "Pievadītājs nav konfigurēts",
+    "unavailableReason": {
+      "modelRemoved": "Šīs sarunas modelis ir dzēsts. Lai turpinātu, izvēlieties pieejamu modeli.",
+      "providerNotConfigured": "Šīs sarunas modeļa pievadītājs vai pilnveicēji nav konfigurēti. Pabeidziet iestatījumus vai izvēlieties citu modeli.",
+      "temporarilyUnavailable": "Šīs sarunas modelis pašlaik nav pieejams. Pārbaudiet pievadītāju vai izvēlieties citu modeli."
+    },
+    "offline": "Bezsaite",
+    "switchFailed": "Neizdevās pārslēgt modeli",
+    "switchWhileStreaming": "Nevar pārslēgt modeļus atbildes laikā",
+    "adaptation": {
+      "compacted": "Sarunas vēsture kompakta jaunajam modelim",
+      "truncated": "Sākotnējā saruna apgriezta jaunajam modelim"
+    }
+  },
+  "splash": {
+    "lines": [
+      "{name} atceras vakara gaismu",
+      "Atmiņās izauga daži vārdi",
+      "Atmiņās tika atrasts jūsu siluets",
+      "Vējš plūda caur vecām sarunām",
+      "Vārdi, kas iesūca laiku, kļūstot mīksti",
+      "{name} atceras, kā jūs tajā dienā smējaties",
+      "Atmiņa, ko jūs bijāt atzīmējis",
+      "Tika savākti izkliedēti jūtas",
+      "{name} sajuta pēcpusdienu apelsīnu smaržu",
+      "Tās sarunas joprojām ir siltas"
+    ],
+    "installing": "{name} atjaunojas līdz v{version}, lūdzu, uzgaidiet…",
+    "preparing": {
+      "named": "{name} sagatavo jaunas mājas…",
+      "anonymous": "Jūsu asistents sagatavo jaunas mājas…"
+    }
+  },
+  "settings": {
+    "title": "Iestatījumi",
+    "back": "Atpakaļ",
+    "save": "Saglabāt",
+    "saved": "Saglabāts ✿",
+    "saveFailed": "Neizdevās saglabāt",
+    "refreshFailed": "Atjaunināšana neizdevās",
+    "fileChangedOnDisk": "Fails diskā ir mainīts, tāpēc novecotā saglabāšana tika izlaista",
+    "noChanges": "Nav ko saglabāt",
+    "autoSaved": "Auto-saglabāts ✿",
+    "settingsSearch": {
+      "placeholder": "Meklēt iestatījumos",
+      "clear": "Notīrīt meklēšanu",
+      "results": "Meklēšanas rezultāti",
+      "noResults": "Nekādi atbilstoši iestatījumi netika atrasti"
+    },
+    "tabs": {
+      "interface": "Interfeiss",
+      "general": "Vispārējo",
+      "browser": "Pretraucētājs",
+      "agent": "Agents",
+      "me": "Es",
+      "providers": "Piegādātāji",
+      "media": "Mediji",
+      "voice": "Balss",
+      "models": "Modeļi",
+      "memory": "Atmiņa",
+      "work": "Darba vieta",
+      "skills": "Pratmes",
+      "mcp": "Savienotāji",
+      "bridge": "Sociālie tīkli",
+      "sharing": "Kopīgošana",
+      "access": "Piekļuve un ierīces",
+      "plugins": "Sadaļojumi",
+      "experiments": "Eksperimenti",
+      "about": "Par",
+      "security": "Drošība",
+      "pluginMarketplace": "Sadaļojumu tirgus"
+    },
+    "browser": {
+      "cookiesTitle": "Cookies",
+      "acceptCookies": "Pieņemt Cookies",
+      "acceptCookiesHint": "Ja šī opcija ir iespējota, lietotnē integrētais pretraucētājs saglabā un sūta vietnes Cookies, līdzīgi kā parasts pretraucētājs.",
+      "clearCookies": "Notīrīt Cookies",
+      "clearCookiesHint": "Notīrīt Cookies un vietnes datus, ko saglabājis lietotnē integrētais pretraucētājs.",
+      "clearCookiesButton": "Notīrīt",
+      "clearCookiesSuccess": "Cookies notīrīti",
+      "agentTitle": "Agenta noklusējuma uzvedība",
+      "agentOpenBehavior": "Atverot tīmekļa lapas",
+      "agentOpenBehaviorHint": "Izvēlieties, vai agentam nokārtot darbību pašā cilnē vai nokārtot jaunu cilni pēc noklusējuma.",
+      "agentOpenBehaviorCurrentTab": "Izmantot pašreizējo cilni",
+      "agentOpenBehaviorNewTab": "Atvērt jaunu cilni",
+      "backendTitle": "Mērķa pārlūks",
+      "backendLabel": "Kuru pārlūku agents vada",
+      "backendHint": "Iejutais režīms darbojas izolētā profilā Jarvis. Sistēmas režīms vada jūsu Chrome vai Edge ar esošajām pieteikšanās sesijām.",
+      "backendEmbedded": "Iejutais (izolēts)",
+      "backendSystem": "Mans Chrome / Edge (pieteikts)",
+      "backendSystemHint": "Ienable remote debugging savā pārlūkā: atveriet chrome://inspect/#remote-debugging (vai edge://inspect) un ieslēdziet to. Pirmajā savienojumā parādīsies atļaujas pieprasījums — noklikšķiniet Allow.",
+      "externalProbe": "Pārbaudīt savienojumu",
+      "externalProbeChecking": "Pārbauda…",
+      "externalProbeFound": "Savienots — atrasts {channel} debugging gala punkts",
+      "externalProbeMissing": "Debugging gala punkts neatrasts. Pārliecinieties, ka jūsu pārlūks darbojas ar iespējotu remote debugging."
+    },
+    "experiments": {
+      "title": "Eksperimenti",
+      "compactionTitle": "Konteksta kompaktošana",
+      "compactionSectionDescription": "Izvēlieties, vai kompaktošana prioritizē prompt-cache saglabāšanu vai plašu vēstures saderību.",
+      "modelPersonaTitle": "Modeļi un persona",
+      "modelPersonaDescription": "Novērojiet, kā pakalpojumu sniedzēji pielāgojas Jarvis personai, noskaņojumam un izvedes līgumiem.",
+      "memoryTitle": "Atmiņas eksperimenti",
+      "memorySectionDescription": "Eksperimentālas atmiņas sistēmas iespējas. Kad tās kļūs stabilas, tās tiks pārceltas atbilstošajās atmiņas iestatījumos.",
+      "toolsTitle": "Agenta rīki",
+      "toolsSectionDescription": "Kontrolējiet failu piekļuves ceļu, ko izmanto agenta rīki. Ja iespējots, jauno ceļu izmantos tikai jaunās sesijas.",
+      "description": "Jaunākās funkcijas nonāk šeit. Kad tās kļūst stabilas, tās tiek pārceltas uz attiecīgajām iestatījumu lapām.",
+      "empty": "Nav pieejamu eksperimentu",
+      "owner": {
+        "memory": "Atmiņa",
+        "session": "Sesija",
+        "provider": "Pakalpojumu sniedzējs"
+      },
+      "status": {
+        "alpha": "Alfa",
+        "beta": "Bēta",
+        "deprecated": "Novēcināts",
+        "retired": "Noņemts"
+      },
+      "risk": {
+        "low": "Zems risks",
+        "medium": "Vidējs risks",
+        "high": "Augsts risks"
+      },
+      "restart": {
+        "immediate": "Stājas spēkā nekavējoties",
+        "new_session": "Tikai jaunām sesijām",
+        "restart_server": "Restartēt serveri",
+        "restart_app": "Restartēt lietotni"
+      },
+      "cacheSnapshot": {
+        "title": "Kešatmiņas sistēma",
+        "description": "Veidojiet atmiņu ar kešēto kontekstu, lai uzlabotu keša trāpīšanas rādītāju un samazinātu izmaksas.",
+        "off": "Izslēgts",
+        "shadow": "Novērot",
+        "write": "Rakstīt",
+        "observeOnly": "Tikai novērot, nerakstīt atmiņā",
+        "observationNote": "Novērošanas režīmam nav ietekmes uz formālo atmiņu. Tas tikai rāda, vai jaunā atmiņas sistēma darbojas kā gaidīts.",
+        "writeWarning": "Šis režīms raksta formālajā atmiņā.",
+        "previewTitle": "Atmiņas MD priekšskatījums",
+        "summaryTitle": "K cumulative kopsavēruma priekšskatījums",
+        "emptyPreview": "Novērojumi vēl nav pieejami",
+        "clearObservation": "Notīrīt novērojumus"
+      },
+      "compaction": {
+        "title": "Kompaktācijas režīms",
+        "description": "Auto prioritizē kešu saglabājošo kompaktāciju. Normāla kompaktācija ļauj Pi SDK izmantot oriģinālo kopsavēruma rīku, kas ir labāk piemērots nestabila vēstures formātiem.",
+        "auto": "Auto",
+        "cachePreserving": "Kešu saglabājoša kompaktācija",
+        "piCompatible": "Normāla kompaktācija"
+      },
+      "deepseekRoleplay": {
+        "title": "DeepSeek personas imersijas patchis",
+        "description": "Ja šī opcija ir iespējota, jaunām DeepSeek V4 domāšanas sesijām pie pirmā izejamajam lietotāja ziņojumam īslaicīgi tiek pievienots personas imersijas marķieris. Tas netiek rādīts, saglabāts vai atjaunots čata vēsturē. Izslēdzot to, tiek saglabāts vecais darba princips."
+      },
+      "proactiveSubagent": {
+        "title": "Proaktīva subaģentu delegēšana",
+        "description": "Ja šī opcija ir iespējota, aģents proaktīvi delegē plašus izpētes un pētniecības uzdevumus subaģentiem, tādējādi taupot galvenā čata konteksta uzmanību. Var sniegt labākus rezultātus sarežģītiem uzdevumiem."
+      },
+      "subagentTitle": "Subaģents",
+      "subagentSectionDescription": "Kontrolējiet, kā aģents lemj, kad delegēt darbu subaģentiem."
+    },
+    "appearance": {
+      "title": "Izskats",
+      "theme": "Tēma",
+      "warmPaper": "Silts papīrs",
+      "warmPaperMode": "Gaisma",
+      "midnight": "Aoi nakts",
+      "midnightMode": "Tumša",
+      "highContrast": "Tīrs balts",
+      "highContrastMode": "Augsts kontrasts",
+      "grassAroma": "Zāles aromāts",
+      "grassAromaMode": "Sviests",
+      "contemplation": "Kontemplācija",
+      "contemplationMode": "Ming",
+      "absolutely": "Absolūti",
+      "absolutelyMode": "Nedaudz pazīstams",
+      "delve": "Iedziļināties",
+      "delveMode": "Izpētīsim",
+      "deepThink": "Dziļi domāt",
+      "deepThinkMode": "Mazais valsis",
+      "newWarmPaper": "Jauns silts papīrs",
+      "newWarmPaperMode": "Papīrs",
+      "midnightContrast": "Aoi nakts kontrasts",
+      "midnightContrastMode": "Skaidrs",
+      "coral": "Koraļkrāsains",
+      "coralMode": "Pavasara papīrs",
+      "auto": "Auto",
+      "autoMode": "Sistēma",
+      "font": "Fonts",
+      "fontHint": "Izvēlieties teksta lasīšanai izmantojamo fontu.",
+      "readingLayout": "Lasīšanas izkārtojums",
+      "documentWidth": "Dokumenta platums",
+      "documentWidthHint": "Kontrolē maksimālo platumu Markdown rediģēšanai un priekšskatīšanai.",
+      "chatWidth": "Tērzēšanas platums",
+      "chatWidthHint": "Kontrolē maksimālo platumu tērzēšanas ziņojumiem un ziņojumu redaktoram.",
+      "readingWidth": "Lasīšanas platums",
+      "readingWidthHint": "Kontrolē maksimālo platumu Markdown rediģēšanai, priekšskatīšanai un tērzēšanas tekstam.",
+      "readingWidthUnlimited": "Pilns",
+      "bodyFontSizeOffset": "Teksta izmērs",
+      "bodyFontSizeOffsetHint": "Regulē tērzēšanas teksta izmēru attiecībā pret noklājumu.",
+      "serifFont": "Serīfu fonts",
+      "serifFontHint": "Izmantot serīfu fontu galvenajam tekstam",
+      "paperTexture": "Papīra tekstūra",
+      "paperTextureHint": "Pievienot rīsa papīra tekstūru fonam",
+      "paperTextureDarkDisabledHint": "Papīra tekstūra nav pieejama nakts tēmās; tā tiks atjaunota gaišajās tēmās saskaņā ar jūsu iestatījumiem",
+      "leavesOverlay": "Saulainais režīms",
+      "leavesOverlayHint": "Iet ārā pasmaigāt zālē (un saulē)"
+    },
+    "fonts": {
+      "followReading": "Sekot lasīšanas fontam",
+      "serifName": "Serīfu",
+      "serifDesc": "Galvenajam tekstam",
+      "sansName": "Bezsērifu",
+      "sansDesc": "Tuvāks sistēmas UI"
+    },
+    "interface": {
+      "system": "Sistēma",
+      "hardwareAcceleration": "Aparatūras akselerācija",
+      "hardwareAccelerationHint": "Izmantot GPU lietotnes logu renderēšanai. Izslēgšana stājas spēkā nākamajā palaišanā un izmanto programmatūras renderēšanu Windows GPU vadītāja sākuma atjaudināšanai.",
+      "sidebar": "Sānpanele",
+      "sessionListSingleLine": "Vienrindas sesiju saraksts",
+      "sessionListSingleLineHint": "Ja šī opcija ir iespējota, katra sesija aizņem vienu rindu. Novietojot pelci virs rindas, parādās darbības labajā pusē, bet nosaukums tiek saīsināts ar daļieniem.",
+      "shortcuts": "Īsgumši",
+      "voiceRecordingShortcut": "Balss ieraksts/sūtīšana",
+      "voiceRecordingShortcutHint": "Kad galvenā tērzēšanas lapa ir aktīva, nospiediet vienreiz, lai sāktu ierakstīšanu, un vēlreiz, lai to pabeigtu un nosūtītu."
+    },
+    "editor": {
+      "title": "Redaktors",
+      "markdownFont": "Fonts",
+      "markdownFontHint": "Noklusējumā izmanto izskata lasīšanas fontu vai izvēlieties specifisku fontu redaktoram.",
+      "markdownContentWidth": "Satura platums",
+      "markdownContentWidthHint": "Kontrolē Markdown rediģēšanas un priekšskatuma teksta maksimālo platumu.",
+      "markdownContentWidthUnlimited": "Pilns",
+      "markdownBodyFontSize": "Teksta izmērs",
+      "markdownBodyFontSizeHint": "Kontrolē pamata izmēru Markdown rediģēšanas un priekšskatuma tekstam.",
+      "markdownHeading1FontSize": "1. virsraksta izmērs",
+      "markdownHeading1FontSizeHint": "Tiek izmantots # virsrakstiem.",
+      "markdownHeading2FontSize": "2. virsraksta izmērs",
+      "markdownHeading2FontSizeHint": "Tiek izmantots ## virsrakstiem.",
+      "markdownHeading3FontSize": "3. virsraksta izmērs",
+      "markdownHeading3FontSizeHint": "Tiek izmantots ### virsrakstiem.",
+      "markdownHeading4FontSize": "4. virsraksta izmērs",
+      "markdownHeading4FontSizeHint": "Tiek izmantots #### virsrakstiem.",
+      "markdownHeading5FontSize": "5. virsraksta izmērs",
+      "markdownHeading5FontSizeHint": "Tiek izmantots ##### virsrakstiem.",
+      "markdownHeading6FontSize": "6. virsraksta izmērs",
+      "markdownHeading6FontSizeHint": "Tiek izmantots ###### virsrakstiem.",
+      "markdownLineHeight": "Līnijas augstums",
+      "markdownLineHeightHint": "Kontrolē vertikālo ritmu redaktorā.",
+      "markdownContentPadding": "Satura atstūme",
+      "markdownContentPaddingHint": "Kontrolē redaktora satura kreisās un labās atstūmi."
+    },
+    "locale": {
+      "title": "Valoda un reģions",
+      "language": "Valoda",
+      "languageHint": "Lapa tiks pārlādēta pēc maiņas",
+      "timezone": "Laika zona",
+      "timezoneHint": "Tiek izmantota atmiņas laika zīmēm, žurnālu ierakstiem u.c.",
+      "zhCN": "简体中文",
+      "zhTW": "繁體中文",
+      "ja": "日本語",
+      "ko": "한국어",
+      "en": "English",
+      "fr": "Français",
+      "de": "Deutsch"
+    },
+    "computerUse": {
+      "title": "Datoriera lietošana",
+      "experimentalWarning": "Datora lietošana ir eksperimentāla un prasa augstu modeļa veiktspēju. Aktivizējiet to tikai tad, ja saprotat riskus. Zināms, ka dažas lietotnes nedarbojas gaidītajā veidā; uzskatiet to par agrīnu priekšskatumu.",
+      "description": "Globāls rīks ar augstām piekļuves tiesībām. Ja tas ir iespējots, tikai galvenais aģents var vadīt datoru Operate sesijās, un tikai viena sesija var to kontrolēt vienlaikīgi.",
+      "enabled": " iespējot datora izmantošanu",
+      "enabledHint": "Noklusējumā izslēgts. Ja tas ir izslēgts, jaunās sesijas neizpauž datora vadības rīku.",
+      "provider": "Piegādātājs",
+      "availability": "Pieejamība",
+      "available": "Pieejams",
+      "unavailable": "Nepieejams",
+      "permissions": "Pieprasīt OS atļaujas",
+      "permissionsHint": "macOS pieprasa pieejamības un ekrāna ieraksta atļaujas. Windows parasti nav nepieciešamas papildu OS atļaujas.",
+      "permissionsStatus": "OS atļaujas",
+      "permissionsEmpty": "Nav papildu atļauju vai statusa vēl nav",
+      "approvals": "Apstiprinātas lietotnes",
+      "approvalsEmpty": "Neviena",
+      "activeSession": "Pašreizējais turētājs",
+      "active": "Aktīvs",
+      "idle": "Dīkstā",
+      "requestPermissions": "Pieprasīt atļaujas",
+      "requestPermissionsFailed": "Atļauju pieprasījums neizdevās",
+      "refresh": "Atjaunot"
+    },
+    "agent": {
+      "title": "Agents",
+      "changeAvatar": "Mainīt",
+      "removeAvatar": "Noņemt avatāru",
+      "avatarRemoved": "Atjaunots noklusējuma avatārs",
+      "agentNameHint": "Kā viņu saukt",
+      "identity": "Identitāte",
+      "identityHint": "Īss apraksts par to, kas šis agents ir un kam viņš ir prasts. Citi agenti izmanto šo, lai viņu atpazītu",
+      "ishiki": "Ishiki",
+      "ishikiHint": "Definē asistenta raksturu, toni un uzvedību. Atsevišķi no Yuan un neietekmē to.",
+      "publicIshiki": "Publiskais Ishiki",
+      "publicIshikiHint": "Privātuma apsvērumu dēļ asistents nevar piekļūt atmiņām, jūsu personīgajai informācijai vai jebkuriem failiem un rīkiem jūsu datorā, sarunājoties ar apmeklētājiem.\nŠeit varat iestatīt asistenta atbildes stilu un vadlīnijas sarunām ar apmeklētājiem.",
+      "chatModel": "Modelis",
+      "chatModelHint": "Sarunām un uzdevumiem izmantotais modelis",
+      "modelUnavailable": "Nepieejams: {model}",
+      "modelUnavailableHint": "Pašreizējais modelis vairs nav pieejams. Izvēlieties citu modeli vai saglabājiet piegādātāja konfigurāciju vēlreiz un atjaunojiet modeļus.",
+      "imageModel": "Attēla modelis",
+      "imageModelHint": "Attēlu ģenerēšanai izmantotais modelis",
+      "ttsVoice": "Balss",
+      "ttsVoiceHint": "Ja nav iestatīts, izmanto globālo noklusējuma balsi",
+      "ttsVoiceDefault": "Sekot globālajam noklusējumam",
+      "addAgent": "Jauns agents",
+      "createTitle": "Jauns agents",
+      "namePlaceholder": "Deviet vārdu",
+      "cancel": "Atcelt",
+      "confirm": "Izveidot",
+      "creating": "Tiek izveidots…",
+      "nameRequired": "Lūdzu, ievadiet vārdu",
+      "created": "{name} izveidots ✿",
+      "createFailed": "Izveide neizdevās",
+      "createTimeout": "Pieprasījuma laiks beidzās, taču agents var būt izveidots fonā. Lūdzu, pārbaudiet sarakstu pirms atkārtošanas",
+      "switched": "Pārslēgts uz {name} ✿",
+      "switchFailed": "Pārslēgšana neizdevās",
+      "deleteBtn": "Dzēst agentu",
+      "deleteTitle1": "Dzēst {name}?",
+      "deleteDesc1": "Tas neatgriežamāli izdzēs visu konfigurāciju, atmiņu un sarunas.",
+      "deleteNext": "Turpināt",
+      "deleteTitle2": "Ievadiet \"{name}\", lai apstiprinātu",
+      "deletePlaceholder": "Ievadiet agenta vārdu",
+      "deleteConfirm": "Dzēst neatgriežamāli",
+      "deleteCancel": "Atcelt",
+      "deleted": "{name} izdzēsts",
+      "deleteFailed": "Dzēšana neizdevās",
+      "setPrimary": "Iestatīt kā galveno",
+      "setPrimaryFailed": "Neizdevās iestatīt galveno",
+      "lastAgent": "Jāsaglabā vismaz viens agents",
+      "yuan": "Yuan",
+      "yuanHint": "\"Yuan\" ir agenta apziņa. Veidojiet savu unikālo pavadoni, balstoties uz šo pamatu.",
+      "tools": {
+        "title": "Rīki",
+        "description": "Rīku maiņa stājas spēkā pēc restartēšanas vai sarunas uzsākšanas. Aktīvās sarunas turpina izmantot rīku kopumu, ar kuru tās tika sākta.",
+        "items": {
+          "automation": {
+            "label": "Automatizācija",
+            "summary": " ļauj agentam veidot plānotus paziņojumus un paplašinājuma darbības"
+          },
+          "beautify": {
+            "label": "Xiao Hua māksla",
+            "summary": "ļauj agentam ģenerēt dokumentu vākus un estētiskus uzlabojumus"
+          },
+          "browser": {
+            "label": "Pretraucētājs",
+            "summary": "vadīt headless pārlūku, lai pārvietotos pa tīmekļa lapām"
+          },
+          "cron": {
+            "label": "Plānotie uzdevumi",
+            "summary": "automātiski izpildīt uzdevumus norādītos laikos"
+          },
+          "dm": {
+            "label": "Tiešā ziņa",
+            "summary": "sūtīt tiešu ziņu citam agentam"
+          },
+          "install_skill": {
+            "label": "Instalēt prasmi",
+            "summary": "instalēt jaunas prasmes no GitHub vai prasmes bibliotēkas"
+          },
+          "office": {
+            "label": "Office",
+            "summary": "Atļaujiet agentam lasīt dokumentus un konvertēt HTML PDF formātā"
+          },
+          "session": {
+            "label": "Sesiju sadarbība",
+            "summary": "Saraksta un lasa citas sesijas; sūta ziņojumus vai izveido sesijas, izmantojot apstiprinājuma kartes"
+          },
+          "update_settings": {
+            "label": "Atjaunināt iestatījumus",
+            "summary": "Atļaujiet agentam mainīt lietotnes konfigurāciju"
+          },
+          "workflow": {
+            "label": "Darba plūme",
+            "summary": "Atļaujiet agentam organizēt daudzagentu darba plūmes skriptus kā fona uzdevumus"
+          }
+        }
+      },
+      "generatingPreview": "Ģenerē priekšskatījumu",
+      "exportAgent": "Eksportēt agentu",
+      "generatingCardPreview": "Ģenerē tēla kartes priekšskatījumu",
+      "exportedTo": "Eksportēts uz {path}"
+    },
+    "general": {
+      "title": "Vispārējo",
+      "startup": {
+        "title": "Paleiktšana un fons"
+      },
+      "launchAtLogin": "Palekt pie pierakstīšanās",
+      "keepAwake": "Turpināt darbu, kad ekrāns ir bloķēts",
+      "quickChat": {
+        "title": "Ātrā čats",
+        "shortcut": "Atvēršanas shortcut",
+        "shortcutHint": "Noklikšķiniet un nospiediet jaunu tastatūras kombināciju. Esc atceļ ierakstīšanu.",
+        "reuseTimeout": "Saglabāt veco ievadi",
+        "reuseTimeoutHint": "Ja mini logs ir slēpts šo laiku, shortcut atvērs jaunu ievadi.",
+        "minutes": "min",
+        "recording": "Nospiediet shortcut...",
+        "restoreDefault": "Atjaunot noklājumu",
+        "registrationFailed": "Shortcut jau tiek izmantots"
+      },
+      "notifications": {
+        "title": "Paziņojumi",
+        "chatCompletion": "Čata atbildes pabeigšana",
+        "scheduledTaskCompletion": "Plānotā uzdevuma pabeigšana",
+        "patrolCompletion": "Patrulēšanas pabeigšana",
+        "never": "Nekad",
+        "whenUnfocused": "Kad Bit Jarvis nav fokusā",
+        "whenSessionUnfocused": "Kad pabeigtais čats nav fokusā",
+        "always": "Vienmēr"
+      }
+    },
+    "about": {
+      "title": "Par viņiem",
+      "tagline": "Asistents jūsu datorā ar lielu atmiņu.",
+      "license": "Licence",
+      "copyright": "Autortiesības",
+      "licenseToggle": "Licences pilns teksts",
+      "updateAvailable": "Pieejama jauna versija: v{version}",
+      "updateDownload": "Lejupielādēt",
+      "updateChecking": "Pārbauda atjauninājumus…",
+      "updateDownloading": "{agentName} sagatav jaunas mājas",
+      "updateReadyInstall": "v{version} ir gatava instalēšanai",
+      "updateInstalling": "Instalē atjauninājums. Bit Jarvis automātiski restartēs…",
+      "updateInstallManualHint": "Instalēšana notiks pēc restartēšanas; izejot no programmas, instalēšana automātiski nenotiks",
+      "updateInstall": "Restartēt, lai atjauninātu",
+      "updateInstallNow": "Restartēt un atjaunināt tūlīt",
+      "updateApply": "Atjaunināt",
+      "updateApplyAutoHint": "Ja izvēlaties šo izlaist, atjauninājums tiks piemērs automātiski nākamajā palaišanā",
+      "trainStickerTitle": "Pieejama jauna versija",
+      "trainStickerDownloading": "Lejupielādē {percent}%",
+      "trainStickerApplying": "Pielieto atjauninājumu…",
+      "shellStickerTitle": "Pieejams platformas atjauninājums, nepieciešams restartēt",
+      "shellStickerTitleBlocking": "Šis atjauninājums ir obligāts, lai turpinātu saņemt jaunās versijas",
+      "fallbackStickerTitle": "Versijai {fromVersion} vairākas reizes neizdevās startēt, tā tika atgriezta uz {toVersion}. Problēmātiskā versija ir novietota karantīnē un automātiski netiks mēģināta vēlreiz.",
+      "fallbackStickerAckLabel": "Saprata",
+      "updateHistoryTitle": "Atjauninājumu vēsture",
+      "updateHistorySubtitle": "5 pēdējās publicētās versijas",
+      "updateHistoryLoading": "Lādē atjauninājumu vēsturi…",
+      "updateHistoryOffline": "Izlaides vietne nav pieejama. Rāda šajā lietotnē saglabāto versiju.",
+      "updateHistoryPartial": "Šobrīd tikai dažām publicētajām versijām ir pieejamas piezīmes.",
+      "updateHistoryUnavailable": "Atjauninājumu vēsture pagaidām nav pieejama. Lūdzu, mēģiniet vēlreiz vēlāk.",
+      "updateProgress": "{percent}%",
+      "updateError": "Atjauninājuma pārbaude neizdevās",
+      "updateLatest": "Jūsu versija ir aktuāla",
+      "updateLatestCheckedAt": "Aktuāli (pēdējā pārbaude {time})",
+      "updateManifestReleasedAt": "Plauktas manifests izdots {date}",
+      "updateManifestReleasedAtViaMirror": "Plauktas manifests izdots {date} (caur rezerves avotu)",
+      "updateCheckBtn": "Pārbaudīt atjauninājumus",
+      "updateRetryBtn": "Mēģināt vēlreiz",
+      "updateNeedInstall": "Lūdzu, vispirms pārvietojiet Bit Jarvis mapnē Applications",
+      "updateDiskSpace": "Nepietiekamā diska vieta, lai lejupielādētu atjauninājumu",
+      "updateDigestCta": "Kas ir jauns šajā atjauninājumā",
+      "updateDigestTitle": "Kas ir jauns šajā atjauninājumā",
+      "updateDigestClose": "Aizvērt",
+      "updateDigestKind": {
+        "feature": "Funkcija",
+        "fix": "Labojums",
+        "improvement": "Uzlabojums",
+        "migration": "Migrācija"
+      },
+      "launchAtLogin": "Palaistīt pieslēgšanās laikā",
+      "keepAwake": "Turpināt darbu, kad ierīce ir bloķēta"
+    }
+  },
+  "askUser": {
+    "cardTitle": "Jarvis sagaida jūsu atbildi",
+    "head": "Jautājums",
+    "submit": "Iesniegt",
+    "customLabel": "Neviens neder?",
+    "customPlaceholder": "Ierakstiet savu atbildi…",
+    "selectedPrefix": "Izvēlēts: ",
+    "rejectedLabel": "Attecēja atbildēt",
+    "noAnswerLabel": "Bez atbildes",
+    "answer": "Lietotājs izvēlējās \"{answer}\".",
+    "declined": "Lietotājs atteicās atbildēt. Izlemiet paši, balstoties uz to, ko zinat, un turpiniet.",
+    "noReply": "Uz jautājumu neatbildēja ({reason}). Izlemiet paši un turpiniet.",
+    "outcomeAborted": "sesija pārtraukta",
+    "outcomeTimeout": "laiks beidzās",
+    "unavailable": "ask_user nav pieejams: šī saruna nevar interaktīvi sasniegt lietotāju. Izlemiet paši un turpiniet.",
+    "invalidParams": "ask_user nepieciešams jautājums un {min}-{max} savstarpēji izslēdzošas opcijas."
+  },
+  "automation": {
+    "newPrompt": ""
   }
 }

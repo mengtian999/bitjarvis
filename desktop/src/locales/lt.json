@@ -3,5 +3,28 @@
     "endonym": "Lietuvių",
     "englishName": "Lithuanian",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis laukia jūsų atsakymo",
+    "head": "Klausimas",
+    "submit": "Siųsti",
+    "customLabel": "Nė vienas netinka?",
+    "customPlaceholder": "Parašykite savo atsakymą…",
+    "selectedPrefix": "Pasirinkta: ",
+    "rejectedLabel": "Atsisakė atsakyti",
+    "noAnswerLabel": "Be atsakymo",
+    "answer": "Vartotojas pasirinko \"{answer}\".",
+    "declined": "Vartotojas atsisakė atsakyti. Nuspręskite patys, remdamiesi tuo, ką žinote, ir tęskite.",
+    "noReply": "Klausimas liko be atsakymo ({reason}). Nuspręskite patys ir tęskite.",
+    "outcomeAborted": "seansas nutrauktas",
+    "outcomeTimeout": "baigėsi laikas",
+    "unavailable": "ask_user neprieinamas: šis pokalbis negali interaktyviai pasiekti vartotojo. Nuspręskite patys ir tęskite.",
+    "invalidParams": "ask_user reikia klausimo ir {min}-{max} tarpusavyje nesuderinamų parinkčių."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "Deze afbeeldingsvoorweergave is bijgewerkt. Klik om te openen in de nieuwe viewer.",
   "preview.coverLayoutSaveFailed": "Coverindeling opslaan mislukt. Het bestand is mogelijk extern gewijzigd.",
   "preview.coverDeleted": "Cover verwijderd.",
-  "preview.coverDeleteFailed": "Cover verwijderen mislukt. Het bestand is mogelijk extern gewijzigd."
+  "preview.coverDeleteFailed": "Cover verwijderen mislukt. Het bestand is mogelijk extern gewijzigd.",
+  "askUser": {
+    "cardTitle": "Jarvis heeft je input nodig",
+    "head": "Vraag",
+    "submit": "Versturen",
+    "customLabel": "Past geen van deze opties?",
+    "customPlaceholder": "Typ je antwoord…",
+    "selectedPrefix": "Geselecteerd: ",
+    "rejectedLabel": "Weigerde te antwoorden",
+    "noAnswerLabel": "Niet beantwoord",
+    "answer": "De gebruiker koos \"{answer}\".",
+    "declined": "De gebruiker weigerde te antwoorden. Beslis zelf op basis van wat je weet en ga door.",
+    "noReply": "De vraag bleef onbeantwoord ({reason}). Beslis zelf op basis van wat je weet en ga door.",
+    "outcomeAborted": "sessie afgebroken",
+    "outcomeTimeout": "time-out",
+    "unavailable": "ask_user is niet beschikbaar: dit gesprek kan de gebruiker niet interactief bereiken. Beslis zelf en ga door.",
+    "invalidParams": "ask_user heeft een vraag en {min}-{max} wederzijds uitsluitende opties nodig."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

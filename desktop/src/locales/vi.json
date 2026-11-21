@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "Xem trước ảnh này đã được nâng cấp. Nhấp để mở trong trình xem mới.",
   "preview.coverLayoutSaveFailed": "Lưu bố cục bìa thất bại. Tệp có thể đã bị thay đổi từ bên ngoài.",
   "preview.coverDeleted": "Đã xóa bìa.",
-  "preview.coverDeleteFailed": "Xóa bìa thất bại. Tệp có thể đã bị thay đổi từ bên ngoài."
+  "preview.coverDeleteFailed": "Xóa bìa thất bại. Tệp có thể đã bị thay đổi từ bên ngoài.",
+  "askUser": {
+    "cardTitle": "Jarvis cần bạn trả lời",
+    "head": "Câu hỏi",
+    "submit": "Gửi",
+    "customLabel": "Không lựa chọn nào phù hợp?",
+    "customPlaceholder": "Nhập câu trả lời của bạn…",
+    "selectedPrefix": "Đã chọn: ",
+    "rejectedLabel": "Từ chối trả lời",
+    "noAnswerLabel": "Chưa trả lời",
+    "answer": "Người dùng đã chọn \"{answer}\".",
+    "declined": "Người dùng từ chối trả lời. Hãy tự quyết định dựa trên những gì bạn biết và tiếp tục.",
+    "noReply": "Câu hỏi chưa được trả lời ({reason}). Hãy tự quyết định dựa trên những gì bạn biết và tiếp tục.",
+    "outcomeAborted": "phiên bị hủy",
+    "outcomeTimeout": "hết thời gian",
+    "unavailable": "ask_user không khả dụng: cuộc trò chuyện này không thể liên hệ với người dùng theo kiểu tương tác. Hãy tự quyết định và tiếp tục.",
+    "invalidParams": "ask_user cần một câu hỏi và {min}-{max} lựa chọn loại trừ lẫn nhau."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

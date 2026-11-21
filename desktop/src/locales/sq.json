@@ -3,5 +3,28 @@
     "endonym": "Shqip",
     "englishName": "Albanian",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis ka nevojë për përgjigjen tuaj",
+    "head": "Pyetje",
+    "submit": "Dërgo",
+    "customLabel": "Asgjë nuk ju përshtatet?",
+    "customPlaceholder": "Shkruani përgjigjen tuaj…",
+    "selectedPrefix": "Përzgjedhur: ",
+    "rejectedLabel": "Refuzoi të përgjigjej",
+    "noAnswerLabel": "Pa përgjigje",
+    "answer": "Përdoruesi zgjodhi \"{answer}\".",
+    "declined": "Përdoruesi refuzoi të përgjigjej. Vendos vetë në bazë të asaj që dini dhe vazhdo.",
+    "noReply": "Pyetja mbeti pa përgjigje ({reason}). Vendos vetë dhe vazhdo.",
+    "outcomeAborted": "seanca u ndërpre",
+    "outcomeTimeout": "koha mbaroi",
+    "unavailable": "ask_user nuk është i disponueshëm: kjo bisedë nuk mund t'i dalë përdoruesit në ndihmë në mënyrë interaktive. Vendos vetë dhe vazhdo.",
+    "invalidParams": "ask_user kërkon një pyetje dhe {min}-{max} opsione reciproke ekskluzive."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

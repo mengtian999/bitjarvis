@@ -3878,5 +3878,22 @@
     "slowBootCopied": "Kopieret",
     "slowBootDismiss": "Vis ikke igen",
     "slowBootClose": "Luk"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis har brug for dit svar",
+    "head": "Spørgsmål",
+    "submit": "Send",
+    "customLabel": "Passer ingen af disse?",
+    "customPlaceholder": "Skriv dit svar…",
+    "selectedPrefix": "Valgt: ",
+    "rejectedLabel": "Nægtede at svare",
+    "noAnswerLabel": "Ikke besvaret",
+    "answer": "Brugeren valgte \"{answer}\".",
+    "declined": "Brugeren nægtede at svare. Beslut selv ud fra, hvad du ved, og fortsæt.",
+    "noReply": "Spørgsmålet blev ikke besvaret ({reason}). Beslut selv ud fra, hvad du ved, og fortsæt.",
+    "outcomeAborted": "session afbrudt",
+    "outcomeTimeout": "tidsfrist udløbet",
+    "unavailable": "ask_user er ikke tilgængelig: denne samtale kan ikke nå brugeren interaktivt. Beslut selv og fortsæt.",
+    "invalidParams": "ask_user kræver et spørgsmål og {min}-{max} indbyrdes udelukkende valgmuligheder."
   }
 }

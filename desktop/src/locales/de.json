@@ -591,18 +591,18 @@
   },
   "welcome": {
     "guide": {
-        "title": "Schnellstart",
-        "itemChat": "Beschreiben Sie Ihre Aufgabe – der Agent erledigt sie mit Modellen und Werkzeugen.",
-        "itemModels": "Integrierte Modelle funktionieren sofort. In den Einstellungen können Sie auch eigene APIs oder lokale Modelle verbinden.",
-        "itemWorkspace": "Wählen Sie einen Ordner als Arbeitsverzeichnis des Agenten.",
-        "start": "Loslegen",
-        "dismiss": "Nicht mehr anzeigen",
-        "modelSetupTitle": "Richten Sie ein Modell ein, um zu chatten",
-        "modelSetupBody": "Das integrierte Modell ist noch nicht bereit (offline oder Gateway nicht erreichbar). Wiederholen Sie den Vorgang, verbinden Sie Ihre eigene API oder verwenden Sie ein lokales Modell.",
-        "modelSetupAction": "Modelleinstellungen öffnen",
-        "modelSetupDismiss": "Verstanden",
-        "privacyNotice": "Chats werden vom aktuellen Modellanbieter verarbeitet. Sie können den Anbieter in den Einstellungen ändern.",
-        "privacyOk": "Verstanden"
+      "title": "Schnellstart",
+      "itemChat": "Beschreiben Sie Ihre Aufgabe – der Agent erledigt sie mit Modellen und Werkzeugen.",
+      "itemModels": "Integrierte Modelle funktionieren sofort. In den Einstellungen können Sie auch eigene APIs oder lokale Modelle verbinden.",
+      "itemWorkspace": "Wählen Sie einen Ordner als Arbeitsverzeichnis des Agenten.",
+      "start": "Loslegen",
+      "dismiss": "Nicht mehr anzeigen",
+      "modelSetupTitle": "Richten Sie ein Modell ein, um zu chatten",
+      "modelSetupBody": "Das integrierte Modell ist noch nicht bereit (offline oder Gateway nicht erreichbar). Wiederholen Sie den Vorgang, verbinden Sie Ihre eigene API oder verwenden Sie ein lokales Modell.",
+      "modelSetupAction": "Modelleinstellungen öffnen",
+      "modelSetupDismiss": "Verstanden",
+      "privacyNotice": "Chats werden vom aktuellen Modellanbieter verarbeitet. Sie können den Anbieter in den Einstellungen ändern.",
+      "privacyOk": "Verstanden"
     },
     "messages": [
       "Was brauchst du? Überlass es {name}",
@@ -2612,7 +2612,9 @@
     }
   },
   "onboarding": {
-    "providerOnly": { "skip": "Vorerst überspringen" },
+    "providerOnly": {
+      "skip": "Vorerst überspringen"
+    },
     "error": "Etwas ist schiefgelaufen. Versuche es erneut.",
     "welcome": {
       "title": "Hi, ich bin {name} ✿",
@@ -3613,7 +3615,7 @@
   "error.fsNotFound": "Datei nicht gefunden",
   "error.fsCopyFailed": "Kopieren der Datei fehlgeschlagen",
   "error.wsDisconnected": "Verbindung verloren",
-  "error.fetchTimeout": "Abruf-Zeitlimit ({sec} s): {url}",
+  "error.fetchTimeout": "Zeitüberschreitung der Anfrage",
   "error.fetchServerError": "Serverfehler",
   "error.ipcFailed": "Interner Kommunikationsfehler",
   "error.renderCrash": "Anzeigefehler",
@@ -3878,5 +3880,21 @@
     "slowBootDismiss": "Nicht mehr anzeigen",
     "slowBootClose": "Schließen"
   },
-  "error.fetchTimeout": "Zeitüberschreitung der Anfrage"
+  "askUser": {
+    "cardTitle": "Jarvis braucht deine Eingabe",
+    "head": "Frage",
+    "submit": "Absenden",
+    "customLabel": "Passt keine davon?",
+    "customPlaceholder": "Tippe deine Antwort…",
+    "selectedPrefix": "Ausgewählt: ",
+    "rejectedLabel": "Antwort abgelehnt",
+    "noAnswerLabel": "Nicht beantwortet",
+    "answer": "Der Nutzer hat \"{answer}\" gewählt.",
+    "declined": "Der Nutzer hat abgelehnt zu antworten. Entscheide selbst anhand deines Wissens und fahre fort.",
+    "noReply": "Die Frage wurde nicht beantwortet ({reason}). Entscheide selbst anhand deines Wissens und fahre fort.",
+    "outcomeAborted": "Sitzung abgebrochen",
+    "outcomeTimeout": "Zeitüberschreitung",
+    "unavailable": "ask_user ist nicht verfügbar: in dieser Unterhaltung kann der Nutzer nicht interaktiv erreicht werden. Entscheide selbst und fahre fort.",
+    "invalidParams": "ask_user benötigt eine Frage und {min}-{max} sich gegenseitig ausschließende Optionen."
+  }
 }

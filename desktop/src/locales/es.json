@@ -3878,5 +3878,22 @@
     "slowBootCopied": "Copiado",
     "slowBootDismiss": "No volver a mostrar",
     "slowBootClose": "Cerrar"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis necesita tu respuesta",
+    "head": "Pregunta",
+    "submit": "Enviar",
+    "customLabel": "¿Ninguna encaja?",
+    "customPlaceholder": "Escribe tu respuesta…",
+    "selectedPrefix": "Seleccionado: ",
+    "rejectedLabel": "Rechazó responder",
+    "noAnswerLabel": "Sin respuesta",
+    "answer": "El usuario eligió \"{answer}\".",
+    "declined": "El usuario rechazó responder. Decide por tu cuenta con lo que sabes y continúa.",
+    "noReply": "La pregunta quedó sin respuesta ({reason}). Decide por tu cuenta con lo que sabes y continúa.",
+    "outcomeAborted": "sesión abortada",
+    "outcomeTimeout": "tiempo agotado",
+    "unavailable": "ask_user no está disponible: esta conversación no puede contactar al usuario de forma interactiva. Decide por tu cuenta y continúa.",
+    "invalidParams": "ask_user necesita una pregunta y {min}-{max} opciones mutuamente excluyentes."
   }
 }

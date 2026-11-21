@@ -3,5 +3,28 @@
     "endonym": "Македонски",
     "englishName": "Macedonian",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis има потреба од вашиот одговор",
+    "head": "Прашање",
+    "submit": "Прати",
+    "customLabel": "Ништо не одговара?",
+    "customPlaceholder": "Напишете го вашиот одговор…",
+    "selectedPrefix": "Избрано: ",
+    "rejectedLabel": "Одби да одговори",
+    "noAnswerLabel": "Без одговор",
+    "answer": "Корисникот избра \"{answer}\".",
+    "declined": "Корисникот одби да одговори. Одлучете сами врз основа на она што го знаете и продолжете.",
+    "noReply": "Прашањето остана без одговор ({reason}). Одлучете сами и продолжете.",
+    "outcomeAborted": "сесијата е прекината",
+    "outcomeTimeout": "истече времето",
+    "unavailable": "ask_user не е достапен: овој разговор не може интерактивно да го достигне корисникот. Одлучете сами и продолжете.",
+    "invalidParams": "ask_user бара прашање и {min}-{max} меѓусебно исклучувачки опции."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

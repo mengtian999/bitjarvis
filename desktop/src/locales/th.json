@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "พรีวิวรูปภาพนี้ได้รับการอัปเกรด คลิกเพื่อเปิดในโปรแกรมดูใหม่",
   "preview.coverLayoutSaveFailed": "บันทึกเลย์เอาต์หน้าปกไม่สำเร็จ ไฟล์อาจถูกแก้ไขจากภายนอก",
   "preview.coverDeleted": "เอาหน้าปกออกแล้ว",
-  "preview.coverDeleteFailed": "เอาหน้าปกออกไม่สำเร็จ ไฟล์อาจถูกแก้ไขจากภายนอก"
+  "preview.coverDeleteFailed": "เอาหน้าปกออกไม่สำเร็จ ไฟล์อาจถูกแก้ไขจากภายนอก",
+  "askUser": {
+    "cardTitle": "Jarvis ต้องการคำตอบจากคุณ",
+    "head": "คำถาม",
+    "submit": "ส่ง",
+    "customLabel": "ไม่มีตัวเลือกใดตรงไหม?",
+    "customPlaceholder": "พิมพ์คำตอบของคุณ…",
+    "selectedPrefix": "ที่เลือก: ",
+    "rejectedLabel": "ปฏิเสธที่จะตอบ",
+    "noAnswerLabel": "ยังไม่ได้ตอบ",
+    "answer": "ผู้ใช้เลือก \"{answer}\"",
+    "declined": "ผู้ใช้ปฏิเสธที่จะตอบ จงตัดสินใจเองจากสิ่งที่ทราบและดำเนินการต่อ",
+    "noReply": "คำถามไม่ได้รับคำตอบ ({reason}) จงตัดสินใจเองจากสิ่งที่ทราบและดำเนินการต่อ",
+    "outcomeAborted": "เซสชันถูกยกเลิก",
+    "outcomeTimeout": "หมดเวลา",
+    "unavailable": "ask_user ไม่พร้อมใช้งาน: บทสนทนานี้ไม่สามารถติดต่อผู้ใช้แบบโต้ตอบได้ จงตัดสินใจเองและดำเนินการต่อ",
+    "invalidParams": "ask_user ต้องการคำถาและ {min}-{max} ตัวเลือกที่เลือกร่วมกันไม่ได้"
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

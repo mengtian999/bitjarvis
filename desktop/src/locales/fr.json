@@ -591,18 +591,18 @@
   },
   "welcome": {
     "guide": {
-        "title": "Prise en main",
-        "itemChat": "Décrivez votre tâche et l'agent utilisera modèles et outils pour la réaliser.",
-        "itemModels": "Les modèles intégrés fonctionnent immédiatement. Vous pouvez aussi connecter votre propre API ou des modèles locaux dans les paramètres.",
-        "itemWorkspace": "Choisissez un dossier comme répertoire de travail de l'agent.",
-        "start": "Commencer",
-        "dismiss": "Ne plus afficher",
-        "modelSetupTitle": "Configurez un modèle pour discuter",
-        "modelSetupBody": "Le modèle intégré n'est pas encore prêt (hors ligne ou passerelle injoignable). Réessayez, connectez votre propre API ou utilisez un modèle local.",
-        "modelSetupAction": "Ouvrir les paramètres du modèle",
-        "modelSetupDismiss": "Compris",
-        "privacyNotice": "Les conversations sont traitées par le fournisseur de modèle actuel. Vous pouvez changer de fournisseur dans les paramètres.",
-        "privacyOk": "Compris"
+      "title": "Prise en main",
+      "itemChat": "Décrivez votre tâche et l'agent utilisera modèles et outils pour la réaliser.",
+      "itemModels": "Les modèles intégrés fonctionnent immédiatement. Vous pouvez aussi connecter votre propre API ou des modèles locaux dans les paramètres.",
+      "itemWorkspace": "Choisissez un dossier comme répertoire de travail de l'agent.",
+      "start": "Commencer",
+      "dismiss": "Ne plus afficher",
+      "modelSetupTitle": "Configurez un modèle pour discuter",
+      "modelSetupBody": "Le modèle intégré n'est pas encore prêt (hors ligne ou passerelle injoignable). Réessayez, connectez votre propre API ou utilisez un modèle local.",
+      "modelSetupAction": "Ouvrir les paramètres du modèle",
+      "modelSetupDismiss": "Compris",
+      "privacyNotice": "Les conversations sont traitées par le fournisseur de modèle actuel. Vous pouvez changer de fournisseur dans les paramètres.",
+      "privacyOk": "Compris"
     },
     "messages": [
       "De quoi avez-vous besoin ? Laissez {name} s'en occuper",
@@ -2612,7 +2612,9 @@
     }
   },
   "onboarding": {
-    "providerOnly": { "skip": "Passer pour le moment" },
+    "providerOnly": {
+      "skip": "Passer pour le moment"
+    },
     "error": "Quelque chose s'est mal passé. Réessayez.",
     "welcome": {
       "title": "Salut, je suis {name} ✿",
@@ -3613,7 +3615,7 @@
   "error.fsNotFound": "Fichier introuvable",
   "error.fsCopyFailed": "Échec de la copie du fichier",
   "error.wsDisconnected": "Connexion perdue",
-  "error.fetchTimeout": "Délai dépassé pour la récupération ({sec} s) : {url}",
+  "error.fetchTimeout": "Délai de requête dépassé",
   "error.fetchServerError": "Erreur du serveur",
   "error.ipcFailed": "Erreur de communication interne",
   "error.renderCrash": "Erreur d'affichage",
@@ -3878,5 +3880,21 @@
     "slowBootDismiss": "Ne plus afficher",
     "slowBootClose": "Fermer"
   },
-  "error.fetchTimeout": "Délai de requête dépassé"
+  "askUser": {
+    "cardTitle": "Jarvis a besoin de votre réponse",
+    "head": "Question",
+    "submit": "Envoyer",
+    "customLabel": "Aucune option ne convient ?",
+    "customPlaceholder": "Saisissez votre réponse…",
+    "selectedPrefix": "Sélectionné : ",
+    "rejectedLabel": "A refusé de répondre",
+    "noAnswerLabel": "Sans réponse",
+    "answer": "L'utilisateur a choisi \"{answer}\".",
+    "declined": "L'utilisateur a refusé de répondre. Décidez par vous-même à partir de ce que vous savez et continuez.",
+    "noReply": "La question est restée sans réponse ({reason}). Décidez par vous-même à partir de ce que vous savez et continuez.",
+    "outcomeAborted": "session interrompue",
+    "outcomeTimeout": "délai dépassé",
+    "unavailable": "ask_user n'est pas disponible : cette conversation ne peut pas joindre l'utilisateur de manière interactive. Décidez par vous-même et continuez.",
+    "invalidParams": "ask_user nécessite une question et {min}-{max} options mutuellement exclusives."
+  }
 }

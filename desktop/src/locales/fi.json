@@ -831,5 +831,28 @@
   "preview.legacyImageUpgrade": "Tämä kuvan esikatselu on päivitetty. Napsauta avataksesi uudessa katselimessa.",
   "preview.coverLayoutSaveFailed": "Kannen asettelun tallennus epäonnistui. Tiedostoa on saatettu muokata ulkopuolisesti.",
   "preview.coverDeleted": "Kanne poistettu.",
-  "preview.coverDeleteFailed": "Kannen poisto epäonnistui. Tiedostoa on saatettu muokata ulkopuolisesti."
+  "preview.coverDeleteFailed": "Kannen poisto epäonnistui. Tiedostoa on saatettu muokata ulkopuolisesti.",
+  "askUser": {
+    "cardTitle": "Jarvis kaipaa vastustasi",
+    "head": "Kysymys",
+    "submit": "Lähetä",
+    "customLabel": "Eikö mikään sopi?",
+    "customPlaceholder": "Kirjoita vastauksesi…",
+    "selectedPrefix": "Valittu: ",
+    "rejectedLabel": "Kieltäytyi vastaamasta",
+    "noAnswerLabel": "Vastaamatta",
+    "answer": "Käyttäjä valitsi \"{answer}\".",
+    "declined": "Käyttäjä kieltäytyi vastaamasta. Päätä itse tietosi perusteella ja jatka.",
+    "noReply": "Kysymys jäi vastaamatta ({reason}). Päätä itse tietosi perusteella ja jatka.",
+    "outcomeAborted": "istunto keskeytetty",
+    "outcomeTimeout": "aikakatkaisu",
+    "unavailable": "ask_user ei ole käytettävissä: tämä keskustelu ei voi ottaa yhteyttä käyttäjään interaktiivisesti. Päätä itse ja jatka.",
+    "invalidParams": "ask_user tarvitsee kysymyksen ja {min}-{max} toisiaan poissulkevaa vaihtoehtoa."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

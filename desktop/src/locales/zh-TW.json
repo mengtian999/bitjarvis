@@ -146,7 +146,7 @@
   "sidebar": {
     "im": "訊息",
     "cyberEgg": "賽博雞蛋",
-    "cyberEggHint": "在瀏覽器中開啟網頁版賽博雞蛋",
+    "cyberEggHint": "在應用程式內建瀏覽器視窗中開啟賽博雞蛋",
     "title": "對話",
     "newChat": "新對話",
     "collapse": "收起側邊欄",
@@ -591,18 +591,18 @@
   },
   "welcome": {
     "guide": {
-        "title": "快速上手",
-        "itemChat": "描述你的任務，Agent 會調用模型與工具自動完成。",
-        "itemModels": "內建模型開箱即用，也可在設定中接入自己的 API 或本地模型。",
-        "itemWorkspace": "選擇資料夾作為 Agent 的工作目錄。",
-        "start": "開始體驗",
-        "dismiss": "不再顯示",
-        "modelSetupTitle": "設定模型以開始對話",
-        "modelSetupBody": "內建模型尚未就緒（可能離線或閘道無法連線）。可重試、接入自己的 API，或使用本地模型。",
-        "modelSetupAction": "開啟模型設定",
-        "modelSetupDismiss": "知道了",
-        "privacyNotice": "對話由目前模型供應商處理，可在設定中更換供應商。",
-        "privacyOk": "知道了"
+      "title": "快速上手",
+      "itemChat": "描述你的任務，Agent 會調用模型與工具自動完成。",
+      "itemModels": "內建模型開箱即用，也可在設定中接入自己的 API 或本地模型。",
+      "itemWorkspace": "選擇資料夾作為 Agent 的工作目錄。",
+      "start": "開始體驗",
+      "dismiss": "不再顯示",
+      "modelSetupTitle": "設定模型以開始對話",
+      "modelSetupBody": "內建模型尚未就緒（可能離線或閘道無法連線）。可重試、接入自己的 API，或使用本地模型。",
+      "modelSetupAction": "開啟模型設定",
+      "modelSetupDismiss": "知道了",
+      "privacyNotice": "對話由目前模型供應商處理，可在設定中更換供應商。",
+      "privacyOk": "知道了"
     },
     "messages": [
       "要做什麼，交給 {name} 吧",
@@ -2612,7 +2612,9 @@
     }
   },
   "onboarding": {
-    "providerOnly": { "skip": "略過，稍後再設定" },
+    "providerOnly": {
+      "skip": "略過，稍後再設定"
+    },
     "error": "操作失敗，請重試",
     "welcome": {
       "title": "你好，我是 {name} ✿",
@@ -3871,5 +3873,22 @@
     "slowBootCopied": "已複製",
     "slowBootDismiss": "不再提示",
     "slowBootClose": "關閉"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis 需要你的回覆",
+    "head": "提問",
+    "submit": "送出",
+    "customLabel": "都不符合嗎？",
+    "customPlaceholder": "輸入你的回答…",
+    "selectedPrefix": "已選：",
+    "rejectedLabel": "拒絕回答",
+    "noAnswerLabel": "未回答",
+    "answer": "使用者選擇了「{answer}」。",
+    "declined": "使用者拒絕回答。請依據已知資訊自行判斷並繼續。",
+    "noReply": "問題未獲得回答（{reason}）。請依據已知資訊自行判斷並繼續。",
+    "outcomeAborted": "工作階段已中止",
+    "outcomeTimeout": "已逾時",
+    "unavailable": "ask_user 無法使用：此對話無法以互動方式聯絡使用者。請自行判斷並繼續。",
+    "invalidParams": "ask_user 需要一個問題與 {min}-{max} 個互斥的選項。"
   }
 }

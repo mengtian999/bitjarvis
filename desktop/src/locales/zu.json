@@ -3,5 +3,28 @@
     "endonym": "isiZulu",
     "englishName": "Zulu",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis idinga impendulo yakho",
+    "head": "Umbuzo",
+    "submit": "Thumela",
+    "customLabel": "Akukho okufanele?",
+    "customPlaceholder": "Bhala impendulo yakho…",
+    "selectedPrefix": "Okukhethiwe: ",
+    "rejectedLabel": "Wenqaba ukuphendula",
+    "noAnswerLabel": "Akuphendulwanga",
+    "answer": "Umsebenzisi ukhethe \"{answer}\".",
+    "declined": "Umsebenzisi wenqaba ukuphendula. Thatha isinqumo ngokwakho ngokobukhona bese uqhubeka.",
+    "noReply": "Umbuzo awuphendulwanga ({reason}). Thatha isinqumo ngokwakho bese uqhubeka.",
+    "outcomeAborted": "iseshini yakhanselwa",
+    "outcomeTimeout": "isikhathi siphelile",
+    "unavailable": "ask_user ayitholakali: lengxoxo ayikwazi ukufinyelela kumsebenzisi ngokuxhumana. Thatha isinqumo ngokwakho bese uqhubeka.",
+    "invalidParams": "I-ask_user idinga umbuzo nezinketho ezingu-{min}-{max} ezingahlanganwa."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

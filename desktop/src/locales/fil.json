@@ -3878,5 +3878,22 @@
     "slowBootCopied": "Nakopya na",
     "slowBootDismiss": "Huwag nang ipakita muli",
     "slowBootClose": "Isara"
+  },
+  "askUser": {
+    "cardTitle": "Kailangan ng Jarvis ang sagot mo",
+    "head": "Tanong",
+    "submit": "Isumite",
+    "customLabel": "Wala bang tugma?",
+    "customPlaceholder": "I-type ang sagot mo…",
+    "selectedPrefix": "Napili: ",
+    "rejectedLabel": "Tumangging sumagot",
+    "noAnswerLabel": "Hindi nasagot",
+    "answer": "Pumili ang user ng \"{answer}\".",
+    "declined": "Tumanggi ang user na sumagot. Magpasya ka sa sarili mo batay sa alam mo at magpatuloy.",
+    "noReply": "Hindi nasagot ang tanong ({reason}). Magpasya ka sa sarili mo batay sa alam mo at magpatuloy.",
+    "outcomeAborted": "binuwag ang session",
+    "outcomeTimeout": "lumampas sa oras",
+    "unavailable": "Hindi available ang ask_user: hindi maaabot nang interactive ang user sa usapang ito. Magpasya ka sa sarili mo at magpatuloy.",
+    "invalidParams": "Kailangan ng ask_user ng tanong at {min}-{max} magkakahiwalay na opsyon."
   }
 }

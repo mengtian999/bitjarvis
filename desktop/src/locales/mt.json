@@ -3,5 +3,28 @@
     "endonym": "Malti",
     "englishName": "Maltese",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis għandu bżonn it-tweġiba tiegħek",
+    "head": "Mistoqsija",
+    "submit": "Ibgħat",
+    "customLabel": "Xejn minn dawn ma jaqbilx?",
+    "customPlaceholder": "Ittajpjat it-tweġiba tiegħek…",
+    "selectedPrefix": "Magħżul: ",
+    "rejectedLabel": "Ma ridiex jwieġeb",
+    "noAnswerLabel": "Mingħajr tweġiba",
+    "answer": "L-utent għażel \"{answer}\".",
+    "declined": "L-utent ma ridx jwieġeb. Iddecidi inti skond dak li taf u kompla.",
+    "noReply": "Il-mistoqsija baqgħet mingħajr tweġiba ({reason}). Iddecidi inti u kompla.",
+    "outcomeAborted": "is-sessjoni ġiet maqtugħa",
+    "outcomeTimeout": "il-ħin spiċċa",
+    "unavailable": "ask_user mhuwiex disponibbli: dan is-serm ma jistax jilħaq l-utent b'mod interattiv. Iddecidi inti u kompla.",
+    "invalidParams": "ask_user jeħtieġ mistoqsija u {min}-{max} għażliet li ma jistgħux jinġabru fl-istess ħin."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

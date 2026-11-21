@@ -591,18 +591,18 @@
   },
   "welcome": {
     "guide": {
-        "title": "クイックスタート",
-        "itemChat": "タスクを入力すると、Agent がモデルとツールを使って自動で実行します。",
-        "itemModels": "内蔵モデルはすぐに使えます。設定で独自の API やローカルモデルも接続できます。",
-        "itemWorkspace": "Agent の作業ディレクトリとしてフォルダーを選択します。",
-        "start": "はじめる",
-        "dismiss": "今後表示しない",
-        "modelSetupTitle": "会話を始めるにはモデルを設定",
-        "modelSetupBody": "内蔵モデルはまだ準備できていません（オフラインまたはゲートウェイ未到達）。再試行、独自 API の接続、またはローカルモデルをご利用ください。",
-        "modelSetupAction": "モデル設定を開く",
-        "modelSetupDismiss": "了解",
-        "privacyNotice": "会話は現在のモデルプロバイダーが処理します。設定でプロバイダーを変更できます。",
-        "privacyOk": "了解"
+      "title": "クイックスタート",
+      "itemChat": "タスクを入力すると、Agent がモデルとツールを使って自動で実行します。",
+      "itemModels": "内蔵モデルはすぐに使えます。設定で独自の API やローカルモデルも接続できます。",
+      "itemWorkspace": "Agent の作業ディレクトリとしてフォルダーを選択します。",
+      "start": "はじめる",
+      "dismiss": "今後表示しない",
+      "modelSetupTitle": "会話を始めるにはモデルを設定",
+      "modelSetupBody": "内蔵モデルはまだ準備できていません（オフラインまたはゲートウェイ未到達）。再試行、独自 API の接続、またはローカルモデルをご利用ください。",
+      "modelSetupAction": "モデル設定を開く",
+      "modelSetupDismiss": "了解",
+      "privacyNotice": "会話は現在のモデルプロバイダーが処理します。設定でプロバイダーを変更できます。",
+      "privacyOk": "了解"
     },
     "messages": [
       "なにかあれば {name} にお任せください",
@@ -2612,7 +2612,9 @@
     }
   },
   "onboarding": {
-    "providerOnly": { "skip": "スキップ（後で設定）" },
+    "providerOnly": {
+      "skip": "スキップ（後で設定）"
+    },
     "error": "操作に失敗しました。もう一度お試しください",
     "welcome": {
       "title": "こんにちは、{name} です ✿",
@@ -3871,5 +3873,22 @@
     "slowBootCopied": "コピーしました",
     "slowBootDismiss": "今後表示しない",
     "slowBootClose": "閉じる"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis から確認が必要です",
+    "head": "質問",
+    "submit": "送信",
+    "customLabel": "どれも当てはまらない？",
+    "customPlaceholder": "回答を入力…",
+    "selectedPrefix": "選択：",
+    "rejectedLabel": "回答を辞退しました",
+    "noAnswerLabel": "未回答",
+    "answer": "ユーザーは「{answer}」を選びました。",
+    "declined": "ユーザーは回答を辞退しました。自分の知識に基づいて判断し、続行してください。",
+    "noReply": "質問は未回答のままでした（{reason}）。自分の知識に基づいて判断し、続行してください。",
+    "outcomeAborted": "セッション中断",
+    "outcomeTimeout": "タイムアウト",
+    "unavailable": "ask_user は利用できません：この会話からユーザーに対話的に確認できません。自分で判断して続行してください。",
+    "invalidParams": "ask_user には質問文と相互に排他的な {min}-{max} 個の選択肢が必要です。"
   }
 }

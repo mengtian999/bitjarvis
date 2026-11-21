@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "Denna bildförhandsgranskning har uppgraderats. Klicka för att öppna i den nya visaren.",
   "preview.coverLayoutSaveFailed": "Kunde inte spara omslagslayouten. Filen kan ha ändrats externt.",
   "preview.coverDeleted": "Omslag borttaget.",
-  "preview.coverDeleteFailed": "Kunde inte ta bort omslaget. Filen kan ha ändrats externt."
+  "preview.coverDeleteFailed": "Kunde inte ta bort omslaget. Filen kan ha ändrats externt.",
+  "askUser": {
+    "cardTitle": "Jarvis behöver ditt svar",
+    "head": "Fråga",
+    "submit": "Skicka",
+    "customLabel": "Passar inget av alternativen?",
+    "customPlaceholder": "Skriv ditt svar…",
+    "selectedPrefix": "Valt: ",
+    "rejectedLabel": "Tackade nej till att svara",
+    "noAnswerLabel": "Inget svar",
+    "answer": "Användaren valde \"{answer}\".",
+    "declined": "Användaren tackade nej till att svara. Bestäm själv utifrån vad du vet och fortsätt.",
+    "noReply": "Frågan besvarades inte ({reason}). Bestäm själv utifrån vad du vet och fortsätt.",
+    "outcomeAborted": "sessionen avbröts",
+    "outcomeTimeout": "tiden löp ut",
+    "unavailable": "ask_user är inte tillgänglig: den här konversationen kan inte nå användaren interaktivt. Bestäm själv och fortsätt.",
+    "invalidParams": "ask_user kräver en fråga och {min}-{max} ömsesidigt uteslutande alternativ."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

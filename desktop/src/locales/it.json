@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "Questa anteprima immagine è stata aggiornata. Fai clic per aprirla nel nuovo visualizzatore.",
   "preview.coverLayoutSaveFailed": "Salvataggio del layout della copertina non riuscito. Il file potrebbe essere stato modificato esternamente.",
   "preview.coverDeleted": "Copertina rimossa.",
-  "preview.coverDeleteFailed": "Rimozione della copertina non riuscita. Il file potrebbe essere stato modificato esternamente."
+  "preview.coverDeleteFailed": "Rimozione della copertina non riuscita. Il file potrebbe essere stato modificato esternamente.",
+  "askUser": {
+    "cardTitle": "Jarvis ha bisogno del tuo input",
+    "head": "Domanda",
+    "submit": "Invia",
+    "customLabel": "Nessuna di queste va bene?",
+    "customPlaceholder": "Scrivi la tua risposta…",
+    "selectedPrefix": "Selezionato: ",
+    "rejectedLabel": "Ha rifiutato di rispondere",
+    "noAnswerLabel": "Senza risposta",
+    "answer": "L'utente ha scelto \"{answer}\".",
+    "declined": "L'utente ha rifiutato di rispondere. Decidi da solo in base a ciò che sai e continua.",
+    "noReply": "La domanda è rimasta senza risposta ({reason}). Decidi da solo in base a ciò che sai e continua.",
+    "outcomeAborted": "sessione interrotta",
+    "outcomeTimeout": "tempo scaduto",
+    "unavailable": "ask_user non è disponibile: questa conversazione non può contattare l'utente in modo interattivo. Decidi da solo e continua.",
+    "invalidParams": "ask_user richiede una domanda e {min}-{max} opzioni mutuamente esclusive."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

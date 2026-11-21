@@ -794,5 +794,28 @@
   "preview.legacyImageUpgrade": "Ten podgląd obrazu został ulepszony. Kliknij, aby otworzyć w nowej przeglądarce.",
   "preview.coverLayoutSaveFailed": "Zapis układu okładki nie powiódł się. Plik mógł zostać zmieniony zewnętrznie.",
   "preview.coverDeleted": "Okładka usunięta.",
-  "preview.coverDeleteFailed": "Usunięcie okładki nie powiodło się. Plik mógł zostać zmieniony zewnętrznie."
+  "preview.coverDeleteFailed": "Usunięcie okładki nie powiodło się. Plik mógł zostać zmieniony zewnętrznie.",
+  "askUser": {
+    "cardTitle": "Jarvis potrzebuje Twojej odpowiedzi",
+    "head": "Pytanie",
+    "submit": "Wyślij",
+    "customLabel": "Żadna opcja nie pasuje?",
+    "customPlaceholder": "Wpisz swoją odpowiedź…",
+    "selectedPrefix": "Wybrano: ",
+    "rejectedLabel": "Odmówił odpowiedzi",
+    "noAnswerLabel": "Bez odpowiedzi",
+    "answer": "Użytkownik wybrał \"{answer}\".",
+    "declined": "Użytkownik odmówił odpowiedzi. Zdecyduj sam na podstawie tego, co wiesz, i kontynuuj.",
+    "noReply": "Pytanie pozostało bez odpowiedzi ({reason}). Zdecyduj sam i kontynuuj.",
+    "outcomeAborted": "sesja przerwana",
+    "outcomeTimeout": "przekroczono czas",
+    "unavailable": "ask_user jest niedostępny: ta rozmowa nie może skontaktować się z użytkownikiem interaktywnie. Zdecyduj sam i kontynuuj.",
+    "invalidParams": "ask_user wymaga pytania i {min}-{max} wzajemnie wykluczających się opcji."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
+  }
 }

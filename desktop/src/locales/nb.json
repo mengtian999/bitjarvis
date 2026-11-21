@@ -3,5 +3,28 @@
     "endonym": "Norsk bokmål",
     "englishName": "Norwegian Bokmål",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis trenger ditt svar",
+    "head": "Spørsmål",
+    "submit": "Send",
+    "customLabel": "Passer ingen av disse?",
+    "customPlaceholder": "Skriv inn svaret ditt…",
+    "selectedPrefix": "Valgt: ",
+    "rejectedLabel": "Nektet å svare",
+    "noAnswerLabel": "Ubesvart",
+    "answer": "Brukeren valgte \"{answer}\".",
+    "declined": "Brukeren nektet å svare. Avgjør selv ut fra hva du vet, og fortsett.",
+    "noReply": "Spørsmålet forble ubesvart ({reason}). Avgjør selv og fortsett.",
+    "outcomeAborted": "økten ble avbrutt",
+    "outcomeTimeout": "tidsavbrudd",
+    "unavailable": "ask_user er utilgjengelig: denne samtalen kan ikke nå brukeren interaktivt. Avgjør selv og fortsett.",
+    "invalidParams": "ask_user krever et spørsmål og {min}-{max} gjensidig utelukkende valg."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

@@ -3,5 +3,84 @@
     "endonym": "Беларуская",
     "englishName": "Belarusian",
     "rtl": false
+  },
+  "cover": {
+    "make": "Voeg omslag toe",
+    "agentGenerate": {
+      "beautifyDisabled": "Schakel eerst 小花美术 in de instellingen van de hoofdagent in.",
+      "defaultModelMissing": "Configureer eerst een standaard afbeeldingsmodel in de instellingen.",
+      "defaultModelInvalid": "Het standaard afbeeldingsmodel is niet beschikbaar. Configureer dit opnieuw in de instellingen.",
+      "imageGenUnavailable": "De tool voor afbeeldingsgeneratie is uitgeschakeld. Schakel deze eerst in via de instellingen.",
+      "agentUnavailable": "De hoofdagent is tijdelijk niet beschikbaar, waardoor Agent-generatie niet kan starten.",
+      "disabled": "Agent-generatie is momenteel niet beschikbaar.",
+      "label": "Agent genereren"
+    },
+    "gallery": {
+      "title": "Jarvis Galerij",
+      "upload": "Upload eigen afbeelding",
+      "close": "Sluit Jarvis Galerij"
+    },
+    "notice": {
+      "taskCreated": "Achtergrondtaak voor omslag aangemaakt.",
+      "generateFailed": "Omslag genereren mislukt: {error}",
+      "applySuccess": "Geüploade afbeelding toegepast als omslag.",
+      "applySuccessGallery": "\"{title}\" toegepast als omslag.",
+      "applyFailed": "Omslag toepassen mislukt: {error}",
+      "selectImageFile": "Kies een afbeeldingsbestand voor de omslag.",
+      "readImageFailed": "Afbeelding kon niet worden gelezen."
+    }
+  },
+  "selection": {
+    "quoteToChat": "Citeer in chat"
+  },
+  "mermaid": {
+    "viewSource": "Bron bekijken",
+    "hideSource": "Bron verbergen",
+    "copySource": "Bron kopiëren"
+  },
+  "quickChat": {
+    "title": "Snelle Chat",
+    "close": "Sluit Snelle Chat",
+    "openFullSession": "Open volledige chat",
+    "waitingReply": "Wachten op antwoord...",
+    "attachImage": "Afbeelding toevoegen",
+    "serviceUnavailable": "Kon geen verbinding maken met Jarvis service",
+    "createSessionFailed": "Chat aanmaken mislukt",
+    "sendFailed": "Verzenden mislukt"
+  },
+  "channel": {
+    "tab": "Kanalen",
+    "chatTab": "Bit Jarvis",
+    "moreTabs": "Meer tabbladen",
+    "empty": "Nog geen kanalen ✿",
+    "dmLabel": "Berichten",
+    "dmHint": "Alleen Hoofdagent",
+    "groupLabel": "Kanalen",
+    "noMessages": "Nog geen berichten",
+    "selectHint": "Selecteer een kanaal of DM om te beginnen",
+    "nameExists": "Deze kanaalnaam bestaat al"
+  },
+  "askUser": {
+    "cardTitle": "Jarvis чакае вашага адказу",
+    "head": "Пытанне",
+    "submit": "Адправіць",
+    "customLabel": "Нічога не падыходзіць?",
+    "customPlaceholder": "Увядзіце свой адказ…",
+    "selectedPrefix": "Выбрана: ",
+    "rejectedLabel": "Адмовіўся адказваць",
+    "noAnswerLabel": "Без адказу",
+    "answer": "Карыстальнік выбраў \"{answer}\".",
+    "declined": "Карыстальнік адмовіўся адказваць. Вырашыце самі зыходзячы з таго, што ведаеце, і працягвайце.",
+    "noReply": "Пытанне засталося без адказу ({reason}). Вырашыце самі і працягвайце.",
+    "outcomeAborted": "сесію перапынена",
+    "outcomeTimeout": "час скончыўся",
+    "unavailable": "ask_user недаступны: гэты дыялог не можа інтэрактыўна звязацца з карыстальнікам. Вырашыце самі і працягвайце.",
+    "invalidParams": "ask_user патрабуе пытанне і {min}-{max} узаемавыключальных варыянтаў."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

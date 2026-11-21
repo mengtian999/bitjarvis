@@ -3,5 +3,28 @@
     "endonym": "မြန်မာဘာသာ",
     "englishName": "Burmese",
     "rtl": false
+  },
+  "askUser": {
+    "cardTitle": "Jarvis needs your input",
+    "head": "Question",
+    "submit": "Submit",
+    "customLabel": "None of these fit?",
+    "customPlaceholder": "Type your answer…",
+    "selectedPrefix": "Selected: ",
+    "rejectedLabel": "Declined to answer",
+    "noAnswerLabel": "Not answered",
+    "answer": "The user chose \"{answer}\".",
+    "declined": "The user declined to answer. Decide on your own based on what you know and continue.",
+    "noReply": "The question went unanswered ({reason}). Decide on your own based on what you know and continue.",
+    "outcomeAborted": "session aborted",
+    "outcomeTimeout": "timed out",
+    "unavailable": "ask_user is unavailable: this conversation cannot reach the user interactively. Decide on your own and continue.",
+    "invalidParams": "ask_user needs a question and {min}-{max} mutually exclusive options."
+  },
+  "automation": {
+    "newPrompt": ""
+  },
+  "cron": {
+    "weekPrefix": ""
   }
 }

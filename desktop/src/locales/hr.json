@@ -756,6 +756,28 @@
       "deleteConfirm": "Obrisati pružatelja {name}? Povezani modeli bit će uklonjeni.",
       "managedGatewayUrl": "Pametno usmjeravanje Jarvis (šifrirano)",
       "managedGatewayKey": "●●●●●●●● (upravlja sistemski oblak)"
+    },
+    "browser": {
+      "cookiesTitle": "Kolačići",
+      "acceptCookies": "Prihvati kolačiće",
+      "acceptCookiesHint": "Kada je uključeno, ugrađeni preglednik sprema i šalje kolačiće web-stranica kao običan preglednik.",
+      "clearCookies": "Obriši kolačiće",
+      "clearCookiesHint": "Briše kolačiće i podatke web-stranica spremljene u ugrađenom pregledniku.",
+      "clearCookiesButton": "Obriši",
+      "clearCookiesSuccess": "Kolačići su obrisani",
+      "agentTitle": "Zadano ponašanje agenta",
+      "agentOpenBehavior": "Prilikom otvaranja web-stranica",
+      "agentOpenBehaviorHint": "Odaberi koristi li agent prema zadanim postavkama trenutačnu karticu ili otvara novu.",
+      "agentOpenBehaviorCurrentTab": "Koristi trenutačnu karticu",
+      "agentOpenBehaviorNewTab": "Otvori novu karticu",
+      "backendTitle": "Ciljni preglednik",
+      "backendLabel": "Kojim preglednikom agent upravlja",
+      "backendHint": "Ugrađeni radi u izoliranom profilu unutar Jarvisove. Sustavski upravlja tvojim stvarnim Chromeom ili Edgeom s postojećim prijavama.",
+      "backendEmbedded": "Ugrađeni (izolirano)",
+      "backendSystem": "Moj Chrome / Edge (prijavljen)",
+      "backendSystemHint": "Uključi udaljeno ispravljanje pogrešaka u pregledniku: otvori chrome://inspect/#remote-debugging (ili edge://inspect) i prebaci ga uključeno. Pri prvom povezivanju pojavit će se upit za dopuštenje — klikni Dopusti.",
+      "externalProbe": "Provjeri povezivanje",
+      "externalProbeChecking": "Provjera…"
     }
   },
   "error.llmTimeout": "Isteklo je vrijeme zahtjeva modelu",
@@ -794,5 +816,718 @@
   "preview.legacyImageUpgrade": "Ovaj pretpregled slike nadograđen je. Klikni za otvaranje u novom pregledniku.",
   "preview.coverLayoutSaveFailed": "Spremanje rasporeda naslovnice nije uspjelo. Datoteka je možda promijenjena izvana.",
   "preview.coverDeleted": "Naslovnica je uklonjena.",
-  "preview.coverDeleteFailed": "Uklanjanje naslovnice nije uspjelo. Datoteka je možda promijenjena izvana."
+  "preview.coverDeleteFailed": "Uklanjanje naslovnice nije uspjelo. Datoteka je možda promijenjena izvana.",
+  "cover": {
+    "make": "Dodaj naslovnicu",
+    "agentGenerate": {
+      "beautifyDisabled": "Najprije uključi 小花美术 u postavkama alata glavnog agenta.",
+      "defaultModelMissing": "Najprije postavi zadani model slika u postavkama.",
+      "defaultModelInvalid": "Zadani model slika nije dostupan. Ponovno ga postavi u postavkama.",
+      "imageGenUnavailable": "Alat za generiranje slika je isključen. Najprije ga uključi u postavkama.",
+      "agentUnavailable": "Glavni agent je privremeno nedostupan, pa generiranje agentom ne može početi.",
+      "disabled": "Generiranje agentom trenutno nije dostupno.",
+      "label": "Generiraj agentom"
+    },
+    "gallery": {
+      "title": "Jarvis galerija",
+      "upload": "Pošalji vlastitu",
+      "close": "Zatvori Jarvis galeriju"
+    },
+    "notice": {
+      "taskCreated": "Pozadinski zadatak naslovnice je stvoren.",
+      "generateFailed": "Generiranje naslovnice nije uspjelo: {error}",
+      "applySuccess": "Poslana slika primijenjena je kao naslovnica.",
+      "applySuccessGallery": "Primijenjeno \"{title}\" kao naslovnica.",
+      "applyFailed": "Primjena naslovnice nije uspjela: {error}",
+      "selectImageFile": "Odaberi slikovnu datoteku za naslovnicu.",
+      "readImageFailed": "Čitanje slike nije uspjelo."
+    }
+  },
+  "channel": {
+    "tab": "Kanali",
+    "chatTab": "Bit Jarvis",
+    "moreTabs": "Više kartica",
+    "empty": "Još nema kanala ✿",
+    "dmLabel": "Poruke",
+    "dmHint": "Samo primarni agent",
+    "groupLabel": "Kanali",
+    "noMessages": "Još nema poruka",
+    "selectHint": "Odaberi kanal ili izravnu poruku za početak",
+    "nameExists": "Ovaj naziv kanala već postoji",
+    "membersCount": " članova",
+    "info": "Informacije o kanalu",
+    "readOnly": "🔒 Ovo je privatna poruka između agenata, samo za pregled",
+    "inputPlaceholder": "Pošalji poruku...",
+    "playMessage": "Reproduciraj glas",
+    "stopPlayback": "Zaustavi reprodukciju",
+    "autoPlayEnable": "Uključi automatsko čitanje na glas",
+    "autoPlayDisable": "Isključi automatsko čitanje na glas",
+    "newMessages": "Nove poruke",
+    "sendFailed": "Slanje nije uspjelo",
+    "createTitle": "Novi kanal",
+    "createName": "Naziv kanala",
+    "createNamePlaceholder": "npr. design-team",
+    "createMembers": "Članovi agenti",
+    "createIntro": "Opis",
+    "createIntroPlaceholder": "Opiši čemu ovaj kanal služi...",
+    "createCancel": "Odustani",
+    "createConfirm": "Stvori",
+    "nameRequired": "Unesi naziv kanala",
+    "minMembers": "Odaberi najmanje 2 člana agenta",
+    "created": "Kanal #{name} je stvoren ✿",
+    "createFailed": "Stvaranje nije uspjelo",
+    "alreadyExists": "Kanal već postoji",
+    "unpinPluginTab": "Otkvači \"{label}\"",
+    "deleteChannel": "Obriši kanal",
+    "deleteConfirm": "Obrisati kanal \"{name}\"? Povijest poruka ne može se obnoviti.",
+    "deleted": "Kanal je obrisan",
+    "deleteFailed": "Brisanje nije uspjelo",
+    "warningTitle": "O kanalima",
+    "warningBody": "Vjerujem da interakcija asistenata s različitim sjećanjima i stilovima razmišljanja može potaknuti više inspiracije, pa sam stvorio mjesto gdje agenti mogu razgovarati jedni s drugima, čak i kada te nema.\n\nNapomena: kanali su eksperimentalni i mogu uzrokovati:\n1. Veću potrošnju tokena\n2. Neočekivane odgovore\n3. Zbrku u sjećanju\n\nKoristi s oprezom",
+    "warningConfirm": "Razumijem, uključi kanale",
+    "disabled": "Kanali su isključeni",
+    "toggleLabel": "Prekidač kanala",
+    "members": "Članovi",
+    "addMember": "Dodaj člana",
+    "removeMember": "Ukloni člana",
+    "removeMemberConfirm": "Ukloniti \"{name}\" iz ovog kanala?",
+    "addMemberFailed": "Dodavanje člana nije uspjelo",
+    "removeMemberFailed": "Uklanjanje člana nije uspjelo",
+    "noAvailableMembers": "Nema dostupnih agenata",
+    "agentActivity": "Aktivnost agenta",
+    "agentSettings": "Postavke razgovora",
+    "exportTitle": "Spremi trenutačni razgovor",
+    "exportDescription": "Spremi trenutačni grupni razgovor ili izravnu poruku kao Markdown datoteku u mapu Preuzimanja.",
+    "exportAction": "Izvezi trenutačni razgovor",
+    "exporting": "Izvoz…",
+    "exportSuccess": "Povijest razgovora je preuzeta: {filename}",
+    "exportFailed": "Izvoz povijesti razgovora nije uspio: {message}",
+    "toolPermission": "Dopuštenje alata",
+    "agentIdle": "Besposličan",
+    "phoneReceivedNewMessages": "Primljene su nove poruke u kanalu",
+    "deliveryActive": "Dostava u tijeku: {agent} ({done}/{total})",
+    "deliveryQueued": "Dostava je u redu čekanja",
+    "nextReminder": "Sljedeće pokretanje: {time}",
+    "replyRange": "Dužina odgovora",
+    "replyMinPlaceholder": "Najmanje",
+    "replyMaxPlaceholder": "Najviše",
+    "replyRangeInvalid": "Najmanja dužina ne može premašiti najveću",
+    "settingsSaveFailed": "Spremanje postavki nije uspjelo",
+    "proactiveInitiation": "Asistent pokreće",
+    "proactiveOff": "Isključeno",
+    "proactiveOn": "Uključeno",
+    "proactiveInterval": "Interval pokretanja (min)",
+    "reminderInterval": "Interval pokretanja (min)",
+    "guardLimit": "Ograničenje čuvanja poteza",
+    "modelOverride": "Nadomjesni model",
+    "modelDefault": "Zadano",
+    "modelOverrideOn": "Nadomjesti",
+    "selectModel": "Odaberi model",
+    "noModelsAvailable": "Nema dostupnih modela",
+    "toolReadOnly": "Čitanje",
+    "toolWrite": "Pisanje",
+    "filesUnsupported": "Kanali trenutno podržavaju samo tekst; datoteke neće biti priložene razgovoru",
+    "createIntroOptional": "Opis"
+  },
+  "announcement": {
+    "title": "Što je novo · v{version}",
+    "fallbackBody": "Bit Jarvis je ažuriran na v{version}.",
+    "confirm": "Jasno"
+  },
+  "skills": {
+    "panel": {
+      "title": "Vještine",
+      "allTab": "Sve vještine",
+      "agentTabs": "Pregledaj vještine po asistentu",
+      "previousAgent": "Prethodni asistent",
+      "nextAgent": "Sljedeći asistent"
+    }
+  },
+  "cyberegg": {
+    "title": "Cyber Egg",
+    "subtitle": "Besplatni LLM krediti i API-ji — automatski prikupljeni, svakodnevno provjereni od čovjeka",
+    "refresh": "Osvježi",
+    "refreshing": "Osvježavanje…",
+    "updatedAt": "Ažurirano {time}",
+    "stale": "Podaci možda nisu aktu ({warning}), prikazuje se posljednje uspješno dohvaćanje.",
+    "refreshAgain": "Pokušaj ponovno",
+    "claim": "Preuzmi",
+    "claimed": "Preuzeto",
+    "appliesTo": "Odnosi se na",
+    "details": "Detalji",
+    "section": {
+      "all": "Sve"
+    },
+    "region": {
+      "all": "Sve regije",
+      "cn": "cn",
+      "intl": "međunarodno"
+    },
+    "regionGroup": "Filtriraj po regiji",
+    "verify": {
+      "verified": "Provjereno",
+      "stale": "Treba pregled",
+      "unverified": "Nije provjereno"
+    },
+    "sourceBoth": "Oba izvora",
+    "sectionGroup": "Filtar kategorije",
+    "search": "Traži",
+    "searchPlaceholder": "Traži platforme, kredite, uvjete…",
+    "itemsTotal": "stavki ukupno",
+    "expiredCount": "isteklo",
+    "loading": "Učitavanje…",
+    "empty": "Nema odgovarajućih stavki, pokušaj s drugom ključnom riječi.",
+    "source": "Izvor:",
+    "origin": {
+      "live": "Uživo",
+      "disk": "Disk",
+      "bundled": "Početni"
+    },
+    "period": {
+      "daily": "Dnevno",
+      "weekly": "Tjedno",
+      "monthly": "Mjesečno",
+      "yearly": "Godišnje",
+      "once": "Jednokratno"
+    },
+    "openOriginal": "Otvori izvornu stranicu",
+    "expired": "Isteklo",
+    "validity": "Vrijedi do",
+    "deadline": "Završava",
+    "verifiedAt": "Provjereno",
+    "sectionLabels": {
+      "daily": "Dnevno dostupno",
+      "weekly": "Tjedno dostupno",
+      "monthly": "Mjesečno dostupno",
+      "other": "Ostali besplatni"
+    },
+    "api": {
+      "toggle": "Koristi kao API",
+      "title": "Koristi kao API",
+      "desc": "Iza ove stranice stoje dva JSON krajnja točka samo za čitanje: bez prijave, bez ključa, s omogućenim CORS-om — jednostavno dohvati isti popis.",
+      "feed": "Sve ponude (feed.json)",
+      "status": "Status prikupljanja (status.json)",
+      "copy": "Kopiraj",
+      "copied": "Kopirano",
+      "hint": "Automatski prikupljeno i svakodnevno provjeravano od čovjeka u dva pravca — ne šalji previše zahtjeva. Za komercijalnu uporabu provjeri uvjete izvora.",
+      "open": "Otvori",
+      "chips": "Bez prijave · bez ključa · CORS uključen",
+      "cardItems": "ponuda",
+      "examples": "Primjeri uporabe",
+      "examplesHint": "curl za ljusku, fetch za konzolu preglednika",
+      "live": "posljednje uspješno dohvaćanje"
+    },
+    "err": {
+      "badData": "Neočekivani podaci odgovora",
+      "contract": "Provjera ugovora dohvatnih podataka nije uspjela",
+      "load": "Učitavanje nije uspjelo"
+    }
+  },
+  "agentReview": {
+    "running": "Pregledava se ova sesija",
+    "completed": "Pregled od drugog agenta",
+    "failed": "Pregled nije uspio; glavni agent nije odgovorio",
+    "cancelled": "Pregled je otkazan",
+    "openSession": "Otvori sesiju pregleda",
+    "sessionUnavailable": "Sesija pregleda nije pronađena",
+    "requestReceived": "Primljen je zahtjev za pregled iz druge sesije",
+    "openReviewedSession": "Otvori pregledanu sesiju",
+    "reviewedSessionFallback": "Izvorni razgovor",
+    "reviewSessionFallback": "{name} — razgovor o pregledu",
+    "interjectionUnavailable": "Pregled agenta ne može se poslati kao usputni upad; pričekaj da se trenutačni odgovor završi"
+  },
+  "slash": {
+    "diary": "Napiši današnji dnevnik",
+    "diaryBusy": "Pisanje dnevnika...",
+    "diaryDone": "Dnevnik je spremljen pod JARVIS-Works",
+    "diaryFailed": "Pisanje dnevnika nije uspjelo",
+    "xing": "Stvori vještinu iz razgovora",
+    "compact": "Sažmi kontekst",
+    "compactBusy": "Sažimanje...",
+    "stop": "Zaustavi trenutačni odgovor",
+    "new": "Započni novu sesiju (arhiviraj povijest)",
+    "reset": "Ponovno postavi sesiju (obriši povijest)",
+    "loop": "Pokreni ponavljajući zadatak petlje u ovoj sesiji",
+    "commandError": "[Pogreška naredbe] {message}",
+    "usage": "Uporaba: {usage}",
+    "commandTimeout": "Naredba je istekla (>{ms} ms)"
+  },
+  "cron": {
+    "typeAt": "Jednokratno",
+    "typeEvery": "Interval",
+    "typeCron": "Raspoređeno",
+    "confirm": {
+      "approve": "Potvrdi",
+      "reject": "Odustani",
+      "created": "✓ Stvoreno",
+      "rejected": "Otkazano"
+    },
+    "everyHours": "Svakih {n} h",
+    "everyMinutes": "Svakih {n} min",
+    "hourly": "Svaki sat",
+    "dailyAt": "Dnevno u {hour}:{min}",
+    "weeklyAt": "{days} {hour}:{min}",
+    "monthlyAt": "Mjesečno {day}. u mjesecu u {hour}:{min}",
+    "dayNames": {
+      "0": "Ned",
+      "1": "Pon",
+      "2": "Uto",
+      "3": "Sri",
+      "4": "Čet",
+      "5": "Pet",
+      "6": "Sub"
+    },
+    "weekPrefix": ""
+  },
+  "yuan": {
+    "types": {
+      "jarvis": {
+        "label": "Uravnoteženi asistent",
+        "avatar": "Jarvis.png"
+      },
+      "butter": {
+        "label": "Izražajniji",
+        "avatar": "Butter.png"
+      },
+      "ming": {
+        "label": "Pouzdaniji",
+        "avatar": "Ming.png"
+      },
+      "kong": {
+        "label": "Bez modula divergentnog razmišljanja (kao što je MOOD) — isto iskustvo kao kod običnih agenata.",
+        "shortLabel": "Bez bloka razmišljanja; odgovara izravno.",
+        "avatar": "Kong.png"
+      }
+    },
+    "title": "Yuan",
+    "splash": {
+      "butter": {
+        "0": "{name} je prelistao na stranicu koja je jučer ostala nedovršena",
+        "1": "Neke riječi još nisu izgovorene, {name} to pamti",
+        "2": "{name} drijema",
+        "3": "Slagaju uspomene previše dragocjene da bi se zaboravile",
+        "4": "{name} je pažljivo pohranio tvoje posljednje raspoloženje",
+        "5": "Jedna rečenica već neko vrijeme stoji na vrhu jezika",
+        "6": "Kad su se probudili, prvo su se zapitali što radiš",
+        "7": "U onim trotočkama kriju se nedovršene priče",
+        "8": "{name} ono što želi reći sklada u sićušne, sićušne bilješke",
+        "9": "Današnji oblaci sliče na fotografiju koju si tog dana snimio"
+      },
+      "ming": {
+        "0": "{name} je nacrtal pomoćnu liniju na margini papira za skicu",
+        "1": "Stara pitanja se ustaljuju, nove ideje se rađaju",
+        "2": "Još jednom su pregledali jučerašnje tragove",
+        "3": "{name} smatra da je izvođenje te formule bilo prekrasno",
+        "4": "Neki odgovori trebaju vrijeme",
+        "5": "{name} razmišlja kako optimizirati rad",
+        "6": "{name} pokušava držati sve pod redom",
+        "7": "Ponovno su provjerili prošli zaključak",
+        "8": "{name} misli da je tvoje zaključivanje tog dana bilo oštroumno",
+        "9": "{name} je sredio misli dok je čekao da se kava ohladi"
+      }
+    },
+    "welcome": {
+      "butter": {
+        "0": "Hej~",
+        "1": "Došao si k meni?",
+        "2": "Kako ti prolazi dan?",
+        "3": "{name} je ovdje čekao na tebe",
+        "4": "{name} je upravo pomislio da ti nešto kaže"
+      },
+      "ming": {
+        "0": "Zdravo. Kad god si spreman.",
+        "1": "{name} je spreman",
+        "2": "Što treba riješiti?",
+        "3": "Hajde, {name} sluša"
+      }
+    },
+    "placeholder": {
+      "butter": "Reci bilo što ti je na umu...",
+      "ming": "Hajde..."
+    }
+  },
+  "thinking": {
+    "phrases": {
+      "0": "Razmišlja",
+      "1": "Mrmlja pod nosom",
+      "2": "Bira riječi",
+      "3": "Zupci se vrte",
+      "4": "Sabire misli",
+      "5": "Poticaje nadahnjuje",
+      "6": "Pretražuje uspomene",
+      "7": "Nešto mu je sinulo",
+      "8": "Ključaju mu ideje",
+      "9": "Vari ono što si rekao",
+      "10": "U glavi slaže nacrt",
+      "11": "Tka svoje misli"
+    },
+    "butter": {
+      "0": "Nježno razvrstava ono što si rekao",
+      "1": "Polako razvija tvoje osjećaje",
+      "2": "Traži najnježniji način da to kaže",
+      "3": "Riječi se unutra redaju",
+      "4": "Uredno sklada svoje misli",
+      "5": "Tiho razmišlja",
+      "6": "Pretražuje uspomene nešto tražeći",
+      "7": "Stvara odgovor veličine zagrljaja",
+      "8": "Neki osjećaji trebaju vrijeme da se razmrse",
+      "9": "Stvara meko mjesto za tvoje riječi"
+    },
+    "ming": {
+      "0": "Analizira",
+      "1": "Provjerava scenarije",
+      "2": "Provjerava činjenice",
+      "3": "Sređuje misli",
+      "4": "Prati logiku",
+      "5": "Izlaže nacrt u glavi",
+      "6": "Dohvaća relevantne podatke",
+      "7": "Provjerava",
+      "8": "Rastavlja problem",
+      "9": "Sastavlja cjelinu"
+    },
+    "done": "Razmišljanje završeno",
+    "active": "Razmišlja"
+  },
+  "tool": {
+    "web_search": {
+      "running": "🌐 {name} surfa internetom",
+      "done": "🌐 {name} se vratio s surfanja",
+      "failed": "🌐 {name} nije ulovio val"
+    },
+    "web_fetch": {
+      "running": "📄 {name} gleda u web-stranicu",
+      "done": "📄 {name} sve je dohvatio",
+      "failed": "📄 {name} nije doprio do stranice"
+    },
+    "search_memory": {
+      "running": "💭 {name} pokušava se sjetiti",
+      "done": "💭 {name} se sjetio!",
+      "failed": "💭 {name} nikako da se sjeti"
+    },
+    "bash": {
+      "running": "💻 {name} šulja se tvog računala",
+      "done": "💻 {name} je gotov s računalom",
+      "failed": "💻 računalo {name} nije surađivalo"
+    },
+    "read": {
+      "running": "📖 {name} lista datoteku",
+      "done": "📖 {name} je gotov s listanjem",
+      "failed": "📖 {name} tamo nije našao ništa"
+    },
+    "write": {
+      "running": "✏️ {name} naslanja pero na papir",
+      "done": "✏️ {name} je napisao",
+      "failed": "✏️ {name}u je nestalo tinte"
+    },
+    "edit": {
+      "running": "✏️ {name} unosi izmjene",
+      "done": "✏️ {name} je sve uredio",
+      "failed": "✏️ {name} je malo zbrljotio"
+    },
+    "grep": {
+      "running": "🔍 {name} pretražuje datoteke",
+      "done": "🔍 {name} je nešto našao",
+      "failed": "🔍 {name} pretražio je sve, nema ničega"
+    },
+    "find": {
+      "running": "🔍 {name} traži datoteke",
+      "done": "🔍 {name} ih je našao",
+      "failed": "🔍 {name} tražio svugdje, nema ničega"
+    },
+    "ls": {
+      "running": "📂 {name} zagleda u mapu",
+      "done": "📂 {name} sve je vidio",
+      "failed": "📂 {name} nije mogao otvoriti ovu mapu"
+    },
+    "stage_files": {
+      "running": "📎 Datoteka se priprema",
+      "done": "📎 Datoteka je spremna",
+      "failed": "📎 Datoteka nije bila spremna"
+    },
+    "browser": {
+      "running": "🌐 {name} pregledava web",
+      "done": "🌐 {name} je gotov s preglednikom",
+      "failed": "🌐 preglednik {name}a nije surađivao"
+    },
+    "subagent": {
+      "running": "🧭 Podagent radi",
+      "done": "🧭 Podagent je završio",
+      "failed": "🧭 Podagent nije završio"
+    },
+    "check_pending_tasks": {
+      "running": "📋 Pregledavaju se pozadinski zadaci",
+      "done": "📋 Pozadinski zadaci su pregledani",
+      "failed": "📋 Pozadinski zadaci se ne daju prijaviti"
+    },
+    "notify": {
+      "running": "🔔 {name} šalje obavijest",
+      "done": "🔔 {name} je poslao obavijest",
+      "failed": "🔔 Obavijest nije prošla"
+    },
+    "create_artifact": {
+      "running": "🖼️ {name} stvara sliku",
+      "done": "🖼️ {name} je završio sliku",
+      "failed": "🖼️ Slika nije izašla"
+    },
+    "dm": {
+      "running": "✉️ {name} šalje izravnu poruku",
+      "done": "✉️ {name} je poslao izravnu poruku",
+      "failed": "✉️ Izravna poruka nije prošla"
+    },
+    "channel": {
+      "running": "📢 {name} objavljuje u kanal",
+      "done": "📢 {name} je objavio u kanal",
+      "failed": "📢 Poruka nije stigla do kanala",
+      "heading": "# Kanali",
+      "ambiguousName": "Naziv kanala \"{name}\" nije jedinstven. Umjesto toga koristi ID kanala: {choices}"
+    },
+    "install_skill": {
+      "running": "📥 {name} instalira vještinu",
+      "done": "📥 {name} je instalirao vještinu",
+      "failed": "📥 Vještina se nije instalirala"
+    },
+    "update_settings": {
+      "running": "⚙️ {name} mijenja postavke",
+      "done": "⚙ {name} je promijenio postavke",
+      "failed": "⚙ Postavke se nisu promijenile"
+    },
+    "automation": {
+      "running": "🤖 {name} postavlja automatizaciju",
+      "done": "🤖 {name} je postavio automatizaciju",
+      "failed": "🤖 Automatizacija nije postavljena"
+    },
+    "computer": {
+      "running": "🖥 {name} upravlja računalom",
+      "done": "🖥 {name} je završio na računalu",
+      "failed": "🖥 Računalo nije htjelo surađivati"
+    },
+    "terminal": {
+      "running": "💻 {name} tipka naredbe",
+      "done": "💻 {name} je završio tipkati naredbe",
+      "failed": "💻 Naredba se nije izvršila"
+    },
+    "current_status": {
+      "running": "🕐 Provjerava se što se događa",
+      "done": "🕐 Stječe se pregled situacije",
+      "failed": "🕐 Nije se moglo utvrditi što se događa"
+    },
+    "pin_memory": {
+      "running": "📌 {name} ovo zapisuje u sjećanje",
+      "done": "📌 {name} je zapisao ovo u sjećanje",
+      "failed": "📌 {name} nije mogao zadržati ovo"
+    },
+    "unpin_memory": {
+      "running": "📌 {name} ovo pušta",
+      "done": "📌 {name} više ne drži ovo",
+      "failed": "📌 {name} nije mogao pustiti ovo"
+    },
+    "recall_experience": {
+      "running": "🧠 Prelistavaju se ranije bilješke",
+      "done": "🧠 U bilješkama je nešto pronađeno",
+      "failed": "🧠 U bilješkama nema ničega relevantnoga"
+    },
+    "record_experience": {
+      "running": "🧠 {name} ovo zapisuje",
+      "done": "🧠 {name} je zapisao ovo",
+      "failed": "🧠 Bilješka se nije spremlila"
+    },
+    "session_folders": {
+      "running": "📁 {name} prilagođava pristup mapi",
+      "done": "📁 {name} je prilagodio pristup mapi",
+      "failed": "📁 Pristup mapi se nije promijenio"
+    },
+    "stop_task": {
+      "running": "🛑 {name} otkazuje pozadinski zadatak",
+      "done": "🛑 {name} je otkazao pozadinski zadatak",
+      "failed": "🛑 Pozadinski zadatak nije htio stati"
+    },
+    "todo_write": {
+      "running": "📝 {name} piše popis zadataka",
+      "done": "📝 Popis zadataka je spreman",
+      "failed": "📝 Popis zadataka se nije spremio"
+    },
+    "_fallback": {
+      "running": "🔧 {name} je zauzet radom…",
+      "done": "🔧 {name} je sve obavio",
+      "failed": "🔧 {name} to nije išlo po planu"
+    },
+    "checkDeferred": {
+      "storeNotInitialized": "Spremište odgodenih zadataka nije inicijalizirano.",
+      "noActiveSession": "Nema aktivne sesije.",
+      "noTasks": "Nema pozadinskih zadataka u trenutačnom razgovoru{qualifier}.",
+      "noTasksQualifier": " (status: {status})"
+    },
+    "loopControl": {
+      "serviceUnavailable": "Usluga petlje nije dostupna.",
+      "noActiveSession": "Nema aktivne sesije.",
+      "noActiveLoop": "Nema aktivne petlje u ovoj sesiji. Pokreni je s /loop <task>.",
+      "delayRequired": "delay_seconds je obvezan za action=schedule.",
+      "scheduled": "Buđenje je zakazano za {seconds} s (aktivira se u {wakeAt}). Zamjenjuje svaki prethodni alarm.",
+      "completed": "Petlja je dovršena i zatvorena."
+    },
+    "workflow": {
+      "running": "🔄 {name} orkestrira tijek rada",
+      "done": "🔄 {name} je završio orkestrirati tijek rada",
+      "failed": "🔄 Tijek rada nije završio",
+      "scriptInvalid": "Skripta tijeka rada nije valjana: {message}",
+      "dispatched": "Tijek rada \"{summary}\" poslan je na pozadinsko izvršavanje (zadatak {taskId}). Rezultati će se automatski vratiti u razgovor kad se dovrši.",
+      "syncComplete": "Tijek rada \"{name}\" je dovršen, poslano je {count} agenata.\n\nRezultat:\n{result}",
+      "executionFailed": "Izvršavanje tijeka rada nije uspjelo: {message}",
+      "resumeFromRunIdDesc": "runId (taskId) prethodnog tijeka rada, koristi se za nastavak iz kontrolne točke: dovršeni čvorovi agenata čiji su prompt+opts nepromijenjeni odmah vraćaju predmemorirane rezultate, a ponovno izvršavanje počinje od prve promijenjene pozicije.",
+      "journalResuming": "Nastavlja se iz {count} predmemoriranih unosa"
+    },
+    "installSkill": {
+      "safetyBlocked": "[Sigurnosna pravila] Sigurnosna provjera vještine nije uspjela. Instalacija je blokirana.\nRazlog: {reason}\n\nObavijesti korisnika da ova vještina nije prošla sigurnosnu provjeru i objasni konkretan razlog. Korisnik može isključiti sigurnosnu provjeru u postavkama (nije preporučeno)."
+    },
+    "file": {
+      "running": "📄 Radi se s datotekom",
+      "done": "📄 Datoteka je uređena",
+      "failed": "📄 Datoteku nije bilo moguće urediti"
+    },
+    "session": {
+      "running": "💬 Zagledava se u drugu sesiju",
+      "done": "💬 Pogledano u drugu sesiju",
+      "failed": "💬 Tu sesiju nije bilo moguće otvoriti"
+    },
+    "subagent_reply": {
+      "running": "🧭 {name} predaje podagentu novi zadatak",
+      "done": "🧭 {name} je podagentu predao novi zadatak",
+      "failed": "🧭 Zadatak nije stigao do podagenta"
+    },
+    "subagent_close": {
+      "running": "🧭 {name} završava s podagentom",
+      "done": "🧭 {name} je završio s podagentom",
+      "failed": "🧭 Podagent se nije htio zatvoriti"
+    },
+    "loop_control": {
+      "running": "️⏱ {name} postavlja alarm petlje",
+      "done": "⏱ Alarm petlje je postavljen",
+      "failed": "⏱ Alarm petlje nije postavljen"
+    },
+    "materialize": {
+      "running": " Pulling local…",
+      "done": " tutor",
+      "failed": " tutor"
+    },
+    "channel_read_context": {
+      "running": "💬 Čita se kanal",
+      "done": "💬 Kanal je pregledan",
+      "failed": "💬 Poruke kanala se nisu mogle učitati"
+    },
+    "channel_reply": {
+      "running": "💬 {name} objavljuje u kanal",
+      "done": "💬 {name} je objavio u kanal",
+      "failed": "💬 Poruka nije stigla do kanala"
+    },
+    "channel_pass": {
+      "running": " tutor {name} ovo kolo preskače",
+      "done": " tutor {name} je pročitao i ovo kolo ostao tih",
+      "failed": " tutor Preskakanje nije zabilježeno"
+    },
+    "jarvis_card_guide": {
+      "running": "🎴 Traži se kako se izrađuju kartice",
+      "done": "🎴 Uto je kako se izrađuju kartice",
+      "failed": "🎴 Vodič za kartice nije pronađen"
+    },
+    "show_card": {
+      "running": "🎴 {name} izlaže karticu",
+      "done": "🎴 {name} je izložio karticu",
+      "failed": "🎴 Kartica se nije pokazala"
+    },
+    "media_generate-image": {
+      "running": "🎨 {name} crta",
+      "done": "🎨 {name} je završio sliku",
+      "failed": "🎨 Slika nije izašla"
+    },
+    "media_generate-video": {
+      "running": "🎬 {name} stvara video",
+      "done": "🎬 {name} je završio video",
+      "failed": "🎬 Video nije izašao"
+    },
+    "media_describe-options": {
+      "running": "🎨 Provjeravaju se opcije slike",
+      "done": "🎨 Opcije slike su dohvaćene",
+      "failed": "🎨 Opcije slike se nisu mogle učitati"
+    },
+    "media_get-guide": {
+      "running": "🎨 Čitaju se napomene o promptovima za slike",
+      "done": "🎨 Napomene o promptovima za slike su pročitane",
+      "failed": "🎨 Napomene o promptovima nisu pronađene"
+    },
+    "beautify_create-cover": {
+      "running": "🖼 {name} stavlja naslovnicu na rad",
+      "done": "🖼 {name} je dao radu naslovnicu",
+      "failed": "🖼 Naslovnica se nije dala staviti"
+    },
+    "beautify_apply-cover-candidate": {
+      "running": "🖼 {name} mijenja naslovnicu",
+      "done": "🖼 {name} je zamijenio naslovnicu",
+      "failed": "🖼 Naslovnica se nije dala zamijeniti"
+    },
+    "beautify_get-cover-style-guide": {
+      "running": "🖼 Traži se kako naslovnice trebaju izgledati",
+      "done": "🖼 Uto je kako naslovnice trebaju izgledati",
+      "failed": "🖼 Napomene o naslovnicama nisu pronađene"
+    },
+    "beautify_get-html-style-guide": {
+      "running": "🖼 Traži se kako raspored treba izgledati",
+      "done": "🖼 Uto je kako raspored treba izgledati",
+      "failed": "🖼 Napomene o rasporedu nisu pronađene"
+    },
+    "beautify_list-capabilities": {
+      "running": "🖼 Provjerava se što sve može se dotjerati",
+      "done": "🖼 Uto je što sve može se dotjerati",
+      "failed": "🖼 Nije pronađeno što sve može se dotjerati"
+    },
+    "office_read-document": {
+      "running": "📑 Čita se dokument",
+      "done": "📑 Dokument je pročitan",
+      "failed": "📑 Dokument se nije mogao otvoriti"
+    },
+    "office_html-to-pdf": {
+      "running": "📑 {name} izvozi PDF",
+      "done": "📑 {name} je dobio PDF",
+      "failed": "📑 PDF se nije izvezao"
+    },
+    "office_list-capabilities": {
+      "running": "📑 Provjerava se koje se dokumente može obrađivati",
+      "done": "📑 Uto je koje se dokumente može obrađivati",
+      "failed": "📑 Nije pronađeno koje se dokumente može obrađivati"
+    },
+    "_plugin": {
+      "running": " Tutor {name} prolazi kroz dodatak",
+      "done": " Tutor {name} je završio s dodatkom",
+      "failed": " Tutor Dodatak nije pomogao"
+    },
+    "session_send": {
+      "running": "💬 Piše se poruka drugoj sesiji",
+      "done": "💬 Poruka je nacrtana, čeka se tvoja potvrda",
+      "failed": "💬 Poruku nije bilo moguće nacrtati"
+    },
+    "session_create": {
+      "running": "💬 Piše se nova sesija",
+      "done": "💬 Nova sesija je nacrtana, čeka se tvoja potvrda",
+      "failed": "💬 Novu sesiju nije bilo moguće nacrtati"
+    }
+  },
+  "askUser": {
+    "cardTitle": "Jarvis treba tvoj unos",
+    "head": "Pitanje",
+    "submit": "Pošalji",
+    "customLabel": "Ništa od ovoga ne odgovara?",
+    "customPlaceholder": "Upiši svoj odgovor…",
+    "selectedPrefix": "Odabrano: ",
+    "rejectedLabel": "Odbio je odgovoriti",
+    "noAnswerLabel": "Bez odgovora",
+    "answer": "Korisnik je odabrao \"{answer}\".",
+    "declined": "Korisnik je odbio odgovoriti. Odluči sam na temelju onoga što znaš i nastavi.",
+    "noReply": "Pitanje ostalo je bez odgovora ({reason}). Odluči sam na temelju onoga što znaš i nastavi.",
+    "outcomeAborted": "sesija prekinuta",
+    "outcomeTimeout": "isteklo vrijeme",
+    "unavailable": "ask_user nije dostupan: ovaj razgovor ne može interaktivno doći do korisnika. Odluči sam i nastavi.",
+    "invalidParams": "ask_user treba pitanje i {min}-{max} međusobno isključivih opcija."
+  },
+  "automation": {
+    "newPrompt": ""
+  }
 }
