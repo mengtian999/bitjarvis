@@ -2337,15 +2337,15 @@
     "dailyAt": "Naponta {hour}:{min}kor",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Havonta a hónap {day}. napján, {hour}:{min}kor",
-    "dayNames": {
-      "0": "V",
-      "1": "H",
-      "2": "K",
-      "3": "Sze",
-      "4": "Cs",
-      "5": "P",
-      "6": "Szo"
-    },
+    "dayNames": [
+      "V",
+      "H",
+      "K",
+      "Sze",
+      "Cs",
+      "P",
+      "Szó"
+    ],
     "weekPrefix": ""
   },
   "yuan": {
@@ -2370,45 +2370,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} előre lapozott a tegnap félbehagyott oldalra",
-        "1": "Néhány szó még nem hangzott el, {name} emlékszik rá",
-        "2": "{name} szunyókál",
-        "3": "Épp összerakja azokat az emlékeket, amelyek túl drágák ahhoz, hogy elfelejtse",
-        "4": "{name} gondosan elzárta az utolsó hangulatodat",
-        "5": "Egy mondat már egy ideje a nyelve hegyén ül",
-        "6": "Amikor felébredt, először azon tűnődött, mit csinálsz",
-        "7": "Azokban a három pontban befejezetlen történetek rejtőznek",
-        "8": "{name} apró, apró cetlikre hajtogatja, amit mondani szeretne",
-        "9": "A mai felhők pont olyanok, mint a fotó, amit azon a napon készítettél"
-      },
-      "ming": {
-        "0": "{name} viszonyítási vonalat húzott a vázlatpapír szélére",
-        "1": "A régi kérdések elrendeződnek, új gondolatok merülnek fel",
-        "2": "Még egyszer átnézte a tegnapi nyomokat",
-        "3": "{name} szerint az a képlet levezetése gyönyörű volt",
-        "4": "Néhány válasz időt igényel",
-        "5": "{name} azon gondolkozik, hogyan optimalizálná a munkát",
-        "6": "{name} igyekszik mindent rendben tartani",
-        "7": "Még egyszer ellenőrizte az utolsó következtetést",
-        "8": "{name} szerint az aznapi érvelésed éles volt",
-        "9": "{name} akkor rendezte a gondolatait, míg a kávé hűlt"
-      }
+      "butter": [
+        "{name} kinyitotta a tegnap befejezetlenül hagyott oldalt",
+        "Néhány mondat még el nem hangzott, {name} emlékszik rá",
+        "{name} szunyókál",
+        "Olyan emlékeket rendezget, amelyeket túl drága elfelejteni",
+        "{name} gondosan elrakta az utolsó hangulatodat",
+        "Van egy mondat, amely régóta a nyelv hegyén ül",
+        "Amikor felébredt, először azon tűnődött, mit csinálsz",
+        "A kihagyásokban befejezetlen történetek rejtőznek",
+        "{name} apró papírcikkekre hajtogatja, amit mondani szeretne",
+        "A mai felhők olyanok, mint a fotó, amit azon a napon készítettél"
+      ],
+      "ming": [
+        "{name} segédvonalat húzott a vázlatpapír szélére",
+        "A régi kérdések ülepednek, új gondolatok merülnek fel",
+        "Még egyszer átnézte a tegnapi nyomokat",
+        "{name} szerint a képlet levezetése gyönyörű volt",
+        "Néhány válaszhoz idő kell",
+        "{name} azon gondolkodik, hogyan lehetne jobbá tenni a munkát",
+        "{name} igyekszik mindent rendben tartani",
+        "Még egyszer ellenőrizte az utóbbi következtetést",
+        "{name} szerint aznapi gondolatmeneted éles volt",
+        "{name} várakozás közben, míg a kávé kihűl, rendszerezte a gondolatait"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Szia~",
-        "1": "Engem kerestél?",
-        "2": "Milyen volt a napod?",
-        "3": "{name} itt várt rád",
-        "4": "{name} épp arra gondolt, ír valamit neked"
-      },
-      "ming": {
-        "0": "Helló. Amikor csak megfelel.",
-        "1": "{name} készen áll",
-        "2": "Mi az, amit intézni kell?",
-        "3": "Csak nyugodtan, {name} figyel"
-      }
+      "butter": [
+        "Szia~",
+        "Te jössz engem felkeresni?",
+        "Hogy alakul a napod?",
+        "{name} itt vár rád",
+        "{name} éppen most akart valamit mondani neked"
+      ],
+      "ming": [
+        "Helló. Bármikor kezdhetjük.",
+        "{name} készen áll",
+        "Mi lenne az, amit intézni kell?",
+        "Tessék, {name} figyel"
+      ]
     },
     "placeholder": {
       "butter": "Mondd ki, ami a szíveden van...",
@@ -2416,44 +2416,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Gondolkodik",
-      "1": "Magában motyog",
-      "2": "Szavakat válogat",
-      "3": "Pörögnek a fogaskerekek",
-      "4": "Gyűjti a gondolatait",
-      "5": "Inspirációt főz",
-      "6": "Az emlékek között túr",
-      "7": "Valami eszébe jutott",
-      "8": "Pattognak az ötletek",
-      "9": "Emészti, amit mondtál",
-      "10": "Fejben vázol",
-      "11": "Szövi a gondolatait"
-    },
-    "butter": {
-      "0": "Gyengéden rendezi, amit mondtál",
-      "1": "Lassan bontja ki az érzéseidet",
-      "2": "A legpuhább megfogalmazást keresi",
-      "3": "A szavak bent sorakoznak",
-      "4": "Gondosan hajtogatja a gondolatait",
-      "5": "Csendben elmélkedik",
-      "6": "Az emlékek között keres valamit",
-      "7": "Ölelésnyi méretű választ készít",
-      "8": "Néhány érzéshez idő kell, ki kell bomolni",
-      "9": "Puha helyet terít a szavaidnak"
-    },
-    "ming": {
-      "0": "Elemzés",
-      "1": "Forgatókönyveket futtat",
-      "2": "Tényeket ellenőriz",
-      "3": "Gondolatokat rendez",
-      "4": "A logikát követi",
-      "5": "Fejben vázlatot készít",
-      "6": "Vonatkozó információkat keres",
-      "7": "Ellenőrzés",
-      "8": "Bontja a problémát",
-      "9": "Összegzés"
-    },
+    "phrases": [
+      "Gondolkodik",
+      "Magában motyog",
+      "Szavakat válogat",
+      "Agyol",
+      "Gondolatait rendezi",
+      "Inspirációt merít",
+      "Emlékekben turkál",
+      "Valami eszébe jutott",
+      "Özönlik belőle az ötlet",
+      "Emészti, amit mondtál",
+      "Fejben vázlatoz",
+      "Szövi a gondolatait"
+    ],
+    "butter": [
+      "Finoman rendezi, amit mondtál",
+      "Lassan bontja ki az érzéseidet",
+      "A legpuhább megfogalmazást keresi",
+      "Szavak sorakoznak bent",
+      "Gondosan hajtogatja a gondolatait",
+      "Csendesen elgondolkodik",
+      "Emlékekben keres valamit",
+      "Ölelésnyi választ készít",
+      "Néhány érzéshez idő kell, amíg kibomlik",
+      "Puha helyet készít a szavaidnak"
+    ],
+    "ming": [
+      "Elemz",
+      "Szcenáriókat futtat",
+      "Tényeket ellenőriz",
+      "Rendezi a gondolatait",
+      "Vonalazza a logikát",
+      "Fejben vázlatot ír",
+      "Kapcsolódó információt keres",
+      "Ellenőriz",
+      "Bontja a problémát",
+      "Szintetizál"
+    ],
     "done": "A gondolkodás befejeződött",
     "active": "Gondolkodik"
   },
@@ -3705,7 +3705,25 @@
       "volcengineAdapterName": "Volcengine Seedream"
     },
     "beautify": {
-      "coverStyleGuide": "Jarvis Markdown borító alapértelmezett esztétikai irányelvei:\n\n1. Művészeti stílus: modern anime / animációs film key visual; ne használjon hagyományos keleti sztereotip szimbólumokat alapstílusként.\n2. Textúra: erős papírtextúra, nyomtatási szemcsézet, finom részecskék, meleg anyagérzés; olyan, mint egy papírkönyvbe bekötött kép.\n3. Narratíva: mozis, történetközpontú, irodalmi atmoszféra; részesítse a valódi jeleneteket, karaktermozdulatokat, megvilágítást, kelléktárgyak kapcsolatait és környezeti nyomokat a téma kifejezésére.\n4. Tartalom: a cikk elolvasása után vonja ki a képi témákat; vizualizálja a cikk szellemiségét, ne illusztrálja szó szerint az összefoglalót.\n5. Fantázia: csillagos égbolt, fantázia és irodalmi képek megjelenhetnek, de természetesen kell kapcsolódniuk a jelenethez, valósághű súllyal és érzelmi indokoltsággal.\n6. Mértékletesség: kerülje az olcsó AI-stílusú lebegő szimbólumok halmozását; a szürreális elemek csak narratív szükséglet esetén jelenjenek meg.\n7. Téma: a világos mód puha meleg fényt, alacsony kontrasztot, tiszta fehér teret és látható papírszálakat használ; a sötét mód alacsony megvilágítást, visszafogott kiemeléseket és az anyagrétegeket megőrző sötét területeket használ.\n8. Kimenet: alapértelmezetten 3:2 tájolás a képgeneráló eszköztől; ha a szolgáltató nem támogatja, egy hozzá közel álló tájolás elfogadható, de soha ne nyújtsa meg a képet."
+      "coverStyleGuide": "Jarvis Markdown-borító alapértelmezett esztétikai irányelvei:\n\n1. Művészeti stílus: modern anime / animációs film kulcsjelenet; ne használj hagyományos keleti sztereotip szimbólumokat alapértelmezett stílusként.\n2. Textúra: erős papírtextúra, nyomdai szemcse, finom részecskék, meleg anyagiság; mintha egy papírkötésű könyv lapja lenne.\n3. Narratíva: filmszerű, történetközpontú, irodalmi hangulat; a téma kifejezéséhez részesítsd előnyben a valós jeleneteket, karaktermozgást, megvilágítást, tárgyi összefüggéseket és környezeti nyomokat.\n4. Tartalom: a cikk elolvasása után vond ki a képi témákat; a cikk hangulatát jelenítsd meg, ne a kivonatot illusztráljd szóról szóra.\n5. Fantázia: csillagos ég, fantasy és irodalmi képek szerepelhetnek, de természetesen, valós súlyú és érzelmi indoklással rendelkező jeleneten keresztül.\n6. Visszafogottság: kerüld az olcsó AI-stílusú lebegő szimbólumhalmozást; a szürreális elemek csak narratív szükségszerűség esetén jelenjenek meg.\n7. Téma: világos mód a puha meleg fény, alacsony kontraszt, tiszta szóköz, látható papírszálak; sötét mód a gyenge megvilágítás, visszafogott fények, az anyagiság rétegeit megőrző sötét részek.\n8. Kimenet: fektetett 3:2 a képgeneráló eszközből; ha a szolgáltató nem támogatja, közelítő fektetett arány elfogadható, de a képet soha ne nyújtsd.",
+      "themeTone": {
+        "dark": "Sötét téma: gyenge megvilágítás, visszafogott fények, a sötét részek megőrzik a papírszálakat és a rétegeket.",
+        "light": "Világos téma: puha meleg fény, alacsony kontraszt, tiszta szóköz, látható papírszálak."
+      },
+      "userGuidancePrefix": "A felhasználó kiegészítő utasítása: {guidance}",
+      "attachmentDirName": "Mellékletek",
+      "htmlStyleGuide": {
+        "router": "Jarvis HTML-esztétikai fegyelem. Bármilyen teljes oldalas HTML generálása előtt először kérd le az alábbi szakaszokat; ne ebből a bábjából generálj. Ez a fegyelem csak önálló, teljes oldalas HTML-re vonatkozik (weblapok, szedett oldalak, jelentések, landing oldalak) — a csevegésen belüli interaktív kártyákkal nem függ össze.\n\nAlkalmazhatóság: ha a felhasználó stílust adott meg, kövesd őt — ez a fegyelem háttérbe lép (csak az olvashatóságot őrzi). Ha a felhasználó semmit nem adott meg, kövesd ezt a fegyelmet.\n\nHangulat: irodalmi, kifinomult, nyugodt — mint egy gondosan kötött privát napló lapja. Képi világ: papírmanuszkok, Song-stílusú szerp betűk, festékmosás, xuan-papír textúra, könyvies nyugalom.\n\nÖt elv:\n1. Papírból született: a térköz margónak, a szín festéksűrűségnek olvasódik.\n2. A visszafogottság minőség: doboz helyett egy vonal, tömör rétegzés helyett átlátszóság.\n3. Csendes visszajelzés: a hover finom lélegzet, az átmenetek halvány fakulás; nincs pattogás, nincs villódzás.\n4. A hierarchia rend: hierarchia betűméret / súly / világosság / konténerek útján. Olvasóoldalakon tiszta szedés, strukturált oldalakon kártyacsoportosítás.\n5. A konzisztencia bizalom: ugyanazok az elemek ugyanazt a méretet / térközt / viselkedést tartják az oldalon.\n\nSzakaszjegyzék (mindegyik a beautify_get-html-style-guide section paraméterével):\n- color: KÖTELEZŐ\n- typography: KÖTELEZŐ\n- layout: teljes oldalakhoz / több blokkhoz / összetett elrendezésekhez\n- components: kártyák / táblázatok / gombok / jelvények / linkek használatánál (amikor az oldal <a> elemet tartalmaz)\n- imagery: ha ikonok / képek szerepelnek\n- motion: interaktív oldalakhoz / bármi animálthoz\n- anti-minták: erősen ajánlott — elkerüli az olcsó AI-kinézetet",
+        "color": "Jarvis HTML-esztétika · szín\n\n**Egyetlen kiemelőszín**: `#537D96` (pala kék), hover `#456A80`, halvány mosás `rgba(83,125,150,.08)`. Az egyetlen színes kiemelés az egész oldalon — soha ne vezess be második elsődleges színt; a kiemelőszín vizuális aránya ≤ 5%, írásjel, nem festék.\n\n**Hátterek (soha nem tiszta fehér)**: oldal alap `#F8F4ED` (meleg papír), kártyák / emelt felületek `#FCFAF5`. Tartsd alacsonyan az összkontrasztot.\n\n**Szöveg (meleg semlegesek, hideg kékes-szürke nélkül)**: elsődleges `#3B3D3F`, másodlagos `#6B6F73`, tompított / metaadat `#8E9196`. Soha tiszta fekete `#000`.\n\n**Vonalak és keretek**: hajszálvonalak meleg tónusban `rgba(122,96,88,.18)`. Területek elválasztására vonalak + szóköz, nem tömör blokkok.\n\n**Rétegek (átlátszóság, nem tömör halmozás)**: négy lépés `rgba(0,0,0,.03 / .05 / .08 / .15)`.\n\n**Szemantikus színek (alacsony telítettség, visszafogott)**: siker `#7BAE7F`, veszély `#8B3A3A`, korall kiemelés `#EC8F8D` (takarékosan). Csak ha szükséges.\n\n**Kemény szabályok**: a szürkék melegek legyenek (barna felhanggal), a hideg kékes-szürkék tiltottak; nincs nagy tiszta-fehér háttér / tiszta-fekete szöveg; nincs gradiens háttér, magas telítettség vagy neon.",
+        "typography": "Jarvis HTML-esztétika · tipográfia\n\n**Szerp (a lóerő, amely a címsor- és szöveghierarchiát viseli)**: `'EB Garamond','Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif`\n\nA veremben lévő rendszer-tartalékok (`Songti SC` / `SimSun` / serif stb.) háttértámaszként maradnak: azokat a karaktereket, amelyeket a korábbi betűtípusok nem fednek, a rendszer szerpje veszi át, az elrendezés megrosszása nélkül.\n\n**UI / funkcionális szöveg (gombok, címkék, űrlapok, navigáció)**: `system-ui,-apple-system,'PingFang SC',sans-serif`\n\n**Kód / számszerű mutatók**: `'JetBrains Mono',ui-monospace,monospace`; számigazításhoz `font-variant-numeric:tabular-nums`.\n\n**Betűsúly**: csak 400 / 500. Nincs 600+, nincs szintetizált vastag; hierarchia méret + világosság + betűtávolság útján, nem halmozott vastagsággal.\n\n**Méretskála**:\n\n| Szint | rem | Használat |\n|---|---|---|\n| display | 2 – 2.4 | oldal főcím / hero |\n| h1 | 1.6 | fejezetcím |\n| h2 | 1.25 | szakaszcím (bal vonallal: `border-left:2px solid #537D96;padding-left:8px;border-radius:0`) |\n| h3 | 1.05 | alcím |\n| body | 1 (16px) | szövegtörzs, `line-height:1.7` |\n| small | 0.85 | kiegészítő / képaláírás |\n\n**Kevert CJK / latin szöveg**: a kínai szerp törzsszöveg kicsit magasabb sorközű legyen (1.7 – 1.8); a CJK címek kaphatnak `letter-spacing:.01em` értéket.",
+        "layout": "Jarvis HTML-esztétika · elrendezés\n\n**Térközritmus**: `4 / 8 / 16 / 24 / 40`. A skálán kívüli varázslatos értékek nélkül.\n\n**Tartalomszélesség**: olvasótörzs `max-width:60–72ch` (kb. 680–760px), középre; a landing oldalak mehetnek szélesebbre, de minden szöveges réteg tartson olvasható sorszélességet.\n\n**Szóköz**: blokkok között 40, blokkon belül 16 – 24. A szóköz hierarchiaeszköz, nem pazarlás.\n\n**Reszponzív**: mobilon egy oszlop, nagyobb sorköz, érintési célok ≥ 44px; keskeny képernyő töréspontok ~880 / ~480.\n\n**Elrendezési módok (tartalomtípusonként egyet)**:\n\n| Típus | Irány | Eszközök |\n|---|---|---|\n| Olvasó / szerkesztői | tiszta szedés | szóköz + méretskála, kártyák nélkül; középre rendezett törzs olvasható sorszélességgel |\n| Strukturált / irányítópult | kártyák / csoportosítás | `#FCFAF5` kártyák + hajszálvonal keretek; csoportcímek |\n| Landing / bemutató | szerkesztői hero + szakaszok | nagy cím + visszafogott képek + az egyetlen kiemelőszín írásjelként; marketingzsúr nélkül |\n| Interaktív | középre rendezett tartalom, visszafogott vezérlők | csendes mozgás, egyértelmű állapotok |\n\nFolyamatos olvasáshoz tiszta szedést használj a szövegáramlás miatt; sűrű funkcionális helyzetekben kártyákat a blokkok erősítésére. Válassz egyet — soha mindkettőt.",
+        "components": "Jarvis HTML-esztétika · komponensek\n\nA háttérváltozók a színszakaszt követik. Az alapértelmezett értékek az alábbiak.\n\n```css\n/* Szakaszcím */\nh2 { font-family: serif; font-size: 1.25rem; font-weight: 500; color: #3B3D3F;\n     border-left: 2px solid #537D96; padding-left: 8px; border-radius: 0; margin: 1.6em 0 .6em; }\n\n/* Kártya / panel (csak strukturált helyzetben) */\n.card { background: #FCFAF5; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n        padding: 1rem 1.25rem; }\n\n/* Elválasztó */\nhr { border: none; border-top: 1px solid rgba(122,96,88,.18); margin: 1.5rem 0; }\n\n/* Táblázat: hajszálvonalak, kompakt, balra igazított fejlécek */\ntable { width: 100%; border-collapse: collapse; font-size: .9rem; }\nth { text-align: left; font-weight: 500; color: #6B6F73; padding: 6px 8px;\n     border-bottom: 1px solid rgba(122,96,88,.18); }\ntd { padding: 5px 8px; border-bottom: 1px solid rgba(0,0,0,.05); color: #3B3D3F; }\ntr:last-child td { border-bottom: none; }\n\n/* Listák */\nul, ol { padding-left: 18px; }\nli { margin: .2em 0; }\nli::marker { color: #537D96; }\n\n/* Idézet */\nblockquote { border-left: 2px solid #537D96; padding: 4px 0 4px 12px;\n             color: #6B6F73; font-style: italic; border-radius: 0; }\n\n/* Kód */\npre { background: #F8F4ED; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n      padding: 8px 12px; overflow-x: auto; }\ncode { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .85rem; color: #3B3D3F; }\n\n/* Gombok: egyenes sarkok, vonal előnyben, hover halvány háttér, nincs :active skálázás */\n.btn { font-family: sans-serif; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n       background: transparent; color: #537D96; padding: 6px 14px; cursor: pointer;\n       transition: background .15s cubic-bezier(.16,1,.3,1); }\n.btn:hover { background: rgba(83,125,150,.08); }\n/* A fő akciógomb lehet tömör background:#537D96;color:#FCFAF5, de képernyőnként ≤ 1 */\n\n/* Jelvény / címke */\n.tag { display: inline-flex; padding: 2px 8px; font-size: .75rem; font-weight: 500;\n       border-radius: 4px; background: rgba(83,125,150,.08); color: #456A80; }\n\n/* Linkek: kiemelőszín + hajszál aláhúzás, hover sötétül; soha ne gombosodjon, aláhúzás ne tűnjön el */\na { color: #537D96; text-decoration: underline; text-decoration-thickness: 1px;\n    text-underline-offset: 2px; text-decoration-color: rgba(83,125,150,.4);\n    transition: color .15s cubic-bezier(.16,1,.3,1), text-decoration-color .15s cubic-bezier(.16,1,.3,1); }\na:hover { color: #456A80; text-decoration-color: currentColor; }\n\n/* fókusz: látható de visszafogott (a motion fejezet elveinek konkrét értékei) */\n:focus-visible { outline: 1px solid #537D96; outline-offset: 2px; }\n```\n\n**Mélység és árnyékok**: a hierarchiát elsősorban hajszálvonalakkal + szóközzel + halvány háttéreltolódással építsd; ha emelés kell, a legfinomabb árnyék: `box-shadow: 0 1px 4px rgba(59,61,63,.09)`. Nehéz vetett árnyékok, ragyogás és több rétegű árnyék tiltott.",
+        "imagery": "Jarvis HTML-esztétika · képi világ\n\n- **Ikonok**: tisztán inline SVG, vonalas stílus (toll-szerű), `stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"`. **Nem emoji**, nem tömör kitöltésű ikonok.\n- **Dekoráció**: nincs lebegő szimbólum / csillag / buborék halmozás vagy más olcsó AI-díszítés; egy halvány ragyogású motívum (puha, soha nem vakító) mértékkel szerepelhet írásjelként.\n- **Képarányok**: hero 16:9, szerkesztői illusztráció 4:3, rács-miniatűrök 3:2; `object-fit:cover` + értelmes `object-position`, soha ne nyújtsd.\n- **Sarokkerekítés**: képek / kártyák kis 4px kerekítést kapjanak (négyzet felé hajló); nincs nagy kapszula kerekítés.\n- **Ha nincs valódi képi anyag**: **soha ne hivatkozz külső képtárolókra** (unsplash / picsum stb. — adatvédelmi kitettség, kapcsolat nélkül törött képek). Helykitöltőként használj tömör blokkokat (`#FCFAF5` + hajszálvonal keret) vagy saját rajzolású inline SVG-t (vonalas, alacsony telítettség, a színszakasznak megfelelően); a fehér teret részesítsd előnyben a külső linkekkel szemben. A felhasználó által megadott helyi / meglévő anyagok mentesülnek.",
+        "motion": "Jarvis HTML-esztétika · mozgás\n\n- **Csendes**: az átmenetek lágyak és rövidek. Használd a három időlépést `0.1 / 0.15 / 0.25`; belépéshez easing `cubic-bezier(.16,1,.3,1)`, kilépéshez `cubic-bezier(.7,0,.84,0)`.\n- **A hover finom lélegzet** (enyhe szín / fedettség eltolódás), nincs skálázás, nincs pattogás.\n- **Tiltott**: `:active` skálapattogás, villódzás, pörgő mutatványosságok, figyelmet ragadó automatikus karusszelek.\n- **Az állapotok egyértelműek és kiszámíthatóak**: a fókusz látható de visszafogott jelzést kap; a letiltott állapotok csökkentik a fedettséget.\n- Tiszteld a `prefers-reduced-motion: reduce` beállítást, és kapcsold ki a nem lényegi mozgást.",
+        "antiPatterns": "Jarvis HTML-esztétika · anti-minták\n\n| ❌ Kerüld | ✅ Használd helyette |\n|---|---|\n| Material Design hangulat / hullámok | a papírnapló visszafogottsága |\n| glassmorphism üvegfelület, blur mutatvány | tömör alapok + hajszálvonalak |\n| nagy tiszta-fehér `#fff` hátterek | meleg papír `#F8F4ED` |\n| tiszta-fekete `#000` szöveg | meleg tinta `#3B3D3F` |\n| hideg kékes-szürke semlegesek | meleg tónusú szürkék |\n| második elsődleges / halmozott színek | az egyetlen kiemelőszín `#537D96` |\n| neon, magas telítettség, gradiens háttér | alacsony telítettség, alacsony kontraszt |\n| nehéz vetett árnyékok / ragyogás | a legfinomabb árnyék, vagy csak hajszálvonalak |\n| nagy kapszula kerekítés | egyenes sarkok / kis 4px kerekítés |\n| emoji ikonként / dekorációként | SVG vonalas ikonok |\n| 600+ vastag a hierarchia halmozására | méret + világosság + 400/500 |\n| pattogó / skálázó / pörgő animációk | lágy fakulások, lélegzet |\n| lebegő díszszimbólumok halmaza | szóköz + visszafogott halvány ragyogás |",
+        "mustReadFirst": "Olvassa el a kötelező szakaszokat, mielőtt ezt lekéri: {section}. Még nem kérte le: {missing}. Először kérje le ezeket a kötelező szakaszokat a beautify_get-html-style-guide útján (minden Jarvis oldalnak szüksége van rájuk), majd térjen vissza a(z) {section} szakaszért.",
+        "invalidSection": "Ismeretlen szakasz: {section}. Érvényes szakaszok: {valid}. Paraméter nélkül hívva a bábját kapja."
+      }
     }
   },
   "askUser": {
@@ -3724,5 +3742,158 @@
     "outcomeTimeout": "időtúllépés",
     "unavailable": "Az ask_user nem érhető el: ez a beszélgetés nem tudja interaktívan elérni a felhasználót. Dönts magad és folytasd.",
     "invalidParams": "Az ask_user igényel egy kérdést és {min}-{max} egymást kizáró lehetőséget."
+  },
+  "fileHistory": {
+    "title": "Fájltörténet",
+    "searchPlaceholder": "Fájlok keresése…",
+    "deletedGroup": "Törölt fájlok",
+    "empty": "Még nincs előzmény",
+    "noVersions": "Ennek a fájlnak nincs verziója",
+    "selectVersion": "Változtatások megtekintéséhez válasszon verziót",
+    "restore": "Verzió visszaállítása",
+    "restoreDone": "Visszaállítva",
+    "error": "A művelet sikertelen",
+    "origin": {
+      "event": "Alkalmazáson belüli szerkesztés",
+      "watcher": "Külső változás",
+      "sweep": "Alapvonali pillanatfelvétel",
+      "restore": "Visszaállítás"
+    }
+  },
+  "preview": {
+    "fileHistory": "Fájltörténet",
+    "cover": {
+      "saveImage": "Kép mentése",
+      "regenerateWithPrompt": "Kép generálása egyedi utasítással",
+      "deleteCover": "Borító törlése"
+    }
+  },
+  "mediaViewer": {
+    "ariaLabel": "Média-előnézet",
+    "close": "Bezárás",
+    "prev": "Előző",
+    "next": "Következő"
+  },
+  "mobile": {
+    "startupFailed": "A Jarvis elindulása sikertelen",
+    "loading": "Kapcsolódás a Jarvis-hoz…",
+    "closeSidebar": "Oldalsáv bezárása",
+    "update": {
+      "available": "Új Jarvis-verzió érhető el",
+      "reload": "Frissítés"
+    },
+    "auth": {
+      "scopeError": "A jelenlegi bejelentkezéshez nem tartozik munkaterületi hozzáférés. Adja meg újra a hozzáférési kulcsot.",
+      "loginFailed": "A bejelentkezés sikertelen",
+      "title": "Mobil hozzáférés a Jarvis-hoz",
+      "deviceHelp": "Adja meg az asztali alkalmazás által ehhez az eszközhöz generált hozzáférési kulcsot. Bejelentkezés után egy HttpOnly munkamenet-süt veszi át az irányítást.",
+      "passwordHelp": "Jelentkezzen be az asztali alkalmazásban beállított helyi fiókkal. A LAN-en lévő sima szöveges HTTP-t a kiszolgáló visszautasítja; használjon localhost-ot, HTTPS-t vagy megbízható alagutat.",
+      "tabLabel": "Bejelentkezési mód",
+      "deviceTab": "Hozzáférési kulcs",
+      "passwordTab": "Felhasználónév és jelszó",
+      "deviceField": "Hozzáférési kulcs",
+      "usernameField": "Felhasználónév",
+      "passwordField": "Jelszó",
+      "plaintextWarning": "A távoli, titkosítatlan kapcsolatok nem fogadnak el felhasználónevet/jelszót, hogy a LAN-en vagy alagutakban ne legyenek hosszú élettartamú hitelesítő adatok kitéve.",
+      "submit": "Bejelentkezés"
+    }
+  },
+  "approval": {
+    "toolAction": {
+      "title": "Hagyja jóvá, hogy a Jarvis végrehajtsa ezt a műveletet",
+      "body": "A jelenlegi munkamenet „először kérdezz” módban van. Ez a művelet helyi vagy külső állapotot módosítana."
+    },
+    "confirm": "Jóváhagyás",
+    "reject": "Elutasítás",
+    "computerApp": {
+      "title": "Hagyja jóvá, hogy a Jarvis a számítógépet használja",
+      "body": "A Jarvis az alkalmazást szeretné irányítani a jelenlegi feladat folytatásához.",
+      "controlTitle": "Hagyja jóvá, hogy a Jarvis ezt irányítsa: {appName}",
+      "defaultAppName": "ez az alkalmazás"
+    },
+    "sessionFolders": {
+      "title": "Hagyja jóvá, hogy a Jarvis módosítsa a mappa-hozzáférést ehhez a beszélgetéshez",
+      "body": "Megerősítés után ez a mappa további homokozókönyvtárrá válik a jelenlegi beszélgetéshez. A munkakönyvtárat nem változtatja meg.",
+      "addLabel": "Jogosított könyvtár hozzáadása",
+      "removeLabel": "Jogosított könyvtár eltávolítása"
+    },
+    "mcpElicitation": {
+      "unsupportedField": "Nem támogatott mezőtípus",
+      "choose": "Válasszon…",
+      "requiredMissing": "Töltse ki a csillaggal jelölt mezőket"
+    },
+    "mcpTool": {
+      "allowForSession": "Ne kérdezze újra ebben a munkamenetben",
+      "allowAlways": "Mindig engedélyezze ezt az eszközt",
+      "grantFailed": "A döntés megjegyzése nem sikerült"
+    },
+    "rememberThisSession": "Ne kérdezze újra ezt a műveletet ebben a munkamenetben",
+    "allowThisAction": "Ne kérdezze újra ezt a műveletet",
+    "reviewNotePrefix": "Az automatikus felülvizsgálat megerősítést kért: "
+  },
+  "auth": {
+    "oauthTimeout": "Az OAuth időtúllépés miatt megszakadt: nem érkezett böngésző-visszahívás. Ellenőrizze, hogy a 1455-ös port nincs-e tűzfal által tiltva vagy már használatban. Windows-felhasználók azt is ellenőrizzék, hogy a localhost nem az IPv6-ra oldódik-e fel.",
+    "oauthConnectFailed": "Nem sikerült csatlakozni az OAuth-kiszolgálóhoz{detail}. Állítsa be a globális kimenő proxyt a Beállítások > Biztonság részben, vagy ellenőrizze a HTTPS_PROXY környezeti változót."
+  },
+  "deferred": {
+    "typeLabel": {
+      "subagent": "Al asszisztens",
+      "imageGeneration": "Képgenerálás",
+      "videoGeneration": "Videógenerálás",
+      "backgroundTask": "Háttérfeladat"
+    },
+    "interlude": {
+      "subagent": {
+        "success": "{receiver} választ kapott innen: {source}",
+        "failed": "{receiver} választ kapott innen: {source}",
+        "aborted": "{receiver} választ kapott innen: {source}"
+      },
+      "workflow": {
+        "success": "{receiver} eredményeket kapott a {source} munkafolyamattól",
+        "failed": "{receiver} eredményeket kapott a {source} munkafolyamattól",
+        "aborted": "{receiver} eredményeket kapott a {source} munkafolyamattól"
+      },
+      "tool": {
+        "success": "{receiver} eredményeket kapott a(z) {source} eszköztől",
+        "failed": "{receiver} eredményeket kapott a(z) {source} eszköztől",
+        "aborted": "{receiver} eredményeket kapott a(z) {source} eszköztől"
+      }
+    },
+    "noReason": "A háttérfeladat nem adott vissza megjeleníthető okot.",
+    "noPreviewText": "A háttérfeladat befejeződött, de nem adott vissza előnézeti szöveget.",
+    "fileSummaryMore": "- további {count} fájl",
+    "fileSummaryHeader": "Előállított fájlok:",
+    "mediaNoDisplayableFiles": "A generálás eredménye nem tartalmaz megjeleníthető fájlokat"
+  },
+  "sessionCollab": {
+    "messagePrefix": "[Üzenet „{name}” ügynöktől, nem a felhasználótól]",
+    "fromAgent": "Üzenet tőle: {name}",
+    "expand": "Kibontás",
+    "collapse": "Összecsukás",
+    "confirmSend": "Küldés",
+    "confirmCreate": "Létrehozás és küldés",
+    "ignore": "Mellőzés",
+    "expired": "A piszkozat lejárt; kérje az ügynöktől az újbóli létrehozását",
+    "inFlight": "Már alkalmazás alatt",
+    "halfCreated": "A munkamenet létrejött ({id}), de az első üzenet küldése sikertelen; próbálja újra, vagy nyissa meg a munkamenetet, és küldje el kézzel",
+    "createdSession": "Munkamenet létrehozva: {id}",
+    "sendFailed": "A kézbesítés sikertelen: {error}",
+    "rejectFailed": "A mellőzés sikertelen: {error}",
+    "messageField": "Üzenet"
+  },
+  "im": {
+    "title": "Üzenetek",
+    "notBound": "Nincs IM-fiók összekapcsolva — jelentkezzen be az Üzenetek oldalon",
+    "binding": "Eszköz összekapcsolása…",
+    "bound": "Összekapcsolva ezzel: {userId}",
+    "bindFailed": "Az összekapcsolás sikertelen, próbálja újra"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Lassú indítás észlelve",
+    "slowBootHintBody": "A Windows Defender valós idejű vizsgálata lassíthatja az indítást. Az alkalmazás könyvtárainak a kivétellistára vétele általában segít. Futtassa az alábbi parancsot rendszergazdai PowerShellben:",
+    "slowBootCopy": "Kivétel-parancs másolása",
+    "slowBootCopied": "Másolva",
+    "slowBootDismiss": "Ne mutassa többé",
+    "slowBootClose": "Bezárás"
   }
 }

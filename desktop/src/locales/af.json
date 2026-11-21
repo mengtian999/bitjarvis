@@ -3644,7 +3644,13 @@
     "legacyImageUpgrade": "Hierdie beeldvoorskou is opgradeer. Klik om dit in die nuwe kyktoestel oop te maak.",
     "coverLayoutSaveFailed": "Kon nie omslaguitleg stoor nie. Die lêer is moontlik ekstern gewysig.",
     "coverDeleted": "Omslag verwyder.",
-    "coverDeleteFailed": "Kon nie omslag verwyder nie. Die lêer is moontlik ekstern gewysig."
+    "coverDeleteFailed": "Kon nie omslag verwyder nie. Die lêer is moontlik ekstern gewysig.",
+    "fileHistory": "Lêergeskiedenis",
+    "cover": {
+      "saveImage": "Stoor prent",
+      "regenerateWithPrompt": "Genereer prent met eie instruksie",
+      "deleteCover": "Vee oorkoedel uit"
+    }
   },
   "subagent": {
     "status": {
@@ -3691,7 +3697,40 @@
       "providerUnavailable": "Gespesifiseerde beeldgenerasie-verskaffer \"{providerId}\" is nie beskikbaar nie",
       "providerUnavailableDetail": "Gespesifiseerde beeldgenerasie-verskaffer \"{providerId}\" is nie beskikbaar nie: {detail}",
       "modelUnavailable": "Gespesifiseerde beeldgenerasie-model \"{modelId}\" is nie beskikbaar nie",
-      "modelUnavailableDetail": "Gespesifiseerde beeldgenerasie-model \"{modelId}\" is nie beskikbaar nie: {detail}"
+      "modelUnavailableDetail": "Gespesifiseerde beeldgenerasie-model \"{modelId}\" is nie beskikbaar nie: {detail}",
+      "modePassedAsModel": "\"{modeId}\" is 'n modus, nie 'n model nie. Laat die model-veld weg vir verstekgenerering; as jy werklik 'n modus moet kies, gebruik die modus-veld of roep eers media_describe-options op om die beskikbare model en modus te bevestig.",
+      "noConfiguredModel": "geen gekonfigureerde prentgenereringsmodel beskikbaar nie",
+      "modelNotFound": "model nie gevind nie: {modelId}",
+      "noRegisteredProtocol": "geen geregistreerde protokol nie: {protocolId}",
+      "multipleProvidersSameModel": "vele verskaffers het dieselfde modelnaam; spesifiseer ook die verskaffer",
+      "modelNotInMediaProvider": "model nie in enige mediaverskaffer gevind nie",
+      "referenceImageLimitExceeded": "Prentgenereringsverskaffer \"{providerId}\" ondersteun hoogstens {max} verwysingsprent(e); {count} ontvang",
+      "providerNoApiKey": "Verskaffer \"{providerId}\" het geen API-sleutel gekonfigureer nie. Stel dit in Instellings → Verskaffers.",
+      "providerNotLoggedIn": "Verskaffer \"{providerId}\" is nie aangemeld nie. Meld asseblief by OpenAI Codex aan in Instellings → Verskaffers.",
+      "apiKeyNotConfigured": "API-sleutel nie gekonfigureer nie",
+      "volcengineUnsupportedFormat": "Volcengine Seedream ondersteun slegs png/jpeg-uitsetformaat, nie \"{format}\" nie",
+      "volcengineAdapterName": "Volcengine Seedream"
+    },
+    "beautify": {
+      "themeTone": {
+        "dark": "Donker tema: laag beligting, beheerde gloriepunte, donker areas behou steeds papiervesel en materiaallaie.",
+        "light": "Ligte tema: sagte warm lig, lae kontras, skoon witruimte, sigbare papiervesel."
+      },
+      "userGuidancePrefix": "Bykomende gebruikersaanwysing: {guidance}",
+      "attachmentDirName": "Aanhegsels",
+      "coverStyleGuide": "Jarvis Markdown-uitreksel se verstek-estetika riglyne:\n\n1. Kunsstyl: moderne Anime / geanimeerde rolprent-sleutelvisueel; moenie tradisionele Oosterse stereotipiese simbole as verstekstyl gebruik nie.\n2. Tekstuur: sterk papierkeurseur, drukkorrel, fyn partikels, warm materiële gevoel; soos 'n blaai wat in 'n papierboek ingebind is.\n3. Narratief: filmies, storiogerig, literêre atmosfeer; verkies werklike tonele, karakteraksies, beligting, voorwerpverhoudinge en omgewingspore om die tema uit te druk.\n4. Inhoud: onttrek beeldtemas nadat jy die artikel gelees het; verbeeld die artikel se temperament eerder as om die opsomming woord vir woord te illustreer.\n5. Fantasie: sterrelug, fantasie en literêre beelde mag verskyn, maar moet natuurlik deur die toneel gedra word met werklike gewig en emosionele regverdiging.\n6. Befoheersing: vermy goedkoop AI-styl swevende simboolopeenhoping; surrealistiese elemente verskyn slegs wanneer dit narratief noodsaaklik is.\n7. Tema: ligte modus gebruik sagte warm lig, lae kontras, skoon witruimte, sigbare papiervesel; donker modus gebruik lae beligting, beheerde gloriepunte, donker areas wat materiaallaie bewaar.\n8. Uitset: landseek 3:2 vanaf die prentgenereringshulpmiddel; as die verskaffer dit nie ondersteun nie, is 'n nabye landseek verhouding aanvaarbaar, maar rek die prent nooit nie.",
+      "htmlStyleGuide": {
+        "router": "Jarvis HTML-estetika disipline. Voordat u enige volblad HTML genereer, haal eers die onderstaande afdelings op; moenie uit hierdie bideratser-teks alleen genereer nie. Hierdie disipline dek slegs selfstandige volblad HTML (webblaaie, gesette blaaie, verslae, landingblaaie) — dit het niks te make met in-klets interaktiewe kaarte nie.\n\nToepaslikheid: as die gebruiker 'n styl gespesifiseer het, volg die gebruiker — hierdie disipline tree terug (waak slegs oor leesbaarheid). As die gebruiker niks gespesifiseer het nie, volg hierdie disipline.\n\nTemperament: literêr, verfynd, kalm — soos 'n bladsy uit 'n fyn gebinde privaat joernaal. Beelde: papiermanuskripte, Song-styl-seriff tipografie, spoor-waterink, xuan-papiertextuur, boekagtige kalmte.\n\nVyf beginsels:\n1. Gebore uit papier: spasiëring lees as bladsy-uitioe, kleur lees as inkdigtheid.\n2. Befoheersing is gehalte: verkies 'n enkel-bo liglyn-bo 'n kassie, deursigtigheids laaging bo gestapelde vaste vlakke.\n3. Stil terugvoering: handoorgrawe is 'n sagte asemhaling, oorgange is sagte vervaag; geen bons, geen flits nie.\n4. Hierargie is orde: bou hiërargie met fontgrootte / gewig / ligtheid / houers. Suiwer tioplegging vir leesblaaie, kaartgroepe vir strukturele blaaie.\n5. Konsekwentheid is vertroue: dieselfde elemente hou dieselfde grootte / spasiëring / gedrag oor die bladsy.\n\nAfdelings-indeks (haal elk op via beautify_get-html-style-guide met die section parameter):\n- color: VERPLIG\n- typography: VERPLIG\n- layout: benodig vir volblaaie / multi-blok / komplekse uitlegte\n- components: wanneer kaarte / tabelle / knoppies / badges / skakels gebruik word (lees dit wanneer die bladsy <a> bevat)\n- imagery: wanneer ikone / beelde teenwoordig is\n- motion: vir interaktiewe blaaie / enigiets geanimeer\n- anti-patroene: sterk aanbeveel — voorkom die goedkoop AI voorkoms",
+        "color": "Jarvis HTML-estetika · kleur\n\n**Enkel aksentkleur**: `#537D96` (leiblous), hover `#456A80`, ligte was `rgba(83,125,150,.08)`. Die enigste chromatiese aksent op die hele bladsy — voorsien nooit 'n tweede primêre nie; hou die aksent se visuele aandeel ≤ 5%, leesteken eerder as verf.\n\n**Agtergronde (nooit zuiver wit nie)**: bladsy basis `#F8F4ED` (warm papier), kaarte / verhewe vlakke `#FCFAF5`. Hou algehele kontras laag.\n\n**Teks (warm neutrale, geen koue blou-grys nie)**: primêr `#3B3D3F`, sekondêr `#6B6F73`, gedempt / metadata `#8E9196`. Nooit zuiver swart `#000` nie.\n\n**Lyne en grense**: haarlyne in warm toon `rgba(122,96,88,.18)`. Verkies lyne + witruimte om gebiede te verdeel, nie vaste blokke nie.\n**Oorleggings (deursigtigheidslaagings, nie vaste stapeling nie)**: vier stappe `rgba(0,0,0,.03 / .05 / .08 / .15)`.\n\n**Semantiese kleure (lae versadiging, beheer)**: sukses `#7BAE7F`, gevaar `#8B3A3A`, koraal aksent `#EC8F8D` (spaarsaam gebruik). Slegs indien nodig.\n\n**Harde reëls**: gryse moet warm wees (met 'n blond ondertoon), koue blou-gryse is verbode; geen groot zuiver-wit agtergronde / zuiver-swart teks nie; geen gradient agtergronde, hoë versadiging of neon nie.",
+        "typography": "Jarvis HTML-estetika · tipografie\n\n**Serif (die werkesel, wat opskrif- en teks-hiërargie dra)**: `'EB Garamond','Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif`\n\nDie stelsel-terugvalle in die stapel (`Songti SC` / `SimSun` / serif, ens.) bly as terugplasing: karakters wat die voorafgaande lettertipes nie dek nie, val terug op die stelsel-serif sonder om die uitleg te breek.\n\n**Koppelvlak / funksionele teks (knoppies, etikette, vorms, navigasie)**: `system-ui,-apple-system,'PingFang SC',sans-serif`\n\n**Kode / numeriese statistieke**: `'JetBrains Mono',ui-monospace,monospace`; voeg `font-variant-numeric:tabular-nums` by vir syferbelyning.\n**Fontgewig**: slegs 400 / 500. Geen 600+ nie, geen kunsmatige vetdruk nie; bou hiërargie met grootte + ligtheid + letterspasiëring, nie opeengehoopde vetdruk nie.\n\n**Tipe skaal**:\n\n| Vlak | rem | Gebruik |\n|---|---|---|\n| vertoon | 2 – 2.4 | bladsy hooftitel / held |\n| h1 | 1.6 | hoofstuk opskrif |\n| h2 | 1.25 | afdeling opskrif (opsioneel met linkerlyn `border-left:2px solid #537D96;padding-left:8px;border-radius:0`) |\n| h3 | 1.05 | sub-opskrif |\n| teks | 1 (16px) | lyfteks, `line-height:1.7` |\n| klein | 0.85 | hulp / onderskrif |\n\n**Gemengde CJK / Latynse teks**: Chinese serif lyfteks gebruik 'n effens hoër reëlhoogte (1.7 – 1.8); CJK opskrifte mag `letter-spacing:.01em` byvoeg.",
+        "layout": "Jarvis HTML-estetika · uitleg\n\n**Spasiëringritme**: `4 / 8 / 16 / 24 / 40`. Geen magiese waardes buite die skaal nie.\n\n**Inhoudsbreedte**: leesliggaam `max-width:60–72ch` (ongeveer 680–760px), gesentreer; landingblaaie mag breër loop, maar elke teksstreek hou steeds 'n leesbare reëllengte.\n\n**Witruimte**: 40 tussen blokke, 16 – 24 binne 'n blok. Witruimte is 'n hiërargie-instrument, nie verspilling nie.\n\n**Responsief**: enkele kolom op mobiel, groter reëlspasiëring, raakdoelwitte ≥ 44px; nou skerm breekpunte ~880 / ~480.\n\n**Uitlegmodusse (kies een per inhoudtipe)**:\n\n| Tipe | Oriëntering | Middele |\n|---|---|---|\n| Lees / redaksioneel | suiwer tioplegging lae | witruimte + tipe skaal, geen kaarte nie; gesentreerde liggaam met leesbare reëllengte |\n| Struktureel / dashbord | kaarte / groepering | `#FCFAF5` kaarte + haarlyn grense; groep opskrifte |\n| Landing / uitstalling | redaksionele held + afdelings | groot titel + beheerde beelde + die enkele aksent as leesteken; geen bemarkingsborrels nie |\n| Interaktief | gesentreerde inhoud, beheerde kontroles | stil beweging, duidelike state |\n\nGebruik suiwer tioplegging vir deurlopende lees om die vloei te hou; gebruik kaarte vir digte funksionele tonele om die blokke te versterk. Kies een — nooit beide nie.",
+        "components": "Jarvis HTML-estetika · komponente\n\nAgtergrond veranderlikes volg die kleurafdeling. Die verstekwaardes is hieronder.\n\n```css\n/* Afdeling opskrif */\nh2 { font-family: serif; font-size: 1.25rem; font-weight: 500; color: #3B3D3F;\n     border-left: 2px solid #537D96; padding-left: 8px; border-radius: 0; margin: 1.6em 0 .6em; }\n\n/* Kaart / paneel (slegs strukturele tonele) */\n.card { background: #FCFAF5; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n        padding: 1rem 1.25rem; }\n\n/* Skeidingslyne */\nhr { border: none; border-top: 1px solid rgba(122,96,88,.18); margin: 1.5rem 0; }\n\n/* Tabel: fyn lyne, kompakt, linksbelynde koppe */\ntable { width: 100%; border-collapse: collapse; font-size: .9rem; }\nth { text-align: left; font-weight: 500; color: #6B6F73; padding: 6px 8px;\n     border-bottom: 1px solid rgba(122,96,88,.18); }\ntd { padding: 5px 8px; border-bottom: 1px solid rgba(0,0,0,.05); color: #3B3D3F; }\ntr:last-child td { border-bottom: none; }\n\n/* Lyste */\nul, ol { padding-left: 18px; }\nli { margin: .2em 0; }\nli::marker { color: #537D96; }\n\n/* Aanhalings */\nblockquote { border-left: 2px solid #537D96; padding: 4px 0 4px 12px;\n             color: #6B6F73; font-style: italic; border-radius: 0; }\n\n/* Kode */\npre { background: #F8F4ED; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n      padding: 8px 12px; overflow-x: auto; }\ncode { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .85rem; color: #3B3D3F; }\n\n/* Knoppies: vierkantige hoekte, lyslyn voorkeur, hover fyn agtergrond, geen :active skaal */\n.btn { font-family: sans-serif; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n       background: transparent; color: #537D96; padding: 6px 14px; cursor: pointer;\n       transition: background .15s cubic-bezier(.16,1,.3,1); }\n.btn:hover { background: rgba(83,125,150,.08); }\n/* Hoofaksie knoppie mag background:#537D96;color:#FCFAF5 wees, maar hoogstens 1 per skerm */\n\n/* Badge / etiket */\n.tag { display: inline-flex; padding: 2px 8px; font-size: .75rem; font-weight: 500;\n       border-radius: 4px; background: rgba(83,125,150,.08); color: #456A80; }\n\n/* Skakels: aksent kleur + fyn onderstreping, hover verdiep; nooit knoppie-vorm nie */\na { color: #537D96; text-decoration: underline; text-decoration-thickness: 1px;\n    text-underline-offset: 2px; text-decoration-color: rgba(83,125,150,.4);\n    transition: color .15s cubic-bezier(.16,1,.3,1), text-decoration-color .15s cubic-bezier(.16,1,.3,1); }\na:hover { color: #456A80; text-decoration-color: currentColor; }\n\n/* fokus: sigbaar maar beheer (die spesifieke waardes van die motion hoofstuk se beginsels) */\n:focus-visible { outline: 1px solid #537D96; outline-offset: 2px; }\n```\n\n**Diepte en skadu's**: bou hiërargie hoofsaaklik met haarlyne + witruimte + effe agtergrond verskuiwings; wanneer verheffing nodig is, gebruik die fynste skadu `box-shadow: 0 1px 4px rgba(59,61,63,.09)`. Sware valskadu's, gloed en multi-laag valskadu's is verbode.",
+        "imagery": "Jarvis HTML-estetika · beelde\n\n- **Ikone**: suiwer inlyn SVG, streek-gebaseerde lynstyl (vere-achtig), `stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"`. **Geen emoji nie**, geen vaste vul ikone nie.\n- **Versiering**: geenopeenhoping van swevende simbole / sterre / borrels of ander goedkoop versiering nie; 'n fyn gloed motief (sag, nooit versnellend nie) mag spaarsaam as leesteken verskyn.\n- **Beeldverhoudings**: held 16:9, redaksionele illustrasie 4:3, grid duimnaels 3:2; `object-fit:cover` + 'n sinvolle `object-position`, rek nooit nie.\n- **Hoekradius**: beelde / kaarte kry 'n klein 4px radius (vierkantig geneig); geen groot pil ronding nie.\n- **Wanneer geen werklike beelde bestaan nie**: **moenie na eksterne beeldgotoe skakel nie** (unsplash / picsum, ens. — privaatheids blootstelling, gebroke beelde aflyn). Vir plekhouers gebruik vaste blokke (`#FCFAF5` + haarlyn grens) of selfgetekende inlyn SVG (lineêr, lae versadiging, volgens die kleurafdeling); verkies witruimte bo eksterne skakels. Gebruiker verskafte plaaslike / bestaande bates is vrygestel.",
+        "motion": "Jarvis HTML-estetika · beweging\n\n- **Stil**: oorgange is sag en kort. Gebruik die drie duurstaps `0.1 / 0.15 / 0.25`; easing `cubic-bezier(.16,1,.3,1)` vir ingange, `cubic-bezier(.7,0,.84,0)` vir uitgange.\n- **Hover is 'n sagte asemhaling** (effe kleur / deursigtigheid verskuiwing), geen skaal nie, geen bons nie.\n- **Verbode**: `:active` skaal bons, flits, draai vertonings, outomatiese karusselle wat aandag gryp.\n- **State is duidelik en voorspelbaar**: fokus kry 'n sigbare maar beheerde aanduiding; afgeskakelde state verlaag deursigtigheid.\n- Eerbiedig `prefers-reduced-motion: reduce` en skakel nie-wesentlike beweging af.",
+        "antiPatterns": "Jarvis HTML-estetika · anti-patroene\n\n| ❌ Vermy | ✅ Gebruik plaaslik |\n|---|---|\n| Material Design gevoel / ripples | die beheer van 'n papier joernaal |\n| glassmorphism matglas, placebo glans | vaste fondamente + haarlyne |\n| groot zuiver-wit `#fff` agtergronde | warm papier `#F8F4ED` |\n| zuiver-swart `#000` teks | warm ink `#3B3D3F` |\n| koue blou-grys neutrale | warm-tonige gryse |\n| 'n tweede primêre / opeengoopte kleure | die enkele aksent `#537D96` |\n| neon, hoë versadiging, gradient agtergronde | lae versadiging, lae kontras |\n| sware valskadu's / gloed | die fynste skadu, of slegs haarlyne |\n| groot pil ronding | vierkantige hoeke / klein 4px radius |\n| emoji as ikone / versiering | SVG streek ikone |\n| 600+ vetdruk om hiërargie op te hoop | grootte + ligtheid + 400/500 |\n| bons / skaal / draai animasies | sagte vervaag, asemhaling |\n|opeenhoping van swevende versieringssimbole | witruimte + beheerde fyn gloed |",
+        "mustReadFirst": "Lees die verpligte afdelings voor u {section} ophaal. U het nie opgehaal nie: {missing}. Haal daardie verpligte afdelings eers op via beautify_get-html-style-guide (elke Jarvis-bladsy benodig hulle), en kom dan terug vir {section}.",
+        "invalidSection": "Onbekende afdeling {section}. Geldige afdelings: {valid}. Roop sonder section om die bideratser te kry."
+      }
     }
   },
   "askUser": {
@@ -3710,5 +3749,150 @@
     "outcomeTimeout": "tydloop",
     "unavailable": "ask_user is nie beskikbaar nie: hierdie gesprek kan nie interaktief met die gebruiker skakel nie. Besluit self en gaan voort.",
     "invalidParams": "ask_user benodig 'n vraag en {min}-{max} wedersyds uitsluitende opsies."
+  },
+  "fileHistory": {
+    "title": "Lêergeskiedenis",
+    "searchPlaceholder": "Soek lêers…",
+    "deletedGroup": "Uitgeveede lêers",
+    "empty": "Nog geen geskiedenis nie",
+    "noVersions": "Geen weergawes vir hierdie lêer nie",
+    "selectVersion": "Kies 'n weergawe om veranderinge te sien",
+    "restore": "Herstel hierdie weergawe",
+    "restoreDone": "Herstel",
+    "error": "Operasie het misluk",
+    "origin": {
+      "event": "In-toepassing geredigeer",
+      "watcher": "Eksterne verandering",
+      "sweep": "Basislyn-sneigskot",
+      "restore": "Herstel"
+    }
+  },
+  "mediaViewer": {
+    "ariaLabel": "Media Voorreaanblik",
+    "close": "Maak toe",
+    "prev": "Vorige",
+    "next": "Volgende"
+  },
+  "mobile": {
+    "startupFailed": "Jarvis kon nie begin nie",
+    "loading": "Verbind tans met Jarvis…",
+    "closeSidebar": "Maak kantbalk toe",
+    "update": {
+      "available": "'n Nuwe Jarvis-weergawe is gereed",
+      "reload": "Laai weer"
+    },
+    "auth": {
+      "scopeError": "Huidige aanmelding het nie werkspaar-toegang nie. Voer die toegangsleuter weer in.",
+      "loginFailed": "Aanmelding het misluk",
+      "title": "Mobiele toegang tot Jarvis",
+      "deviceHelp": "Voer die toegangsleuter in wat die rekenaar-toepassing vir hierdie toestel gegenereer het. Na aanmelding neem 'n HttpOnly-sessiekoekie oor.",
+      "passwordHelp": "Meld aan met die plaaslike rekening wat op die rekenaar-toepassing ingestel is. Plain-teks HTTP oor LAN word deur die bediener geweier; gebruik localhost, HTTPS of 'n betroubare tonnel.",
+      "tabLabel": "Aanmeldmetode",
+      "deviceTab": "Toegangsleuter",
+      "passwordTab": "Gebruikersnaam en wagwoord",
+      "deviceField": "Toegangsleuter",
+      "usernameField": "Gebruikersnaam",
+      "passwordField": "Wagwoord",
+      "plaintextWarning": "Afgeleë plain-teks verbindings aanvaar nie gebruikersnaam/wagwoord nie, om langdurige geloofsbriewe oor LAN of tonnels bloot te stel nie.",
+      "submit": "Meld aan"
+    }
+  },
+  "approval": {
+    "toolAction": {
+      "title": "Laat Jarvis toe om hierdie aksie uit te voer",
+      "body": "Die huidige sessie is in vra-eers-modus. Hierdie aksie sal plaaslike of eksterne toestand verander."
+    },
+    "confirm": "Goedkeur",
+    "reject": "Weier",
+    "computerApp": {
+      "title": "Laat Jarvis toe om die rekenaar te gebruik",
+      "body": "Jarvis wil hierdie toepassing beheer om die huidige taak voort te sit.",
+      "controlTitle": "Laat Jarvis toe om {appName} te beheer",
+      "defaultAppName": "hierdie toepassing"
+    },
+    "sessionFolders": {
+      "title": "Laat Jarvis toe om vouermagtiging vir hierdie gesprek te wysig",
+      "body": "Na bevestiging sal hierdie vouer 'n bykomende sandhou-gids vir die huidige gesprek word. Dit sal nie die werkgids verander nie.",
+      "addLabel": "Voeg toegelate gids by",
+      "removeLabel": "Verwyder toegelate gids"
+    },
+    "mcpElicitation": {
+      "unsupportedField": "Nie-ondersteunde veldtipe",
+      "choose": "Kies…",
+      "requiredMissing": "Vul die velde met * in"
+    },
+    "mcpTool": {
+      "allowForSession": "Moenie weer vra vir hierdie sessie nie",
+      "allowAlways": "Laat altyd toe vir hierdie hulpmiddel",
+      "grantFailed": "Kon nie hierdie besluit onthou nie"
+    },
+    "rememberThisSession": "Moenie hierdie aksie weer in hierdie sessie vra nie",
+    "allowThisAction": "Moenie weer vir hierdie aksie vra nie",
+    "reviewNotePrefix": "Outomatiese hertoetsing het bevestiging gevra: "
+  },
+  "auth": {
+    "oauthTimeout": "OAuth het uitgeloop: geen blaaier-terugroep ontvang nie. Maak seker poort 1455 nie deur 'n brandmuur geblok of reeds in gebruik nie. Windows-gebruikers moet ook verseker dat localhost nie na IPv6 opgeskil word nie.",
+    "oauthConnectFailed": "Kan nie aan die OAuth-bediener verbind nie{detail}. Konfigureer asseblief die globale uitgaande instaanerder in Instellings > Sekuriteit, of gaan die HTTPS_PROXY-omgewingsveranderlike na."
+  },
+  "deferred": {
+    "typeLabel": {
+      "subagent": "Sub-assistent",
+      "imageGeneration": "Prentgenerering",
+      "videoGeneration": "Videogenerering",
+      "backgroundTask": "Agtergrondtaak"
+    },
+    "interlude": {
+      "subagent": {
+        "success": "{receiver} het 'n antwoord van {source} ontvang",
+        "failed": "{receiver} het 'n antwoord van {source} ontvang",
+        "aborted": "{receiver} het 'n antwoord van {source} ontvang"
+      },
+      "workflow": {
+        "success": "{receiver} het resultate van {source}-werkvloei ontvang",
+        "failed": "{receiver} het resultate van {source}-werkvloei ontvang",
+        "aborted": "{receiver} het resultate van {source}-werkvloei ontvang"
+      },
+      "tool": {
+        "success": "{receiver} het resultate van {source}-hulpmiddel ontvang",
+        "failed": "{receiver} het resultate van {source}-hulpmiddel ontvang",
+        "aborted": "{receiver} het resultate van {source}-hulpmiddel ontvang"
+      }
+    },
+    "noReason": "Die agtergrondtaak het geen vertoonbare rede terugbesorg nie.",
+    "noPreviewText": "Die agtergrondtaak is voltooi maar het geen voorskou-teks terugbesorg nie.",
+    "fileSummaryMore": "- nog {count} lêers",
+    "fileSummaryHeader": "gegenereerde lêers:",
+    "mediaNoDisplayableFiles": "Genereringsuitslag het geen vertoonbare lêers nie"
+  },
+  "sessionCollab": {
+    "messagePrefix": "[Boodskap van agent \"{name}\", nie die gebruiker nie]",
+    "fromAgent": "Boodskap van {name}",
+    "expand": "Vou uit",
+    "collapse": "Vou in",
+    "confirmSend": "Stuur",
+    "confirmCreate": "Skep en stuur",
+    "ignore": "Ignoreer",
+    "expired": "Konsep het verval; vra die agent om dit te herskep",
+    "inFlight": "Word reeds toegepas",
+    "halfCreated": "Sessie geskep ({id}) maar die eerste boodskap het misluk; probeer weer of maak die sessie oor en stuur handmatig",
+    "createdSession": "Sessie {id} geskep",
+    "sendFailed": "Aflewering het misluk: {error}",
+    "rejectFailed": "Kon nie ignoreer nie: {error}",
+    "messageField": "Boodskap"
+  },
+  "im": {
+    "title": "Boodskappe",
+    "notBound": "Geen IM-rekening gekoppel nie — meld aan op die Boodskappe-bladsy",
+    "binding": "Koppel toestel…",
+    "bound": "Gekoppel aan {userId}",
+    "bindFailed": "Koppeling het misluk, probeer weer"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Stadige opstart opgespoor",
+    "slowBootHintBody": "Windows Defender se werkliktydse skandering kan opstart vertraag. Voeg die toepassinggidsse by die uitsonderingslys; dit help gewoonlik. Voer die onderstaande opdrag in 'n administrateur PowerShell uit:",
+    "slowBootCopy": "Kopieer uitsonderingsopdrag",
+    "slowBootCopied": "Gekopieer",
+    "slowBootDismiss": "Moenie weer wys nie",
+    "slowBootClose": "Maak toe"
   }
 }

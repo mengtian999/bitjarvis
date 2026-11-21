@@ -3694,7 +3694,36 @@
       "modePassedAsModel": "\"{modeId}\" je način, ne model. Za privzeto generiranje model izpustite; če resnično potrebujete izbiro načina, uporabite polje mode ali najprej pokličite media_describe-options, da potrdite razpoložljive modele in načine.",
       "noConfiguredModel": "ni razpoložbenega konfiguriranega modela za generiranje slik",
       "modelNotFound": "model ni najden: {modelId}",
-      "noRegisteredProtocol": "ni registriranega protokola: {protocolId}"
+      "noRegisteredProtocol": "ni registriranega protokola: {protocolId}",
+      "multipleProvidersSameModel": "več ponudnikov ima isto ime modela; navedite tudi ponudnika",
+      "modelNotInMediaProvider": "modela ni bilo mogoče najti pri nobenem ponudniku medijev",
+      "referenceImageLimitExceeded": "Ponudnik ustvarjanja slik \"{providerId}\" podpira največ {max} referenčnih slik; prejel {count}",
+      "providerNoApiKey": "Ponudnik \"{providerId}\" nima nastavljenega API-ključa. Nastavite ga v Nastavitvah → Ponudniki.",
+      "providerNotLoggedIn": "Ponudnik \"{providerId}\" ni prijavljen. Prijavite se v OpenAI Codex v Nastavitvah → Ponudniki.",
+      "apiKeyNotConfigured": "API-ključ ni nastavljen",
+      "volcengineUnsupportedFormat": "Volcengine Seedream podpira samo izhodni format png/jpeg, ne \"{format}\"",
+      "volcengineAdapterName": "Volcengine Seedream"
+    },
+    "beautify": {
+      "themeTone": {
+        "dark": "Temna tema: šibka osvetlitev, zmerni svetlobni poudarki, temna področja ohranjajo papirnata vlakna in plasti materiala.",
+        "light": "Svetla tema: mehka topla svetloba, nizek kontrast, čist beli prostor, vidna papirnata vlakna."
+      },
+      "userGuidancePrefix": "Dodatna navodila uporabnika: {guidance}",
+      "attachmentDirName": "Priloge",
+      "coverStyleGuide": "Privzete estetske smernice za naslovnice Markdown v Jarvis:\n\n1. Umetniški slog: sodobni anime / ključna vizualija animiranega filma; kot privzetega sloga ne uporabljajte tradicionalnih stereotipnih vzhodnih simbolov.\n2. Tekstura: močan papirnat pridih, tiskarsko zrno, drobni delci, topel materialni občutek; kot list, vezan v papirnato knjigo.\n3. Narativ: filmski, zgodbovoden, literaren; temo izrazite raje skozi resnične prizore, dejanja likov, osvetlitev, odnose med predmeti in sledi okolja.\n4. Vsebina: po branju članka izvleci teme podob; prikaži razpoloženje članka, ne povzemaj povzetka besedo za besedo.\n5. Fantazija: zvezdnato nebo, fantazija in literarne podobe se lahko pojavijo, a jih mora prizor nositi naravno, z realno težo in čustveno utemeljitvijo.\n6. Zadržanost: izogibajte se poceni kopičenju lebdečih simbolov v slogu AI; nadrealistični elementi se pojavijo le, ko so narativno potrebni.\n7. Tema: svetli način uporablja mehko toplo svetlobo, nizek kontrast, čist bel prostor, vidna papirnata vlakna; temni način nizko osvetlitev, zadržane svetlobe, temna področja, ki ohranjajo plasti materiala.\n8. Izhod: privzeto pokrajinsko 3:2 iz orodja za ustvarjanje slik; če ga ponudnik ne podpira, je sprejemljivo podobno pokrajinsko razmerje, a slike nikoli ne raztegjujte.",
+      "htmlStyleGuide": {
+        "router": "Estetska disciplina Jarvis HTML. Pred ustvarjanjem katerega koli celostranskega HTML-ja najprej pridite do spodnjih razdelkov; ne ustvarjajte le iz tega usmerjevalnega besedila. Disciplina pokriva le samostojni celostranski HTML (spletne strani, stiskane strani, poročila, pristajalne strani) — ni povezana z interaktivnimi karticami v klepetu.\n\nUporabnost: če je uporabnik izrecno določil slog, sledite uporabniku — disciplina se umakne (zagotavlja le berljivost). Če uporabnik ni določil ničesar, sledite tej disciplini.\n\nRazpoloženje: literarno, rafinirano, mirno — kot list iz natančno vezanega zasebnega dnevnika. Podobje: rokopisi na papirju, serif v slogu dinastije Song, tuš, tekstura papirja xuan, knjižni mir.\n\nPet načel:\n1. Rojen iz papirja: razmik se bere kot robovi strani, barva kot gostota črnila.\n2. Zadržanost je kakovost: raje ena vrstica kot okvir, plastovitost prosojnosti raje kot naloženi polni površine.\n3. Tiho povratna informacija: hover je mehak dih, prehodi so mehko ugašanje; brez odbijanja, brez utripanja.\n4. Hierarhija je red: hierarhijo gradi z velikostjo / težo / svetlostjo / vsebniki. Čista tipografija za bralne strani, skupine kartic za strukturne strani.\n5. Doslednost je zaupanje: isti elementi ohranjajo isto velikost / razmik / vedenje po strani.\n\nKazalo razdelkov (vsakega pridite prek beautify_get-html-style-guide s parametrom section):\n- color: OBVEZNO\n- typography: OBVEZNO\n- layout: za cele strani / več blokov / zapletene postavitve\n- components: pri uporabi kartic / tabel / gumbov / značk / povezav (preberite, kadar stran vsebuje <a>)\n- imagery: kadar so prisotne ikone / slike\n- motion: za interaktivne strani / vse animirano\n- anti-vzorci: močno priporočeno — prepreči poceni AI podobo",
+        "color": "Estetika Jarvis HTML · barva\n\n**Ena poudarjena barva**: `#537D96` (skrilavo moder), hover `#456A80`, svetla pranja `rgba(83,125,150,.08)`. Edini kromatični poudarek na cejni strani — nikoli ne uvedite druge primarne barve; vizualni delež poudarka ≤ 5%, ločilo, ne barva.\n\n**Ozadja (nikoli čista bela)**: osnova strani `#F8F4ED` (topel papir), kartice / dvignjene površine `#FCFAF5`. Skupni kontrast naj ostane nizek.\n\n**Besedilo (topli nevtralni, brez hladno modro-sive)**: primarno `#3B3D3F`, sekundarno `#6B6F73`, utišano / metapodatki `#8E9196`. Nikoli čista črna `#000`.\n\n**Črte in obrobe**: lasuljske črte v toplem tonu `rgba(122,96,88,.18)`. Raje črte + beli prostor za ločevanje območij, ne polni bloki.\n\n**Prekrivanja (plastovitost prosojnosti, ne polno sklada)**: štirje koraki `rgba(0,0,0,.03 / .05 / .08 / .15)`.\n\n**Semantične barve (nizek nasičenost, zadržane)**: uspeh `#7BAE7F`, nevarnost `#8B3A3A`, koralni poudarek `#EC8F8D` (redko). Le ko je treba.\n\n**Trda pravila**: sive morajo biti tople (z rjavim podtonom), hladno modro-sive so prepovedane; brez velikih čisto-belih ozadij / čisto-črnega besedila; brez gradientnih ozadij, visoke nasičenosti ali neona.",
+        "typography": "Estetika Jarvis HTML · tipografija\n\n**Serif (glavni konj, ki nosi hierarhijo naslovov in telesa)**: `'EB Garamond','Noto Serif SC','Source Han Serif SC','Songti SC','STSong','SimSun',serif`\n\nSistemske rezerve v skladu (`Songti SC` / `SimSun` / serif ipd.) ostanejo kot zavarovanje: znaki, ki jih prejšnje pisave ne pokrijejo, padjo na sistemski serif, ne da bi se postavitev pokvarila.\n\n**UI / funkcionalno besedilo (gumbi, oznake, obrazci, navigacija)**: `system-ui,-apple-system,'PingFang SC',sans-serif`\n\n**Koda / številske metrike**: `'JetBrains Mono',ui-monospace,monospace`; za poravnavo števil dodajte `font-variant-numeric:tabular-nums`.\n\n**Teža pisave**: samo 400 / 500. Brez 600+, brez umetno odebeljene; hierarhijo gradite z velikostjo + svetlostjo + razmikom črk, ne s kupljeno debelino.\n\n**Tipografska skala**:\n\n| Raven | rem | Uporaba |\n|---|---|---|\n| display | 2 – 2.4 | glavni naslov strani / hero |\n| h1 | 1.6 | naslov poglavja |\n| h2 | 1.25 | naslov razdelka (po možnosti s črto `border-left:2px solid #537D96;padding-left:8px;border-radius:0`) |\n| h3 | 1.05 | podnaslov |\n| body | 1 (16px) | telo besedila, `line-height:1.7` |\n| small | 0.85 | pomožno / podnapis |\n\n**Mešano CJK / latinsko besedilo**: kitajsko serif telo uporablja nekoliko višjo višino vrstice (1.7 – 1.8); CJK naslovi lahko dodajo `letter-spacing:.01em`.",
+        "layout": "Estetika Jarvis HTML · postavitev\n\n**Ritem razmikov**: `4 / 8 / 16 / 24 / 40`. Brez čarobnih vrednosti zunaj skale.\n\n**Širina vsebine**: bralno telo `max-width:60–72ch` (približno 680–760px), sredinsko; pristajalne strani smejo biti širše, a vsako besedilno območje ohranja berljivo dolžino vrstice.\n\n**Beli prostor**: 40 med bloki, 16 – 24 znotraj bloka. Beli prostor je orodje hierarhije, ne razsipnost.\n\n**Odzivno**: na mobitelu en stolpec, večji razmik vrstic, dotikalne tarče ≥ 44px; prelomi ozkih zaslonov ~880 / ~480.\n\n**Načini postavitve (izberite enega na vrsto vsebine)**:\n\n| Vrsta | Usmerjenost | Sredstva |\n|---|---|---|\n| Bralno / uredniško | čista tipografija | beli prostor + tipografska skala, brez kartic; sredinsko telo z berljivo vrstico |\n| Strukturno / nadzorna plošča | kartice / grupiranje | kartice `#FCFAF5` + lasuljske obrobe; naslovi skupin |\n| Pristalna / predstavitvena | uredniški hero + razdelki | velik naslov + zadržane slike + en poudarek kot ločilo; brez marketinga |\n| Interaktivno | sredinska vsebina, zadržani kontrolniki | tiho gibanje, jasna stanja |\n\nZa tekoče branje uporabite čisto tipografijo, da ohranite tok; za goste funkcionalne prizore kartice, da bloki izstopajo. Izberite enega — nikoli obojega.",
+        "components": "Estetika Jarvis HTML · komponente\n\nSpremenljivke ozadij sledijo barvnemu razdelku. Privzete vrednosti so spodaj.\n\n```css\n/* Naslov razdelka */\nh2 { font-family: serif; font-size: 1.25rem; font-weight: 500; color: #3B3D3F;\n     border-left: 2px solid #537D96; padding-left: 8px; border-radius: 0; margin: 1.6em 0 .6em; }\n\n/* Kartica / plošča (le strukturni prizori) */\n.card { background: #FCFAF5; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n        padding: 1rem 1.25rem; }\n\n/* Ločilne črte */\nhr { border: none; border-top: 1px solid rgba(122,96,88,.18); margin: 1.5rem 0; }\n\n/* Tabela: tanke črte, kompaktno, glave poravnane levo */\ntable { width: 100%; border-collapse: collapse; font-size: .9rem; }\nth { text-align: left; font-weight: 500; color: #6B6F73; padding: 6px 8px;\n     border-bottom: 1px solid rgba(122,96,88,.18); }\ntd { padding: 5px 8px; border-bottom: 1px solid rgba(0,0,0,.05); color: #3B3D3F; }\ntr:last-child td { border-bottom: none; }\n\n/* Seznami */\nul, ol { padding-left: 18px; }\nli { margin: .2em 0; }\nli::marker { color: #537D96; }\n\n/* Citati */\nblockquote { border-left: 2px solid #537D96; padding: 4px 0 4px 12px;\n             color: #6B6F73; font-style: italic; border-radius: 0; }\n\n/* Koda */\npre { background: #F8F4ED; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n      padding: 8px 12px; overflow-x: auto; }\ncode { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .85rem; color: #3B3D3F; }\n\n/* Gumbi: ravni koti, obroba prednjači, hover rahlo ozadje, brez :active skaliranja */\n.btn { font-family: sans-serif; border: 1px solid rgba(122,96,88,.18); border-radius: 4px;\n       background: transparent; color: #537D96; padding: 6px 14px; cursor: pointer;\n       transition: background .15s cubic-bezier(.16,1,.3,1); }\n.btn:hover { background: rgba(83,125,150,.08); }\n/* Glavni akcijski gumb lahko uporabi background:#537D96;color:#FCFAF5, a največ 1 na zaslon */\n\n/* Značka / oznaka */\n.tag { display: inline-flex; padding: 2px 8px; font-size: .75rem; font-weight: 500;\n       border-radius: 4px; background: rgba(83,125,150,.08); color: #456A80; }\n\n/* Povezave: barva poudarka + tanka podčrtava, hover se zostruje; nikoli gumb, podčrtava ne odstranjujte */\na { color: #537D96; text-decoration: underline; text-decoration-thickness: 1px;\n    text-underline-offset: 2px; text-decoration-color: rgba(83,125,150,.4);\n    transition: color .15s cubic-bezier(.16,1,.3,1), text-decoration-color .15s cubic-bezier(.16,1,.3,1); }\na:hover { color: #456A80; text-decoration-color: currentColor; }\n\n/* fokus: viden a zadržan (konkretne vrednosti načel iz razdelka motion) */\n:focus-visible { outline: 1px solid #537D96; outline-offset: 2px; }\n```\n\n**Globina in sence**: hierarhijo gradite predvsem z lasuljskimi črtami + belim prostorom + rahlimi premiki ozadija; kadar je potrebna višina, najtanjša senca `box-shadow: 0 1px 4px rgba(59,61,63,.09)`. Težje padajoče sence, lesk in večplastne sence so prepovedani.",
+        "imagery": "Estetika Jarvis HTML · podobje\n\n- **Ikone**: čisto inline SVG, črtni slog (pern podoben), `stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"`. **Brez emoji**, brez polnjenih ikon.\n- **Dekoracija**: brez kupov lebdečih simbolov / zvezd / mehurčkov ali druge poceni okraske; motiv z mehkim leskom (mehak, nikoli oslepljujoč) se lahko redko pojavi kot ločilo.\n- **Razmerja slik**: hero 16:9, uredniška ilustracija 4:3, sličice mreže 3:2; `object-fit:cover` + smiseln `object-position`, nikoli ne raztegjujte.\n- **Polmer kotov**: slike / kartice dobijo majhen 4px polmer (nagnjeno k kvadratu); brez velikih kapsularnih zaoblitev.\n- **Ko ni pravih slikovnih virov**: **nikoli ne povezujte na zunanje shrambe slik** (unsplash / picsum ipd. — izpostavljenost zasebnosti, pokvarjene slike brez povezave). Za nadomestke uporabite polne bloke (`#FCFAF5` + lasuljska obroba) ali lasten inline SVG (črtno, nizka nasičenost, skladno z barvnim razdelkom); raje beli prostor kot zunanje povezave. Uporabnikovi lokalni / obstoječi viri so izvzeti.",
+        "motion": "Estetika Jarvis HTML · gibanje\n\n- **Tiho**: prehodi so mehki in kratki. Uporabite tri korake trajanja `0.1 / 0.15 / 0.25`; easing `cubic-bezier(.16,1,.3,1)` za vhode, `cubic-bezier(.7,0,.84,0)` za izhode.\n- **Hover je mehak dih** (rahel premik barve / prosojnosti), brez skaliranja, brez odbijanja.\n- **Prepovedano**: odbijanje pri `:active`, utripanje, vrtenje predstav, samodejni vrtiljaki, ki tekajo pozornost.\n- **Stanja so jasna in napovedljiva**: fokus dobi viden a zadržan pokazatelj; onemogočena stanja znižajo prosojnost.\n- Spoštujte `prefers-reduced-motion: reduce` in izklopite nebistveno gibanje.",
+        "antiPatterns": "Estetika Jarvis HTML · anti-vzorci\n\n| ❌ Izogibajte se | ✅ Uporabite namesto |\n|---|---|\n| občutek Material Design / ripple | zadržanost papirnatega dnevnika |\n| glassmorphism zamrznjeno steklo, blur predstave | trdni temelji + lasuljske črte |\n| velika čisto-bela `#fff` ozadja | topel papir `#F8F4ED` |\n| čisto-črno `#000` besedilo | toplo črnilo `#3B3D3F` |\n| hladno modro-sivi nevtralni | toplo-tonirane sive |\n| druga primarna / nakupljene barve | edini poudarek `#537D96` |\n| neon, visoka nasičenost, gradientna ozadja | nizka nasičenost, nizek kontrast |\n| težke sence / lesk | najtanjša senca, ali samo lasuljske črte |\n| velike kapsularne zaobline | ravni koti / majhen 4px polmer |\n| emoji kot ikone / okras | SVG črtne ikone |\n| 600+ odebeljeno za nakladanje hierarhije | velikost + svetlost + 400/500 |\n| animacije odbijanja / skaliranja / vrtenja | mehko ugašanje, dihanje |\n| kope lebdečih okrasnih simbolov | beli prostor + zadržan mehki lesk |",
+        "mustReadFirst": "Preberite obvezne razdelke, preden pridete do {section}. Niste prideli: {missing}. Najprej pridite te obvezne razdelke prek beautify_get-html-style-guide (vsaka stran Jarvis jih potrebuje), nato se vrnite po {section}.",
+        "invalidSection": "Neznan razdelek {section}. Veljavni razdelki: {valid}. Pokličite brez section, da dobite usmerjevalnik."
+      }
     }
   },
   "askUser": {
@@ -3713,5 +3742,158 @@
     "outcomeTimeout": "čas potekel",
     "unavailable": "ask_user ni na voljo: ta pogovor ne more interaktivno doseči uporabnika. Odločite se sami in nadaljujte.",
     "invalidParams": "ask_user potrebuje vprašanje in {min}-{max} medsebojno izključujočih možnosti."
+  },
+  "fileHistory": {
+    "title": "Zgodovina datotek",
+    "searchPlaceholder": "Iskanje datotek…",
+    "deletedGroup": "Izbrisane datoteke",
+    "empty": "Ni še zgodovine",
+    "noVersions": "Ni različic za to datoteko",
+    "selectVersion": "Izberite različico za ogled sprememb",
+    "restore": "Obnovi to različico",
+    "restoreDone": "Obnovljeno",
+    "error": "Dejanje ni uspelo",
+    "origin": {
+      "event": "Urejanje v aplikaciji",
+      "watcher": "Zunanja sprememba",
+      "sweep": "Osnovni posnetek",
+      "restore": "Obnovitev"
+    }
+  },
+  "preview": {
+    "fileHistory": "Zgodovina datotek",
+    "cover": {
+      "saveImage": "Shrani sliko",
+      "regenerateWithPrompt": "Ustvari sliko po meri",
+      "deleteCover": "Izbriši naslovnico"
+    }
+  },
+  "mediaViewer": {
+    "ariaLabel": "Predogled medijev",
+    "close": "Zapri",
+    "prev": "Prejšnje",
+    "next": "Naslednje"
+  },
+  "mobile": {
+    "startupFailed": "Jarvis se ni zagnal",
+    "loading": "Povezovanje z Jarvis…",
+    "closeSidebar": "Zapri stransko vrstico",
+    "update": {
+      "available": "Na voljo je nova različica Jarvis",
+      "reload": "Osveži"
+    },
+    "auth": {
+      "scopeError": "Trenutna prijava nima dostopa do delovnega prostora. Znova vnesite dostopni ključ.",
+      "loginFailed": "Prijava ni uspela",
+      "title": "Mobilni dostop do Jarvis",
+      "deviceHelp": "Vnesite dostopni ključ, ki ga je za to napravo ustvarila namizna aplikacija. Po prijavi prevzame HttpOnly piškotek seje.",
+      "passwordHelp": "Prijavite se z lokalnim računom, nastavljenim v namizni aplikaciji. Navadni HTTP po LAN-u bo strežnik zavrnil; uporabite localhost, HTTPS ali zaupanja vreden tunel.",
+      "tabLabel": "Način prijave",
+      "deviceTab": "Dostopni ključ",
+      "passwordTab": "Uporabniško ime in geslo",
+      "deviceField": "Dostopni ključ",
+      "usernameField": "Uporabniško ime",
+      "passwordField": "Geslo",
+      "plaintextWarning": "Oddaljene nešifrirane povezave ne sprejemajo uporabniškega imena/gesla, da ne bi razkrile dolgotrajnih poverilnic prek LAN-a ali tunelov.",
+      "submit": "Prijava"
+    }
+  },
+  "approval": {
+    "toolAction": {
+      "title": "Dovolite Jarvisu, da izvede to dejanje",
+      "body": "Trenutna seja je v načinu »najprej vprašaj«. To dejanje bi spremenilo lokalno ali zunanje stanje."
+    },
+    "confirm": "Odobri",
+    "reject": "Zavrni",
+    "computerApp": {
+      "title": "Dovolite Jarvisu uporabo računalnika",
+      "body": "Jarvis želi upravljati to aplikacijo, da nadaljuje trenutno nalogo.",
+      "controlTitle": "Dovolite Jarvisu upravljanje: {appName}",
+      "defaultAppName": "ta aplikacija"
+    },
+    "sessionFolders": {
+      "title": "Dovolite Jarvisu spreminjanje pooblastil map za ta pogovor",
+      "body": "Po potrditvi bo ta mapa dodatna peskovniška mapa za trenutni pogovor. Delovnega imenika ne bo spremenila.",
+      "addLabel": "Dodaj pooblaščeno mapo",
+      "removeLabel": "Odstrani pooblaščeno mapo"
+    },
+    "mcpElicitation": {
+      "unsupportedField": "Nepodprta vrsta polja",
+      "choose": "Izberite…",
+      "requiredMissing": "Izpolnite polja z *"
+    },
+    "mcpTool": {
+      "allowForSession": "Ne vprašaj več v tej seji",
+      "allowAlways": "Vedno dovolj to orodje",
+      "grantFailed": "Te odločitve ni bilo mogoče zapomniti"
+    },
+    "rememberThisSession": "Ne vprašaj več za to dejanje v tej seji",
+    "allowThisAction": "Ne vprašaj več za to dejanje",
+    "reviewNotePrefix": "Samodejni pregled je zahteval potrditev: "
+  },
+  "auth": {
+    "oauthTimeout": "OAuth je zakasnil: ni prejetega povratnega klica brskalnika. Preverite, ali so vrata 1455 blokirana s požarnim zidom ali že v uporabi. Uporabniki Windows naj preverijo tudi, ali se localhost ne razrešuje na IPv6.",
+    "oauthConnectFailed": "Ni se mogoče povezati s strežnikom OAuth{detail}. Nastavite globalni odhodni strežnik proxy v Nastavitvah > Varnost ali preverite spremenljivko okolja HTTPS_PROXY."
+  },
+  "deferred": {
+    "typeLabel": {
+      "subagent": "Pod-pomočnik",
+      "imageGeneration": "Ustvarjanje slik",
+      "videoGeneration": "Ustvarjanje videov",
+      "backgroundTask": "Naloga v ozadju"
+    },
+    "interlude": {
+      "subagent": {
+        "success": "{receiver} je prejel odgovor od {source}",
+        "failed": "{receiver} je prejel odgovor od {source}",
+        "aborted": "{receiver} je prejel odgovor od {source}"
+      },
+      "workflow": {
+        "success": "{receiver} je prejel rezultate poteka dela {source}",
+        "failed": "{receiver} je prejel rezultate poteka dela {source}",
+        "aborted": "{receiver} je prejel rezultate poteka dela {source}"
+      },
+      "tool": {
+        "success": "{receiver} je prejel rezultate orodja {source}",
+        "failed": "{receiver} je prejel rezultate orodja {source}",
+        "aborted": "{receiver} je prejel rezultate orodja {source}"
+      }
+    },
+    "noReason": "Naloga v ozadju ni vrnila prikazljivega razloga.",
+    "noPreviewText": "Naloga v ozadju se je končala, ni pa vrnila besedila za predogled.",
+    "fileSummaryMore": "- še {count} datotek",
+    "fileSummaryHeader": "Ustvarjene datoteke:",
+    "mediaNoDisplayableFiles": "Rezultat ustvarjanja nima prikazljivih datotek"
+  },
+  "sessionCollab": {
+    "messagePrefix": "[Sporočilo od agenta „{name}”, ne od uporabnika]",
+    "fromAgent": "Sporočilo od {name}",
+    "expand": "Razširi",
+    "collapse": "Skrij",
+    "confirmSend": "Pošlji",
+    "confirmCreate": "Ustvari in pošlji",
+    "ignore": "Prezri",
+    "expired": "Osnutek je pretekel; prosite agenta, da ga znova ustvari",
+    "inFlight": "Že izvaja se",
+    "halfCreated": "Seja je bila ustvarjena ({id}), a prvo sporočilo ni uspelo; poskusite znova ali odprite sejo in pošljite ročno",
+    "createdSession": "Ustvarjena seja {id}",
+    "sendFailed": "Dostava ni uspela: {error}",
+    "rejectFailed": "Ignoriranje ni uspelo: {error}",
+    "messageField": "Sporočilo"
+  },
+  "im": {
+    "title": "Sporočila",
+    "notBound": "Ni povezanega računa IM — prijavite se na strani Sporočila",
+    "binding": "Povezovanje naprave…",
+    "bound": "Povezano z {userId}",
+    "bindFailed": "Povezovanje ni uspelo, poskusite znova"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Zaznan počasen zagon",
+    "slowBootHintBody": "Preklop Windows Defender v realnem času lahko upočasnjuje zagon. Dodajanje map aplikacije na seznam izjem ponavadi pomaga. Zaženite spodnji ukaz v PowerShell-u skrbnika:",
+    "slowBootCopy": "Kopiraj ukaz za izjeme",
+    "slowBootCopied": "Kopirano",
+    "slowBootDismiss": "Ne prikazuj več",
+    "slowBootClose": "Zapri"
   }
 }
