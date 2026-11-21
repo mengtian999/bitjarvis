@@ -122,5 +122,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Ühendamine...",
+    "connected": "Ühendatud",
+    "disconnected": "Ühendus katkes",
+    "reconnecting": "Ühendatakse uuesti",
+    "reconnect": "Ühenda uuesti",
+    "serverNotReady": "Server pole valmis"
+  },
+  "common": {
+    "copy": "Kopeeri",
+    "copied": "Kopeeritud",
+    "confirm": "Kinnita",
+    "cancel": "Tühista",
+    "close": "Sulge",
+    "loading": "Laadimine...",
+    "save": "Salvesta",
+    "saved": "Salvestatud",
+    "back": "Tagasi",
+    "more": "Rohkem",
+    "edit": "Muuda",
+    "remove": "Eemalda",
+    "approve": "Kiida heaks",
+    "reject": "Keeldu"
+  },
+  "chat": {
+    "send": "Saada",
+    "stop": "Peata"
+  },
+  "input": {
+    "placeholder": "Ütle midagi..."
+  },
+  "sidebar": {
+    "title": "Vestlused",
+    "newChat": "Uus vestlus",
+    "im": "Sõnumid"
+  },
+  "session": {
+    "untitled": "Uus vestlus",
+    "rename": "Nimeta ümber",
+    "pin": "Kinnita",
+    "unpin": "Eemalda kinnitus",
+    "archive": "Arhiveeri"
+  },
+  "settings": {
+    "title": "Seaded",
+    "back": "Tagasi",
+    "save": "Salvesta"
+  },
+  "time": {
+    "justNow": "Just praegu",
+    "today": "Täna",
+    "yesterday": "Eile"
+  },
+  "model": {
+    "notSelected": "Vali mudel",
+    "switchFailed": "Mudeli vahetamine ebaõnnestus"
+  },
+  "tts": {
+    "playbackError": "Hääle taasesitus ebaõnnestus"
   }
 }

@@ -82,5 +82,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Ag ceangal...",
+    "connected": "Ceangailte",
+    "disconnected": "Dínasctha",
+    "reconnecting": "Ag athcheangal",
+    "reconnect": "Ceangail arís",
+    "serverNotReady": "Níl an freastalaí réidh"
+  },
+  "common": {
+    "copy": "Cóipeáil",
+    "copied": "Cóipeáladh",
+    "confirm": "Deimhnigh",
+    "cancel": "Cealaigh",
+    "close": "Dún",
+    "loading": "Ag lódáil...",
+    "save": "Sábháil",
+    "saved": "Sábháladh",
+    "back": "Ar ais",
+    "more": "Tuilleadh",
+    "edit": "Cuir in eagar",
+    "remove": "Bain",
+    "approve": "Céadaigh",
+    "reject": "Diúltaigh"
+  },
+  "chat": {
+    "send": "Seol",
+    "stop": "Stad"
+  },
+  "input": {
+    "placeholder": "Abair rud éigin..."
+  },
+  "sidebar": {
+    "title": "Comhráite",
+    "newChat": "Comhrá nua",
+    "im": "Teachtaireachtaí"
+  },
+  "session": {
+    "untitled": "Comhrá nua",
+    "rename": "Athainmnigh",
+    "pin": "Biorain",
+    "unpin": "Dínbhuain",
+    "archive": "Cuir i gcartlann"
+  },
+  "settings": {
+    "title": "Socruithe",
+    "back": "Ar ais",
+    "save": "Sábháil"
+  },
+  "time": {
+    "justNow": "Anois beag",
+    "today": "Inniu",
+    "yesterday": "Inné"
+  },
+  "model": {
+    "notSelected": "Roghnaigh samhail",
+    "switchFailed": "Theip ar athrú samhail"
+  },
+  "tts": {
+    "playbackError": "Theip ar athsheosaimh na gutha"
   }
 }

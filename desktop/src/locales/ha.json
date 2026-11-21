@@ -382,7 +382,10 @@
     "speak": "Yi magana",
     "stopSpeaking": "Dakatar da magana",
     "screenshotInProgress": "Ana ɗaukar hoton allo",
-    "screenshotProgressPage": "Ana ɗaukar hoton allo, shafi {current}/{total}"
+    "screenshotProgressPage": "Ana ɗaukar hoton allo, shafi {current}/{total}",
+    "save": "Ajiye",
+    "saved": "An ajiye",
+    "back": "Baya"
   },
   "askUser": {
     "cardTitle": "Jarvis na buƙatar martabar ku",
@@ -406,5 +409,34 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Ana haɗawa...",
+    "connected": "An haɗa",
+    "disconnected": "An katika haɗin",
+    "reconnecting": "Ana sake haɗawa",
+    "reconnect": "Sake haɗawa",
+    "serverNotReady": "Uwar garken ba ta ready ba"
+  },
+  "chat": {
+    "send": "Aika",
+    "stop": "Tsaya"
+  },
+  "input": {
+    "placeholder": "Fada wani abu..."
+  },
+  "settings": {
+    "title": "Saituna",
+    "back": "Baya",
+    "save": "Ajiye"
+  },
+  "time": {
+    "justNow": "Yanzu yanzu",
+    "today": "Yau",
+    "yesterday": "Jiya"
+  },
+  "model": {
+    "notSelected": "Zaɓi samfura",
+    "switchFailed": "Canza samfura bai yi ba"
   }
 }

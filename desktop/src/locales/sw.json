@@ -761,5 +761,14 @@
   },
   "automation": {
     "newPrompt": ""
+  },
+  "settings": {
+    "title": "Mipangilio",
+    "back": "Nyuma",
+    "save": "Hifadhi"
+  },
+  "model": {
+    "notSelected": "Chagua modeli",
+    "switchFailed": "Kubadilisha modeli kumeshindikana"
   }
 }

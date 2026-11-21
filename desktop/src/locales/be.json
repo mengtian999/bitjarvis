@@ -82,5 +82,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Злучэнне...",
+    "connected": "Падключана",
+    "disconnected": "Адключана",
+    "reconnecting": "Паўторнае злучэнне",
+    "reconnect": "Падключыць зноў",
+    "serverNotReady": "Сервер не гатовы"
+  },
+  "common": {
+    "copy": "Капіяваць",
+    "copied": "Скапіявана",
+    "confirm": "Пацвердзіць",
+    "cancel": "Адмяніць",
+    "close": "Зачаpыць",
+    "loading": "Загрузка...",
+    "save": "Захаваць",
+    "saved": "Захавана",
+    "back": "Назад",
+    "more": "Больш",
+    "edit": "Змяніць",
+    "remove": "Выдаліць",
+    "approve": "Адабрыць",
+    "reject": "Адхіліць"
+  },
+  "chat": {
+    "send": "Даслаць",
+    "stop": "Спыніць"
+  },
+  "input": {
+    "placeholder": "Што-небудзь скажыце..."
+  },
+  "sidebar": {
+    "title": "Размовы",
+    "newChat": "Новая размова",
+    "im": "Паведамленні"
+  },
+  "session": {
+    "untitled": "Новая размова",
+    "rename": "Перайменаваць",
+    "pin": "Замацаваць",
+    "unpin": "Адмацаваць",
+    "archive": "Архіваваць"
+  },
+  "settings": {
+    "title": "Налады",
+    "back": "Назад",
+    "save": "Захаваць"
+  },
+  "time": {
+    "justNow": "Тольки што",
+    "today": "Сёння",
+    "yesterday": "Учора"
+  },
+  "model": {
+    "notSelected": "Выберыце мадэль",
+    "switchFailed": "Не ўдалося пераключыць мадэль"
+  },
+  "tts": {
+    "playbackError": "Памылка прайгравання галасы"
   }
 }
