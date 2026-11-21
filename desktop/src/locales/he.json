@@ -1200,5 +1200,57 @@
   },
   "automation": {
     "newPrompt": ""
+  },
+  "approval": {
+    "toolAction": {
+      "title": "אפשר לג'ארביס לבצע פעול זו",
+      "body": "ההפעלה הנוכחית במצב 'שאל קודם'. פעולה זו תשנה מ�צב מקומי או חיצוני."
+    },
+    "confirm": "אשר",
+    "reject": "דחה",
+    "computerApp": {
+      "title": "אפשר לג'ארביס לה使 במחשב",
+      "body": "ג'ארביס רוצה לשלוט ביישום זה כדי להמשי��� את המשימה הנוכחית.",
+      "controlTitle": "אפשר לג'ארביס לשלוט ב- {appName}",
+      "defaultAppName": "יישום זה"
+    },
+    "sessionFolders": {
+      "title": "אפשר לג'ארביס לשנו� הרשאו� תיקיות עבור שיחה זו",
+      "body": "לאחר אישור, התיקייה הזו תהפוך לספריית sandbox נוספת עבור השיחה הנוכחית. היא לא � תשנה את ספריית העבודה.",
+      "addLabel": "הוסף ספריי�ה מו�רשית",
+      "removeLabel": "הסר ספרייה מורשית"
+    },
+    "mcpTool": {
+      "allowForSession": "אל תשאל שוב בהפעלה זו",
+      "allowAlways": "אפש תמיד כל זו"
+    },
+    "allowThisAction": "אל תשאל שוב עבור פעול זו"
+  },
+  "deferred": {
+    "typeLabel": {
+      "subagent": "תת-עוזר",
+      "imageGeneration": "י�צירת תמונות",
+      "videoGeneration": "י�צירת וידאו",
+      "backgroundTask": "משימת רקע"
+    },
+    "noReason": "משימת הרקע לא החזרה סיבה לתצוגה.",
+    "noPreviewText": "משימת הרקע הסתיי�מה אך לא החזרה טקסט לתצוגה מקדימה.",
+    "fileSummaryMore": "- עוד {count} קבצים",
+    "fileSummaryHeader": "קבצי�ים מיוצרים:"
+  },
+  "im": {
+    "title": "הודעות",
+    "notBound": "לא מקושר חשבונות IM — היכנס בדף ההודעות",
+    "binding": "מקשר מכשיר...",
+    "bound": "מקושר ל- {userId}",
+    "bindFailed": "הקישור נכשל, נסה שוב"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "זוהת אתחוד איטי",
+    "slowBootHintBody": "סריקה בזמן אמת ב-Windows Defender עשויה להאט את האתחול. הוספת ספריות היישום לרשימת החריגים בדרך כלל עו�זרת. הרץ את הפקודה למטה ב-PowerShell של מנהל:",
+    "slowBootCopy": "העתק פקודת חריגים",
+    "slowBootCopied": "הועתק",
+    "slowBootDismiss": "אל תציג שוב",
+    "slowBootClose": "סגור"
   }
 }

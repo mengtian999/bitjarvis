@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Qed jiqdab...",
+    "connected": "Konnett",
+    "disconnected": "Sqajt",
+    "reconnecting": "Qed jiqdab mill-ġdid",
+    "reconnect": "Erġa' qabbad",
+    "serverNotReady": "Is-server mhux lest"
+  },
+  "common": {
+    "copy": "Kopja",
+    "copied": "Kopjat",
+    "confirm": "Ikkonferma",
+    "cancel": "Ikkanċella",
+    "close": "Agħlaq",
+    "loading": "Qed jitella'...",
+    "save": "Salva",
+    "saved": "Missove",
+    "back": "Lura",
+    "more": "Aktar",
+    "edit": "Immodifika",
+    "remove": "Neħħi",
+    "approve": "Approva",
+    "reject": "Irrifjuta"
+  },
+  "chat": {
+    "send": "Ibgħat",
+    "stop": "Waqqaf"
+  },
+  "input": {
+    "placeholder": "Għid xi ħaġa..."
+  },
+  "sidebar": {
+    "title": "Konversazzjonijiet",
+    "newChat": "Konversazzjoni ġdida",
+    "im": "Messaġġi"
+  },
+  "session": {
+    "untitled": "Konversazzjoni ġdida",
+    "rename": "Semmi mill-ġdid",
+    "pin": "Mbattla",
+    "unpin": "Żbattla",
+    "archive": "Arċivja"
+  },
+  "settings": {
+    "title": "Issettjar",
+    "back": "Lura",
+    "save": "Salva"
+  },
+  "time": {
+    "justNow": "Issa é zest",
+    "today": "Illum",
+    "yesterday": "Il-bieraħ"
+  },
+  "model": {
+    "notSelected": "Agħżel mudell",
+    "switchFailed": "Ma rnexxiex jibdel il-mudell"
+  },
+  "tts": {
+    "playbackError": "Iċ-ċpar tal-voċ falla"
   }
 }

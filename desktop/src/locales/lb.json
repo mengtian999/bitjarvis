@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Verbindung gëtt opgebaut...",
+    "connected": "Verbonne",
+    "disconnected": "Getrennt",
+    "reconnecting": "Nei Verbindung",
+    "reconnect": "Nei verbannen",
+    "serverNotReady": "Server ass net pret"
+  },
+  "common": {
+    "copy": "Kopéieren",
+    "copied": "Kopéiert",
+    "confirm": "Bestätegen",
+    "cancel": "Oofbriechen",
+    "close": "Zoumaachen",
+    "loading": "Lued...",
+    "save": "Späicheren",
+    "saved": "Gespäichert",
+    "back": "Zréck",
+    "more": "Méi",
+    "edit": "Änneren",
+    "remove": "Effacéieren",
+    "approve": "Genehmegen",
+    "reject": "Ofleenen"
+  },
+  "chat": {
+    "send": "Schécken",
+    "stop": "Stoppen"
+  },
+  "input": {
+    "placeholder": "Sag eppes..."
+  },
+  "sidebar": {
+    "title": "Conversatiounen",
+    "newChat": "Nei Conversatioun",
+    "im": "Noriichten"
+  },
+  "session": {
+    "untitled": "Nei Conversatioun",
+    "rename": "Ëmbenennen",
+    "pin": "Festmaachen",
+    "unpin": "Losen",
+    "archive": "Archivéieren"
+  },
+  "settings": {
+    "title": "Astellungen",
+    "back": "Zréck",
+    "save": "Späicheren"
+  },
+  "time": {
+    "justNow": "Gerad just",
+    "today": "Haut",
+    "yesterday": "Gëschter"
+  },
+  "model": {
+    "notSelected": "Wielt e Modell",
+    "switchFailed": "Modellwiessel huet net funktionéiert"
+  },
+  "tts": {
+    "playbackError": "Sproochoplay huet feelgeschloen"
   }
 }

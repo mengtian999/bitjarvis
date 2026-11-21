@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Jungiamasi...",
+    "connected": "Prisijungta",
+    "disconnected": "Atsijungta",
+    "reconnecting": "Jungiamasi iš naujo",
+    "reconnect": "Prisijungti iš naujo",
+    "serverNotReady": "Serveris nepasiruošęs"
+  },
+  "common": {
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
+    "confirm": "Patvirtinti",
+    "cancel": "Atšaukti",
+    "close": "Užverti",
+    "loading": "Įkeliama...",
+    "save": "Išsaugoti",
+    "saved": "Išsaugota",
+    "back": "Atgal",
+    "more": "Daugiau",
+    "edit": "Redaguoti",
+    "remove": "Pašalinti",
+    "approve": "Sutikti",
+    "reject": "Atmesti"
+  },
+  "chat": {
+    "send": "Siųsti",
+    "stop": "Sustabdyti"
+  },
+  "input": {
+    "placeholder": "Parašykite kažką..."
+  },
+  "sidebar": {
+    "title": "Pokusėliai",
+    "newChat": "Naujas pokalbis",
+    "im": "Žinutės"
+  },
+  "session": {
+    "untitled": "Naujas pokalbis",
+    "rename": "Pervadinti",
+    "pin": "Prisegti",
+    "unpin": "Atsegti",
+    "archive": "Archyvuoti"
+  },
+  "settings": {
+    "title": "Nustatymai",
+    "back": "Atgal",
+    "save": "Išsaugoti"
+  },
+  "time": {
+    "justNow": "Ką tik",
+    "today": "Šiandien",
+    "yesterday": "Vakar"
+  },
+  "model": {
+    "notSelected": "Pasirinkite modelį",
+    "switchFailed": "Nepavyko pakeisti modelio"
+  },
+  "tts": {
+    "playbackError": "Balso atkūrimas nepavyko"
   }
 }

@@ -2493,5 +2493,57 @@
   },
   "automation": {
     "newPrompt": ""
+  },
+  "approval": {
+    "toolAction": {
+      "title": "Povolte Jarvisi tuto akci provést",
+      "body": "Aktuální relace je v režimu „nejprve se zeptat“. Tato akce by změnila místní nebo externí stav."
+    },
+    "confirm": "Schválit",
+    "reject": "Odmítnout",
+    "computerApp": {
+      "title": "Povolte Jarvisi používat počítač",
+      "body": "Jarvis chce ovládat tuto aplikaci, aby pokračoval v aktuálním úkolu.",
+      "controlTitle": "Povolte Jarvisi ovládat {appName}",
+      "defaultAppName": "tuto aplikaci"
+    },
+    "sessionFolders": {
+      "title": "Povolte Jarvisi upravit oprávnění složek pro tuto konverzaci",
+      "body": "Po potvrzení se tento adresář stane dalším sandbox adresářem pro aktuální konverzaci. Nezmění pracovní adresář.",
+      "addLabel": "Přidat oprávněný adresář",
+      "removeLabel": "Odebrat oprávněný adresář"
+    },
+    "mcpTool": {
+      "allowForSession": "V této relaci se znovu neptat",
+      "allowAlways": "Vždy povolit tento nástroj"
+    },
+    "allowThisAction": "U této akce se znovu neptat"
+  },
+  "deferred": {
+    "typeLabel": {
+      "subagent": "Pod-asistent",
+      "imageGeneration": "Generování obrázků",
+      "videoGeneration": "Generování videí",
+      "backgroundTask": "Úloha na pozadí"
+    },
+    "noReason": "Úloha na pozadí nevrátila zobrazitelný důvod.",
+    "noPreviewText": "Úloha na pozadí dokončena, ale nevrátila text náhledu.",
+    "fileSummaryMore": "- dalších {count} souborů",
+    "fileSummaryHeader": "Vytvořené soubory:"
+  },
+  "im": {
+    "title": "Zprávy",
+    "notBound": "Není připojen žádný IM účet — přihlaste se na stránce Zprávy",
+    "binding": "Připojuje se zařízení...",
+    "bound": "Připojeno k {userId}",
+    "bindFailed": "Připojení se nepodařilo, zkuste to znovu"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Zjištěno pomalé spuštění",
+    "slowBootHintBody": "Skenování v reálném čase Windows Defender může zpomalovat spuštění. Přidání složek aplikace na seznam výjimek obvykle pomůže. Spusťte níže uvedený příkaz v PowerShellu jako správce:",
+    "slowBootCopy": "Zkopírovat příkaz výjimek",
+    "slowBootCopied": "Zkopírováno",
+    "slowBootDismiss": "Zobrazit znovu",
+    "slowBootClose": "Zavřít"
   }
 }

@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Поврзување...",
+    "connected": "Поврзано",
+    "disconnected": "Врската е прекината",
+    "reconnecting": "Повторно поврзување",
+    "reconnect": "Поврзи повторно",
+    "serverNotReady": "Серверот не е подготвен"
+  },
+  "common": {
+    "copy": "Копирај",
+    "copied": "Копирано",
+    "confirm": "Потврди",
+    "cancel": "Откажи",
+    "close": "Затвори",
+    "loading": "Вчитување...",
+    "save": "Зачувај",
+    "saved": "Зачувано",
+    "back": "Назад",
+    "more": "Повеќе",
+    "edit": "Уреди",
+    "remove": "Отстрани",
+    "approve": "Одобри",
+    "reject": "Одбиј"
+  },
+  "chat": {
+    "send": "Праќање",
+    "stop": "Стоп"
+  },
+  "input": {
+    "placeholder": "Кажи нешто..."
+  },
+  "sidebar": {
+    "title": "Разговори",
+    "newChat": "Нов разговор",
+    "im": "Пораки"
+  },
+  "session": {
+    "untitled": "Нов разговор",
+    "rename": "Преименувај",
+    "pin": "Закачи",
+    "unpin": "Откачи",
+    "archive": "Архивирај"
+  },
+  "settings": {
+    "title": "Поставки",
+    "back": "Назад",
+    "save": "Зачувај"
+  },
+  "time": {
+    "justNow": "Токму сега",
+    "today": "Денес",
+    "yesterday": "Вчера"
+  },
+  "model": {
+    "notSelected": "Изберете модел",
+    "switchFailed": "Промената на моделот не успеа"
+  },
+  "tts": {
+    "playbackError": "Пуштањето глас не успеа"
   }
 }

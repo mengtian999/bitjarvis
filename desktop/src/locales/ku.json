@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Girêdayî dibe...",
+    "connected": "Girêdayî ye",
+    "disconnected": "Girêdan qut bû",
+    "reconnecting": "Dîsa girêdayî dibe",
+    "reconnect": "Dîsa girê bide",
+    "serverNotReady": "Server ne amade ye"
+  },
+  "common": {
+    "copy": "Kopî bike",
+    "copied": "Hate kopîkirin",
+    "confirm": "Piştrast bike",
+    "cancel": "Betâl bike",
+    "close": "Bigire",
+    "loading": "Bardibe...",
+    "save": "Tomar bike",
+    "saved": "Hate tomarkirin",
+    "back": "Vegere",
+    "more": "Zêdetir",
+    "edit": "Sererast bike",
+    "remove": "Rake",
+    "approve": "Şîrod bike",
+    "reject": "Red bike"
+  },
+  "chat": {
+    "send": "Bişîne",
+    "stop": "Rawestîne"
+  },
+  "input": {
+    "placeholder": "Tiştekî bibêje..."
+  },
+  "sidebar": {
+    "title": "Axfatin",
+    "newChat": "Axfatinê nû",
+    "im": "Peyam"
+  },
+  "session": {
+    "untitled": "Axfatinê nû",
+    "rename": "Navê biguhere",
+    "pin": "Bisexîne",
+    "unpin": "Veşexîne",
+    "archive": "Tomarxane bike"
+  },
+  "settings": {
+    "title": "Sazkarî",
+    "back": "Vegere",
+    "save": "Tomar bike"
+  },
+  "time": {
+    "justNow": "Niqî",
+    "today": "Îro",
+    "yesterday": "Do"
+  },
+  "model": {
+    "notSelected": "Modelekê hilbijêre",
+    "switchFailed": "Guhestina modelê têk çû"
+  },
+  "tts": {
+    "playbackError": "Lîdara dengî têk çû"
   }
 }

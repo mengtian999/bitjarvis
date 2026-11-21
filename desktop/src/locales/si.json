@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Connecting...",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "reconnecting": "Reconnecting",
+    "reconnect": "Reconnect",
+    "serverNotReady": "Server not ready"
+  },
+  "common": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "close": "Close",
+    "loading": "Loading...",
+    "save": "Save",
+    "saved": "Saved",
+    "back": "Back",
+    "more": "More",
+    "edit": "Edit",
+    "remove": "Remove",
+    "approve": "Approve",
+    "reject": "Reject"
+  },
+  "chat": {
+    "send": "Send",
+    "stop": "Stop"
+  },
+  "input": {
+    "placeholder": "Say something..."
+  },
+  "sidebar": {
+    "title": "Chats",
+    "newChat": "New Chat",
+    "im": "Messages"
+  },
+  "session": {
+    "untitled": "New Chat",
+    "rename": "Rename",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "archive": "Archive"
+  },
+  "settings": {
+    "title": "Settings",
+    "back": "Back",
+    "save": "Save"
+  },
+  "time": {
+    "justNow": "Just now",
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "model": {
+    "notSelected": "Select a model",
+    "switchFailed": "Failed to switch model"
+  },
+  "tts": {
+    "playbackError": "Voice playback failed"
   }
 }

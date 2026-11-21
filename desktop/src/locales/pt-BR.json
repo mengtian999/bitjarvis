@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Conectando...",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "reconnecting": "Reconectando",
+    "reconnect": "Reconectar",
+    "serverNotReady": "Servidor não pronto"
+  },
+  "common": {
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "loading": "Carregando...",
+    "save": "Salvar",
+    "saved": "Salvo",
+    "back": "Voltar",
+    "more": "Mais",
+    "edit": "Editar",
+    "remove": "Remover",
+    "approve": "Aprovar",
+    "reject": "Rejeitar"
+  },
+  "chat": {
+    "send": "Enviar",
+    "stop": "Parar"
+  },
+  "input": {
+    "placeholder": "Diga algo..."
+  },
+  "sidebar": {
+    "title": "Conversas",
+    "newChat": "Nova conversa",
+    "im": "Mensagens"
+  },
+  "session": {
+    "untitled": "Nova conversa",
+    "rename": "Renomear",
+    "pin": "Fixar",
+    "unpin": "Desafixar",
+    "archive": "Arquivar"
+  },
+  "settings": {
+    "title": "Configurações",
+    "back": "Voltar",
+    "save": "Salvar"
+  },
+  "time": {
+    "justNow": "Agora mesmo",
+    "today": "Hoje",
+    "yesterday": "Ontem"
+  },
+  "model": {
+    "notSelected": "Selecione um modelo",
+    "switchFailed": "Falha ao trocar de modelo"
+  },
+  "tts": {
+    "playbackError": "Falha na reprodução de voz"
   }
 }

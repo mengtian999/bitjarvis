@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Kobler til...",
+    "connected": "Tilkoblet",
+    "disconnected": "Frakoblet",
+    "reconnecting": "Kobler til igjen",
+    "reconnect": "Koble til igjen",
+    "serverNotReady": "Serveren er ikke klar"
+  },
+  "common": {
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "confirm": "Bekreft",
+    "cancel": "Avbryt",
+    "close": "Lukk",
+    "loading": "Laster...",
+    "save": "Lagre",
+    "saved": "Lagret",
+    "back": "Tilbake",
+    "more": "Mer",
+    "edit": "Rediger",
+    "remove": "Fjern",
+    "approve": "Godkjenn",
+    "reject": "Avslå"
+  },
+  "chat": {
+    "send": "Send",
+    "stop": "Stopp"
+  },
+  "input": {
+    "placeholder": "Si noe..."
+  },
+  "sidebar": {
+    "title": "Samtaler",
+    "newChat": "Ny samtale",
+    "im": "Meldinger"
+  },
+  "session": {
+    "untitled": "Ny samtale",
+    "rename": "Gi nytt navn",
+    "pin": "Fest",
+    "unpin": "Løsne",
+    "archive": "Arkiver"
+  },
+  "settings": {
+    "title": "Innstillinger",
+    "back": "Tilbake",
+    "save": "Lagre"
+  },
+  "time": {
+    "justNow": "Akkurat nå",
+    "today": "I dag",
+    "yesterday": "I går"
+  },
+  "model": {
+    "notSelected": "Velg en modell",
+    "switchFailed": "Kunne ikke bytte modell"
+  },
+  "tts": {
+    "playbackError": "Taleavspilling mislyktes"
   }
 }

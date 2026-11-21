@@ -26,5 +26,65 @@
   },
   "cron": {
     "weekPrefix": ""
+  },
+  "status": {
+    "connecting": "Iyaxhuma...",
+    "connected": "Kuxhumekile",
+    "disconnected": "Inqamukele",
+    "reconnecting": "Iyaxhuma futhi",
+    "reconnect": "Xhuma kabusha",
+    "serverNotReady": "Iseva ayilungile"
+  },
+  "common": {
+    "copy": "Kopisha",
+    "copied": "Kukopishiwe",
+    "confirm": "Qinisekisa",
+    "cancel": "Khansela",
+    "close": "Vala",
+    "loading": "Iyalayisha...",
+    "save": "Gcina",
+    "saved": "Kugciniwe",
+    "back": "Emuva",
+    "more": "Okwengeziwe",
+    "edit": "Hlela",
+    "remove": "Susa",
+    "approve": "Vumela",
+    "reject": "Yala"
+  },
+  "chat": {
+    "send": "Thumela",
+    "stop": "Misa"
+  },
+  "input": {
+    "placeholder": "Sho into..."
+  },
+  "sidebar": {
+    "title": "Izingxoxo",
+    "newChat": "Ingxoxo entsha",
+    "im": "Imilayezo"
+  },
+  "session": {
+    "untitled": "Ingxoxo entsha",
+    "rename": "Qamba kabusha",
+    "pin": "Shisa",
+    "unpin": "Khishisa",
+    "archive": "Gcina emadlulekile"
+  },
+  "settings": {
+    "title": "Izilungiselelo",
+    "back": "Emuva",
+    "save": "Gcina"
+  },
+  "time": {
+    "justNow": "Kungenjalo manje",
+    "today": "Namuhla",
+    "yesterday": "Izolo"
+  },
+  "model": {
+    "notSelected": "Khetha imodeli",
+    "switchFailed": "Ukushintsha imodeli kwehlulekile"
+  },
+  "tts": {
+    "playbackError": "Ukudlala izwi kwehlulekile"
   }
 }

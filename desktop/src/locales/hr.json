@@ -1529,5 +1529,57 @@
   },
   "automation": {
     "newPrompt": ""
+  },
+  "approval": {
+    "toolAction": {
+      "title": "Dopusti Jarvisu da izvrši ovu radnju",
+      "body": "Trenutna sesija je u načinu „prvo pitaj“. Ova radnja bi promijenila lokalno ili vanjsko stanje."
+    },
+    "confirm": "Odobri",
+    "reject": "Odbij",
+    "computerApp": {
+      "title": "Dopusti Jarvisu da koristi računalo",
+      "body": "Jarvis želi upravljati ovom aplikacijom kako bi nastavio trenutačni zadatak.",
+      "controlTitle": "Dopusti Jarvisu upravljanje: {appName}",
+      "defaultAppName": "ova aplikacija"
+    },
+    "sessionFolders": {
+      "title": "Dopusti Jarvisu izmjenu ovlasti mapa za ovaj razgovor",
+      "body": "Nakon potvrde ova mapa postat će dodatni sandbox direktorij za trenutačni razgovor. Neće promijeniti radni direktorij.",
+      "addLabel": "Dodaj ovlašteni direktorij",
+      "removeLabel": "Ukloni ovlašteni direktorij"
+    },
+    "mcpTool": {
+      "allowForSession": "Ne pitaj ponovno u ovoj sesiji",
+      "allowAlways": "Uvijek dopusti ovaj alat"
+    },
+    "allowThisAction": "Ne pitaj ponovno za ovu radnju"
+  },
+  "deferred": {
+    "typeLabel": {
+      "subagent": "Pod-pomoćnik",
+      "imageGeneration": "Generiranje slika",
+      "videoGeneration": "Generiranje videozapisa",
+      "backgroundTask": "Zadatak u pozadini"
+    },
+    "noReason": "Zadatak u pozadini nije vratio prikazljiv razlog.",
+    "noPreviewText": "Zadatak u pozadini je završio, ali nije vratio tekst za pregled.",
+    "fileSummaryMore": "- još {count} datoteka",
+    "fileSummaryHeader": "Generirane datoteke:"
+  },
+  "im": {
+    "title": "Poruke",
+    "notBound": "Nema povezanog IM računa — prijavi se na stranici Poruke",
+    "binding": "Povezivanje uređaja...",
+    "bound": "Povezano s {userId}",
+    "bindFailed": "Povezivanje nije uspjelo, pokušaj ponovno"
+  },
+  "diagnostics": {
+    "slowBootHintTitle": "Otkriven sporo pokretanje",
+    "slowBootHintBody": "Pretraga Windows Defendera u stvarnom vremenu može usporiti pokretanje. Dodavanje mapa aplikacije na popis iznimaka obično pomaže. Pokreni donju naredbu u PowerShellu administratora:",
+    "slowBootCopy": "Kopiraj naredbu iznimaka",
+    "slowBootCopied": "Kopirano",
+    "slowBootDismiss": "Ne prikazuj ponovno",
+    "slowBootClose": "Zatvori"
   }
 }
