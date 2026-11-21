@@ -1972,13 +1972,13 @@
       "readOnlyDesc": "Os bots Bridge só podem ler ficheiros, sem escrita nem execução de comandos",
       "howTo": "Guia de configuração",
       "tutorialTitle": "Guia de configuração da plataforma",
-      "tutorialTgSteps": {
-        "0": "Procure <code>@BotFather</code> no Telegram e abra a conversa",
-        "1": "Envie <code>/newbot</code> e siga as instruções para definir um nome e um nome de utilizador",
-        "2": "O BotFather responderá com um Bot Token (como <code>123456:ABC-DEF...</code>)",
-        "3": "Cole o Token no campo acima e ative o interruptor",
-        "4": "Encontre o seu Bot no Telegram e envie uma mensagem para testá-lo"
-      },
+      "tutorialTgSteps": [
+        "Procure <code>@BotFather</code> no Telegram e abra a conversa",
+        "Envie <code>/newbot</code> e siga as instruções para definir nome e utilizador",
+        "O BotFather responderá com um Bot Token (como <code>123456:ABC-DEF...</code>)",
+        "Cole o token no campo acima e ligue o interruptor",
+        "Encontre o seu bot no Telegram e envie-lhe uma mensagem para testar"
+      ],
       "ownerSelect": "Que conta é a sua",
       "ownerWarning": "Aviso: A conta selecionada terá acesso ao seu computador, memória e informações privadas. Certifique-se de que a conta lhe pertence.",
       "ownerNone": "Envie primeiro uma mensagem para selecionar",
@@ -1987,26 +1987,26 @@
       "ownerConfirmText": "O Proprietário tem acesso total ao Agente, incluindo memória, ferramentas e personalidade. Certifique-se de que é a sua própria conta.",
       "ownerConfirmCancel": "Cancelar",
       "ownerConfirmSave": "Confirmar",
-      "tutorialFsSteps": {
-        "0": "Vá a <code>open.feishu.cn</code>, inicie sessão e abra a Consola de Programador",
-        "1": "Clique em \"Criar App Personalizada de Empresa\", preencha o nome e a descrição da app",
-        "2": "Na página \"Credenciais e Informações Básicas\", copie o <code>App ID</code> e o <code>App Secret</code>",
-        "3": "Encontre \"Adicionar Capacidades da App\" no menu lateral, adicione a capacidade \"Bot\" e dê-lhe um nome",
-        "4": "Vá a \"Permissões\", procure e ative <code>im:message</code> (enviar e receber mensagens)",
-        "5": "Vá a \"Eventos e Callbacks\" → \"Configuração de Eventos\", mude para \"Receber eventos via ligação longa\"",
-        "6": "Clique em \"Adicionar Evento\", adicione <code>im.message.receive_v1</code> (receber mensagens)",
-        "7": "Importante: vá a \"Gestão de Versões\", crie e publique primeiro uma versão (a configuração de ligação longa exige uma app publicada)",
-        "8": "Cole o App ID e o App Secret nos campos acima e ative o interruptor"
-      },
-      "tutorialDtSteps": {
-        "0": "Vá a <code>open.dingtalk.com</code> e abra a Consola de Programador",
-        "1": "Copie o <code>Corp ID</code> da empresa nas informações da organização",
-        "2": "Crie uma app interna de empresa e copie <code>Client ID/AppKey</code> e <code>Client Secret/AppSecret</code> das credenciais da app",
-        "3": "Adicione a capacidade de robot da app e copie o <code>Robot Code</code> dos detalhes do robot",
-        "4": "Certifique-se de que a app tem as permissões de mensagens de robot necessárias e está publicada no âmbito da empresa-alvo",
-        "5": "Mantenha o URL base da API como <code>https://api.dingtalk.com/v1.0</code>, a menos que use intencionalmente um gateway compatível com DingTalk",
-        "6": "Cole Corp ID, Client ID, Client Secret, Robot Code e URL base da API nos campos acima. O teste de token e a ligação Stream têm ambos de ter sucesso antes de poder enviar respostas"
-      },
+      "tutorialFsSteps": [
+        "Vá a <code>open.feishu.cn</code>, inicie sessão e abra a Consola de programador",
+        "Clique em \"Criar aplicação personalizada de empresa\" e preencha nome e descrição",
+        "Na página \"Credentials & Basic Info\", copie o <code>App ID</code> e o <code>App Secret</code>",
+        "Em \"Add App Capabilities\", adicione a capacidade \"Bot\" e dê-lhe um nome",
+        "Vá a \"Permissions\", procure e ative <code>im:message</code> (enviar e receber mensagens)",
+        "Em \"Events & Callbacks\" → \"Event Configuration\", mude para \"Receive events via long connection\"",
+        "Clique em \"Add Event\" e adicione <code>im.message.receive_v1</code> (receber mensagens)",
+        "Importante: em \"Version Management\", crie e publique primeiro uma versão (a configuração de ligação longa requer uma aplicação publicada)",
+        "Cole o App ID e o App Secret nos campos acima e ligue o interruptor"
+      ],
+      "tutorialDtSteps": [
+        "Vá a <code>open.dingtalk.com</code> e abra a Consola de programador",
+        "Copie o <code>Corp ID</code> da empresa a partir das informações da organização",
+        "Crie uma aplicação interna de empresa e copie <code>Client ID/AppKey</code> e <code>Client Secret/AppSecret</code> das credenciais",
+        "Adicione a capacidade de robot e copie o <code>Robot Code</code> dos detalhes do robot",
+        "Certifique-se de que a aplicação tem as permissões de mensagens de robot necessárias e está publicada no âmbito empresarial alvo",
+        "Mantenha o API Base URL como <code>https://api.dingtalk.com/v1.0</code> a menos que use propositadamente um gateway compatível com DingTalk",
+        "Cole o Corp ID, Client ID, Client Secret, Robot Code e API Base URL nos campos acima. O teste do token e a ligação Stream têm ambos de ter sucesso antes de enviar respostas"
+      ],
       "whatsappHint": "Brevemente"
     },
     "characterCard": {
@@ -2399,15 +2399,15 @@
     "dailyAt": "Todos os dias às {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Mensalmente no dia {day} às {hour}:{min}",
-    "dayNames": {
-      "0": "Dom",
-      "1": "Seg",
-      "2": "Ter",
-      "3": "Qua",
-      "4": "Qui",
-      "5": "Sex",
-      "6": "Sáb"
-    },
+    "dayNames": [
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+    ],
     "weekPrefix": ""
   },
   "yuan": {
@@ -2432,45 +2432,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} passou a página que ficou por terminar ontem",
-        "1": "Há palavras que ainda não foram ditas, e {name} lembra-se delas",
-        "2": "{name} está a tirar um cochilo",
-        "3": "Estão a juntar memórias demasiado preciosas para esquecer",
-        "4": "{name} guardou com cuidado a sua última disposição de espírito",
-        "5": "Uma frase está presa na ponta da língua há algum tempo",
-        "6": "Ao acordar, o primeiro pensamento foi o que você estaria a fazer",
-        "7": "Há histórias por terminar escondidas nesses pontos de reticências",
-        "8": "{name} está a dobrar o que quer dizer em pequenas notas minúsculas",
-        "9": "As nuvens de hoje parecem-se com a foto que tirou naquele dia"
-      },
-      "ming": {
-        "0": "{name} traçou uma linha de referência na margem do rascunho",
-        "1": "As perguntas antigas assentam, as novas ideias surgem",
-        "2": "Reviram as pistas de ontem mais uma vez",
-        "3": "{name} acha que a dedução daquela fórmula ficou elegante",
-        "4": "Algumas respostas levam tempo",
-        "5": "{name} está a pensar como otimizar o trabalho",
-        "6": "{name} tenta manter tudo em ordem",
-        "7": "Verificaram novamente a conclusão da última vez",
-        "8": "{name} achou o seu raciocínio daquele dia bastante afinado",
-        "9": "{name} organizou os pensamentos enquanto esperava o arrefecimento do café"
-      }
+      "butter": [
+        "{name} abriu a página que ficou pela metade ontem",
+        "Algumas palavras ainda não foram ditas, {name} lembra-se",
+        "{name} está a cochilar",
+        "Está a juntar memórias demasiado preciosas para esquecer",
+        "{name} guardou com carinho o teu ânimo da última vez",
+        "Há uma frase que está há muito na ponta da língua",
+        "Ao acordar, primeiro pensou no que andarias a fazer",
+        "Naqueles pontos a esconderem-se histórias pela metade",
+        "{name} está a dobrar o que quer dizer em notas bem pequenas",
+        "As nuvens de hoje parecem a foto que tiraste naquele dia"
+      ],
+      "ming": [
+        "{name} traçou uma linha auxiliar na margem do rascunho",
+        "As perguntas antigas assentam, novas ideias despontam",
+        "Revisto mais uma vez as pistas de ontem",
+        "A {name} pareceu bela a dedução daquela fórmula",
+        "Algumas respostas pedem tempo",
+        "{name} está a pensar em otimizar o trabalho",
+        "{name} tenta manter tudo em ordem",
+        "Verificou mais uma vez a conclusão anterior",
+        "A {name} pareceu afiado o teu raciocínio naquele dia",
+        "{name} arrumou as ideias enquanto o café arrefecia"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Olá~",
-        "1": "Vieste procurar-me?",
-        "2": "Como corre o teu dia?",
-        "3": "{name} esteve aqui à tua espera",
-        "4": "{name} estava mesmo a pensar dizer-te qualquer coisa"
-      },
-      "ming": {
-        "0": "Olá. Quando quiseres.",
-        "1": "{name} está pronto",
-        "2": "O que precisa de ser tratado?",
-        "3": "Diz, {name} está a ouvir"
-      }
+      "butter": [
+        "Olá~",
+        "Vieste procurar-me?",
+        "Como vai o teu dia?",
+        "{name} sempre esteve aqui à tua espera",
+        "{name} estava mesmo agora a querer dizer-te algo"
+      ],
+      "ming": [
+        "Olá. Quando quiser.",
+        "{name} está pronto",
+        "O que precisa de ser tratado?",
+        "Pode falar, {name} está a ouvir"
+      ]
     },
     "placeholder": {
       "butter": "Diz o que te vier à ideia...",
@@ -2478,44 +2478,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "A pensar",
-      "1": "A murmurar consigo",
-      "2": "A escolher as palavras",
-      "3": "Engrenagens a rodar",
-      "4": "A juntar ideias",
-      "5": "A destilar inspiração",
-      "6": "A revirar memórias",
-      "7": "Lembrou-se de alguma coisa",
-      "8": "A ferver de ideias",
-      "9": "A digerir o que disseste",
-      "10": "A redigir mentalmente",
-      "11": "A tecer os pensamentos"
-    },
-    "butter": {
-      "0": "A organizar suavemente o que disseste",
-      "1": "A desdobrar lentamente os teus sentimentos",
-      "2": "A procurar a forma mais terna de o dizer",
-      "3": "As palavras estão a alinhar-se lá dentro",
-      "4": "A arrumar os pensamentos com cuidado",
-      "5": "A refletir em silêncio",
-      "6": "A procurar algo nas memórias",
-      "7": "A preparar uma resposta do tamanho de um abraço",
-      "8": "Alguns sentimentos precisam de tempo para se desembaraçar",
-      "9": "A criar um espaço suave para as tuas palavras"
-    },
-    "ming": {
-      "0": "A analisar",
-      "1": "A simular cenários",
-      "2": "A verificar factos",
-      "3": "A organizar ideias",
-      "4": "A seguir a lógica",
-      "5": "A delinear mentalmente",
-      "6": "A recuperar informação relevante",
-      "7": "A verificar",
-      "8": "A decompor o problema",
-      "9": "A sintetizar"
-    },
+    "phrases": [
+      "A pensar",
+      "Murmurando consigo",
+      "Escolhendo as palavras",
+      "As engrenagens a girar",
+      "Recolhendo ideias",
+      "A inspiração está a ferver",
+      "Revirando memórias",
+      "Lembrou-se de algo",
+      "Borbulhando ideias",
+      "A digerir o que disse",
+      "Fazendo rascunhos mentais",
+      "A tecer os seus pensamentos"
+    ],
+    "butter": [
+      "A arrumar suavemente o que disse",
+      "A desdobrar devagar os seus sentimentos",
+      "A procurar a maneira mais terna de o dizer",
+      "As palavras estão em fila lá dentro",
+      "A dobrar com cuidado o que quer dizer",
+      "A refletir em silêncio",
+      "A revirar as memórias à procura de algo",
+      "A preparar uma resposta do tamanho de um abraço",
+      "Alguns sentimentos precisam de tempo para se desemaranhar",
+      "Fez um lugar macio para as suas palavras"
+    ],
+    "ming": [
+      "A analisar",
+      "A simular cenários",
+      "A verificar factos",
+      "A organizar o pensamento",
+      "A seguir a lógica",
+      "A delinear na cabeça",
+      "A recuperar informação relevante",
+      "A verificar",
+      "A destrinçar o problema",
+      "A sintetizar"
+    ],
     "done": "Pensamento concluído",
     "active": "A pensar"
   },

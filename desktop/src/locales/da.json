@@ -1972,13 +1972,13 @@
       "readOnlyDesc": "Bridge-bots kan kun læse filer, ingen skrivning eller kommandoudførelse",
       "howTo": "Opsætningsvejledning",
       "tutorialTitle": "Opsætningsvejledning for platformen",
-      "tutorialTgSteps": {
-        "0": "Søg efter <code>@BotFather</code> i Telegram, og åbn chatten",
-        "1": "Send <code>/newbot</code>, og følg anvisningerne for at sætte et navn og brugernavn",
-        "2": "BotFather svarer med en Bot-token (som <code>123456:ABC-DEF...</code>)",
-        "3": "Indsæt tokenen i feltet ovenfor, og slå kontakten til",
-        "4": "Find din bot i Telegram, og send en besked for at teste den"
-      },
+      "tutorialTgSteps": [
+        "Søg efter <code>@BotFather</code> i Telegram og åbn chatten",
+        "Send <code>/newbot</code> og følg vejledningen for at sætte navn og brugernavn",
+        "BotFather svarer med en Bot Token (som <code>123456:ABC-DEF...</code>)",
+        "Indsæt tokenen i feltet ovenfor og tænd for kontakten",
+        "Find din bot i Telegram og send en besked for at teste den"
+      ],
       "ownerSelect": "Hvilken konto er dig",
       "ownerWarning": "Advarsel: Den valgte konto får adgang til din computer, hukommelse og private oplysninger. Sørg for, at kontoen tilhører dig.",
       "ownerNone": "Send først en besked for at vælge",
@@ -1987,26 +1987,26 @@
       "ownerConfirmText": "Ejeren har fuld Agent-adgang, herunder hukommelse, værktøjer og personlighed. Sørg for, at det er din egen konto.",
       "ownerConfirmCancel": "Annuller",
       "ownerConfirmSave": "Bekræft",
-      "tutorialFsSteps": {
-        "0": "Gå til <code>open.feishu.cn</code>, log ind, og åbn udviklerkonsollen",
-        "1": "Klik \"Opret brugerdefineret virksomhedsapp\", og udfyld appnavn og beskrivelse",
-        "2": "På siden \"Credentials & Basic Info\" skal du kopiere <code>App ID</code> og <code>App Secret</code>",
-        "3": "Find \"Tilføj app-evner\" i menuen til venstre, tilføj evnen \"Bot\", og giv den et navn",
-        "4": "Gå til \"Rettigheder\", søg efter og aktivér <code>im:message</code> (send og modtag beskeder)",
-        "5": "Gå til \"Hændelser & callbacks\" → \"Hændelseskonfiguration\", og skift til \"Modtag hændelser via lang forbindelse\"",
-        "6": "Klik \"Tilføj hændelse\", og tilføj <code>im.message.receive_v1</code> (modtag beskeder)",
-        "7": "Vigtigt: Gå til \"Versionsstyring\", og opret og udgiv først en version (lang forbindelseskonfiguration kræver en udgivet app)",
-        "8": "Indsæt App ID og App Secret i felterne ovenfor, og slå kontakten til"
-      },
-      "tutorialDtSteps": {
-        "0": "Gå til <code>open.dingtalk.com</code>, og åbn udviklerkonsollen",
-        "1": "Kopiér virksomhedens <code>Corp ID</code> fra organisationsoplysningerne",
-        "2": "Opret en intern virksomhedsapp, og kopiér derefter <code>Client ID/AppKey</code> og <code>Client Secret/AppSecret</code> fra appens legitimationsoplysninger",
-        "3": "Tilføj appens robot-evne, og kopiér <code>Robot Code</code> fra robodetaljerne",
-        "4": "Sørg for, at appen har de robotbesked-rettigheder, den behøver, og er udgivet til målområdet",
-        "5": "Behold API-basis-URL som <code>https://api.dingtalk.com/v1.0</code>, medmindre du med vilje bruger en DingTalk-kompatibel gateway",
-        "6": "Indsæt Corp ID, Client ID, Client Secret, Robot Code og API-basis-URL i felterne ovenfor. Både token-testen og Stream-forbindelsen skal lykkes, før der kan sendes svar"
-      },
+      "tutorialFsSteps": [
+        "Gå til <code>open.feishu.cn</code>, log ind og åbn Developer Console",
+        "Klik på \"Opret virksomhedstilpasset app\" og udfyld navn og beskrivelse",
+        "På siden \"Credentials & Basic Info\" kopieres <code>App ID</code> og <code>App Secret</code>",
+        "Find \"Add App Capabilities\" i venstre menu, tilføj \"Bot\"-evnen og giv den et navn",
+        "Gå til \"Permissions\", søg og aktivér <code>im:message</code> (send og modtag beskeder)",
+        "Gå til \"Events & Callbacks\" → \"Event Configuration\", skift til \"Receive events via long connection\"",
+        "Klik \"Add Event\" og tilføj <code>im.message.receive_v1</code> (modtag beskeder)",
+        "Vigtigt: Gå til \"Version Management\" og opret og udgiv først en version (long connection-config kræver en udgivet app)",
+        "Indsæt App ID og App Secret i felterne ovenfor og tænd for kontakten"
+      ],
+      "tutorialDtSteps": [
+        "Gå til <code>open.dingtalk.com</code> og åbn Developer Console",
+        "Kopiér virksomhedens <code>Corp ID</code> fra organisationsoplysningerne",
+        "Opret en intern virksomhedsapp og kopiér <code>Client ID/AppKey</code> og <code>Client Secret/AppSecret</code> fra app-legitimationen",
+        "Tilføj appens robot-evne og kopiér <code>Robot Code</code> fra roboddetaljerne",
+        "Sørg for, at appen har de nødvendige robot-beskedrettigheder og er udgivet til det målrettede virksomhedsområde",
+        "Behold API Base URL som <code>https://api.dingtalk.com/v1.0</code>, medmindre du bevidst bruger en DingTalk-kompatibel gateway",
+        "Indsæt Corp ID, Client ID, Client Secret, Robot Code og API Base URL i felterne ovenfor. Token-testen og Stream-forbindelsen skal begge lykkes, før svar kan sendes"
+      ],
       "whatsappHint": "Kommer snart"
     },
     "characterCard": {
@@ -2399,15 +2399,15 @@
     "dailyAt": "Dagligt kl. {hour}:{min}",
     "weeklyAt": "{days} kl. {hour}:{min}",
     "monthlyAt": "Månedligt den {day}. kl. {hour}:{min}",
-    "dayNames": {
-      "0": "søn",
-      "1": "man",
-      "2": "tir",
-      "3": "ons",
-      "4": "tor",
-      "5": "fre",
-      "6": "lør"
-    },
+    "dayNames": [
+      "søn",
+      "man",
+      "tir",
+      "ons",
+      "tor",
+      "fre",
+      "lør"
+    ],
     "weekPrefix": ""
   },
   "yuan": {
@@ -2432,45 +2432,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} bladrede til en side, der blev liggende i går",
-        "1": "Nogle ord er ikke blevet sagt endnu, {name} husker dem",
-        "2": "{name} ligger og lur",
-        "3": "De samler på minder, der er for dyrebare til at glemme",
-        "4": "{name} lagde din sidste stemning varsomt på hylden",
-        "5": "En sætning har ligget på tungen et stykke tid",
-        "6": "Da de vågnede, undrede de sig først over, hvad du lavede",
-        "7": "I de udeladelser gemmer sig uafsluttede historier",
-        "8": "{name} folder det, de vil sige, sammen til bitte små sedler",
-        "9": "Dagens skyer ligner præcis billedet, du tog den dag"
-      },
-      "ming": {
-        "0": "{name} tegnede en hjælpelinje i kanten af kladdespapiret",
-        "1": "Gamle spørgsmål falder på plads, nye idéer er på vej",
-        "2": "De gik gårsdagens spor én gang mere igennem",
-        "3": "{name} synes, at den formels udledning var smuk",
-        "4": "Nogle svar skal have tid",
-        "5": "{name} tænker over, hvordan arbejdet kan optimeres",
-        "6": "{name} forsøger at holde det hele i orden",
-        "7": "De verificerede sidste gangs konklusion endnu en gang",
-        "8": "{name} synes, din ræsonnement den dag var skarp",
-        "9": "{name} organiserede sine tanker, mens kaffen blev afkølet"
-      }
+      "butter": [
+        "{name} slog op på siden, der blev efterladt ufærdig i går",
+        "Nogle ord er ikke sagt endnu, {name} husker det",
+        "{name} sover en middagslur",
+        "Der samles på minder, der er for dyrebare at glemme",
+        "{name} har forsigtigt gemt dit sidste humør væk",
+        "En sætning har ligget på tungen længe",
+        "Ved opvågningen tænkte først på, hvad du lavede",
+        "I de udeladte huller gemmer der sig ufærdige historier",
+        "{name} folder det, den vil sige, til helt små lapper",
+        "Dagens skyer ligner det foto, du tog den dag"
+      ],
+      "ming": [
+        "{name} teg en hjælpelinje i kanten af udkastet",
+        "Gamle spørgsmål lægger sig, nye idéer vokser frem",
+        "Gennemgik gårsdagens spor en gang til",
+        "{name} synes, det var smukt, hvordan formlen blev udledt",
+        "Nogle svar kræver tid",
+        "{name} tænker på, hvordan arbejdet kan optimeres",
+        "{name} forsøger at holde alt i orden",
+        "Den verificerede sidste konklusion igen",
+        "{name} synes, din tankegang den dag var skarp",
+        "{name} ryddede i tankerne, mens kaffen kølede af"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Hej med dig~",
-        "1": "Er du kommet for at finde mig?",
-        "2": "Hvordan går din dag?",
-        "3": "{name} har ventet på dig her",
-        "4": "{name} var lige ved at sige noget til dig"
-      },
-      "ming": {
-        "0": "Hej. Når du er klar.",
-        "1": "{name} er klar",
-        "2": "Hvad skal der håndteres?",
-        "3": "Bare frem, {name} lytter"
-      }
+      "butter": [
+        "Hej~",
+        "Er du kommet for at finde mig?",
+        "Hvordan går din dag?",
+        "{name} har altid ventet her på dig",
+        "{name} ville lige sige noget til dig"
+      ],
+      "ming": [
+        "Hej. Når du er klar.",
+        "{name} er klar",
+        "Hvad skal håndteres?",
+        "Bare frem, {name} lytter"
+      ]
     },
     "placeholder": {
       "butter": "Sig lige, hvad du har på hjerte...",
@@ -2478,44 +2478,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Tænker",
-      "1": "Mumler for sig selv",
-      "2": "Vælger sine ord",
-      "3": "Tandhjulene drejer",
-      "4": "Samler tankerne",
-      "5": "Lader inspirationen trække",
-      "6": "Graver i minder",
-      "7": "Noget faldt dem ind",
-      "8": "Buller af idéer",
-      "9": "Fordøjer, hvad du sagde",
-      "10": "Skriver kladden i hovedet",
-      "11": "Fletter tanker sammen"
-    },
-    "butter": {
-      "0": "Sorterer varsomt i, hvad du sagde",
-      "1": "Folder dine følelser langsomt ud",
-      "2": "Leder efter den blideste måde at sige det på",
-      "3": "Ordene stiller sig op indeni",
-      "4": "Folder tankerne pænt sammen",
-      "5": "Reflekterer i stilhed",
-      "6": "Søger gennem minder efter noget",
-      "7": "Skriver et svar i knus-størrelse",
-      "8": "Nogle følelser skal have tid til at redes ud",
-      "9": "Skaber et blødt rum til dine ord"
-    },
-    "ming": {
-      "0": "Analyserer",
-      "1": "Kører scenarier igennem",
-      "2": "Tjekker fakta",
-      "3": "Organiserer tanker",
-      "4": "Sporer logikken",
-      "5": "Tegner ridser op i hovedet",
-      "6": "Henter relevant info",
-      "7": "Verificerer",
-      "8": "Bryder problemet ned",
-      "9": "Syntetiserer"
-    },
+    "phrases": [
+      "Tænker",
+      "Mumler for sig selv",
+      "Vælger ordene",
+      "Tænderne kører",
+      "Samler tanker",
+      "Inspirationen er under udvikling",
+      "Graver i minder",
+      "Kom i tanke om noget",
+      "Buller af idéer",
+      "Fordrer, hvad du sagde",
+      "Skriver udpast i hovedet",
+      "Væver sine tanker"
+    ],
+    "butter": [
+      "Sorterer blidt det, du sagde",
+      "Folder dine følelser langsomt ud",
+      "Leder efter den blødeste måde at sige det på",
+      "Ordene står i kø indeni",
+      "Folder sine tanker pænt",
+      "Tænker stille over det",
+      "Søger gennem minder efter noget",
+      "Fremstiller et svar i omfang-størrelse",
+      "Nogle følelser kræver tid at rede ud",
+      "Gør plads blødt til dine ord"
+    ],
+    "ming": [
+      "Analyserer",
+      "Kører scenarier",
+      "Tjekker fakta",
+      "Organiserer tanker",
+      "Sporer logikken",
+      "Disponerer i hovedet",
+      "Henter relevant info",
+      "Verificerer",
+      "Bryder problemet ned",
+      "Syntetiserer"
+    ],
     "done": "Tænkning færdig",
     "active": "Tænker"
   },

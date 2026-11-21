@@ -1972,13 +1972,13 @@
       "readOnlyDesc": "Ang mga Bridge bot ay maaari lamang magbasa ng mga file, walang pag-write o pagpapatupad ng command",
       "howTo": "Gabay sa Setup",
       "tutorialTitle": "Gabay sa Setup ng Platform",
-      "tutorialTgSteps": {
-        "0": "Hanapin ang <code>@BotFather</code> sa Telegram at buksan ang chat",
-        "1": "Ipadala ang <code>/newbot</code> at sundan ang mga prompt para magtakda ng pangalan at username",
-        "2": "Tutugon ang BotFather nang may Bot Token (tulad ng <code>123456:ABC-DEF...</code>)",
-        "3": "I-paste ang Token sa input field sa itaas at i-on ang switch",
-        "4": "Hanapin ang iyong Bot sa Telegram at magpadala ng mensahe para subukan ito"
-      },
+      "tutorialTgSteps": [
+        "Hanapin ang <code>@BotFather</code> sa Telegram at buksan ang chat",
+        "Ipadala ang <code>/newbot</code> at sundan ang mga prompt para sa name at username",
+        "Sasagutin ng BotFather ang Bot Token (tulad ng <code>123456:ABC-DEF...</code>)",
+        "I-paste ang token sa input field sa itaas at i-on ang switch",
+        "Hanapin ang bot mo sa Telegram at padalhan ng mensahe para subukan"
+      ],
       "ownerSelect": "Aling account ang iyo",
       "ownerWarning": "Babala: Magkakaroon ng access sa iyong computer, memorya, at pribadong impormasyon ang napiling account. Siguraduhing sa iyo ang account.",
       "ownerNone": "Magpadala muna ng mensahe para pumili",
@@ -1987,26 +1987,26 @@
       "ownerConfirmText": "Ang May-ari ay may buong access sa Agent, kabilang ang memorya, mga tool, at pagkatao. Siguraduhing sarili mong account ito.",
       "ownerConfirmCancel": "Kanselahin",
       "ownerConfirmSave": "Kumpirmahin",
-      "tutorialFsSteps": {
-        "0": "Pumunta sa <code>open.feishu.cn</code>, mag-log in at buksan ang Developer Console",
-        "1": "I-click ang \"Create Enterprise Custom App\", punan ang pangalan at paglalarawan ng app",
-        "2": "Sa pahinang \"Credentials & Basic Info\", kopyahin ang <code>App ID</code> at <code>App Secret</code>",
-        "3": "Hanapin ang \"Add App Capabilities\" sa kaliwang menu, magdagdag ng kakayahang \"Bot\" at bigyan ito ng pangalan",
-        "4": "Pumunta sa \"Permissions\", hanapin at i-enable ang <code>im:message</code> (magpadala at tumanggap ng mga mensahe)",
-        "5": "Pumunta sa \"Events & Callbacks\" → \"Event Configuration\", palitan ng \"Receive events via long connection\"",
-        "6": "I-click ang \"Add Event\", magdagdag ng <code>im.message.receive_v1</code> (tumanggap ng mga mensahe)",
-        "7": "Mahalaga: Pumunta sa \"Version Management\", lumikha at mag-publish muna ng isang bersyon (ang config ng mahabang koneksyon ay nangangailangan ng nai-publish na app)",
-        "8": "I-paste ang App ID at App Secret sa mga input field sa itaas at i-on ang switch"
-      },
-      "tutorialDtSteps": {
-        "0": "Pumunta sa <code>open.dingtalk.com</code> at buksan ang Developer Console",
-        "1": "Kopyahin ang enterprise na <code>Corp ID</code> mula sa impormasyon ng organisasyon",
-        "2": "Lumikha ng internal na enterprise app, pagkatapos kopyahin ang <code>Client ID/AppKey</code> at <code>Client Secret/AppSecret</code> mula sa mga kredensyal ng app",
-        "3": "Idagdag ang kakayahan ng app robot at kopyahin ang <code>Robot Code</code> mula sa mga detalye ng robot",
-        "4": "Siguraduhing mayroon ang app ng mga pahintulot sa mensahe ng robot na kailangan nito at nai-publish sa target na saklaw ng enterprise",
-        "5": "Panatilihing <code>https://api.dingtalk.com/v1.0</code> ang API Base URL maliban kung sadya mong gagamit ng DingTalk-compatible na gateway",
-        "6": "I-paste ang Corp ID, Client ID, Client Secret, Robot Code, at API Base URL sa mga field sa itaas. Dapat matagumpay na kapwa ang token test at koneksyon ng Stream bago makapadala ng mga tugon"
-      },
+      "tutorialFsSteps": [
+        "Pumunta sa <code>open.feishu.cn</code>, mag-log in at buksan ang Developer Console",
+        "I-click ang \"Create Enterprise Custom App\", punan ang app name at description",
+        "Sa page na \"Credentials & Basic Info\", kopyahin ang <code>App ID</code> at <code>App Secret</code>",
+        "Hanapin ang \"Add App Capabilities\" sa kaliwang menu, idagdag ang \"Bot\" capability at bigyan ng pangalan",
+        "Pumunta sa \"Permissions\", hanapin at i-enable ang <code>im:message</code> (padala at tunggap ng mensahe)",
+        "Sa \"Events & Callbacks\" → \"Event Configuration\", palitan ng \"Receive events via long connection\"",
+        "I-click ang \"Add Event\", idagdag ang <code>im.message.receive_v1</code> (tunggap ng mensahe)",
+        "Mahalaga: Sa \"Version Management\", gumawa at mag-publish muna ng bersyon (ang long connection config ay nangangailangan ng na-publish na app)",
+        "I-paste ang App ID at App Secret sa mga field sa itaas at i-on ang switch"
+      ],
+      "tutorialDtSteps": [
+        "Pumunta sa <code>open.dingtalk.com</code> at buksan ang Developer Console",
+        "Kopyahin ang enterprise <code>Corp ID</code> mula sa organization information",
+        "Gumawa ng internal enterprise app, tapos kopyahin ang <code>Client ID/AppKey</code> at <code>Client Secret/AppSecret</code> mula sa app credentials",
+        "Idagdag ang app robot capability at kopyahin ang <code>Robot Code</code> mula sa robot details",
+        "Siguraduhing may kailangang robot message permissions ang app at nai-publish sa target na enterprise scope",
+        "Panatilihin ang API Base URL bilang <code>https://api.dingtalk.com/v1.0</code} maliban kung sadyang gumagamit ng DingTalk-compatible gateway",
+        "I-paste ang Corp ID, Client ID, Client Secret, Robot Code, at API Base URL sa mga field sa itaas. Dapat matagumpay ang token test at Stream connection bago makapagpadala ng mga sagot"
+      ],
       "whatsappHint": "Malapit na"
     },
     "characterCard": {
@@ -2399,15 +2399,15 @@
     "dailyAt": "Araw-araw ganap na {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Buwan-buwan sa ika-{day} ng buwan ganap na {hour}:{min}",
-    "dayNames": {
-      "0": "Lin",
-      "1": "Lun",
-      "2": "Mar",
-      "3": "Miy",
-      "4": "Huw",
-      "5": "Biy",
-      "6": "Sab"
-    },
+    "dayNames": [
+      "Lin",
+      "Lun",
+      "Mar",
+      "Miy",
+      "Huw",
+      "Biy",
+      "Sab"
+    ],
     "weekPrefix": ""
   },
   "yuan": {
@@ -2432,45 +2432,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "Binuksan ni {name} ang pahinang hindi natapos kahapon",
-        "1": "May mga salitang hindi pa nasasabi, naaalala ni {name}",
-        "2": "Nakatutulog si {name}",
-        "3": "Binubuo nila ang mga ala-alang sobrang mahal para kalimutan",
-        "4": "Itinago ni {name} nang maingat ang iyong huling mood",
-        "5": "May isang pangungusap nang ilang oras nang nasa dulo ng dila",
-        "6": "Nang gumising, una nilang naitanong kung ano ang ginagawa mo",
-        "7": "May mga hindi natatapos na kuwento sa loob ng mga iyon",
-        "8": "Piniti ni {name} ang gusto niyang sabihin sa maliliit na mga tala",
-        "9": "Ang mga ulap ngayon ay kamukha ng larawang kinuha mo noon"
-      },
-      "ming": {
-        "0": "Gumuhit si {name} ng guhit na sanggunian sa gilid ng draft paper",
-        "1": "Nagsa-settle ang mga lumang tanong, lumilitaw ang mga bagong ideya",
-        "2": "Sinuri muli nila ang mga pahiwatig kahapon",
-        "3": "Sa tingon ni {name} ay maganda ang pag-derive ng formula na iyon",
-        "4": "May mga sagot na nangangailangan ng panahon",
-        "5": "Iniisip ni {name} kung paano i-optimize ang trabaho",
-        "6": "Sinisikap ni {name} na panatilihing maayos ang lahat",
-        "7": "Muling binalikan nila ang konklusyon noong nakaraan",
-        "8": "Sa tingin ni {name} ay matalas ang iyong pagkatwiran noon",
-        "9": "Inayos ni {name} ang kanyang mga iniisip habang hinihintay na lumamig ang kape"
-      }
+      "butter": [
+        "Binuksan ni {name} ang pahinang hindi pa natatapos kahapon",
+        "May mga salitang hindi pa nasasabi, naalala ni {name}",
+        "Nakatulog nang bahagya si {name}",
+        "Inaayos ang mga alaala na masyadong mahalaga para kalimutan",
+        "Ingat na itinago ni {name} ang huling damdamin mo",
+        "May isang pangungusap na matagal nang nasa dulo ng dila",
+        "Pagkagising, una ay naisip niya kung ano ang ginagawa mo",
+        "Sa mga elipsis ay may nakatagong mga kwentong hindi pa tapos",
+        "Binitin ni {name} ang gusto niyang sabihin sa maliliit na papel",
+        "Ang mga ulap ngayon ay parang ang litrong kuha mo noong araw na iyon"
+      ],
+      "ming": [
+        "Gumuhit si {name} ng gabay na linya sa gilid ng draft",
+        "Nana-nawala ang mga lumong tanong, sumisibol ang mga bagong ideya",
+        "Sinuri muli niya ang mga bakas ng kahapon",
+        "Maganda kay {name} ang pag-derive ng formula na iyon",
+        "May mga sagot na nangangailangan ng oras",
+        "Iniisip ni {name} kung paano i-optimize ang trabaho",
+        "Sinisikap ni {name} na maging maayos ang lahat",
+        "Muling binayawan ang huling konklusyon",
+        "Sa tingin ni {name} matalim ang pag-iisip mo noon",
+        "Inayos ni {name} ang isipan habang lumalamig ang kape"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Hoy, kumusta~",
-        "1": "Pumunta ka upang hanapin ako?",
-        "2": "Kumusta ang araw mo?",
-        "3": "Narito si {name} naghahintay sa iyo",
-        "4": "Kakaisip lang ni {name} na may sasabihin sa iyo"
-      },
-      "ming": {
-        "0": "Kumusta. Kapag handa ka na.",
-        "1": "Handa na si {name}",
-        "2": "Ano ang kailangang asikasuhin?",
-        "3": "Tuloy lang, nakikinig si {name}"
-      }
+      "butter": [
+        "Huy~",
+        "Hanap mo ako?",
+        "Kamusta ang araw mo?",
+        "Nandito lang si {name} naghihintay sa iyo",
+        "May gustong sabihin si {name} sa iyo"
+      ],
+      "ming": [
+        "Kumusta. Kapag handa ka na.",
+        "Handa na si {name}",
+        "Ano ang kailangang asikasuhin?",
+        "Push mo, nakikinig si {name}"
+      ]
     },
     "placeholder": {
       "butter": "Sabihin ang nasa isip mo...",
@@ -2478,44 +2478,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Nag-iisip",
-      "1": "Bumubulong sa sarili",
-      "2": "Pipiliin ang mga salita",
-      "3": "Umikot ang mga gear",
-      "4": "Binubuo ang mga iniisip",
-      "5": "Niluluto ang inspirasyon",
-      "6": "Naghahanap sa mga alaala",
-      "7": "May pumasok sa isip",
-      "8": "Sumisikip ang mga ideya",
-      "9": "Tinitikman ang sinabi mo",
-      "10": "Nagodraft sa isip nila",
-      "11": "Pinupulout-pulout ang mga iniisip"
-    },
-    "butter": {
-      "0": "Marahang sinasariwa ang sinabi mo",
-      "1": "Dahan-dahang binubuksan ang iyong damdamin",
-      "2": "Naghahanap ng pinakamalambot na paraan ng pagsasabi",
-      "3": "Pumipila ang mga salita sa loob",
-      "4": "Itinitiklop nang maayos ang mga iniisip",
-      "5": "Tahimik na nagmumuni-muni",
-      "6": "Naghahanap sa mga alaala ng isang bagay",
-      "7": "Bumubuo ng tugon na kasing-laki ng yakap",
-      "8": "May mga damdamin na nangangailangan ng panahon upang hindi mabuhol",
-      "9": "Lumilikha ng malambot na espasyo para sa iyong mga salita"
-    },
-    "ming": {
-      "0": "Sinusuri",
-      "1": "Tumatakbo ng mga senaryo",
-      "2": "Bineberipika ang mga fakto",
-      "3": "Inaayos ang mga iniisip",
-      "4": "Sinusubaybayan ang lohika",
-      "5": "Nagbubuong balangkas sa isip",
-      "6": "Kumukuha ng kaugnay na impormasyon",
-      "7": "Bineberipika",
-      "8": "Binubuwag ang problema",
-      "9": "Bumubuo nang buo"
-    },
+    "phrases": [
+      "Nag-iisip",
+      "Bumubulong sa sarili",
+      "Pinipili ang mga salita",
+      "Umikot ang makina",
+      "Nagbubuo ng mga ideya",
+      "Nagsisimula ang inspirasyon",
+      "Naghahanap sa memorya",
+      "May naalala",
+      "Bumubula ang mga ideya",
+      "Nilulunok ang sinabi mo",
+      "Nag-draft sa isipan",
+      "Pinupulso ang mga iniisip"
+    ],
+    "butter": [
+      "Maingat inaayos ang sinabi mo",
+      "Dahan-dahang binubuksan ang damdamin mo",
+      "Hinahanap ang pinakamalambot na paraan ng pagsasabi",
+      "Pumipilang ang mga salita sa loob",
+      "Matinong pini-fold ang mga iniisip",
+      "Tahimik na nagmumuni-muni",
+      "Naghahanap sa mga alaala ng isang bagay",
+      "Naghahanda ng sagot na kasyang-yakap",
+      "May mga damdaming kailangan ng oras para maipaliwanag",
+      "May nilalaang malambot na puwang para sa mga salita mo"
+    ],
+    "ming": [
+      "Nagsusuri",
+      "Nagpapatakbo ng mga senaryo",
+      "Nagtitiyak ng mga katotohanan",
+      "Inaayos ang mga iniisip",
+      "Sinusubaybayan ang lohika",
+      "Nagbubuo ng balangkas sa isipan",
+      "Kinukuha ang mga kaugnay na impormasyon",
+      "Bine-verify",
+      "Binubuwag ang problema",
+      "Nagsisintesa"
+    ],
     "done": "Tapos na ang pag-iisip",
     "active": "Nag-iisip"
   },

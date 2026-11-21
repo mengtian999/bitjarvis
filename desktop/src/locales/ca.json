@@ -1972,13 +1972,13 @@
       "readOnlyDesc": "Els bots de Bridge només poden llegir fitxers, sense escriptures ni execució d'ordres",
       "howTo": "Guia de configuració",
       "tutorialTitle": "Guia de configuració de la plataforma",
-      "tutorialTgSteps": {
-        "0": "Cerca <code>@BotFather</code> a Telegram i obre el xat",
-        "1": "Envia <code>/newbot</code> i segueix les instruccions per establir un nom i un nom d'usuari",
-        "2": "BotFather respondrà amb un token de bot (per exemple <code>123456:ABC-DEF...</code>)",
-        "3": "Enganxa el token al camp de dalt i activa l'interruptor",
-        "4": "Troba el teu bot a Telegram i envia-li un missatge per provar-lo"
-      },
+      "tutorialTgSteps": [
+        "Cerca <code>@BotFather</code> a Telegram i obre el xat",
+        "Envia <code>/newbot</code> i segueix els passos per definir nom i usuari",
+        "BotFather et respondrà amb un token de bot (com <code>123456:ABC-DEF...</code>)",
+        "Enganxa el token al camp de dalt i activa l'interruptor",
+        "Troba el teu bot a Telegram i envia-li un missatge per provar-lo"
+      ],
       "ownerSelect": "Quin compte ets",
       "ownerWarning": "Avís: el compte seleccionat tindrà accés al teu ordinador, memòria i informació privada. Assegura't que el compte és teu.",
       "ownerNone": "Envia primer un missatge per seleccionar",
@@ -1987,26 +1987,26 @@
       "ownerConfirmText": "El propietari té accés complet d'Agent, incloent memòria, eines i personalitat. Assegura't que és el teu propi compte.",
       "ownerConfirmCancel": "Cancel·la",
       "ownerConfirmSave": "Confirma",
-      "tutorialFsSteps": {
-        "0": "Ves a <code>open.feishu.cn</code>, inicia sessió i obre la consola de desenvolupadors",
-        "1": "Fes clic a «Crea una aplicació personalitzada d'empresa», omple el nom i la descripció de l'app",
-        "2": "A la pàgina «Credencials i informació bàsica», copia l'<code>App ID</code> i l'<code>App Secret</code>",
-        "3": "Troba «Afegeix capacitats de l'app» al menú esquerre, afegeix la capacitat «Bot» i posa-li nom",
-        "4": "Ves a «Permisos», cerca i activa <code>im:message</code> (enviar i rebre missatges)",
-        "5": "Ves a «Esdeveniments i callbacks» → «Configuració d'esdeveniments», canvia a «Rep esdeveniments via connexió llarga»",
-        "6": "Fes clic a «Afegeix esdeveniment», afegeix <code>im.message.receive_v1</code> (rebre missatges)",
-        "7": "Important: ves a «Gestió de versions», crea i publica primer una versió (la configuració de connexió llarga requereix una app publicada)",
-        "8": "Enganxa l'App ID i l'App Secret als camps de dalt i activa l'interruptor"
-      },
-      "tutorialDtSteps": {
-        "0": "Ves a <code>open.dingtalk.com</code> i obre la consola de desenvolupadors",
-        "1": "Copia el <code>Corp ID</code> de l'empresa des de la informació de l'organització",
-        "2": "Crea una app interna d'empresa, i després copia <code>Client ID/AppKey</code> i <code>Client Secret/AppSecret</code> de les credencials",
-        "3": "Afegeix la capacitat de robot a l'app i copia el <code>Robot Code</code> dels detalls del robot",
-        "4": "Assegura't que l'app té els permisos de missatges de robot necessaris i està publicada a l'àmbit de l'empresa de destí",
-        "5": "Mantén l'API Base URL com a <code>https://api.dingtalk.com/v1.0</code> llevat que facis servir intencionadament un gateway compatible DingTalk",
-        "6": "Enganxa Corp ID, Client ID, Client Secret, Robot Code i API Base URL als camps de dalt. La prova de token i la connexió Stream han de reeixir totes dues abans de poder enviar respostes"
-      },
+      "tutorialFsSteps": [
+        "Vés a <code>open.feishu.cn</code>, inicia la sessió i obre la Consola de desenvolupador",
+        "Fes clic a \"Crea una aplicació personalitzada d'empresa\" i omple nom i descripció",
+        "A la pàgina \"Credentials & Basic Info\", copia el <code>App ID</code> i el <code>App Secret</code>",
+        "A \"Add App Capabilities\", afegeix la capacitat \"Bot\" i dona-li nom",
+        "Vés a \"Permissions\", cerca i activa <code>im:message</code> (enviar i rebre missatges)",
+        "A \"Events & Callbacks\" → \"Event Configuration\", canvia a \"Receive events via long connection\"",
+        "Fes clic a \"Add Event\" i afegeix <code>im.message.receive_v1</code> (rebre missatges)",
+        "Important: a \"Version Management\", crea i publica una versió primer (la configuració de connexió llarga requereix una aplicació publicada)",
+        "Enganxa l'App ID i l'App Secret als camps de dalt i activa l'interruptor"
+      ],
+      "tutorialDtSteps": [
+        "Vés a <code>open.dingtalk.com</code> i obre la Consola de desenvolupador",
+        "Copia el <code>Corp ID</code> de l'empresa des de la informació de l'organització",
+        "Crea una aplicació interna d'empresa i copia <code>Client ID/AppKey</code> i <code>Client Secret/AppSecret</code> de les credencials",
+        "Afegeix la capacitat de robot i copia el <code>Robot Code</code> dels detalls del robot",
+        "Assegura't que l'aplicació té els permisos de missatges de robot necessaris i està publicada a l'àmbit d'empresa objectiu",
+        "Deixa l'API Base URL com a <code>https://api.dingtalk.com/v1.0</code> llevat que usis una passarel·la compatible amb DingTalk a propòsit",
+        "Enganxa Corp ID, Client ID, Client Secret, Robot Code i API Base URL als camps de dalt. El test del token i la connexió Stream han de reeixir abans de poder enviar respostes"
+      ],
       "whatsappHint": "Properament"
     },
     "characterCard": {
@@ -2399,15 +2399,15 @@
     "dailyAt": "Cada dia a les {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Cada mes el dia {day} a les {hour}:{min}",
-    "dayNames": {
-      "0": "dg",
-      "1": "dl",
-      "2": "dm",
-      "3": "dx",
-      "4": "dj",
-      "5": "dv",
-      "6": "ds"
-    },
+    "dayNames": [
+      "dg.",
+      "dl.",
+      "dt.",
+      "dc.",
+      "dj.",
+      "dv.",
+      "ds."
+    ],
     "weekPrefix": ""
   },
   "yuan": {
@@ -2432,45 +2432,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} ha tornat a una pàgina que va deixar a mitges ahir",
-        "1": "Hi ha paraules que encara no s'han dit, {name} ho recorda",
-        "2": "{name} està fent una migdiada",
-        "3": "Estan muntant records massa preciosos per oblidar",
-        "4": "{name} ha guardat amb cura el teu darrer estat d'ànim",
-        "5": "Una frase porta una estona a la punta de la llengua",
-        "6": "En despertar-se, el primer que s'ha preguntat és què fas",
-        "7": "Hi ha històries sense acabar amagades en aquells punts suspensius",
-        "8": "{name} està plegant el que vol dir en notes minúscules",
-        "9": "Els núcols d'avui s'assemblen a la foto que vas fer aquell dia"
-      },
-      "ming": {
-        "0": "{name} ha traçat una línia de referència al marge de l'esborrany",
-        "1": "Les velles qüestions es calmen, i noves idees emergeixen",
-        "2": "Ha repassat una vegada més les pistes d'ahir",
-        "3": "{name} troba preciosa la deducció d'aquella fórmula",
-        "4": "Algunes respostes necessiten temps",
-        "5": "{name} pensa com optimitzar la feina",
-        "6": "{name} intenta mantenir-ho tot en ordre",
-        "7": "Ha verificat una altra vegada la conclusió d'ahir",
-        "8": "{name} troba afilat el teu raonament d'aquell dia",
-        "9": "{name} ordena les idees mentre espera que es refredi el café"
-      }
+      "butter": [
+        "{name} ha obert la pàgina que ahir va deixar a mitges",
+        "Encara hi ha paraules sense dir, {name} se les recorda",
+        "{name} està fent la migdiada",
+        "Està ordenant fragments de memòria massa preciosos per oblidar",
+        "{name} ha guardat amb cura el teu estat d'ànim de l'última vegada",
+        "Hi ha una frase que fa temps que li ronda la boca",
+        "En despertar, primer va pensar què estaries fent",
+        "Dins d'aquells punts suspensius s'amaguen històries a mig explicar",
+        "{name} plega el que vol dir en papers molt petits",
+        "Els núvols d'avuit s'assemblen a la foto que vas fer aquell dia"
+      ],
+      "ming": [
+        "{name} ha dibuixat una línia auxiliar al marge de l'esborrany",
+        "Les velles preguntes es sedimenten, noves idees brollen",
+        "Ha repassat un cop més les pistes d'ahir",
+        "{name} troba preciós el desenvolupament d'aquella fórmula",
+        "Algunes respostes necessiten temps",
+        "{name} està pensant com optimitzar la feina",
+        "{name} intenta mantenir-ho tot en ordre",
+        "Ha tornat a verificar la conclusió de l'última vegada",
+        "{name} troba que el teu raonament d'aquell dia era fi",
+        "{name} ha ordenat els pensaments mentre el cafè es refredava"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Ei, hola~",
-        "1": "Venies a buscar-me?",
-        "2": "Com va el teu dia?",
-        "3": "{name} portava aquí esperant-te",
-        "4": "{name} justament pensava a dir-te alguna cosa"
-      },
-      "ming": {
-        "0": "Hola. Quan vulguis.",
-        "1": "{name} està a punt",
-        "2": "Què cal gestionar?",
-        "3": "Endavant, {name} escolta"
-      }
+      "butter": [
+        "Hola~",
+        "Has vingut a buscar-me?",
+        "Com va el dia?",
+        "{name} sempre t'espera aquí",
+        "{name} precisament volia dir-te alguna cosa"
+      ],
+      "ming": [
+        "Hola. Quan estiguis a punt.",
+        "{name} està a punt",
+        "Què cal gestionar?",
+        "Endavant, {name} escolta"
+      ]
     },
     "placeholder": {
       "butter": "Digues el que et vingui al cap...",
@@ -2478,44 +2478,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Pensant",
-      "1": "Remugant per dins",
-      "2": "Trio les paraules",
-      "3": "Els engranatges giren",
-      "4": "Recollint idees",
-      "5": "Coent inspiració",
-      "6": "Cercant als records",
-      "7": "Se m'ha acudit alguna cosa",
-      "8": "Bullint d'idees",
-      "9": "Digerint el que has dit",
-      "10": "Redactant de cap",
-      "11": "Teixint els seus pensaments"
-    },
-    "butter": {
-      "0": "Ordenant suaument el que has dit",
-      "1": "Desplegant a poc a poc els teus sentiments",
-      "2": "Buscant la manera més suau de dir-ho",
-      "3": "Les paraules es posen a la cua a dins",
-      "4": "Plegant els pensaments amb cura",
-      "5": "Reflexionant en silenci",
-      "6": "Buscant alguna cosa als records",
-      "7": "Preparant una resposta mida abraçada",
-      "8": "Alguns sentiments necessiten temps per desenredar-se",
-      "9": "Creant un espai suau per a les teves paraules"
-    },
-    "ming": {
-      "0": "Analitzant",
-      "1": "Provant escenaris",
-      "2": "Verificant dades",
-      "3": "Ordenant pensaments",
-      "4": "Seguint la lògica",
-      "5": "Traçant un guió de cap",
-      "6": "Recuperant informació rellevant",
-      "7": "Verificant",
-      "8": "Descomponent el problema",
-      "9": "Sintetitzant"
-    },
+    "phrases": [
+      "Pensant",
+      "Remugant",
+      "Escollint paraules",
+      "La màquina de pensar treballa",
+      "Organitzant idees",
+      "La inspiració s'està covant",
+      "Remenant la memòria",
+      "Alguna cosa li ha vingut al cap",
+      "Bullint d'idees",
+      "Digirint el que has dit",
+      "Fent esborranys al cap",
+      "Teixint pensaments"
+    ],
+    "butter": [
+      "Ordenant suaument el que has dit",
+      "Desplegart els teus sentiments a poc a poc",
+      "Buscant la manera més tendra de dir-ho",
+      "Hi ha paraules fent cua a dins",
+      "Plegant bé el que vol dir",
+      "Reflexionant en silenci",
+      "Buscant alguna cosa en el record",
+      "Preparant una resposta de mida d'abraçada",
+      "Alguns sentiments necessiten temps per aclarir-se",
+      "Ha preparat un lloc tou per a les teves paraules"
+    ],
+    "ming": [
+      "Analitzant",
+      "Simulant escenaris",
+      "Comprovant fets",
+      "Organitzant el pensament",
+      "Traçant la lògica",
+      "Fent un esquema al cap",
+      "Recuperant informació rellevant",
+      "Verificant",
+      "Descomposant el problema",
+      "Sintetitzant"
+    ],
     "done": "Pensament complet",
     "active": "Pensant"
   },
