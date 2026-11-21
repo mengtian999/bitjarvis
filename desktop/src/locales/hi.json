@@ -778,7 +778,7 @@
       "backendSystemHint": " ें",
       "externalProbe": " ें",
       "externalProbeChecking": " ें",
-      "externalProbeFound": " ें",
+      "externalProbeFound": "ें {channel}",
       "externalProbeMissing": " ें"
     },
     "experiments": {
@@ -964,7 +964,7 @@
       "publicIshikiHint": " ें",
       "chatModel": " ें",
       "chatModelHint": " ें",
-      "modelUnavailable": " ें",
+      "modelUnavailable": "ें {model}",
       "modelUnavailableHint": " ें",
       "imageModel": " ें",
       "imageModelHint": " ें",
@@ -978,20 +978,20 @@
       "confirm": " ें",
       "creating": " ें",
       "nameRequired": " ें",
-      "created": " ें",
+      "created": "ें {name}",
       "createFailed": " ें",
       "createTimeout": " ें",
-      "switched": " ें",
+      "switched": "ें {name}",
       "switchFailed": " ें",
       "deleteBtn": " ें",
-      "deleteTitle1": " ें",
+      "deleteTitle1": "ें {name}",
       "deleteDesc1": " ें",
       "deleteNext": " ें",
-      "deleteTitle2": " ें",
+      "deleteTitle2": "ें {name}",
       "deletePlaceholder": " ें",
       "deleteConfirm": " ें",
       "deleteCancel": " ें",
-      "deleted": " ें",
+      "deleted": "ें {name}",
       "deleteFailed": " ें",
       "setPrimary": " ें",
       "setPrimaryFailed": " ें",
@@ -1047,7 +1047,7 @@
       "generatingPreview": " ें",
       "exportAgent": " ें",
       "generatingCardPreview": " ें",
-      "exportedTo": " ें"
+      "exportedTo": "ें {path}"
     },
     "about": {
       "title": " ें",
@@ -1055,11 +1055,11 @@
       "license": " ें",
       "copyright": " ें",
       "licenseToggle": " ें",
-      "updateAvailable": " ें",
+      "updateAvailable": "ें {version}",
       "updateDownload": " ें",
       "updateChecking": " ें",
-      "updateDownloading": " ें",
-      "updateReadyInstall": " ें",
+      "updateDownloading": "ें {agentName}",
+      "updateReadyInstall": "ें {version}",
       "updateInstalling": " ें",
       "updateInstallManualHint": " ें",
       "updateInstall": " ें",
@@ -1067,11 +1067,11 @@
       "updateApply": " ें",
       "updateApplyAutoHint": " ें",
       "trainStickerTitle": " ें",
-      "trainStickerDownloading": " ें",
+      "trainStickerDownloading": "ें {percent}",
       "trainStickerApplying": " ें",
       "shellStickerTitle": " ें",
       "shellStickerTitleBlocking": " ें",
-      "fallbackStickerTitle": " ें",
+      "fallbackStickerTitle": "ें {fromVersion} {toVersion}",
       "fallbackStickerAckLabel": " ें",
       "updateHistoryTitle": " ें",
       "updateHistorySubtitle": " ें",
@@ -1079,12 +1079,12 @@
       "updateHistoryOffline": " ें",
       "updateHistoryPartial": " ें",
       "updateHistoryUnavailable": " ें",
-      "updateProgress": " ें",
+      "updateProgress": "ें {percent}",
       "updateError": " ें",
       "updateLatest": " ें",
-      "updateLatestCheckedAt": " ें",
-      "updateManifestReleasedAt": " ें",
-      "updateManifestReleasedAtViaMirror": " ें",
+      "updateLatestCheckedAt": "ें {time}",
+      "updateManifestReleasedAt": "ें {date}",
+      "updateManifestReleasedAtViaMirror": "ें {date}",
       "updateCheckBtn": " ें",
       "updateRetryBtn": " ें",
       "updateNeedInstall": " ें",
@@ -1258,10 +1258,10 @@
       "requestLedger": " ें",
       "loading": " ें",
       "empty": " ें",
-      "groupMeta": " ें",
-      "cacheShort": " ें",
-      "tokensShort": " ें",
-      "cacheSummary": " ें",
+      "groupMeta": "ें {requests} {errors}",
+      "cacheShort": "ें {tokens}",
+      "tokensShort": "ें {tokens}",
+      "cacheSummary": "ें {cache} {uncached}",
       "window": {
         "week": " ें",
         "month": " ें"
@@ -1507,9 +1507,9 @@
         "disabled": " ें",
         "unavailable": " ें",
         "stepSeparator": " ें",
-        "failedSteps": " ें",
-        "lastError": " ें",
-        "errorMessage": " ें",
+        "failedSteps": "ें {steps}",
+        "lastError": "ें {time}",
+        "errorMessage": "ें {message}",
         "steps": {
           "rollingSummary": " ें",
           "compileToday": " ें",
@@ -1547,7 +1547,7 @@
         "viewTitle": " ें",
         "clearSuccess": " ें",
         "exportSuccess": " ें",
-        "importSuccess": " ें",
+        "importSuccess": "ें {count}",
         "importing": " ें",
         "empty": " ें",
         "invalidFile": " ें",
@@ -1557,7 +1557,7 @@
       "threshold": {
         "title": " ें",
         "hint": " ें",
-        "stats": " ें"
+        "stats": "ें {remembered} {total}"
       },
       "activeOnly": " ें"
     },
@@ -1632,8 +1632,8 @@
       "system": " ें",
       "add": " ें",
       "delete": " ें",
-      "deleteConfirm": " ें",
-      "installSuccess": " ें",
+      "deleteConfirm": "ें {name}",
+      "installSuccess": "ें {name}",
       "installError": " ें",
       "enabled": " ें",
       "disabled": " ें",
@@ -1648,8 +1648,8 @@
       "reload": " ें",
       "toggleEnable": " ें",
       "toggleDisable": " ें",
-      "toggleEnableNamed": " ें",
-      "toggleDisableNamed": " ें",
+      "toggleEnableNamed": "ें {name}",
+      "toggleDisableNamed": "ें {name}",
       "compatTitle": " ें",
       "compatDesc": " ें",
       "compatNoSkills": " ें",
@@ -1687,15 +1687,15 @@
         "dissolveTitle": " ें",
         "cancel": " ें",
         "closeAriaLabel": " ें",
-        "dissolveConfirm": " ें",
+        "dissolveConfirm": "ें {name}",
         "bundleNameLabel": " ें",
         "cancelBtn": " ें",
         "createBtn": " ें",
         "saveBtn": " ें",
         "dissolveBtn": " ें"
       },
-      "exportedWithSkipped": " ें",
-      "exported": " ें",
+      "exportedWithSkipped": "ें {fileName} {count}",
+      "exported": "ें {fileName}",
       "createBundleBtn": " ें",
       "createBundleTitle": " ें",
       "createBundleAriaLabel": " ें",
@@ -1706,16 +1706,16 @@
       "expandBundleAriaLabel": " ें",
       "enableBundleTitle": " ें",
       "disableBundleTitle": " ें",
-      "enableBundleAriaLabel": " ें",
-      "disableBundleAriaLabel": " ें",
+      "enableBundleAriaLabel": "ें {name}",
+      "disableBundleAriaLabel": "ें {name}",
       "renameBundleTitle": " ें",
-      "renameBundleAriaLabel": " ें",
+      "renameBundleAriaLabel": "ें {name}",
       "exportBundleTitle": " ें",
-      "exportBundleAriaLabel": " ें",
+      "exportBundleAriaLabel": "ें {name}",
       "dissolveBundleTitle": " ें",
-      "dissolveBundleAriaLabel": " ें",
+      "dissolveBundleAriaLabel": "ें {name}",
       "removeFromBundleTitle": " ें",
-      "removeFromBundleAriaLabel": " ें"
+      "removeFromBundleAriaLabel": "ें {name}"
     },
     "plugins": {
       "title": " ें",
@@ -1731,32 +1731,32 @@
       "devToolsDesc": " ें",
       "dropzone": " ें",
       "statusRestricted": " ें",
-      "deleteConfirm": " ें",
-      "installSuccess": " ें",
+      "deleteConfirm": "ें {name}",
+      "installSuccess": "ें {name}",
       "installError": " ें",
       "invalidPlugin": " ें",
-      "pluginsDir": " ें",
+      "pluginsDir": "ें {path}",
       "needsFullAccess": " ें",
-      "configure": " ें",
-      "configTitle": " ें",
+      "configure": "ें {name}",
+      "configTitle": "ें {name}",
       "configLoadError": " ें",
       "sensitiveHint": " ें",
       "invalidJson": " ें",
       "showDiagnostics": " ें",
       "diagnosticsTitle": " ें",
       "diagnosticsLoadError": " ें",
-      "diagnosticsSummary": " ें",
+      "diagnosticsSummary": "ें {capabilities} {total} {tasks} {schedules}",
       "noDiagnostics": " ें",
-      "diagnosticActivation": " ें",
-      "diagnosticRoutes": " ें",
-      "diagnosticTools": " ें",
-      "diagnosticCommands": " ें",
-      "diagnosticConfig": " ें",
+      "diagnosticActivation": "ें {state}",
+      "diagnosticRoutes": "ें {pages} {widgets} {settingsTabs}",
+      "diagnosticTools": "ें {count}",
+      "diagnosticCommands": "ें {count}",
+      "diagnosticConfig": "ें {count}",
       "openMarketplace": " ें",
       "marketBack": " ें",
       "marketplaceTitle": " ें",
       "marketplaceHint": " ें",
-      "marketplaceCount": " ें",
+      "marketplaceCount": "ें {count}",
       "marketplaceNoSource": " ें",
       "marketplaceEmpty": " ें",
       "marketLoading": " ें",
@@ -1769,10 +1769,10 @@
       "marketDowngrade": " ें",
       "marketIncompatible": " ें",
       "marketUpdateAvailable": " ें",
-      "marketInstalledVersion": " ें",
-      "marketUpdateFrom": " ें",
-      "marketDowngradeTo": " ें",
-      "marketDowngradeConfirm": " ें",
+      "marketInstalledVersion": "ें {version}",
+      "marketUpdateFrom": "ें {from} {to}",
+      "marketDowngradeTo": "ें {version}",
+      "marketDowngradeConfirm": "ें {from} {to}",
       "marketReadmeLoading": " ें",
       "marketSelectPlugin": " ें",
       "manageTitle": " ें",
@@ -1874,7 +1874,7 @@
       "importEmpty": " ें",
       "importPreviewHint": " ें",
       "importParse": " ें",
-      "importConfirm": " ें",
+      "importConfirm": "ें {count}",
       "importItemOk": " ें",
       "commandRequired": " ें",
       "urlRequired": " ें",
@@ -1996,7 +1996,7 @@
       "noDescription": " ें",
       "noIshiki": " ें",
       "viewDetail": " ें",
-      "memoryCount": " ें",
+      "memoryCount": "ें {count} {action}",
       "memoryCountExport": " ें",
       "memoryCountImport": " ें",
       "noMemory": " ें",
@@ -2306,7 +2306,7 @@
     "enable": " ें",
     "disable": " ें",
     "newAutomation": " ें",
-    "promptPlaceholder": " ें",
+    "promptPlaceholder": "ें {agent}",
     "promptRequired": " ें",
     "createFailed": " ें",
     "agentRequired": " ें",
@@ -2328,8 +2328,8 @@
       "monthDay": " ें",
       "dateTime": " ें",
       "cronExpression": " ें",
-      "onceAt": " ें",
-      "advancedCron": " ें",
+      "onceAt": "ें {date}",
+      "advancedCron": "ें {cron}",
       "mode": {
         "interval": " ें",
         "daily": " ें",
@@ -2364,12 +2364,12 @@
       "created": " ें",
       "rejected": " ें"
     },
-    "everyHours": " ें",
-    "everyMinutes": " ें",
+    "everyHours": "ें {n}",
+    "everyMinutes": "ें {n}",
     "hourly": " ें",
-    "dailyAt": " ें",
-    "weeklyAt": " ें",
-    "monthlyAt": " ें",
+    "dailyAt": "ें {hour} {min}",
+    "weeklyAt": "ें {days} {hour} {min}",
+    "monthlyAt": "ें {day} {hour} {min}",
     "dayNames": " ें"
   },
   "error": {
@@ -2493,68 +2493,68 @@
     "cronToggled": "टास्क {id} {state}",
     "cronEnabled": "ऑन",
     "cronDisabled": "ऑफ़",
-    "notifySent": "नोटिफिकेशन भेज दिया",
-    "notifyFailed": "नोटिफिकेशन भेजने में नाकाम",
-    "artifactCreated": "तस्वीर बन गई",
+    "notifySent": "नोटिफिकेशन भेज दिया {title}",
+    "notifyFailed": "नोटिफिकेशन भेजने में नाकाम {msg}",
+    "artifactCreated": "तस्वीर बन गई {title}",
     "pinnedAlreadyExists": "आइटम पहले से पि�न है",
-    "pinnedAdded": "पि�न कर दिया",
+    "pinnedAdded": "पि�न कर दिया {content}",
     "pinnedEmpty": "कुछ पि�न नहीं है",
-    "pinnedNotFound": "पि�न आइटम नहीं मि�ला",
-    "pinnedRemoved": "अनपि�न",
+    "pinnedNotFound": "पि�न आइटम नहीं मि�ला {keyword}",
+    "pinnedRemoved": "अनपि�न {count} {items}",
     "expEmpty": "अनुभव लाइब्रेरी �खा�ली",
-    "expCategoryNotFound": "श्रेणी नहीं मि�ली",
+    "expCategoryNotFound": "श्रेणी नहीं मि�ली {category}",
     "expEmptyInput": "अनुभव की सामग्री गायब",
     "expDuplicate": "दोहराया गया अनुभव",
-    "expRecorded": "अनुभव रिकॉर्ड हो गया",
+    "expRecorded": "अनुभव रिकॉर्ड हो गया {category} {content}",
     "expPaused": "अनुभव लाइब्रेरी ठप्प",
     "outputFileNeedPaths": "फ़ाइल पाथ की ज़रूरत",
-    "outputFileNotAbsolute": "पाथ पूर्ण होना चाहिए",
-    "outputFileNotFound": "फ़ाइल नहीं मि�ली",
-    "outputFilePresented": "फ़ाइल प्रस्तुत कर दी गई",
+    "outputFileNotAbsolute": "पाथ पूर्ण होना चाहिए {path}",
+    "outputFileNotFound": "फ़ाइल नहीं मि�ली {path}",
+    "outputFilePresented": "फ़ाइल प्रस्तुत कर दी गई {summary}",
     "settingsUnknownKey": "अज्ञात से�टिंग की: {key}",
-    "settingsInvalidValue": "अमान्य वैल्यू: {msg}",
+    "settingsInvalidValue": "अमान्य वैल्यू: {msg} {value} {options}",
     "settingsInvalidToggle": "अमान्य टॉगल, on/off इस्तेमा�ल करें",
     "settingsNotReady": "सेटिंग्�स अभी उपलब्ध नहीं",
     "settingsNoAgent": "कोई एजेंट नहीं चुना गया",
-    "settingsApplied": "से�टिंग्�स ला�ा�गू: {msg}",
+    "settingsApplied": "से�टिंग्�स ला�ा�गू: {msg} {label} {value}",
     "settingsApplyFailed": "से�टिंग्स ला�ागू करने मे�ं नाकाम: {msg}",
-    "settingsCancelled": "रद्द",
-    "settingsTimeout": "पुष्टि का इंतज़ार खत्म",
-    "subagentMaxConcurrent": "एक साथ अधिक से अधिक सब-एजेंट्�स की सीमा पा�र",
+    "settingsCancelled": "रद्द {label}",
+    "settingsTimeout": "पुष्टि का इंतज़ार खत्म {label}",
+    "subagentMaxConcurrent": "एक साथ अधिक से अधिक सब-एजेंट्�स की सीमा पा�र {max}",
     "subagentParentSessionRequired": "सब-एजेंट को पैरेंट सेशन चाहिए",
     "subagentWriteAccessDenied": "सब-एजेंट को �राइट एक्सेस अस्वीकृत",
     "subagentFailed": "सब-एजेंट नाकाम: {msg}",
-    "subagentTimeout": "सब-एजेंट का समय खत्म",
+    "subagentTimeout": "सब-एजेंट का समय खत्म {minutes}",
     "subagentAborted": "सब-एजेंट रोक दिया गया",
     "subagentNoOutput": "सब-एजेंट ने आउटपुट नहीं दिया",
-    "subagentProducedFiles": "सब-एजेंट ने फ़ाइलें बनाईं",
+    "subagentProducedFiles": "सब-एजेंट ने फ़ाइलें बनाईं {files}",
     "subagentStopError": "सब-एजेंट रोकने मे�ं नाकाम: {msg}",
     "subagentStopLength": "सब-एजेंट लंबा�ी सीमा पर पहुंच गया",
     "subagentStopReason": "सब-एजेंट रोक दिया गया: {reason}",
     "subagentToolFailed": "सब-एजें�ट टूल नाकाम: {msg}",
-    "subagentDispatched": "सब-एजेंट भेज दिया गया",
-    "subagentThreadQueued": "सब-एजेंट थ्रेड कतार मे�ं",
-    "subagentThreadClosed": "सब-एजेंट थ्रे�ड बंद",
+    "subagentDispatched": "सब-एजेंट भेज दिया गया {taskId}",
+    "subagentThreadQueued": "सब-एजेंट थ्रेड कतार मे�ं {taskId} {threadId}",
+    "subagentThreadClosed": "सब-एजेंट थ्रे�ड बंद {threadId}",
     "installSkillDisabled": "स्�कि�ल इनस्�टॉल बंद है",
     "installSkillGithubDisabled": "GitHub से इनस्टॉल बंद है",
-    "installSkillInvalidGithubUrl": "अमान्य GitHub URL",
-    "installSkillGithubApiFailed": "GitHub API कॉल नाकाम",
+    "installSkillInvalidGithubUrl": "अमान्य GitHub URL {url}",
+    "installSkillGithubApiFailed": "GitHub API कॉल नाकाम {status}",
     "installSkillGithubApiError": "GitHub API त्रुटी: {msg}",
-    "installSkillStarTooLow": "रेपो के स्�टार्स बहुत कम हैं",
-    "installSkillNoSkillMd": "रेपो में SKILL.md नहीं है",
-    "installSkillSafetyFailed": "से�फ्�टी चेक नाका�म",
-    "installSkillNameInvalid": "अमान्य स्कि�ल नाम",
-    "installSkillSuccess": "स्कि�ल इनस्टॉल: {name}",
+    "installSkillStarTooLow": "रेपो के स्�टार्स बहुत कम हैं {stars} {min}",
+    "installSkillNoSkillMd": "रेपो में SKILL.md नहीं है {owner} {repo} {paths}",
+    "installSkillSafetyFailed": "से�फ्�टी चेक नाका�म {reason}",
+    "installSkillNameInvalid": "अमान्य स्कि�ल नाम {name}",
+    "installSkillSuccess": "स्कि�ल इनस्टॉल: {name} {source} {reason}",
     "installSkillNeedInput": "ना�म या GitHub URL दें",
     "installSkillNeedName": "नाम दें",
-    "installSkillSuccessLocal": "लोकल स्कि�ल इनस्टॉल: {name}",
-    "installSkillSizeLimit": "사ाइज़ लिमिट पा�र",
+    "installSkillSuccessLocal": "लोकल स्कि�ल इनस्टॉल: {name} {reason}",
+    "installSkillSizeLimit": "사ाइज़ लिमिट पा�र {size} {max}",
     "installSkillNoUtility": "फ़ंक्शन विवरण गायब",
     "installSkillUtilityIncomplete": "फ़ंक्शन विवरण अधूरा",
     "installSkillSafetyPassed": "सेफ्टी चेपास हुआ",
-    "installSkillSafetyOverride": "सेफ्टी चेक ओवरराइड",
+    "installSkillSafetyOverride": "सेफ्टी चेक ओवरराइड {reason}",
     "installSkillSafetyEmpty": "सेफ्टी चेंक खा�ली",
-    "installSkillSafetyUnexpected": "सेफ्टी चेक अनएक्�पे�क्टेड",
+    "installSkillSafetyUnexpected": "सेफ्टी चेक अनएक्�पे�क्टेड {reply}",
     "installSkillSafetyTimeout": "सेफ्टी चेक का समय खत्म",
     "activeSessionOnly": "केेवल सक्रिय सेशन मे�ं उपलब्ध",
     "heartbeatTriggered": "पल्स ट्रिगर हुई",
@@ -2566,33 +2566,33 @@
     "botInfoFailed": "बॉट जानकारी लाने में नाकाम",
     "platformTestUnsupported": "यह प्ले�टफ़ॉर्म टेस्ट समर्थित नहीं करता",
     "codexNoHealthCheck": "Cod हे�ल्थ चेक समर्थित नहीं",
-    "modelNotFound": "मॉडल नहीं मि�ला",
+    "modelNotFound": "मॉडल नहीं मि�ला {id}",
     "modelContextTooLarge": "मॉडल का कॉन्टेक्स्ट बहुत बड़ा",
     "noUtilityModel": "कोय यूटि�लिटी मॉडल सेट नहीं",
     "noUtilityLargeModel": "कोई बड़ा यूटिलिटी मॉडल सेट नहीं",
-    "modelNoProvider": "मॉडल का कोई प्रोवाइडर नहीं",
-    "providerMissingApi": "प्रोवाइडर के पास API प्रोटोकॉल नहीं",
-    "providerMissingCreds": "प्रोवाइडर के पा�स क्रे�डेंशि�ल्स नहीं",
-    "utilityApiProviderMismatch": "यूटि�लिटी मॉडल का प्रोवाइडर मैच नहीं",
-    "utilityApiMissingCreds": "यूटि�लिटी मॉडल के पा�स क्रे�डेंशि�ल्स नहीं",
+    "modelNoProvider": "मॉडल का कोई प्रोवाइडर नहीं {role} {model}",
+    "providerMissingApi": "प्रोवाइडर के पास API प्रोटोकॉल नहीं {provider}",
+    "providerMissingCreds": "प्रोवाइडर के पा�स क्रे�डेंशि�ल्स नहीं {provider}",
+    "utilityApiProviderMismatch": "यूटि�लिटी मॉडल का प्रोवाइडर मैच नहीं {model}",
+    "utilityApiMissingCreds": "यूटि�लिटी मॉडल के पा�स क्रे�डेंशि�ल्स नहीं {provider}",
     "noAvailableModel": "कोई उपलब्ध मॉडल नहीं",
     "noActiveSessionPrompt": "कोई सक्रिय सेशन नहीं",
-    "sessionNotInCache": "सेशन कैश मे�ं नहीं",
-    "agentNotInitialized": "एजेंट शुरू नहीं हुआ",
+    "sessionNotInCache": "सेशन कैश मे�ं नहीं {path}",
+    "agentNotInitialized": "एजेंट शुरू नहीं हुआ {id}",
     "resolveModelNoChatModel": "कोई चैट मॉडल सेट नहीं",
-    "resolveModelNotAvailable": "चैट मॉडल उपलब्ध नहीं",
-    "executeIsolatedNoModel": "आइसोलेटेड एक्�ज़ीक्यूशन के लिए कोई मॉडल नहीं",
-    "bridgeAgentNoChatModel": "ब्रिज एजेंट के पास चैट मॉडल नहीं",
-    "bridgeAgentModelNotAvailable": "ब्रिज एजेंट का चैट मॉडल उपलब्ध नहीं",
+    "resolveModelNotAvailable": "चैट मॉडल उपलब्ध नहीं {id}",
+    "executeIsolatedNoModel": "आइसोलेटेड एक्�ज़ीक्यूशन के लिए कोई मॉडल नहीं {name}",
+    "bridgeAgentNoChatModel": "ब्रिज एजेंट के पास चैट मॉडल नहीं {name}",
+    "bridgeAgentModelNotAvailable": "ब्रिज एजेंट का चैट मॉडल उपलब्ध नहीं {model} {name}",
     "noAgentsFound": "कोई एजेंट नहीं मि�ला",
-    "channelNotFoundById": "आईडी से चैनल नहीं मि�ला",
-    "channelAlreadyExists": "चैनल पहले से मौजूद है",
-    "providerMissingBaseUrl": "प्रोवाइडर के पास Base URL नहीं",
-    "providerMissingApiKey": "प्रोवा�इडर के पास API की चाबी नहीं",
+    "channelNotFoundById": "आईडी से चैनल नहीं मि�ला {id}",
+    "channelAlreadyExists": "चैनल पहले से मौजूद है {id}",
+    "providerMissingBaseUrl": "प्रोवाइडर के पास Base URL नहीं {provider}",
+    "providerMissingApiKey": "प्रोवा�इडर के पास API की चाबी नहीं {provider}",
     "modelNameEmpty": "मॉडल नाम खाली",
-    "modelNotRegistered": "मॉडल रजि�स्�टर्ड नहीं",
-    "modelProviderMissingApi": "मॉडल प्रोवाइडर के पास API प्रोटोकॉल नहीं",
-    "modelProviderIncomplete": "मॉडल प्रोवाइडर अधूरा",
+    "modelNotRegistered": "मॉडल रजि�स्�टर्ड नहीं {model}",
+    "modelProviderMissingApi": "मॉडल प्रोवाइडर के पास API प्रोटोकॉल नहीं {provider} {model}",
+    "modelProviderIncomplete": "मॉडल प्रोवाइडर अधूरा {provider} {model}",
     "browserDesktopOnly": "ब्राउज़र केेवल Electron डे�स्कटॉप मोड में",
     "browserCmdTimeout": "ब्राउज़र कमांड का समय खत्म: {cmd}",
     "agentExecNotInit": "एजेंट \"{id}\" मौजूद नहीं या शुरू नहीं",
@@ -2673,7 +2673,7 @@
     "requestReceived": " ें",
     "openReviewedSession": " ें",
     "reviewedSessionFallback": " ें",
-    "reviewSessionFallback": " ें",
+    "reviewSessionFallback": "ें {name}",
     "interjectionUnavailable": " ें"
   },
   "slash": {
@@ -2688,9 +2688,9 @@
     "new": " ें",
     "reset": " ें",
     "loop": " ें",
-    "commandError": " ें",
-    "usage": " ें",
-    "commandTimeout": " ें"
+    "commandError": "ें {message}",
+    "usage": "ें {usage}",
+    "commandTimeout": "ें {ms}"
   },
   "yuan": {
     "types": {
@@ -2735,54 +2735,54 @@
   },
   "tool": {
     "web_search": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "web_fetch": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "search_memory": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "bash": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "read": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "write": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "edit": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "grep": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "find": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "ls": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "stage_files": {
       "running": " ें",
@@ -2790,9 +2790,9 @@
       "failed": " ें"
     },
     "browser": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "subagent": {
       "running": " ें",
@@ -2805,50 +2805,50 @@
       "failed": " ें"
     },
     "notify": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "create_artifact": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "dm": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "channel": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें",
       "heading": " ें",
-      "ambiguousName": " ें"
+      "ambiguousName": "ें {name} {choices}"
     },
     "install_skill": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "update_settings": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "automation": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "computer": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "terminal": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "current_status": {
@@ -2857,14 +2857,14 @@
       "failed": " ें"
     },
     "pin_memory": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "unpin_memory": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "recall_experience": {
       "running": " ें",
@@ -2872,57 +2872,57 @@
       "failed": " ें"
     },
     "record_experience": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "session_folders": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "stop_task": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "todo_write": {
-      "running": " ें",
+      "running": "ें {name}",
       "done": " ें",
       "failed": " ें"
     },
     "_fallback": {
-      "running": " ें",
-      "done": " ें",
-      "failed": " ें"
+      "running": "ें {name}",
+      "done": "ें {name}",
+      "failed": "ें {name}"
     },
     "checkDeferred": {
       "storeNotInitialized": " ें",
       "noActiveSession": " ें",
-      "noTasks": " ें",
-      "noTasksQualifier": " ें"
+      "noTasks": "ें {qualifier}",
+      "noTasksQualifier": "ें {status}"
     },
     "loopControl": {
       "serviceUnavailable": " ें",
       "noActiveSession": " ें",
       "noActiveLoop": " ें",
       "delayRequired": " ें",
-      "scheduled": " ें",
+      "scheduled": "ें {seconds} {wakeAt}",
       "completed": " ें"
     },
     "workflow": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें",
-      "scriptInvalid": " ें",
-      "dispatched": " ें",
-      "syncComplete": " ें",
-      "executionFailed": " ें",
+      "scriptInvalid": "ें {message}",
+      "dispatched": "ें {summary} {taskId}",
+      "syncComplete": "ें {name} {count} {result}",
+      "executionFailed": "ें {message}",
       "resumeFromRunIdDesc": " ें",
-      "journalResuming": " ें"
+      "journalResuming": "ें {count}"
     },
     "installSkill": {
-      "safetyBlocked": " ें"
+      "safetyBlocked": "ें {reason}"
     },
     "file": {
       "running": " ें",
@@ -2935,17 +2935,17 @@
       "failed": " ें"
     },
     "subagent_reply": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "subagent_close": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "loop_control": {
-      "running": " ें",
+      "running": "ें {name}",
       "done": " ें",
       "failed": " ें"
     },
@@ -2960,13 +2960,13 @@
       "failed": " ें"
     },
     "channel_reply": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "channel_pass": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "jarvis_card_guide": {
@@ -2975,18 +2975,18 @@
       "failed": " ें"
     },
     "show_card": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "media_generate-image": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "media_generate-video": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "media_describe-options": {
@@ -3000,13 +3000,13 @@
       "failed": " ें"
     },
     "beautify_create-cover": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "beautify_apply-cover-candidate": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "beautify_get-cover-style-guide": {
@@ -3030,8 +3030,8 @@
       "failed": " ें"
     },
     "office_html-to-pdf": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "office_list-capabilities": {
@@ -3040,8 +3040,8 @@
       "failed": " ें"
     },
     "_plugin": {
-      "running": " ें",
-      "done": " ें",
+      "running": "ें {name}",
+      "done": "ें {name}",
       "failed": " ें"
     },
     "session_send": {
@@ -3079,7 +3079,7 @@
     "loadingSession": " ें",
     "sessionLoadFailed": " ें",
     "noSessionMessages": " ें",
-    "duration": " ें",
+    "duration": "ें {text}",
     "promote": " ें"
   },
   "ctx": {
@@ -3115,8 +3115,8 @@
     },
     "workflow": {
       "title": " ें",
-      "running": " ें",
-      "agents": " ें"
+      "running": "ें {text}",
+      "agents": "ें {n}"
     },
     "session": {
       "title": " ें",
@@ -3140,15 +3140,15 @@
         "reveal": " ें",
         "downloadToDevice": " ें",
         "copyPath": " ें",
-        "copySelectedPaths": " ें",
+        "copySelectedPaths": "ें {n}",
         "sendToBridge": " ें",
         "sendToBridgeLoading": " ें",
         "sendToBridgeEmpty": " ें",
         "sendToBridgeLoadFailed": " ें"
       },
-      "bridgeLoadFailed": " ें",
-      "sendSuccess": " ें",
-      "sendFailed": " ें",
+      "bridgeLoadFailed": "ें {error}",
+      "sendSuccess": "ें {target}",
+      "sendFailed": "ें {target} {error}",
       "list": " ें",
       "sort": {
         "label": " ें",
@@ -3199,14 +3199,14 @@
       "rename": " ें",
       "copyPath": " ें",
       "delete": " ें",
-      "deleteSelected": " ें",
-      "deleteN": " ें",
+      "deleteSelected": "ें {count}",
+      "deleteN": "ें {n}",
       "newMdFile": " ें",
       "newFolder": " ें",
       "history": " ें"
     },
-    "deleteConfirm": " ें",
-    "deleteSelectedConfirm": " ें",
+    "deleteConfirm": "ें {name}",
+    "deleteSelectedConfirm": "ें {count}",
     "trashFailed": " ें",
     "createFailed": " ें",
     "renameInvalid": " ें",
@@ -3230,7 +3230,7 @@
       "text": " ें",
       "videos": " ें",
       "clear": " ें",
-      "activeShort": " ें"
+      "activeShort": "ें {count}"
     },
     "search": {
       "placeholder": " ें",
@@ -3267,7 +3267,7 @@
     "noSessions": " ें",
     "noMessages": " ें",
     "empty": " ें",
-    "notConfigured": " ें",
+    "notConfigured": "ें {platform}",
     "goToSettings": " ें",
     "resetContext": " ें",
     "resetContextTip": " ें",
@@ -3289,10 +3289,10 @@
   },
   "notification": {
     "chatCompletionBody": " ें",
-    "scheduledTaskCompletionBody": " ें",
-    "scheduledTaskCompletionFailedBody": " ें",
-    "patrolCompletionBody": " ें",
-    "patrolCompletionFailedBody": " ें"
+    "scheduledTaskCompletionBody": "ें {label}",
+    "scheduledTaskCompletionFailedBody": "ें {label}",
+    "patrolCompletionBody": "ें {label}",
+    "patrolCompletionFailedBody": "ें {label}"
   },
   "main": {
     "tray": {
@@ -3306,22 +3306,22 @@
       "selectSkill": " ें",
       "selectPlugin": " ें",
       "launchFailedTitle": " ें",
-      "launchFailedBody": " ें",
-      "serverRestartFailed": " ें",
-      "serverMultipleCrash": " ें",
+      "launchFailedBody": "ें {version} {detail} {logPath}",
+      "serverRestartFailed": "ें {version} {error}",
+      "serverMultipleCrash": "ें {version} {reason}",
       "serverStartTimeout": " ें",
-      "serverKilledBySignal": " ें",
-      "serverExitedWithCode": " ें",
-      "serverFilesNotReady": " ें",
-      "serverModuleMissing": " ें",
+      "serverKilledBySignal": "ें {signal}",
+      "serverExitedWithCode": "ें {code}",
+      "serverFilesNotReady": "ें {missing} {waited}",
+      "serverModuleMissing": "ें {module}",
       "installFailedTitle": " ें",
-      "installFailedBody": " ें",
+      "installFailedBody": "ें {error}",
       "repairArtifactsTitle": " ें",
       "repairArtifactsBody": " ें",
       "repairArtifactsConfirm": " ें",
       "repairArtifactsCancel": " ें",
-      "trainUpdateApplyFailedBody": " ें",
-      "repairArtifactsUnavailable": " ें"
+      "trainUpdateApplyFailedBody": "ें {version} {error}",
+      "repairArtifactsUnavailable": "ें {reason}"
     },
     "notification": {
       "ready": " ें",
@@ -3360,11 +3360,11 @@
     "triggerFailed": " ें",
     "requestFailed": " ें",
     "justNow": " ें",
-    "minutesAgo": " ें",
-    "hoursAgo": " ें",
+    "minutesAgo": "ें {n}",
+    "hoursAgo": "ें {n}",
     "chars": " ें",
     "empty": " ें",
-    "serverConnected": " ें"
+    "serverConnected": "ें {port}"
   },
   "skillViewer": {
     "cantRead": " ें",
@@ -3374,11 +3374,11 @@
   "toolDef": {
     "todoWrite": {
       "summaryEmpty": " ें",
-      "summaryStats": " ें"
+      "summaryStats": "ें {total} {completed} {pending}"
     },
     "updateSettings": {
-      "searchResult": " ें",
-      "searchNoResults": " ें",
+      "searchResult": "ें {count} {results}",
+      "searchNoResults": "ें {query}",
       "searchMissingQuery": " ें",
       "applyMissingParams": " ें",
       "frontendOnly": " ें",
@@ -3424,7 +3424,7 @@
       "modeDesc": " ें",
       "providerDesc": " ें",
       "suggestedFilenameDesc": " ें",
-      "submitted": " ें"
+      "submitted": "ें {count}"
     },
     "generateVideo": {
       "description": " ें",
@@ -3436,7 +3436,7 @@
       "providerDesc": " ें",
       "notInitialized": " ें",
       "noProvider": " ें",
-      "submitFailed": " ें",
+      "submitFailed": "ें {error}",
       "submitFailedUnknown": " ें",
       "submitted": " ें"
     },
@@ -3465,7 +3465,7 @@
       "targetFilePathRequired": " ें",
       "generatedFilePathRequired": " ें",
       "applied": " ें",
-      "failed": " ें"
+      "failed": "ें {error}"
     },
     "createCover": {
       "description": " ें",
@@ -3479,7 +3479,7 @@
       "mustBeMarkdown": " ें",
       "generatedFilePathRequired": " ें",
       "applied": " ें",
-      "failed": " ें"
+      "failed": "ें {error}"
     },
     "listCapabilities": {
       "description": " ें",
@@ -3488,8 +3488,8 @@
   },
   "cli": {
     "disconnected": " ें",
-    "wsError": " ें",
-    "error": " ें",
+    "wsError": "ें {msg}",
+    "error": "ें {msg}",
     "interrupted": " ें",
     "goodbye": " ें",
     "helpTitle": " ें",
@@ -3513,7 +3513,7 @@
     "availableModels": " ें",
     "currentModel": " ें",
     "selectModel": " ें",
-    "modelSwitched": " ें",
+    "modelSwitched": "ें {name}",
     "cancelled": " ें",
     "currentModelLabel": " ें",
     "noModel": " ें",
@@ -3525,19 +3525,19 @@
     "untitled": " ें",
     "sessionUsage": " ें",
     "agentList": " ें",
-    "agentSwitched": " ें",
+    "agentSwitched": "ें {name}",
     "currentAgent": " ें",
     "jianTitle": " ें",
     "jianEmpty": " ें",
     "dirEmpty": " ें",
     "catUsage": " ें",
-    "catFailed": " ें",
-    "unknownCommand": " ें",
+    "catFailed": "ें {status}",
+    "unknownCommand": "ें {cmd}",
     "inputHelp": " ें"
   },
   "sandbox": {
-    "blocked": " ें",
-    "blockedNeedsEscalation": " ें",
+    "blocked": "ें {reason}",
+    "blockedNeedsEscalation": "ें {reason}",
     "noSudo": " ें",
     "noSu": " ें",
     "noChmod": " ें",
@@ -3554,13 +3554,13 @@
     "noFormat": " ें",
     "noBcdedit": " ें",
     "noWmic": " ें",
-    "restrictedPath": " ें",
+    "restrictedPath": "ें {path}",
     "writeRestricted": " ें",
-    "osRequired": " ें",
+    "osRequired": "ें {platform}",
     "opRead": " ें",
     "opWrite": " ें",
     "opDelete": " ें",
-    "denied": " ें"
+    "denied": "ें {op} {path} {level}"
   },
   "subagent": {
     "status": {
@@ -3571,7 +3571,7 @@
       "dispatched": " ें",
       "preparing": " ें",
       "thinking": " ें",
-      "callingTool": " ें",
+      "callingTool": "ें {name}",
       "executing": " ें"
     }
   },
@@ -3588,7 +3588,7 @@
       "hiddenPlugins": " ें",
       "show": " ें",
       "desk": " ें",
-      "hideTitle": " ें"
+      "hideTitle": "ें {title}"
     },
     "page": {
       "notFound": " ें",
@@ -3604,21 +3604,21 @@
       "noProvider": " ें",
       "noTaskIdOrFile": " ें",
       "unknownError": " ें",
-      "providerUnavailable": " ें",
-      "providerUnavailableDetail": " ें",
-      "modelUnavailable": " ें",
-      "modelUnavailableDetail": " ें",
-      "modePassedAsModel": " ें",
+      "providerUnavailable": "ें {providerId}",
+      "providerUnavailableDetail": "ें {providerId} {detail}",
+      "modelUnavailable": "ें {modelId}",
+      "modelUnavailableDetail": "ें {modelId} {detail}",
+      "modePassedAsModel": "ें {modeId}",
       "noConfiguredModel": " ें",
-      "modelNotFound": " ें",
-      "noRegisteredProtocol": " ें",
+      "modelNotFound": "ें {modelId}",
+      "noRegisteredProtocol": "ें {protocolId}",
       "multipleProvidersSameModel": " ें",
       "modelNotInMediaProvider": " ें",
-      "referenceImageLimitExceeded": " ें",
-      "providerNoApiKey": " ें",
-      "providerNotLoggedIn": " ें",
+      "referenceImageLimitExceeded": "ें {providerId} {max} {count}",
+      "providerNoApiKey": "ें {providerId}",
+      "providerNotLoggedIn": "ें {providerId}",
       "apiKeyNotConfigured": " ें",
-      "volcengineUnsupportedFormat": " ें",
+      "volcengineUnsupportedFormat": "ें {format}",
       "volcengineAdapterName": " ें"
     },
     "beautify": {
@@ -3632,14 +3632,14 @@
         "imagery": " ें",
         "motion": " ें",
         "antiPatterns": " ें",
-        "mustReadFirst": " ें",
-        "invalidSection": " ें"
+        "mustReadFirst": "ें {section} {missing} {section}",
+        "invalidSection": "ें {section} {valid}"
       },
       "themeTone": {
         "dark": " ें",
         "light": " ें"
       },
-      "userGuidancePrefix": " ें",
+      "userGuidancePrefix": "ें {guidance}",
       "attachmentDirName": " ें"
     }
   },
@@ -3708,7 +3708,7 @@
     "computerApp": {
       "title": " ें",
       "body": " ें",
-      "controlTitle": " ें",
+      "controlTitle": "ें {appName}",
       "defaultAppName": " ें"
     },
     "sessionFolders": {
@@ -3733,7 +3733,7 @@
   },
   "auth": {
     "oauthTimeout": " ें",
-    "oauthConnectFailed": " ें"
+    "oauthConnectFailed": "ें {detail}"
   },
   "deferred": {
     "typeLabel": {
@@ -3744,30 +3744,30 @@
     },
     "interlude": {
       "subagent": {
-        "success": " ें",
-        "failed": " ें",
-        "aborted": " ें"
+        "success": "ें {receiver} {source}",
+        "failed": "ें {receiver} {source}",
+        "aborted": "ें {receiver} {source}"
       },
       "workflow": {
-        "success": " ें",
-        "failed": " ें",
-        "aborted": " ें"
+        "success": "ें {receiver} {source}",
+        "failed": "ें {receiver} {source}",
+        "aborted": "ें {receiver} {source}"
       },
       "tool": {
-        "success": " ें",
-        "failed": " ें",
-        "aborted": " ें"
+        "success": "ें {receiver} {source}",
+        "failed": "ें {receiver} {source}",
+        "aborted": "ें {receiver} {source}"
       }
     },
     "noReason": " ें",
     "noPreviewText": " ें",
-    "fileSummaryMore": " ें",
+    "fileSummaryMore": "ें {count}",
     "fileSummaryHeader": " ें",
     "mediaNoDisplayableFiles": " ें"
   },
   "sessionCollab": {
-    "messagePrefix": " ें",
-    "fromAgent": " ें",
+    "messagePrefix": "ें {name}",
+    "fromAgent": "ें {name}",
     "expand": " ें",
     "collapse": " ें",
     "confirmSend": " ें",
@@ -3775,17 +3775,17 @@
     "ignore": " ें",
     "expired": " ें",
     "inFlight": " ें",
-    "halfCreated": " ें",
-    "createdSession": " ें",
-    "sendFailed": " ें",
-    "rejectFailed": " ें",
+    "halfCreated": "ें {id}",
+    "createdSession": "ें {id}",
+    "sendFailed": "ें {error}",
+    "rejectFailed": "ें {error}",
     "messageField": " ें"
   },
   "im": {
     "title": " ें",
     "notBound": " ें",
     "binding": " ें",
-    "bound": " ें",
+    "bound": "ें {userId}",
     "bindFailed": " ें"
   },
   "diagnostics": {

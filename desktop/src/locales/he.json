@@ -778,7 +778,7 @@
       "backendSystemHint": " נ",
       "externalProbe": " נ",
       "externalProbeChecking": " נ",
-      "externalProbeFound": " נ",
+      "externalProbeFound": "נ {channel}",
       "externalProbeMissing": " נ"
     },
     "experiments": {
@@ -964,7 +964,7 @@
       "publicIshikiHint": " נ",
       "chatModel": " נ",
       "chatModelHint": " נ",
-      "modelUnavailable": " נ",
+      "modelUnavailable": "נ {model}",
       "modelUnavailableHint": " נ",
       "imageModel": " נ",
       "imageModelHint": " נ",
@@ -978,20 +978,20 @@
       "confirm": " נ",
       "creating": " נ",
       "nameRequired": " נ",
-      "created": " נ",
+      "created": "נ {name}",
       "createFailed": " נ",
       "createTimeout": " נ",
-      "switched": " נ",
+      "switched": "נ {name}",
       "switchFailed": " נ",
       "deleteBtn": " נ",
-      "deleteTitle1": " נ",
+      "deleteTitle1": "נ {name}",
       "deleteDesc1": " נ",
       "deleteNext": " נ",
-      "deleteTitle2": " נ",
+      "deleteTitle2": "נ {name}",
       "deletePlaceholder": " נ",
       "deleteConfirm": " נ",
       "deleteCancel": " נ",
-      "deleted": " נ",
+      "deleted": "נ {name}",
       "deleteFailed": " נ",
       "setPrimary": " נ",
       "setPrimaryFailed": " נ",
@@ -1047,7 +1047,7 @@
       "generatingPreview": " נ",
       "exportAgent": " נ",
       "generatingCardPreview": " נ",
-      "exportedTo": " נ"
+      "exportedTo": "נ {path}"
     },
     "about": {
       "title": " נ",
@@ -1055,11 +1055,11 @@
       "license": " נ",
       "copyright": " נ",
       "licenseToggle": " נ",
-      "updateAvailable": " נ",
+      "updateAvailable": "נ {version}",
       "updateDownload": " נ",
       "updateChecking": " נ",
-      "updateDownloading": " נ",
-      "updateReadyInstall": " נ",
+      "updateDownloading": "נ {agentName}",
+      "updateReadyInstall": "נ {version}",
       "updateInstalling": " נ",
       "updateInstallManualHint": " נ",
       "updateInstall": " נ",
@@ -1067,11 +1067,11 @@
       "updateApply": " נ",
       "updateApplyAutoHint": " נ",
       "trainStickerTitle": " נ",
-      "trainStickerDownloading": " נ",
+      "trainStickerDownloading": "נ {percent}",
       "trainStickerApplying": " נ",
       "shellStickerTitle": " נ",
       "shellStickerTitleBlocking": " נ",
-      "fallbackStickerTitle": " נ",
+      "fallbackStickerTitle": "נ {fromVersion} {toVersion}",
       "fallbackStickerAckLabel": " נ",
       "updateHistoryTitle": " נ",
       "updateHistorySubtitle": " נ",
@@ -1079,12 +1079,12 @@
       "updateHistoryOffline": " נ",
       "updateHistoryPartial": " נ",
       "updateHistoryUnavailable": " נ",
-      "updateProgress": " נ",
+      "updateProgress": "נ {percent}",
       "updateError": " נ",
       "updateLatest": " נ",
-      "updateLatestCheckedAt": " נ",
-      "updateManifestReleasedAt": " נ",
-      "updateManifestReleasedAtViaMirror": " נ",
+      "updateLatestCheckedAt": "נ {time}",
+      "updateManifestReleasedAt": "נ {date}",
+      "updateManifestReleasedAtViaMirror": "נ {date}",
       "updateCheckBtn": " נ",
       "updateRetryBtn": " נ",
       "updateNeedInstall": " נ",
@@ -1258,10 +1258,10 @@
       "requestLedger": " נ",
       "loading": " נ",
       "empty": " נ",
-      "groupMeta": " נ",
-      "cacheShort": " נ",
-      "tokensShort": " נ",
-      "cacheSummary": " נ",
+      "groupMeta": "נ {requests} {errors}",
+      "cacheShort": "נ {tokens}",
+      "tokensShort": "נ {tokens}",
+      "cacheSummary": "נ {cache} {uncached}",
       "window": {
         "week": " נ",
         "month": " נ"
@@ -1507,9 +1507,9 @@
         "disabled": " נ",
         "unavailable": " נ",
         "stepSeparator": " נ",
-        "failedSteps": " נ",
-        "lastError": " נ",
-        "errorMessage": " נ",
+        "failedSteps": "נ {steps}",
+        "lastError": "נ {time}",
+        "errorMessage": "נ {message}",
         "steps": {
           "rollingSummary": " נ",
           "compileToday": " נ",
@@ -1547,7 +1547,7 @@
         "viewTitle": " נ",
         "clearSuccess": " נ",
         "exportSuccess": " נ",
-        "importSuccess": " נ",
+        "importSuccess": "נ {count}",
         "importing": " נ",
         "empty": " נ",
         "invalidFile": " נ",
@@ -1557,7 +1557,7 @@
       "threshold": {
         "title": " נ",
         "hint": " נ",
-        "stats": " נ"
+        "stats": "נ {remembered} {total}"
       },
       "activeOnly": " נ"
     },
@@ -1632,8 +1632,8 @@
       "system": " נ",
       "add": " נ",
       "delete": " נ",
-      "deleteConfirm": " נ",
-      "installSuccess": " נ",
+      "deleteConfirm": "נ {name}",
+      "installSuccess": "נ {name}",
       "installError": " נ",
       "enabled": " נ",
       "disabled": " נ",
@@ -1648,8 +1648,8 @@
       "reload": " נ",
       "toggleEnable": " נ",
       "toggleDisable": " נ",
-      "toggleEnableNamed": " נ",
-      "toggleDisableNamed": " נ",
+      "toggleEnableNamed": "נ {name}",
+      "toggleDisableNamed": "נ {name}",
       "compatTitle": " נ",
       "compatDesc": " נ",
       "compatNoSkills": " נ",
@@ -1687,15 +1687,15 @@
         "dissolveTitle": " נ",
         "cancel": " נ",
         "closeAriaLabel": " נ",
-        "dissolveConfirm": " נ",
+        "dissolveConfirm": "נ {name}",
         "bundleNameLabel": " נ",
         "cancelBtn": " נ",
         "createBtn": " נ",
         "saveBtn": " נ",
         "dissolveBtn": " נ"
       },
-      "exportedWithSkipped": " נ",
-      "exported": " נ",
+      "exportedWithSkipped": "נ {fileName} {count}",
+      "exported": "נ {fileName}",
       "createBundleBtn": " נ",
       "createBundleTitle": " נ",
       "createBundleAriaLabel": " נ",
@@ -1706,16 +1706,16 @@
       "expandBundleAriaLabel": " נ",
       "enableBundleTitle": " נ",
       "disableBundleTitle": " נ",
-      "enableBundleAriaLabel": " נ",
-      "disableBundleAriaLabel": " נ",
+      "enableBundleAriaLabel": "נ {name}",
+      "disableBundleAriaLabel": "נ {name}",
       "renameBundleTitle": " נ",
-      "renameBundleAriaLabel": " נ",
+      "renameBundleAriaLabel": "נ {name}",
       "exportBundleTitle": " נ",
-      "exportBundleAriaLabel": " נ",
+      "exportBundleAriaLabel": "נ {name}",
       "dissolveBundleTitle": " נ",
-      "dissolveBundleAriaLabel": " נ",
+      "dissolveBundleAriaLabel": "נ {name}",
       "removeFromBundleTitle": " נ",
-      "removeFromBundleAriaLabel": " נ"
+      "removeFromBundleAriaLabel": "נ {name}"
     },
     "plugins": {
       "title": " נ",
@@ -1731,32 +1731,32 @@
       "devToolsDesc": " נ",
       "dropzone": " נ",
       "statusRestricted": " נ",
-      "deleteConfirm": " נ",
-      "installSuccess": " נ",
+      "deleteConfirm": "נ {name}",
+      "installSuccess": "נ {name}",
       "installError": " נ",
       "invalidPlugin": " נ",
-      "pluginsDir": " נ",
+      "pluginsDir": "נ {path}",
       "needsFullAccess": " נ",
-      "configure": " נ",
-      "configTitle": " נ",
+      "configure": "נ {name}",
+      "configTitle": "נ {name}",
       "configLoadError": " נ",
       "sensitiveHint": " נ",
       "invalidJson": " נ",
       "showDiagnostics": " נ",
       "diagnosticsTitle": " נ",
       "diagnosticsLoadError": " נ",
-      "diagnosticsSummary": " נ",
+      "diagnosticsSummary": "נ {capabilities} {total} {tasks} {schedules}",
       "noDiagnostics": " נ",
-      "diagnosticActivation": " נ",
-      "diagnosticRoutes": " נ",
-      "diagnosticTools": " נ",
-      "diagnosticCommands": " נ",
-      "diagnosticConfig": " נ",
+      "diagnosticActivation": "נ {state}",
+      "diagnosticRoutes": "נ {pages} {widgets} {settingsTabs}",
+      "diagnosticTools": "נ {count}",
+      "diagnosticCommands": "נ {count}",
+      "diagnosticConfig": "נ {count}",
       "openMarketplace": " נ",
       "marketBack": " נ",
       "marketplaceTitle": " נ",
       "marketplaceHint": " נ",
-      "marketplaceCount": " נ",
+      "marketplaceCount": "נ {count}",
       "marketplaceNoSource": " נ",
       "marketplaceEmpty": " נ",
       "marketLoading": " נ",
@@ -1769,10 +1769,10 @@
       "marketDowngrade": " נ",
       "marketIncompatible": " נ",
       "marketUpdateAvailable": " נ",
-      "marketInstalledVersion": " נ",
-      "marketUpdateFrom": " נ",
-      "marketDowngradeTo": " נ",
-      "marketDowngradeConfirm": " נ",
+      "marketInstalledVersion": "נ {version}",
+      "marketUpdateFrom": "נ {from} {to}",
+      "marketDowngradeTo": "נ {version}",
+      "marketDowngradeConfirm": "נ {from} {to}",
       "marketReadmeLoading": " נ",
       "marketSelectPlugin": " נ",
       "manageTitle": " נ",
@@ -1874,7 +1874,7 @@
       "importEmpty": " נ",
       "importPreviewHint": " נ",
       "importParse": " נ",
-      "importConfirm": " נ",
+      "importConfirm": "נ {count}",
       "importItemOk": " נ",
       "commandRequired": " נ",
       "urlRequired": " נ",
@@ -1996,7 +1996,7 @@
       "noDescription": " נ",
       "noIshiki": " נ",
       "viewDetail": " נ",
-      "memoryCount": " נ",
+      "memoryCount": "נ {count} {action}",
       "memoryCountExport": " נ",
       "memoryCountImport": " נ",
       "noMemory": " נ",
@@ -2370,43 +2370,43 @@
     },
     "search_memory": {
       "running": "💭 {name} מנסה להיזכר",
-      "done": " נ",
-      "failed": " נ"
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "bash": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "read": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "write": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "edit": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "grep": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "find": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "ls": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "stage_files": {
       "running": " נ",
@@ -2414,9 +2414,9 @@
       "failed": " נ"
     },
     "browser": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "subagent": {
       "running": " נ",
@@ -2429,50 +2429,50 @@
       "failed": " נ"
     },
     "notify": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "create_artifact": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "dm": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "channel": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ",
       "heading": " נ",
-      "ambiguousName": " נ"
+      "ambiguousName": "נ {name} {choices}"
     },
     "install_skill": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "update_settings": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "automation": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "computer": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "terminal": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "current_status": {
@@ -2481,14 +2481,14 @@
       "failed": " נ"
     },
     "pin_memory": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "unpin_memory": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "recall_experience": {
       "running": " נ",
@@ -2496,57 +2496,57 @@
       "failed": " נ"
     },
     "record_experience": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "session_folders": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "stop_task": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "todo_write": {
-      "running": " נ",
+      "running": "נ {name}",
       "done": " נ",
       "failed": " נ"
     },
     "_fallback": {
-      "running": " נ",
-      "done": " נ",
-      "failed": " נ"
+      "running": "נ {name}",
+      "done": "נ {name}",
+      "failed": "נ {name}"
     },
     "checkDeferred": {
       "storeNotInitialized": " נ",
       "noActiveSession": " נ",
-      "noTasks": " נ",
-      "noTasksQualifier": " נ"
+      "noTasks": "נ {qualifier}",
+      "noTasksQualifier": "נ {status}"
     },
     "loopControl": {
       "serviceUnavailable": " נ",
       "noActiveSession": " נ",
       "noActiveLoop": " נ",
       "delayRequired": " נ",
-      "scheduled": " נ",
+      "scheduled": "נ {seconds} {wakeAt}",
       "completed": " נ"
     },
     "workflow": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ",
-      "scriptInvalid": " נ",
-      "dispatched": " נ",
-      "syncComplete": " נ",
-      "executionFailed": " נ",
+      "scriptInvalid": "נ {message}",
+      "dispatched": "נ {summary} {taskId}",
+      "syncComplete": "נ {name} {count} {result}",
+      "executionFailed": "נ {message}",
       "resumeFromRunIdDesc": " נ",
-      "journalResuming": " נ"
+      "journalResuming": "נ {count}"
     },
     "installSkill": {
-      "safetyBlocked": " נ"
+      "safetyBlocked": "נ {reason}"
     },
     "file": {
       "running": " נ",
@@ -2559,17 +2559,17 @@
       "failed": " נ"
     },
     "subagent_reply": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "subagent_close": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "loop_control": {
-      "running": " נ",
+      "running": "נ {name}",
       "done": " נ",
       "failed": " נ"
     },
@@ -2584,13 +2584,13 @@
       "failed": " נ"
     },
     "channel_reply": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "channel_pass": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "jarvis_card_guide": {
@@ -2599,18 +2599,18 @@
       "failed": " נ"
     },
     "show_card": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "media_generate-image": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "media_generate-video": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "media_describe-options": {
@@ -2624,13 +2624,13 @@
       "failed": " נ"
     },
     "beautify_create-cover": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "beautify_apply-cover-candidate": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "beautify_get-cover-style-guide": {
@@ -2654,8 +2654,8 @@
       "failed": " נ"
     },
     "office_html-to-pdf": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "office_list-capabilities": {
@@ -2664,8 +2664,8 @@
       "failed": " נ"
     },
     "_plugin": {
-      "running": " נ",
-      "done": " נ",
+      "running": "נ {name}",
+      "done": "נ {name}",
       "failed": " נ"
     },
     "session_send": {
@@ -2717,7 +2717,7 @@
     "enable": " נ",
     "disable": " נ",
     "newAutomation": " נ",
-    "promptPlaceholder": " נ",
+    "promptPlaceholder": "נ {agent}",
     "promptRequired": " נ",
     "createFailed": " נ",
     "agentRequired": " נ",
@@ -2739,8 +2739,8 @@
       "monthDay": " נ",
       "dateTime": " נ",
       "cronExpression": " נ",
-      "onceAt": " נ",
-      "advancedCron": " נ",
+      "onceAt": "נ {date}",
+      "advancedCron": "נ {cron}",
       "mode": {
         "interval": " נ",
         "daily": " נ",
@@ -2810,19 +2810,19 @@
     "fileSummaryHeader": "קבצי�ים מיוצרים:",
     "interlude": {
       "subagent": {
-        "success": " נ",
-        "failed": " נ",
-        "aborted": " נ"
+        "success": "נ {receiver} {source}",
+        "failed": "נ {receiver} {source}",
+        "aborted": "נ {receiver} {source}"
       },
       "workflow": {
-        "success": " נ",
-        "failed": " נ",
-        "aborted": " נ"
+        "success": "נ {receiver} {source}",
+        "failed": "נ {receiver} {source}",
+        "aborted": "נ {receiver} {source}"
       },
       "tool": {
-        "success": " נ",
-        "failed": " נ",
-        "aborted": " נ"
+        "success": "נ {receiver} {source}",
+        "failed": "נ {receiver} {source}",
+        "aborted": "נ {receiver} {source}"
       }
     },
     "mediaNoDisplayableFiles": " נ"
@@ -2963,68 +2963,68 @@
     "cronToggled": "המשימה {id} {state}",
     "cronEnabled": "מופעל",
     "cronDisabled": "כבוי",
-    "notifySent": "נשלחה ההתראה",
-    "notifyFailed": "שליחת ההתראה נכשלה",
-    "artifactCreated": "התמונה נוצרה",
+    "notifySent": "נשלחה ההתראה {title}",
+    "notifyFailed": "שליחת ההתראה נכשלה {msg}",
+    "artifactCreated": "התמונה נוצרה {title}",
     "pinnedAlreadyExists": "הסעיף כבר נתמך",
-    "pinnedAdded": "ננעץ",
+    "pinnedAdded": "ננעץ {content}",
     "pinnedEmpty": "אין סעי defiantים מהו�מים",
-    "pinnedNotFound": "סעי� מהודק לא נמצא",
-    "pinnedRemoved": "בוטל נ�िस करना",
+    "pinnedNotFound": "סעי� מהודק לא נמצא {keyword}",
+    "pinnedRemoved": "בוטל נ�िस करना {count} {items}",
     "expEmpty": "ספריית הניסיון ריקה",
-    "expCategoryNotFound": "קטגוריה לא נמצאה",
+    "expCategoryNotFound": "קטגוריה לא נמצאה {category}",
     "expEmptyInput": "חסר תוכן ניסיון",
     "expDuplicate": "ניסיון כפול",
-    "expRecorded": "הניסיו�aspן נרשם",
+    "expRecorded": "הניסיו�aspן נרשם {category} {content}",
     "expPaused": "ספריית הניסיון 모暂停",
     "outputFileNeedPaths": "נדר�שים נתיבי קבצים",
-    "outputFileNotAbsolute": "הנתיב חייב להיות מלא",
-    "outputFileNotFound": "קובץ לא נמצא",
-    "outputFilePresented": "הקובץ הו�צג",
+    "outputFileNotAbsolute": "הנתיב חייב להיות מלא {path}",
+    "outputFileNotFound": "קובץ לא נמצא {path}",
+    "outputFilePresented": "הקובץ הו�צג {summary}",
     "settingsUnknownKey": "מפתח הגדרה לא מוכר: {key}",
-    "settingsInvalidValue": "ערך לא חוקי: {msg}",
+    "settingsInvalidValue": "ערך לא חוקי: {msg} {value} {options}",
     "settingsInvalidToggle": "מתג לא חוקי, השתמש ב-on/off",
     "settingsNotReady": "ההגדרות עדיין לא זמינות",
     "settingsNoAgent": "לא נבחר סוכן",
-    "settingsApplied": "ההגדרות הוחלו: {msg}",
+    "settingsApplied": "ההגדרות הוחלו: {msg} {label} {value}",
     "settingsApplyFailed": "החלת ההגדרות נכשלה: {msg}",
-    "settingsCancelled": "בוטל",
-    "settingsTimeout": "פג זמן ההמתנה לאישור",
-    "subagentMaxConcurrent": "חרי� Upperמה מגבלת תתי-סוכנים מקביליים",
+    "settingsCancelled": "בוטל {label}",
+    "settingsTimeout": "פג זמן ההמתנה לאישור {label}",
+    "subagentMaxConcurrent": "חרי� Upperמה מגבלת תתי-סוכנים מקביליים {max}",
     "subagentParentSessionRequired": "תת-סוכן דורש סשן אב",
     "subagentWriteAccessDenied": "לתת-סוכן נשללה גישת כתיבה",
     "subagentFailed": "תת-סוכן נכשל: {msg}",
-    "subagentTimeout": "פג זמן תת-הסוכן",
+    "subagentTimeout": "פג זמן תת-הסוכן {minutes}",
     "subagentAborted": "תת-הסוכן הו�פסק",
     "subagentNoOutput": "תת-הסוכן לא החזיר פלט",
-    "subagentProducedFiles": "תת-הסוכן יצר קבצים",
+    "subagentProducedFiles": "תת-הסוכן יצר קבצים {files}",
     "subagentStopError": "עצירת תת-סוכן נכשלה: {msg}",
     "subagentStopLength": "תת-הסוכן ה�גיע לגבול אורך",
     "subagentStopReason": "תת-הסוכן הופסק: {reason}",
     "subagentToolFailed": "כל תת-סוכן נכשל: {msg}",
-    "subagentDispatched": "תת-הסוכן נשלח",
-    "subagentThreadQueued": "תת-סוכן בתור",
-    "subagentThreadClosed": "תת-סוכן נסגר",
+    "subagentDispatched": "תת-הסוכן נשלח {taskId}",
+    "subagentThreadQueued": "תת-סוכן בתור {taskId} {threadId}",
+    "subagentThreadClosed": "תת-סוכן נסגר {threadId}",
     "installSkillDisabled": "התקנת מיומנויות כבויה",
     "installSkillGithubDisabled": "התקנה מ-GitHub כבויה",
-    "installSkillInvalidGithubUrl": "כתובת GitHub לא חוקית",
-    "installSkillGithubApiFailed": "קריאה ל-GitHub API נכשלה",
+    "installSkillInvalidGithubUrl": "כתובת GitHub לא חוקית {url}",
+    "installSkillGithubApiFailed": "קריאה ל-GitHub API נכשלה {status}",
     "installSkillGithubApiError": "שגיאת GitHub API: {msg}",
-    "installSkillStarTooLow": "לריפו מעט מדי כוכבים",
-    "installSkillNoSkillMd": "אין SKILL.md בריפו",
-    "installSkillSafetyFailed": "בדיקת בטיחות נכשלה",
-    "installSkillNameInvalid": "שם מיומנות לא חוקי",
-    "installSkillSuccess": "מיומנות ההתקינה: {name}",
+    "installSkillStarTooLow": "לריפו מעט מדי כוכבים {stars} {min}",
+    "installSkillNoSkillMd": "אין SKILL.md בריפו {owner} {repo} {paths}",
+    "installSkillSafetyFailed": "בדיקת בטיחות נכשלה {reason}",
+    "installSkillNameInvalid": "שם מיומנות לא חוקי {name}",
+    "installSkillSuccess": "מיומנות ההתקינה: {name} {source} {reason}",
     "installSkillNeedInput": "ספק שם או כתובת GitHub",
     "installSkillNeedName": "ספק שם",
-    "installSkillSuccessLocal": "מיומנות מקומי�ת ההתקינה: {name}",
-    "installSkillSizeLimit": "חר�ג�ה מגבלת גודל",
+    "installSkillSuccessLocal": "מיומנות מקומי�ת ההתקינה: {name} {reason}",
+    "installSkillSizeLimit": "חר�ג�ה מגבלת גודל {size} {max}",
     "installSkillNoUtility": "חסר תיאור פונקציה",
     "installSkillUtilityIncomplete": "תיאור הפונקציה חלקי",
     "installSkillSafetyPassed": "בדיקת בטיחות עברה",
-    "installSkillSafetyOverride": "בדיקת הבטיחות דלגה",
+    "installSkillSafetyOverride": "בדיקת הבטיחות דלגה {reason}",
     "installSkillSafetyEmpty": "בדיקת הבטיחות ריקה",
-    "installSkillSafetyUnexpected": "תוצאת בדיקת בטיחות בלתי צפויה",
+    "installSkillSafetyUnexpected": "תוצאת בדיקת בטיחות בלתי צפויה {reply}",
     "installSkillSafetyTimeout": "פג זמן בדיקת הבטיחות",
     "activeSessionOnly": "זמין רק בסשן פעיל",
     "heartbeatTriggered": "הפלס הופעל",
@@ -3036,33 +3036,33 @@
     "botInfoFailed": "שליפת נתוני הבוט נכשלה",
     "platformTestUnsupported": "הפלטפורמה אינה תומכת בבדיקה",
     "codexNoHealthCheck": "Codex אינו תומך בבדיקת תקינות",
-    "modelNotFound": "המודל לא נמצא",
+    "modelNotFound": "המודל לא נמצא {id}",
     "modelContextTooLarge": "הקשר המודל �גדול מדי",
     "noUtilityModel": "לא הוגדר מודל שירות",
     "noUtilityLargeModel": "לא הוגדר מודל שירות �גדול",
-    "modelNoProvider": "למודל אין ספק",
-    "providerMissingApi": "לספק אין פרוטוקול API",
-    "providerMissingCreds": "לספק אין פרטי גישה",
-    "utilityApiProviderMismatch": "ספק מודל השירות אינו תואם",
-    "utilityApiMissingCreds": "למודל השירות אין פרטי גישה",
+    "modelNoProvider": "למודל אין ספק {role} {model}",
+    "providerMissingApi": "לספק אין פרוטוקול API {provider}",
+    "providerMissingCreds": "לספק אין פרטי גישה {provider}",
+    "utilityApiProviderMismatch": "ספק מודל השירות אינו תואם {model}",
+    "utilityApiMissingCreds": "למודל השירות אין פרטי גישה {provider}",
     "noAvailableModel": "אין מודל זמין",
     "noActiveSessionPrompt": "אין סשן פעיל",
-    "sessionNotInCache": "הסשן אינו במטמון",
-    "agentNotInitialized": "הסוכן לא אותחל",
+    "sessionNotInCache": "הסשן אינו במטמון {path}",
+    "agentNotInitialized": "הסוכן לא אותחל {id}",
     "resolveModelNoChatModel": "לא הוגדר מודל צ'אט",
-    "resolveModelNotAvailable": "מודל הצ'אט אינו זמין",
-    "executeIsolatedNoModel": "אין מודל עבור הרצה מבודדת",
-    "bridgeAgentNoChatModel": "לסוכן הגשר אין מודל צ'אט",
-    "bridgeAgentModelNotAvailable": "מודל הצ'אט של סוכן הגשר אינו זמין",
+    "resolveModelNotAvailable": "מודל הצ'אט אינו זמין {id}",
+    "executeIsolatedNoModel": "אין מודל עבור הרצה מבודדת {name}",
+    "bridgeAgentNoChatModel": "לסוכן הגשר אין מודל צ'אט {name}",
+    "bridgeAgentModelNotAvailable": "מודל הצ'אט של סוכן הגשר אינו זמין {model} {name}",
     "noAgentsFound": "לא נמצאו סוכנים",
-    "channelNotFoundById": "לא נמצא ערוץ לפי מזהה",
-    "channelAlreadyExists": "הערוץ כבר קיים",
-    "providerMissingBaseUrl": "לספק אין Base URL",
-    "providerMissingApiKey": "לספק אין מפתח API",
+    "channelNotFoundById": "לא נמצא ערוץ לפי מזהה {id}",
+    "channelAlreadyExists": "הערוץ כבר קיים {id}",
+    "providerMissingBaseUrl": "לספק אין Base URL {provider}",
+    "providerMissingApiKey": "לספק אין מפתח API {provider}",
     "modelNameEmpty": "שם המודל ריק",
-    "modelNotRegistered": "המודל אינו רשום",
-    "modelProviderMissingApi": "לספק המודל אין פרוטוקול API",
-    "modelProviderIncomplete": "ספק המודל חלקי",
+    "modelNotRegistered": "המודל אינו רשום {model}",
+    "modelProviderMissingApi": "לספק המודל אין פרוטוקול API {provider} {model}",
+    "modelProviderIncomplete": "ספק המודל חלקי {provider} {model}",
     "browserDesktopOnly": "הדפדפן זמין רק במצב שולחן עבודה של Electron",
     "browserCmdTimeout": "פג זמ� פקודת הדפדפן: {cmd}",
     "agentExecNotInit": "הסוכן \"{id}\" אינו קיים או לא אותחל",
@@ -3157,7 +3157,7 @@
     "loadingSession": " נ",
     "sessionLoadFailed": " נ",
     "noSessionMessages": " נ",
-    "duration": " נ",
+    "duration": "נ {text}",
     "promote": " נ"
   },
   "ctx": {
@@ -3193,8 +3193,8 @@
     },
     "workflow": {
       "title": " נ",
-      "running": " נ",
-      "agents": " נ"
+      "running": "נ {text}",
+      "agents": "נ {n}"
     },
     "session": {
       "title": " נ",
@@ -3218,15 +3218,15 @@
         "reveal": " נ",
         "downloadToDevice": " נ",
         "copyPath": " נ",
-        "copySelectedPaths": " נ",
+        "copySelectedPaths": "נ {n}",
         "sendToBridge": " נ",
         "sendToBridgeLoading": " נ",
         "sendToBridgeEmpty": " נ",
         "sendToBridgeLoadFailed": " נ"
       },
-      "bridgeLoadFailed": " נ",
-      "sendSuccess": " נ",
-      "sendFailed": " נ",
+      "bridgeLoadFailed": "נ {error}",
+      "sendSuccess": "נ {target}",
+      "sendFailed": "נ {target} {error}",
       "list": " נ",
       "sort": {
         "label": " נ",
@@ -3277,14 +3277,14 @@
       "rename": " נ",
       "copyPath": " נ",
       "delete": " נ",
-      "deleteSelected": " נ",
-      "deleteN": " נ",
+      "deleteSelected": "נ {count}",
+      "deleteN": "נ {n}",
       "newMdFile": " נ",
       "newFolder": " נ",
       "history": " נ"
     },
-    "deleteConfirm": " נ",
-    "deleteSelectedConfirm": " נ",
+    "deleteConfirm": "נ {name}",
+    "deleteSelectedConfirm": "נ {count}",
     "trashFailed": " נ",
     "createFailed": " נ",
     "renameInvalid": " נ",
@@ -3308,7 +3308,7 @@
       "text": " נ",
       "videos": " נ",
       "clear": " נ",
-      "activeShort": " נ"
+      "activeShort": "נ {count}"
     },
     "search": {
       "placeholder": " נ",
@@ -3345,7 +3345,7 @@
     "noSessions": " נ",
     "noMessages": " נ",
     "empty": " נ",
-    "notConfigured": " נ",
+    "notConfigured": "נ {platform}",
     "goToSettings": " נ",
     "resetContext": " נ",
     "resetContextTip": " נ",
@@ -3367,10 +3367,10 @@
   },
   "notification": {
     "chatCompletionBody": " נ",
-    "scheduledTaskCompletionBody": " נ",
-    "scheduledTaskCompletionFailedBody": " נ",
-    "patrolCompletionBody": " נ",
-    "patrolCompletionFailedBody": " נ"
+    "scheduledTaskCompletionBody": "נ {label}",
+    "scheduledTaskCompletionFailedBody": "נ {label}",
+    "patrolCompletionBody": "נ {label}",
+    "patrolCompletionFailedBody": "נ {label}"
   },
   "main": {
     "tray": {
@@ -3384,22 +3384,22 @@
       "selectSkill": " נ",
       "selectPlugin": " נ",
       "launchFailedTitle": " נ",
-      "launchFailedBody": " נ",
-      "serverRestartFailed": " נ",
-      "serverMultipleCrash": " נ",
+      "launchFailedBody": "נ {version} {detail} {logPath}",
+      "serverRestartFailed": "נ {version} {error}",
+      "serverMultipleCrash": "נ {version} {reason}",
       "serverStartTimeout": " נ",
-      "serverKilledBySignal": " נ",
-      "serverExitedWithCode": " נ",
-      "serverFilesNotReady": " נ",
-      "serverModuleMissing": " נ",
+      "serverKilledBySignal": "נ {signal}",
+      "serverExitedWithCode": "נ {code}",
+      "serverFilesNotReady": "נ {missing} {waited}",
+      "serverModuleMissing": "נ {module}",
       "installFailedTitle": " נ",
-      "installFailedBody": " נ",
+      "installFailedBody": "נ {error}",
       "repairArtifactsTitle": " נ",
       "repairArtifactsBody": " נ",
       "repairArtifactsConfirm": " נ",
       "repairArtifactsCancel": " נ",
-      "trainUpdateApplyFailedBody": " נ",
-      "repairArtifactsUnavailable": " נ"
+      "trainUpdateApplyFailedBody": "נ {version} {error}",
+      "repairArtifactsUnavailable": "נ {reason}"
     },
     "notification": {
       "ready": " נ",
@@ -3438,11 +3438,11 @@
     "triggerFailed": " נ",
     "requestFailed": " נ",
     "justNow": " נ",
-    "minutesAgo": " נ",
-    "hoursAgo": " נ",
+    "minutesAgo": "נ {n}",
+    "hoursAgo": "נ {n}",
     "chars": " נ",
     "empty": " נ",
-    "serverConnected": " נ"
+    "serverConnected": "נ {port}"
   },
   "skillViewer": {
     "cantRead": " נ",
@@ -3452,11 +3452,11 @@
   "toolDef": {
     "todoWrite": {
       "summaryEmpty": " נ",
-      "summaryStats": " נ"
+      "summaryStats": "נ {total} {completed} {pending}"
     },
     "updateSettings": {
-      "searchResult": " נ",
-      "searchNoResults": " נ",
+      "searchResult": "נ {count} {results}",
+      "searchNoResults": "נ {query}",
       "searchMissingQuery": " נ",
       "applyMissingParams": " נ",
       "frontendOnly": " נ",
@@ -3502,7 +3502,7 @@
       "modeDesc": " נ",
       "providerDesc": " נ",
       "suggestedFilenameDesc": " נ",
-      "submitted": " נ"
+      "submitted": "נ {count}"
     },
     "generateVideo": {
       "description": " נ",
@@ -3514,7 +3514,7 @@
       "providerDesc": " נ",
       "notInitialized": " נ",
       "noProvider": " נ",
-      "submitFailed": " נ",
+      "submitFailed": "נ {error}",
       "submitFailedUnknown": " נ",
       "submitted": " נ"
     },
@@ -3543,7 +3543,7 @@
       "targetFilePathRequired": " נ",
       "generatedFilePathRequired": " נ",
       "applied": " נ",
-      "failed": " נ"
+      "failed": "נ {error}"
     },
     "createCover": {
       "description": " נ",
@@ -3557,7 +3557,7 @@
       "mustBeMarkdown": " נ",
       "generatedFilePathRequired": " נ",
       "applied": " נ",
-      "failed": " נ"
+      "failed": "נ {error}"
     },
     "listCapabilities": {
       "description": " נ",
@@ -3566,8 +3566,8 @@
   },
   "cli": {
     "disconnected": " נ",
-    "wsError": " נ",
-    "error": " נ",
+    "wsError": "נ {msg}",
+    "error": "נ {msg}",
     "interrupted": " נ",
     "goodbye": " נ",
     "helpTitle": " נ",
@@ -3591,7 +3591,7 @@
     "availableModels": " נ",
     "currentModel": " נ",
     "selectModel": " נ",
-    "modelSwitched": " נ",
+    "modelSwitched": "נ {name}",
     "cancelled": " נ",
     "currentModelLabel": " נ",
     "noModel": " נ",
@@ -3603,19 +3603,19 @@
     "untitled": " נ",
     "sessionUsage": " נ",
     "agentList": " נ",
-    "agentSwitched": " נ",
+    "agentSwitched": "נ {name}",
     "currentAgent": " נ",
     "jianTitle": " נ",
     "jianEmpty": " נ",
     "dirEmpty": " נ",
     "catUsage": " נ",
-    "catFailed": " נ",
-    "unknownCommand": " נ",
+    "catFailed": "נ {status}",
+    "unknownCommand": "נ {cmd}",
     "inputHelp": " נ"
   },
   "sandbox": {
-    "blocked": " נ",
-    "blockedNeedsEscalation": " נ",
+    "blocked": "נ {reason}",
+    "blockedNeedsEscalation": "נ {reason}",
     "noSudo": " נ",
     "noSu": " נ",
     "noChmod": " נ",
@@ -3632,13 +3632,13 @@
     "noFormat": " נ",
     "noBcdedit": " נ",
     "noWmic": " נ",
-    "restrictedPath": " נ",
+    "restrictedPath": "נ {path}",
     "writeRestricted": " נ",
-    "osRequired": " נ",
+    "osRequired": "נ {platform}",
     "opRead": " נ",
     "opWrite": " נ",
     "opDelete": " נ",
-    "denied": " נ"
+    "denied": "נ {op} {path} {level}"
   },
   "subagent": {
     "status": {
@@ -3649,7 +3649,7 @@
       "dispatched": " נ",
       "preparing": " נ",
       "thinking": " נ",
-      "callingTool": " נ",
+      "callingTool": "נ {name}",
       "executing": " נ"
     }
   },
@@ -3666,7 +3666,7 @@
       "hiddenPlugins": " נ",
       "show": " נ",
       "desk": " נ",
-      "hideTitle": " נ"
+      "hideTitle": "נ {title}"
     },
     "page": {
       "notFound": " נ",
@@ -3682,21 +3682,21 @@
       "noProvider": " נ",
       "noTaskIdOrFile": " נ",
       "unknownError": " נ",
-      "providerUnavailable": " נ",
-      "providerUnavailableDetail": " נ",
-      "modelUnavailable": " נ",
-      "modelUnavailableDetail": " נ",
-      "modePassedAsModel": " נ",
+      "providerUnavailable": "נ {providerId}",
+      "providerUnavailableDetail": "נ {providerId} {detail}",
+      "modelUnavailable": "נ {modelId}",
+      "modelUnavailableDetail": "נ {modelId} {detail}",
+      "modePassedAsModel": "נ {modeId}",
       "noConfiguredModel": " נ",
-      "modelNotFound": " נ",
-      "noRegisteredProtocol": " נ",
+      "modelNotFound": "נ {modelId}",
+      "noRegisteredProtocol": "נ {protocolId}",
       "multipleProvidersSameModel": " נ",
       "modelNotInMediaProvider": " נ",
-      "referenceImageLimitExceeded": " נ",
-      "providerNoApiKey": " נ",
-      "providerNotLoggedIn": " נ",
+      "referenceImageLimitExceeded": "נ {providerId} {max} {count}",
+      "providerNoApiKey": "נ {providerId}",
+      "providerNotLoggedIn": "נ {providerId}",
       "apiKeyNotConfigured": " נ",
-      "volcengineUnsupportedFormat": " נ",
+      "volcengineUnsupportedFormat": "נ {format}",
       "volcengineAdapterName": " נ"
     },
     "beautify": {
@@ -3710,14 +3710,14 @@
         "imagery": " נ",
         "motion": " נ",
         "antiPatterns": " נ",
-        "mustReadFirst": " נ",
-        "invalidSection": " נ"
+        "mustReadFirst": "נ {section} {missing} {section}",
+        "invalidSection": "נ {section} {valid}"
       },
       "themeTone": {
         "dark": " נ",
         "light": " נ"
       },
-      "userGuidancePrefix": " נ",
+      "userGuidancePrefix": "נ {guidance}",
       "attachmentDirName": " נ"
     }
   },
@@ -3778,11 +3778,11 @@
   },
   "auth": {
     "oauthTimeout": " נ",
-    "oauthConnectFailed": " נ"
+    "oauthConnectFailed": "נ {detail}"
   },
   "sessionCollab": {
-    "messagePrefix": " נ",
-    "fromAgent": " נ",
+    "messagePrefix": "נ {name}",
+    "fromAgent": "נ {name}",
     "expand": " נ",
     "collapse": " נ",
     "confirmSend": " נ",
@@ -3790,10 +3790,10 @@
     "ignore": " נ",
     "expired": " נ",
     "inFlight": " נ",
-    "halfCreated": " נ",
-    "createdSession": " נ",
-    "sendFailed": " נ",
-    "rejectFailed": " נ",
+    "halfCreated": "נ {id}",
+    "createdSession": "נ {id}",
+    "sendFailed": "נ {error}",
+    "rejectFailed": "נ {error}",
     "messageField": " נ"
   }
 }
