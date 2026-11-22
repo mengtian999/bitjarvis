@@ -1246,8 +1246,8 @@
     "usage": {
       "title": "שימוש",
       "note": "Usage is for reference only. Final totals are determined by the provider.",
-      "refresh": "Refresh usage",
-      "total": "All usage",
+      "refresh": "ריענון",
+      "total": "סך השימוש",
       "requests": "בקשות",
       "totalTokens": "סך אסימונים",
       "cacheRead": "Cache read",
@@ -1257,7 +1257,6 @@
       "dailyUsage": "Daily usage",
       "requestLedger": "Request ledger",
       "loading": "Loading usage…",
-      "empty": "No usage records yet",
       "groupMeta": "{requests} requests · {errors} errors",
       "cacheShort": "cache {tokens}",
       "tokensShort": "{tokens} tok",
@@ -1268,11 +1267,11 @@
       },
       "period": {
         "week": "שבוע",
-        "month": "חודש"
+        "month": "חोדש"
       },
       "view": {
         "overall": "סך הכל",
-        "daily": "לפי תאריך",
+        "daily": "By date",
         "category": "קטגוריה",
         "model": "מודל"
       },
@@ -1293,7 +1292,8 @@
         "error": "Error",
         "aborted": "Aborted",
         "usage_missing": "No usage"
-      }
+      },
+      "empty": "No usage records yet"
     },
     "media": {
       "imageGeneration": "Image Generation",
