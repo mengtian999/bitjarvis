@@ -848,14 +848,14 @@
       "subagentSectionDescription": "Control how the agent decides when to delegate work to subagents."
     },
     "appearance": {
-      "title": "Appearance",
-      "theme": "Theme",
+      "title": "מראה",
+      "theme": "ערכת נושא",
       "warmPaper": "Warm Paper",
-      "warmPaperMode": "Light",
+      "warmPaperMode": "בהיר",
       "midnight": "Aoi Night",
-      "midnightMode": "Dark",
+      "midnightMode": "כהה",
       "highContrast": "Clean White",
-      "highContrastMode": "High Contrast",
+      "highContrastMode": "ניגודיות גבו�ה",
       "grassAroma": "Grass Aroma",
       "grassAromaMode": "Butter",
       "contemplation": "Contemplation",
@@ -872,18 +872,18 @@
       "midnightContrastMode": "Clear",
       "coral": "Coral",
       "coralMode": "Spring Paper",
-      "auto": "Auto",
-      "autoMode": "System",
-      "font": "Font",
+      "auto": "אוטומטי",
+      "autoMode": "מערכת",
+      "font": "גופן",
       "fontHint": "Choose the font used for body reading.",
-      "readingLayout": "Reading Layout",
-      "documentWidth": "Document Width",
+      "readingLayout": "פריסת קריאה",
+      "documentWidth": "רוחב מסמך",
       "documentWidthHint": "Controls the maximum width for Markdown editing and preview body text.",
-      "chatWidth": "Chat Width",
+      "chatWidth": "רוחב צ'אט",
       "chatWidthHint": "Controls the maximum width for chat messages and the composer.",
-      "readingWidth": "Reading Width",
+      "readingWidth": "רוחב קריאה",
       "readingWidthHint": "Controls the maximum width for Markdown editing, preview, and chat text.",
-      "readingWidthUnlimited": "Full",
+      "readingWidthUnlimited": "מלא",
       "bodyFontSizeOffset": "Body Size",
       "bodyFontSizeOffsetHint": "Adjusts chat body text relative to the default size.",
       "serifFont": "Serif Font",
@@ -1244,12 +1244,12 @@
       "restoreFailed": "Restore failed"
     },
     "usage": {
-      "title": "Usage",
+      "title": "שימוש",
       "note": "Usage is for reference only. Final totals are determined by the provider.",
       "refresh": "Refresh usage",
       "total": "All usage",
-      "requests": "Requests",
-      "totalTokens": "Total tokens",
+      "requests": "בקשות",
+      "totalTokens": "סך אסימונים",
       "cacheRead": "Cache read",
       "cacheHitRate": "Hit rate",
       "uncached": "Uncached",
@@ -1267,14 +1267,14 @@
         "month": "Last 30 days"
       },
       "period": {
-        "week": "Week",
-        "month": "Month"
+        "week": "שבוע",
+        "month": "חודש"
       },
       "view": {
-        "overall": "Overall",
-        "daily": "By date",
-        "category": "Category",
-        "model": "Model"
+        "overall": "סך הכל",
+        "daily": "לפי תאריך",
+        "category": "קטגוריה",
+        "model": "מודל"
       },
       "category": {
         "session": "Session",
