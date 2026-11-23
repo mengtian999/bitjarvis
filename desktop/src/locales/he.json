@@ -2087,7 +2087,7 @@
   "preview.coverDeleted": "הכריכה הוסרה.",
   "preview.coverDeleteFailed": "הסרת הכריכה נכשלה. ייתכן שהקובץ שונה חיצונית.",
   "cover": {
-    "make": "הוספת תמונת שער",
+    "make": "הוספת כיסוי",
     "agentGenerate": {
       "beautifyDisabled": "יש קודם להפעיל את 小花美术 בהגדרות הכלים של הסוכן הראשי.",
       "defaultModelMissing": "יש קודם להגדיר מודל תמונה כברירת מחדל בהגדרות.",
@@ -2200,7 +2200,7 @@
   },
   "announcement": {
     "title": "מה חדש · v{version}",
-    "fallbackBody": "Bit Jarvis עודכן לגרסה v{version}.",
+    "fallbackBody": "Bit Jarvis עודכן ל-v{version}.",
     "confirm": "הבנתי"
   },
   "skills": {
@@ -2214,18 +2214,18 @@
   },
   "cyberegg": {
     "title": "Cyber Egg",
-    "subtitle": "קרדיטים וממשקי API חינמיים — נאספים אוטומטית, מאומתים על ידי אדם מדי יום",
-    "refresh": "רענן",
+    "subtitle": "קרדיטי LLM ו-API חינמיים — נאספים אוטומטית, נבדקים ידנית כל יום",
+    "refresh": "רענון",
     "refreshing": "מרענן…",
-    "updatedAt": "עודכן {time}",
-    "stale": "ייתכן שהנתונים אינם מעודכנים ({warning}), מוצג האיסוף המוצלח הקודם.",
-    "refreshAgain": "נסה שוב",
-    "claim": "מימוש",
-    "claimed": "ממומש",
+    "updatedAt": "עודכן ב-{time}",
+    "stale": "הנתונים אולי אינם מעודכנים ({warning}), מוצג האיסוף האחרון שצלח.",
+    "refreshAgain": "ניסיון חוזר",
+    "claim": "נטען",
+    "claimed": "נלקח",
     "appliesTo": "חל על",
     "details": "פרטים",
     "section": {
-      "all": "הכול"
+      "all": "הכל"
     },
     "region": {
       "all": "כל האזורים",
@@ -2239,11 +2239,11 @@
       "unverified": "לא מוסמך"
     },
     "sourceBoth": "שני המקורות",
-    "sectionGroup": "מסנן קבוצה",
+    "sectionGroup": "סינון קבוצות",
     "search": "חיפוש",
-    "searchPlaceholder": "חפש פלטפורמות, קרדיטים, דרישות…",
-    "itemsTotal": "פריטים סך הכול",
-    "expiredCount": "פגי תוקף",
+    "searchPlaceholder": "חיפוש פלטפורמות, קרדיטים, דרישות…",
+    "itemsTotal": "סה\"כ פריטים",
+    "expiredCount": "פג תוקף",
     "loading": "טוען…",
     "empty": "אין פריטים תואמים, נסה מילת מפתח אחרת.",
     "source": "מקור:",
@@ -2259,11 +2259,11 @@
       "yearly": "שנתי",
       "once": "פעם אחת"
     },
-    "openOriginal": "הצג עמוד מקורי",
+    "openOriginal": "צפייה בעמוד המקורי",
     "expired": "פג תוקף",
-    "validity": "תקף עד",
-    "deadline": "מסתיים",
-    "verifiedAt": "אומת",
+    "validity": "תוקף עד",
+    "deadline": "סיום",
+    "verifiedAt": "נוסמך",
     "sectionLabels": {
       "daily": "פרסים יומיים לטענה",
       "weekly": "פרסים שבועיים לטענה",
