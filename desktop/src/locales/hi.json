@@ -895,11 +895,11 @@
       "leavesOverlayHint": "घास छूने चलें (धूप भी)"
     },
     "fonts": {
-      "followReading": "Follow Reading Font",
+      "followReading": "पाठन फ़ॉन्ट का पालन करें",
       "serifName": "Serif",
-      "serifDesc": "For body reading",
+      "serifDesc": "शरीर पठन के लिए",
       "sansName": "Sans",
-      "sansDesc": "Closer to system UI"
+      "sansDesc": "सिस्टम UI के करीब"
     },
     "editor": {
       "title": "संपादक",
@@ -1562,11 +1562,11 @@
       "activeOnly": "पहले इस एजेंट को active सेट करें"
     },
     "pins": {
-      "title": "Pinned Memories",
-      "hint": "Always injected into conversations, never decay",
-      "empty": "No pinned memories yet",
-      "delete": "Delete",
-      "addPlaceholder": "Add a pinned memory..."
+      "title": "पिन्ड स्मृतियाँ",
+      "hint": "हमेशा बातचीत में इंजेक्ट की जाती हैं, कभी सड़ती नहीं",
+      "empty": "अभी तक कोई पिन्ड स्मृति नहीं",
+      "delete": "हटाएँ",
+      "addPlaceholder": "एक पिन्ड स्मृति जोड़ें…"
     },
     "experience": {
       "title": "अनुभव",
@@ -2205,11 +2205,11 @@
   },
   "skills": {
     "panel": {
-      "title": "Skills",
-      "allTab": "All Skills",
-      "agentTabs": "View skills by assistant",
-      "previousAgent": "Previous assistant",
-      "nextAgent": "Next assistant"
+      "title": "कौशल",
+      "allTab": "सभी कौशल",
+      "agentTabs": "सहायक अनुसार कौशल देखें",
+      "previousAgent": "पिछला सहायक",
+      "nextAgent": "अगला सहायक"
     }
   },
   "cyberegg": {
@@ -2253,11 +2253,11 @@
       "bundled": "Baseline"
     },
     "period": {
-      "daily": "Daily",
-      "weekly": "Weekly",
-      "monthly": "Monthly",
-      "yearly": "Yearly",
-      "once": "Once"
+      "daily": "प्रतिदिन",
+      "weekly": "प्रतिसप्ताहिक",
+      "monthly": "प्रतिमासिक",
+      "yearly": "वार्षिक",
+      "once": "एक बार"
     },
     "openOriginal": "View original page",
     "expired": "Expired",
@@ -2335,11 +2335,11 @@
     "createFailed": "Failed to create automation",
     "agentRequired": "Choose an Agent first",
     "field": {
-      "label": "Name",
+      "label": "नाम",
       "agent": "Agent",
-      "scheduleType": "Type",
-      "schedule": "Time",
-      "prompt": "Run prompt"
+      "scheduleType": "प्रकार",
+      "schedule": "समय",
+      "prompt": "चलाएँ prompt"
     },
     "schedule": {
       "at": "एक बार",
@@ -3143,12 +3143,12 @@
       "agents": "{n} agents"
     },
     "session": {
-      "title": "This Conversation",
-      "cwd": "Workspace",
-      "model": "Model",
-      "files": "Files",
-      "authorizedFolders": "Authorized folders",
-      "addAuthorizedFolder": "Add authorized folder"
+      "title": "यह बातचीत",
+      "cwd": "वर्कस्पेस",
+      "model": "मॉडल",
+      "files": "फ़ाइलें",
+      "authorizedFolders": "अधिकृत फ़ोल्डर",
+      "addAuthorizedFolder": "अधिकृत फ़ोल्डर जोड़ें"
     },
     "tabs": {
       "label": "Right workspace",
@@ -3607,12 +3607,12 @@
   },
   "plugin": {
     "widget": {
-      "loadFailed": "Load failed",
-      "retry": "Retry",
-      "hiddenPlugins": "Hidden plugins",
-      "show": "Show",
-      "desk": "Desk",
-      "hideTitle": "Hide \"{title}\""
+      "loadFailed": "लोड विफल",
+      "retry": "पुनः प्रयास",
+      "hiddenPlugins": "छिपाए गए प्लगइन",
+      "show": "दिखाएँ",
+      "desk": "डेस्क",
+      "hideTitle": "\"{title}\" छिपाएँ"
     },
     "page": {
       "notFound": "Plugin not found",
