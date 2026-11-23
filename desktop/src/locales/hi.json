@@ -2381,19 +2381,19 @@
     "weekPrefix": "",
     "typeAt": "Once",
     "typeEvery": "Interval",
-    "typeCron": "Scheduled",
+    "typeCron": "निर्धारित",
     "confirm": {
       "approve": "पुष्टि करें",
       "reject": "रद्द करें",
       "created": "✓ बनाया गया",
       "rejected": "रद्द किया गया"
     },
-    "everyHours": "Every {n} hours",
-    "everyMinutes": "Every {n} minutes",
-    "hourly": "Hourly",
-    "dailyAt": "Daily at {hour}:{min}",
+    "everyHours": "हर {n} घंटे",
+    "everyMinutes": "हर {n} मिनट",
+    "hourly": "प्रति घंटा",
+    "dailyAt": "दैनिक {hour}:{min} पर",
     "weeklyAt": "{days} {hour}:{min}",
-    "monthlyAt": "Monthly on day {day} at {hour}:{min}",
+    "monthlyAt": "मासिक दिन {day} {hour}:{min} पर",
     "dayNames": " ें"
   },
   "error": {
@@ -2688,33 +2688,33 @@
     }
   },
   "agentReview": {
-    "running": "Reviewing this Session",
-    "completed": "Review from another Agent",
-    "failed": "Review failed; the main Agent has not replied",
-    "cancelled": "Review cancelled",
-    "openSession": "Open review Session",
-    "sessionUnavailable": "Review Session not found",
-    "requestReceived": "Review request received from another Session",
-    "openReviewedSession": "Open reviewed Session",
-    "reviewedSessionFallback": "Source conversation",
-    "reviewSessionFallback": "{name}'s review conversation",
-    "interjectionUnavailable": "Agent review cannot be sent as an interjection; wait for the current reply to finish"
+    "running": "इस सत्र की समीक्षा हो रही है",
+    "completed": "दूसरे एजेंट से समीक्षा",
+    "failed": "समीक्षा विफल; मुख्य एजेंट ने जवाब नहीं दिया",
+    "cancelled": "समीक्षा रद्द",
+    "openSession": "समीक्षा सत्र खोलें",
+    "sessionUnavailable": "समीक्षा सत्र नहीं मिला",
+    "requestReceived": "दूसरे सत्र से समीक्षा अनुरोध प्राप्त",
+    "openReviewedSession": "समीकृत सत्र खोलें",
+    "reviewedSessionFallback": "स्रोत बातचीत",
+    "reviewSessionFallback": "{name} की समीक्षा बातचीत",
+    "interjectionUnavailable": "एजेंट समीक्षा को interjection के रूप में नहीं भेजा जा सकता; वर्तमान जवाब समाप्त होने की प्रतीक्षा करें"
   },
   "slash": {
-    "diary": "Write today's diary",
-    "diaryBusy": "Writing diary...",
-    "diaryDone": "Diary saved under JARVIS-Works",
-    "diaryFailed": "Failed to write diary",
-    "xing": "Create skill from conversation",
-    "compact": "Compact context",
-    "compactBusy": "Compacting...",
-    "stop": "Stop current reply",
-    "new": "Start new session (archive history)",
-    "reset": "Reset session (clear history)",
-    "loop": "Run a recurring loop task in this session",
-    "commandError": "[Command error] {message}",
-    "usage": "Usage: {usage}",
-    "commandTimeout": "Command timed out (>{ms}ms)"
+    "diary": "आज की डायरी लिखें",
+    "diaryBusy": "डायरी लिखी जा रही है...",
+    "diaryDone": "JARVIS-Works में डायरी सहेजी गई",
+    "diaryFailed": "डायरी लिखना विफल",
+    "xing": "बातचीत से कौशल बनाएँ",
+    "compact": "context संपीड़ित करें",
+    "compactBusy": "संपीड़ित हो रहा है...",
+    "stop": "वर्तमान जवाब रोकें",
+    "new": "नया सत्र शुरू करें (इतिहास संग्रहीत)",
+    "reset": "सत्र रीसेट करें (इतिहास साफ़)",
+    "loop": "इस सत्र में दोहराव loop कार्य चलाएँ",
+    "commandError": "[कमांड त्रुटि] {message}",
+    "usage": "उपयोग: {usage}",
+    "commandTimeout": "कमांड time-out (>{ms}ms)"
   },
   "yuan": {
     "types": {
@@ -2754,8 +2754,8 @@
     "phrases": " ें",
     "butter": " ें",
     "ming": " ें",
-    "done": "Thinking complete",
-    "active": "Thinking"
+    "done": "सोच पूर्ण",
+    "active": "सोच रहा है"
   },
   "tool": {
     "web_search": {
@@ -2937,7 +2937,7 @@
     "workflow": {
       "running": "🔄 {name} is orchestrating a workflow",
       "done": "🔄 {name} finished orchestrating the workflow",
-      "failed": "🔄 The workflow didn't finish",
+      "failed": "🔄 वर्कफ़्लो पूर्ण नहीं हुआ",
       "scriptInvalid": "Workflow script invalid: {message}",
       "dispatched": "Workflow \"{summary}\" has been dispatched for background execution (task {taskId}). Results will automatically return to the conversation when complete.",
       "syncComplete": "Workflow \"{name}\" complete, dispatched {count} agents.\n\nResult:\n{result}",
