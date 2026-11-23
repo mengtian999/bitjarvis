@@ -895,11 +895,11 @@
       "leavesOverlayHint": "Go touch some grass (and sunlight)"
     },
     "fonts": {
-      "followReading": "Follow Reading Font",
+      "followReading": "עוקב אחר גופן הקריאה",
       "serifName": "Serif",
-      "serifDesc": "For body reading",
+      "serifDesc": "לקריאת גוף הטקסט",
       "sansName": "Sans",
-      "sansDesc": "Closer to system UI"
+      "sansDesc": "קרוב יותר ל-UI המערכת"
     },
     "editor": {
       "title": "Editor",
@@ -1562,11 +1562,11 @@
       "activeOnly": "יש לקודם להגדיר את הסוכן הזה כפעיל"
     },
     "pins": {
-      "title": "Pinned Memories",
-      "hint": "Always injected into conversations, never decay",
-      "empty": "No pinned memories yet",
-      "delete": "Delete",
-      "addPlaceholder": "Add a pinned memory..."
+      "title": "זיכרונות מעוגנים",
+      "hint": "נזרקו תמיד לשיחות, מעולם לא נרקבים",
+      "empty": "עוד אין זיכרונות מעוגנים",
+      "delete": "מחיקה",
+      "addPlaceholder": "יש להוסיף זיכרון מעוגן…"
     },
     "experience": {
       "title": "ניסיון",
@@ -2207,7 +2207,7 @@
     "panel": {
       "title": "כישורים",
       "allTab": "כל הכישורים",
-      "agentTabs": "הצג כישורים לפי עוזר",
+      "agentTabs": "צפייה בכישורים לפי עוזר",
       "previousAgent": "העוזר הקודם",
       "nextAgent": "העוזר הבא"
     }
@@ -2257,7 +2257,7 @@
       "weekly": "שבועי",
       "monthly": "חודשי",
       "yearly": "שנתי",
-      "once": "חד פעמי"
+      "once": "פעם אחת"
     },
     "openOriginal": "הצג עמוד מקורי",
     "expired": "פג תוקף",
@@ -2746,11 +2746,11 @@
     "createFailed": "Failed to create automation",
     "agentRequired": "Choose an Agent first",
     "field": {
-      "label": "Name",
+      "label": "שם",
       "agent": "Agent",
-      "scheduleType": "Type",
-      "schedule": "Time",
-      "prompt": "Run prompt"
+      "scheduleType": "סוג",
+      "schedule": "זמן",
+      "prompt": "Prompt הרצה"
     },
     "schedule": {
       "at": "פעם אחת",
@@ -3221,12 +3221,12 @@
       "agents": "{n} agents"
     },
     "session": {
-      "title": "This Conversation",
-      "cwd": "Workspace",
-      "model": "Model",
-      "files": "Files",
-      "authorizedFolders": "Authorized folders",
-      "addAuthorizedFolder": "Add authorized folder"
+      "title": "שיחה זו",
+      "cwd": "מערכת עבודה",
+      "model": "מודל",
+      "files": "קבצים",
+      "authorizedFolders": "תיקיות מאושרות",
+      "addAuthorizedFolder": "הוספת תיקייה מאושרת"
     },
     "tabs": {
       "label": "Right workspace",
@@ -3685,12 +3685,12 @@
   },
   "plugin": {
     "widget": {
-      "loadFailed": "Load failed",
-      "retry": "Retry",
-      "hiddenPlugins": "Hidden plugins",
-      "show": "Show",
-      "desk": "Desk",
-      "hideTitle": "Hide \"{title}\""
+      "loadFailed": "הטעינה נכשלה",
+      "retry": "ניסיון חוזר",
+      "hiddenPlugins": "פלאגינים מוסתרים",
+      "show": "הצגה",
+      "desk": "שולחן עבודה",
+      "hideTitle": "הסתרת \"{title}\""
     },
     "page": {
       "notFound": "Plugin not found",
