@@ -3234,34 +3234,34 @@
       "workspace": "Workspace"
     },
     "sessionFiles": {
-      "title": "Conversation Files",
-      "empty": "This conversation has not created or uploaded any files yet.",
+      "title": "קבצי השיחה",
+      "empty": "שיחה זו לא יצרה או העלתה קבצים עדיין.",
       "actions": {
-        "preview": "Preview",
-        "open": "Open",
-        "reveal": "Reveal",
-        "downloadToDevice": "Download to this device",
-        "copyPath": "Copy path",
-        "copySelectedPaths": "Copy {n} paths",
-        "sendToBridge": "Send to...",
-        "sendToBridgeLoading": "Loading Bridge conversations...",
-        "sendToBridgeEmpty": "No Bridge conversation available",
-        "sendToBridgeLoadFailed": "Failed to load Bridge conversations"
+        "preview": "תצוגה מקדימה",
+        "open": "פתיחה",
+        "reveal": "חשיפה במיקום",
+        "downloadToDevice": "הורדה למכשיר הזה",
+        "copyPath": "העתקת נתיב",
+        "copySelectedPaths": "העתקת {n} נתיבים",
+        "sendToBridge": "שליחה אל...",
+        "sendToBridgeLoading": "טוען שיחות Bridge…",
+        "sendToBridgeEmpty": "אין שיחת Bridge זמינה",
+        "sendToBridgeLoadFailed": "טעינת שיחות Bridge נכשלה"
       },
-      "bridgeLoadFailed": "Failed to load Bridge conversations: {error}",
-      "sendSuccess": "Sent to {target}",
-      "sendFailed": "Failed to send to {target}: {error}",
-      "list": "Conversation file list",
+      "bridgeLoadFailed": "טעינת שיחות Bridge נכשלה: {error}",
+      "sendSuccess": "נשלח אל {target}",
+      "sendFailed": "שליחה אל {target} נכשלה: {error}",
+      "list": "רשימת קבצי השיחה",
       "sort": {
-        "label": "Sort conversation files",
-        "timeDesc": "Time ↓",
-        "nameAsc": "Name ↑",
-        "nameDesc": "Name ↓",
-        "typeAsc": "Type ↑"
+        "label": "מיון קבצי השיחה",
+        "timeDesc": "זמן ↓",
+        "nameAsc": "שם ↑",
+        "nameDesc": "שם ↓",
+        "typeAsc": "סוג ↑"
       },
       "status": {
-        "available": "Available",
-        "expired": "Expired"
+        "available": "זמין",
+        "expired": "פג תוקפו"
       }
     },
     "jian": {
