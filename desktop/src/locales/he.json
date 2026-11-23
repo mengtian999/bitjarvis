@@ -2793,8 +2793,8 @@
       "title": "אישור ל-Jarvis לבצע פעולה זו",
       "body": "הסשן הנוכחי נמצא במצב שאלה-קודם. פעולה זו תשנה את המצב המקומי או החיצוני."
     },
-    "confirm": "אשר",
-    "reject": "דחה",
+    "confirm": "אישור",
+    "reject": "דחייה",
     "computerApp": {
       "title": "אישור ל-Jarvis להשתמש במחשב",
       "body": "Jarvis רוצה לשלוט באפליקציה הזו כדי להמשיך במשימה הנוכחית.",
@@ -2812,14 +2812,14 @@
       "allowAlways": "אישור תמידי לכלי הזה",
       "grantFailed": "לא ניתן היה לזכור את ההחלטה הזו"
     },
-    "allowThisAction": "אל תשאל שוב עבור פעול זו",
+    "allowThisAction": "לא לשאול שוב על פעולה זו",
     "mcpElicitation": {
       "unsupportedField": "סוג שדה לא נתמך",
       "choose": "בחירה…",
       "requiredMissing": "יש למלא את השדות המסומנים ב-*"
     },
-    "rememberThisSession": "Don't ask again for this action this session",
-    "reviewNotePrefix": "Automatic review asked for confirmation: "
+    "rememberThisSession": "לא לשאול שוב על פעולה זו בסשן הזה",
+    "reviewNotePrefix": "הבדיקה האוטומטית ביקשה אישור: "
   },
   "deferred": {
     "typeLabel": {
@@ -3385,16 +3385,16 @@
     }
   },
   "link": {
-    "copyPath": "Copy path",
-    "copyLink": "Copy link",
-    "openInSystemBrowser": "Open in system browser"
+    "copyPath": "העתקת נתיב",
+    "copyLink": "העתקת קישור",
+    "openInSystemBrowser": "פתיחה בדפדפן המערכת"
   },
   "notification": {
-    "chatCompletionBody": "This chat turn is complete",
-    "scheduledTaskCompletionBody": "Scheduled task completed: {label}",
-    "scheduledTaskCompletionFailedBody": "Scheduled task failed: {label}",
-    "patrolCompletionBody": "Patrol completed: {label}",
-    "patrolCompletionFailedBody": "Patrol failed: {label}"
+    "chatCompletionBody": "סיבוב השיחה הזה הושלם",
+    "scheduledTaskCompletionBody": "המשימה המתוזמנת הושלמה: {label}",
+    "scheduledTaskCompletionFailedBody": "המשימה המתוזמנת נכשלה: {label}",
+    "patrolCompletionBody": "הסיור הושלם: {label}",
+    "patrolCompletionFailedBody": "הסיור נכשל: {label}"
   },
   "main": {
     "tray": {
@@ -3698,7 +3698,7 @@
       "retry": "ניסיון חוזר"
     },
     "tab": {
-      "pinToBar": "Pin to tab bar"
+      "pinToBar": "עוגון לשורת הלשוניות"
     },
     "imageGen": {
       "notInitialized": "Plugin ליצירת תמונות לא נשמר",
@@ -3746,15 +3746,15 @@
     }
   },
   "fileHistory": {
-    "title": "File History",
-    "searchPlaceholder": "Search files…",
-    "deletedGroup": "Deleted files",
-    "empty": "No history yet",
-    "noVersions": "No versions for this file",
-    "selectVersion": "Select a version to see changes",
-    "restore": "Restore this version",
-    "restoreDone": "Restored",
-    "error": "Operation failed",
+    "title": "היסטוריית קבצים",
+    "searchPlaceholder": "חיפוש קבצים…",
+    "deletedGroup": "קבצים שהוחקו",
+    "empty": "אין היסטוריה עדיין",
+    "noVersions": "אין גרסאות לקובץ הזה",
+    "selectVersion": "יש לבחור גרסה כדי לצפות בשינויים",
+    "restore": "שחזור גרסה זו",
+    "restoreDone": "שוחזר",
+    "error": "הפעולה נכשלה",
     "origin": {
       "event": "עריכה בתוך האפליקציה",
       "watcher": "שינוי חיצוני",
@@ -3763,7 +3763,7 @@
     }
   },
   "preview": {
-    "fileHistory": "File history",
+    "fileHistory": "היסטוריית קבצים",
     "cover": {
       "saveImage": "שמירת תמונה",
       "regenerateWithPrompt": "יצירת תמונה עם prompt מותאם",
@@ -3771,13 +3771,13 @@
     }
   },
   "mediaViewer": {
-    "ariaLabel": "Media preview",
-    "close": "Close",
-    "prev": "Previous",
-    "next": "Next"
+    "ariaLabel": "תצוגה מוקדמת של מדיה",
+    "close": "סגירה",
+    "prev": "קודם",
+    "next": "הבא"
   },
   "mobile": {
-    "startupFailed": "Jarvis failed to start",
+    "startupFailed": "Jarvis לא הצליח להיפתח",
     "auth": {
       "scopeError": "להתחברות הנוכחית אין גישה למערכת העבודה. יש להזין שוב את access key.",
       "loginFailed": "התחברות נכשלה",
@@ -3793,8 +3793,8 @@
       "plaintextWarning": "חיבורי plaintext מרחוק אינם מקבלים שם משתמש/סיסמה, כדי למנוע חשיפת אימותים ארוכי-טווח ב-LAN או במנהרות.",
       "submit": "התחבר"
     },
-    "loading": "Connecting to Jarvis...",
-    "closeSidebar": "Close sidebar",
+    "loading": "מתחבר ל-Jarvis...",
+    "closeSidebar": "סגירת הסרגל הצדדי",
     "update": {
       "available": "גרסת Jarvis חדשה מוכנה",
       "reload": "רענון"
