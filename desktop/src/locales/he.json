@@ -2790,8 +2790,8 @@
   },
   "approval": {
     "toolAction": {
-      "title": "אפשר לג'ארביס לבצע פעול זו",
-      "body": "ההפעלה הנוכחית במצב 'שאל קודם'. פעולה זו תשנה מ�צב מקומי או חיצוני."
+      "title": "אישור ל-Jarvis לבצע פעולה זו",
+      "body": "הסשן הנוכחי נמצא במצב שאלה-קודם. פעולה זו תשנה את המצב המקומי או החיצוני."
     },
     "confirm": "אשר",
     "reject": "דחה",
@@ -3475,8 +3475,8 @@
   },
   "toolDef": {
     "todoWrite": {
-      "summaryEmpty": "Cleared todos",
-      "summaryStats": "{total} todos: {completed} completed, {in_progress} in progress, {pending} pending"
+      "summaryEmpty": "נמחקו כל המשימות",
+      "summaryStats": "{total} משימות: {completed} הושלמו, {in_progress} בתהליך, {pending} ממתינות"
     },
     "updateSettings": {
       "searchResult": "נמצאו {count} הגדרות תואמות:\n\n{results}\n\nיש להשתמש בפעולה \"apply\" עם key ו-value כדי לשנות הגדרה.",
@@ -3555,8 +3555,8 @@
       }
     },
     "getHtmlStyleGuide": {
-      "description": "Call this before generating any full-page HTML (web page, landing page, report, typeset article) to get Jarvis's default aesthetic guide. Call with no arguments for the section router; pass section to fetch real guidance section by section (color and typography are required reading). This tool only returns guidance text — it does not generate or save HTML, and it is unrelated to in-chat interactive cards.",
-      "sectionDesc": "The guide section to fetch. Omit to get the router (applicability + principles + section index, with no directly usable values)."
+      "description": "יש לבצע קריאה לכלי זה לפני יצירת כל HTML בעמוד מלא (עמוד אינטרנט, עמוד נחיתה, דוח, מאמר מעוצב) כדי לקבל את הנחיות האסתטיקה ברירת המחדל של Jarvis. קריאה ללא פרמטרים מחזירה את המחולל; יש להעביר section כדי לקבל הנחיות אמיתיות חלק-אחרי-חלק (צבעים וטיפוגרפיה הם חובה לקריאה). כלי זה מחזיר רק טקסט הנחיה — הוא אינו יוצר או שומר HTML, ואינו קשור לכרטיסי אינטראקציה בתוך השיחה.",
+      "sectionDesc": "חלק ההנחיה שצריך להביא. יש להשאיר ריק כדי לקבל את המחולל (תחול + עקרונות + אינדקס חלקים, ללא ערכים שימושיים ישירות)."
     },
     "applyCoverCandidate": {
       "description": "יש להפעיל קובץ תמונה קיים ככיסוי Markdown ולהחזיר אותו ל-frontmatter.",
@@ -3584,8 +3584,8 @@
       "failed": "הפעלת הכיסוי נכשלה: {error}"
     },
     "listCapabilities": {
-      "description": "List the aesthetic enhancement capabilities currently supported by the Beautify tool.",
-      "text": "Beautify currently offers two capabilities. 1) Markdown cover workflow: read the cover style guide first, prepare an image (from Media Generation, a future built-in gallery, or a local file), then copy it into the attachments folder and write the cover frontmatter. 2) Full-page HTML aesthetic guide: before generating web pages / typeset pages / reports, call beautify_get-html-style-guide for Jarvis's default art direction (no-arg call returns the router, then fetch sections on demand)."
+      "description": "הצגת רשימת יכולות ההגברה האסתטית המותמכות כעת ע\"י כלי ה-Beautify.",
+      "text": "Beautify מציע כרגע שתי יכולות. 1) זרימת עבודת כיסוי Markdown: קריאת style guide הכיסוי קודם, הכנת תמונה (מ-Media Generation, מגלריית built-in עתידית או מקובץ מקומי), ואז העתקה לספריית התעודות וכתבת frontmatter הכיסוי. 2) הנחיות אסתטיקה ל-HTML בעמוד מלא: לפני יצירת דפי אינטרנט / דפי עיצוב / דוחות, יש לבצע קריאה ל-beautify_get-html-style-guide לקבלת כיוון האמנות ברירת המחדל של Jarvis (קריאה ללא פרמטרים מחזירה את המחולל, ואז יש להביא חלקים לפי הדרישה)."
     }
   },
   "cli": {
@@ -3679,8 +3679,8 @@
   },
   "computerUse": {
     "overlay": {
-      "foregroundTakeover": "Foreground Takeover",
-      "foregroundMessage": "The target app does not support background operation; foreground takeover is active. Press Esc to force quit."
+      "foregroundTakeover": "כיבוש foreground",
+      "foregroundMessage": "האפליקציה היעד אינה תומכת בהרצה ברקע; כיבוש foreground פעיל. יש ללחוץ Esc כדי לסיים בכפייה."
     }
   },
   "plugin": {
@@ -3779,25 +3779,25 @@
   "mobile": {
     "startupFailed": "Jarvis failed to start",
     "auth": {
-      "scopeError": "להתחברות הנוכחית אין גישה למערכת העבודה. יש להזין שוב את מפתח הגישה.",
-      "loginFailed": "ההתחברות נכשלה",
+      "scopeError": "להתחברות הנוכחית אין גישה למערכת העבודה. יש להזין שוב את access key.",
+      "loginFailed": "התחברות נכשלה",
       "title": "גישה ניידת ל-Jarvis",
-      "deviceHelp": "יש להזין את מפתח הגישה שנוצר על ידי אפליקציית ה-desktop עבור מכשיר זה. לאחר ההתחברות, עוגיית session בעלת HttpOnly תתאם.",
-      "passwordHelp": "יש להתחבר עם החשבון המקומי שנוצר באפליקציית ה-desktop. HTTP plaintext ב-LAN יידחה על ידי השרת; יש להשתמש ב-localhost, ב-HTTPS או בטונל אמין.",
-      "tabLabel": "שיטת התחברות",
+      "deviceHelp": "יש להזין את access key שנוצר ע\"י אפליקציית ה-desktop למכשיר הזה. לאחר ההתחברות, עוגיית session של HttpOnly תיקח על עצמה.",
+      "passwordHelp": "יש להתחבר עם החשבון המקומי שנגדר באפליקציית ה-desktop. HTTP plaintext ב-LAN יידחה ע\"י השרת; יש להשתמש ב-localhost, HTTPS או במנהר אמין.",
+      "tabLabel": "אופן התחברות",
       "deviceTab": "Access Key",
       "passwordTab": "שם משתמש וסיסמה",
       "deviceField": "Access Key",
       "usernameField": "שם משתמש",
       "passwordField": "סיסמה",
-      "plaintextWarning": "חיבורי plaintext מרחוק אינם מקבלים שם משתמש/סיסמה, כדי למנוע חשיפת אסימונים ארוכי-חיים ב-LAN או בטונלים.",
-      "submit": "כניסה"
+      "plaintextWarning": "חיבורי plaintext מרחוק אינם מקבלים שם משתמש/סיסמה, כדי למנוע חשיפת אימותים ארוכי-טווח ב-LAN או במנהרות.",
+      "submit": "התחבר"
     },
     "loading": "Connecting to Jarvis...",
     "closeSidebar": "Close sidebar",
     "update": {
-      "available": "A new Jarvis version is ready",
-      "reload": "Refresh"
+      "available": "גרסת Jarvis חדשה מוכנה",
+      "reload": "רענון"
     }
   },
   "auth": {
