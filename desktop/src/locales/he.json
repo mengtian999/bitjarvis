@@ -2265,10 +2265,10 @@
     "deadline": "מסתיים",
     "verifiedAt": "אומת",
     "sectionLabels": {
-      "daily": "ניתן למימוש מדי יום",
-      "weekly": "ניתן למימוש מדי שבוע",
-      "monthly": "ניתן למימוש מדי חודש",
-      "other": "הטבות אחרות"
+      "daily": "פרסים יומיים לטענה",
+      "weekly": "פרסים שבועיים לטענה",
+      "monthly": "פרסים חודשיים לטענה",
+      "other": "נתיבות חינם נוספות"
     },
     "api": {
       "toggle": "שימוש כ-API",
@@ -2326,8 +2326,8 @@
     "typeEvery": "מרווח",
     "typeCron": "מתוזמן",
     "confirm": {
-      "approve": "אשר",
-      "reject": "בטל",
+      "approve": "אישור",
+      "reject": "ביטול",
       "created": "✓ נוצר",
       "rejected": "בוטל"
     },
@@ -2781,9 +2781,9 @@
     },
     "executor": {
       "agentSession": "Agent",
-      "notify": "Notify",
-      "pluginAction": "Plugin action",
-      "directAction": "Direct action"
+      "notify": "התראה",
+      "pluginAction": "פעולת פלאגין",
+      "directAction": "פעולה ישירה"
     },
     "edit": "Edit",
     "delete": "Delete"
@@ -2796,16 +2796,16 @@
     "confirm": "אשר",
     "reject": "דחה",
     "computerApp": {
-      "title": "אפשר לג'ארביס לה使 במחשב",
-      "body": "ג'ארביס רוצה לשלוט ביישום זה כדי להמשי��� את המשימה הנוכחית.",
-      "controlTitle": "אפשר לג'ארביס לשלוט ב- {appName}",
-      "defaultAppName": "יישום זה"
+      "title": "אישור ל-Jarvis להשתמש במחשב",
+      "body": "Jarvis רוצה לשלוט באפליקציה הזו כדי להמשיך במשימה הנוכחית.",
+      "controlTitle": "אישור ל-Jarvis לשלוט ב-{appName}",
+      "defaultAppName": "האפליקציה הזו"
     },
     "sessionFolders": {
-      "title": "אפשר לג'ארביס לשנו� הרשאו� תיקיות עבור שיחה זו",
-      "body": "לאחר אישור, התיקייה הזו תהפוך לספריית sandbox נוספת עבור השיחה הנוכחית. היא לא � תשנה את ספריית העבודה.",
-      "addLabel": "הוסף ספריי�ה מו�רשית",
-      "removeLabel": "הסר ספרייה מורשית"
+      "title": "אישור ל-Jarvis לשנות את הרשאות התיקיות של שיחה זו",
+      "body": "לאחר האישור, תיקייה זו תהפוך לתיקיית sandbox נוספת עבור השיחה הנוכחית. נתיב העבודה וה-prompt לא ישתנו.",
+      "addLabel": "הוספת תיקייה מאושרת",
+      "removeLabel": "הסרת תיקייה מאושרת"
     },
     "mcpTool": {
       "allowForSession": "אל תשאל שוב בהפעלה זו",
@@ -2823,9 +2823,9 @@
   },
   "deferred": {
     "typeLabel": {
-      "subagent": "תת-עוזר",
-      "imageGeneration": "י�צירת תמונות",
-      "videoGeneration": "י�צירת וידאו",
+      "subagent": "עוזר משנה",
+      "imageGeneration": "יצירת תמונות",
+      "videoGeneration": "יצירת וידאו",
       "backgroundTask": "משימת רקע"
     },
     "noReason": "משימת הרקע לא החזרה סיבה לתצוגה.",
@@ -3335,11 +3335,11 @@
       "activeShort": "{count} סוגים"
     },
     "search": {
-      "placeholder": "Search workspace",
-      "label": "Search workspace files",
-      "results": "Search results",
-      "empty": "No matching files",
-      "root": "Root"
+      "placeholder": "חיפוש במערכת העבודה",
+      "label": "חיפוש קבצי מערכת העבודה",
+      "results": "תוצאות חיפוש",
+      "empty": "אין קבצים תואמים",
+      "root": "שורש"
     }
   },
   "window": {
@@ -3398,10 +3398,10 @@
   },
   "main": {
     "tray": {
-      "show": "Show Bit Jarvis",
-      "settings": "Settings",
-      "quit": "Quit",
-      "repairArtifacts": "Repair Components…"
+      "show": "הצגת Bit Jarvis",
+      "settings": "הגדרות",
+      "quit": "יציאה",
+      "repairArtifacts": "תיקון מרכיבים…"
     },
     "dialog": {
       "selectFolder": "בחירת תיקיית העבודה",
@@ -3756,10 +3756,10 @@
     "restoreDone": "Restored",
     "error": "Operation failed",
     "origin": {
-      "event": "In-app edit",
-      "watcher": "External change",
-      "sweep": "Baseline snapshot",
-      "restore": "Restore"
+      "event": "עריכה בתוך האפליקציה",
+      "watcher": "שינוי חיצוני",
+      "sweep": "צילום מצב בסיסי",
+      "restore": "שחזור"
     }
   },
   "preview": {
