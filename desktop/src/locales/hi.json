@@ -2342,30 +2342,30 @@
       "prompt": "Run prompt"
     },
     "schedule": {
-      "at": "Once",
-      "every": "Every",
-      "unit": "Unit",
-      "time": "Time",
-      "hour": "Hour",
-      "minute": "Minute",
-      "weekday": "Day",
-      "monthDay": "Date",
-      "dateTime": "Date and time",
-      "cronExpression": "Cron expression",
-      "onceAt": "Once: {date}",
-      "advancedCron": "Advanced Cron: {cron}",
+      "at": "एक बार",
+      "every": "हर",
+      "unit": "इकाई",
+      "time": "समय",
+      "hour": "घंटा",
+      "minute": "मिनट",
+      "weekday": "सप्ताह का दिन",
+      "monthDay": "तारीख",
+      "dateTime": "तारीख और समय",
+      "cronExpression": "Cron अभिव्यक्ति",
+      "onceAt": "एक बार: {date}",
+      "advancedCron": "उन्नत Cron: {cron}",
       "mode": {
-        "interval": "Every interval",
-        "daily": "Daily",
-        "weekly": "Weekly",
-        "monthly": "Monthly",
-        "once": "Once",
-        "advanced": "Advanced Cron"
+        "interval": "हर अंतराल",
+        "daily": "प्रतिदिन",
+        "weekly": "प्रतिसाप्ताहिक",
+        "monthly": "प्रतिमासिक",
+        "once": "एक बार",
+        "advanced": "उन्नत Cron"
       },
       "unitLabel": {
-        "minutes": "minutes",
-        "hours": "hours",
-        "days": "days"
+        "minutes": "मिनट",
+        "hours": "घंटे",
+        "days": "दिन"
       }
     },
     "executor": {
