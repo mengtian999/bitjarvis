@@ -3218,16 +3218,16 @@
     "newMarkdownFileName": "Untitled.md",
     "newFolder": "New Folder",
     "ctx": {
-      "open": "Open",
-      "openInFinder": "Open Folder",
-      "rename": "Rename",
-      "copyPath": "Copy Path",
-      "delete": "Delete",
-      "deleteSelected": "Delete {count} items",
-      "deleteN": "Delete {n} items",
-      "newMdFile": "New Markdown Document",
-      "newFolder": "New Folder",
-      "history": "File history"
+      "open": "खोलें",
+      "openInFinder": "फ़ोल्डर खोलें",
+      "rename": "नाम बदलें",
+      "copyPath": "पथ कॉपी करें",
+      "delete": "हटाएँ",
+      "deleteSelected": "{count} आइटम हटाएँ",
+      "deleteN": "{n} आइटम हटाएँ",
+      "newMdFile": "नई Markdown दस्तावेज़",
+      "newFolder": "नया फ़ोल्डर",
+      "history": "फ़ाइल इतिहास"
     },
     "deleteConfirm": "Move \"{name}\" to the system Trash?",
     "deleteSelectedConfirm": "Move {count} selected items to the system Trash?",
@@ -3236,17 +3236,17 @@
     "renameInvalid": "File names cannot contain path separators",
     "renameFailed": "Rename failed",
     "sort": {
-      "label": "Sort",
-      "mtime": "Modified",
-      "nameAsc": "Name A→Z",
-      "nameDesc": "Name Z→A",
-      "size": "File size",
-      "type": "File type",
-      "mtimeShort": "Time",
-      "nameAscShort": "Name↑",
-      "nameDescShort": "Name↓",
-      "sizeShort": "Size",
-      "typeShort": "Type"
+      "label": "क्रमबद्ध करें",
+      "mtime": "समाहित",
+      "nameAsc": "नाम A→Z",
+      "nameDesc": "नाम Z→A",
+      "size": "फ़ाइल आकार",
+      "type": "फ़ाइल प्रकार",
+      "mtimeShort": "समय",
+      "nameAscShort": "नाम↑",
+      "nameDescShort": "नाम↓",
+      "sizeShort": "आकार",
+      "typeShort": "प्रकार"
     },
     "filter": {
       "label": "Filter",
@@ -3481,15 +3481,15 @@
       "sectionDesc": "The guide section to fetch. Omit to get the router (applicability + principles + section index, with no directly usable values)."
     },
     "applyCoverCandidate": {
-      "description": "Apply an existing image file as a Markdown cover and write it back to frontmatter.",
-      "targetFilePathDesc": "Absolute path to the Markdown file.",
-      "generatedFilePathDesc": "Absolute path to an existing image, which can come from image generation tools, built-in covers, or user local images.",
-      "pixelWidthDesc": "Image pixel width, optional.",
-      "pixelHeightDesc": "Image pixel height, optional.",
-      "targetFilePathRequired": "targetFilePath must be an absolute path to a Markdown file.",
-      "generatedFilePathRequired": "generatedFilePath must be an absolute path to an image file.",
-      "applied": "Cover applied and written to Markdown frontmatter.",
-      "failed": "Failed to apply cover: {error}"
+      "description": "एक मौजूदा image फ़ाइल को Markdown cover के रूप में लागू करें और frontmatter में वापस लिखें।",
+      "targetFilePathDesc": "Markdown फ़ाइल का absolute path।",
+      "generatedFilePathDesc": "मौजूदा image का absolute path, जो image जनरेशन टूल्स, built-in covers या उपयोगकर्ता local images से आ सकता है।",
+      "pixelWidthDesc": "image की pixel चौड़ाई, वैकल्पिक।",
+      "pixelHeightDesc": "image की pixel ऊँचाई, वैकल्पिक।",
+      "targetFilePathRequired": "targetFilePath Markdown फ़ाइल का absolute path होना चाहिए।",
+      "generatedFilePathRequired": "generatedFilePath image फ़ाइल का absolute path होना चाहिए।",
+      "applied": "cover लागू कर दिया गया और Markdown frontmatter में लिखा गया।",
+      "failed": "cover लागू करना विफल: {error}"
     },
     "createCover": {
       "description": "एक मौजूदा चित्र को Markdown Notion-शैली cover के रूप में लागू करें। नया cover बनाने के लिए, पहले beautify_get-cover-style-guide कॉल करें, फिर image जनरेशन टूल से चित्र तैयार करें, और अंत में इस टूल का उपयोग करके Markdown में लिखें।",
@@ -3588,15 +3588,15 @@
   },
   "subagent": {
     "status": {
-      "interrupted": "Interrupted",
-      "aborted": "Stopped",
-      "done": "Done",
-      "failed": "Failed",
-      "dispatched": "Dispatched",
-      "preparing": "Preparing...",
-      "thinking": "Thinking...",
-      "callingTool": "Calling {name}...",
-      "executing": "Executing..."
+      "interrupted": "विघ्नित",
+      "aborted": "रोका गया",
+      "done": "पूर्ण",
+      "failed": "विफल",
+      "dispatched": "प्रेषित",
+      "preparing": "तैयार हो रहा है…",
+      "thinking": "सोच रहा है…",
+      "callingTool": "{name} कॉल कर रहा है…",
+      "executing": "चला रहा है…"
     }
   },
   "computerUse": {
