@@ -1361,26 +1361,26 @@
       "sherpaModelBusy": "Một bản tải khác đang diễn ra"
     },
     "voice": {
-      "language": "Voice language",
-      "languageHint": "Global default across five languages (Simplified Chinese, Traditional Chinese, Japanese, Korean, English): drives the TTS voice, speech recognition language, and local model selection. Defaults to the interface language.",
-      "languageLabel": "Voice language",
+      "language": "Ngôn ngữ giọng nói",
+      "languageHint": "Mặc định toàn cục cho năm ngôn ngữ (Tiếng Trung giản thể, Tiếng Trung chính thể, Tiếng Nhật, Tiếng Hàn, Tiếng Anh): quyết định giọng TTS, ngôn ngữ nhận diện giọng nói và lựa chọn mô hình cục bộ. Mặc định là ngôn ngữ giao diện.",
+      "languageLabel": "Ngôn ngữ giọng nói",
       "languages": {
-        "zh-CN": "Simplified Chinese",
-        "zh-TW": "Traditional Chinese",
-        "ja": "Japanese",
-        "ko": "Korean",
+        "zh-CN": "简体中文",
+        "zh-TW": "繁體中文",
+        "ja": "日本語",
+        "ko": "한국어",
         "en": "English",
-        "fr": "French",
-        "de": "German"
+        "fr": "Français",
+        "de": "Deutsch"
       },
-      "currentLanguage": "Current language",
-      "preview": "Preview",
-      "previewButton": "Play sample",
-      "previewing": "Playing…",
-      "previewFailed": "Preview failed. Check the speech model configuration",
-      "previewFallbackText": "Hello, this is a text-to-speech preview.",
-      "localModelsByLanguage": "Local models by language",
-      "localModelsHint": "🔊/🎧 means local models are ready for that language; other languages use the online engine (network required)"
+      "currentLanguage": "Ngôn ngữ hiện tại",
+      "preview": "Xem trước",
+      "previewButton": "Phát mẫu",
+      "previewing": "Đang phát…",
+      "previewFailed": "Xem trước thất bại. Hãy kiểm tra cấu hình mô hình giọng nói",
+      "previewFallbackText": "Xin chào, đây là bản xem trước chuyển văn bản thành giọng nói.",
+      "localModelsByLanguage": "Mô hình cục bộ theo ngôn ngữ",
+      "localModelsHint": "🔊/🎧 có nghĩa là mô hình cục bộ đã sẵn sàng cho ngôn ngữ đó; các ngôn ngữ khác dùng engine trực tuyến (cần mạng)"
     },
     "oauth": {
       "title": "Quick Login",
