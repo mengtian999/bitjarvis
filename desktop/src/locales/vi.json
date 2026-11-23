@@ -3451,18 +3451,18 @@
       "submitted": "Đã gửi {count} yêu cầu tạo ảnh; kết quả sẽ hiện trên thẻ bên dưới khi hoàn tất."
     },
     "generateVideo": {
-      "description": "Generate videos from text descriptions. Non-blocking: returns immediately after submission, displays automatically when complete.",
-      "promptDesc": "Video description (Chinese or English)",
-      "imageDesc": "Reference image for image-to-video. Prefer a current-session object like { kind: \"session_file\", fileId }.",
-      "durationDesc": "Video duration 4-15 seconds (default 5)",
-      "ratioDesc": "Aspect ratio: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9",
-      "modelDesc": "Model ID or short name. Omit for ordinary generation so the configured default model is used; only set when the user explicitly names a model or an authorized override is needed",
-      "providerDesc": "Specify provider (optional). Omit for ordinary generation so the configured default provider is used; only set when the user explicitly names a provider or authorizes an override",
-      "notInitialized": "Video generation plugin not initialized",
-      "noProvider": "No available video generation provider",
-      "submitFailed": "Video submission failed: {error}",
-      "submitFailedUnknown": "Video submission failed: unknown error",
-      "submitted": "Video generation submitted; result will appear in the card below when complete."
+      "description": "Tạo video từ mô tả văn bản. Không chặn: trả về ngay sau khi gửi, hiển thị tự động khi hoàn tất.",
+      "promptDesc": "Mô tả video (tiếng Trung hoặc tiếng Anh)",
+      "imageDesc": "Ảnh tham chiếu cho ảnh-đến-video. Ưu tiên đối tượng phiên hiện tại như { kind: \"session_file\", fileId }.",
+      "durationDesc": "Thời lượng video 4-15 giây (mặc định 5)",
+      "ratioDesc": "Tỷ lệ khung hình: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9",
+      "modelDesc": "Model ID hoặc tên ngắn. Bỏ trống khi tạo thông thường để dùng model mặc định đã cấu hình; chỉ đặt khi người dùng nêu rõ model hoặc cần ghi đè được ủy quyền",
+      "providerDesc": "Chỉ định nhà cung cấp (tuỳ chọn). Bỏ trống khi tạo thông thường để dùng nhà cung cấp mặc định đã cấu hình; chỉ đặt khi người dùng nêu rõ nhà cung cấp hoặc ủy quyền ghi đè",
+      "notInitialized": "Chưa khởi tạo plugin tạo video",
+      "noProvider": "Không có nhà cung cấp tạo video khả dụng",
+      "submitFailed": "Gửi video thất bại: {error}",
+      "submitFailedUnknown": "Gửi video thất bại: lỗi không xác định",
+      "submitted": "Đã gửi tạo video; kết quả sẽ hiện trên thẻ bên dưới khi hoàn tất."
     },
     "getCoverStyleGuide": {
       "description": "When the user wants to generate, replace, or optimize a cover/header image for a Markdown document, call this tool first to read Jarvis's cover aesthetic guidelines; then write an image prompt or select an image based on the article content.",
@@ -3492,18 +3492,18 @@
       "failed": "Failed to apply cover: {error}"
     },
     "createCover": {
-      "description": "Apply an existing image as a Markdown Notion-like cover. To generate a new cover, first call beautify_get-cover-style-guide, then call the image generation tool to prepare the image, and finally use this tool to write it into the Markdown.",
-      "targetFilePathDesc": "Absolute path to the Markdown file. Confirm with the user first if the path is uncertain.",
-      "filePathDesc": "Compatibility alias for targetFilePath.",
-      "generatedFilePathDesc": "Absolute path to an existing image, which can come from image generation tools, built-in covers, or user local images.",
-      "imageFilePathDesc": "Compatibility alias for generatedFilePath.",
-      "pixelWidthDesc": "Image pixel width, optional; the tool will try to read it from the image header if not provided.",
-      "pixelHeightDesc": "Image pixel height, optional; the tool will try to read it from the image header if not provided.",
-      "targetFilePathRequired": "An explicit absolute path to a Markdown file is required; if initiated from a regular chat, please confirm the target file path first.",
-      "mustBeMarkdown": "Target file must be a .md Markdown file.",
-      "generatedFilePathRequired": "An absolute path to an existing image (generatedFilePath) is required. Please call media_generate-image first and wait for the task to complete, or select a built-in/local image, then pass the image filePath to this tool.",
-      "applied": "Image applied as Markdown cover and written to frontmatter.",
-      "failed": "Failed to apply cover: {error}"
+      "description": "Áp dụng một ảnh có sẵn làm bìa kiểu Notion cho Markdown. Để tạo bìa mới, hãy gọi beautify_get-cover-style-guide trước, sau đó dùng công cụ tạo ảnh để chuẩn bị ảnh, và cuối cùng dùng công cụ này để ghi vào Markdown.",
+      "targetFilePathDesc": "Đường dẫn tuyệt đối đến tệp Markdown. Nếu đường dẫn không chắc chắn, hãy xác nhận với người dùng trước.",
+      "filePathDesc": "Alias tương thích cho targetFilePath.",
+      "generatedFilePathDesc": "Đường dẫn tuyệt đối đến một ảnh có sẵn, có thể đến từ công cụ tạo ảnh, bìa tích hợp hoặc ảnh cục bộ của người dùng.",
+      "imageFilePathDesc": "Alias tương thích cho generatedFilePath.",
+      "pixelWidthDesc": "Chiều rộng pixel của ảnh, tuỳ chọn; công cụ sẽ cố đọc từ tiêu đề ảnh nếu không được cung cấp.",
+      "pixelHeightDesc": "Chiều cao pixel của ảnh, tuỳ chọn; công cụ sẽ cố đọc từ tiêu đề ảnh nếu không được cung cấp.",
+      "targetFilePathRequired": "Cần đường dẫn tuyệt đối rõ ràng đến tệp Markdown; nếu khởi động từ hội thoại thường, vui lòng xác nhận đường dẫn tệp đích trước.",
+      "mustBeMarkdown": "Tệp đích phải là tệp Markdown .md.",
+      "generatedFilePathRequired": "Cần đường dẫn tuyệt đối đến một ảnh có sẵn (generatedFilePath). Vui lòng gọi media_generate-image trước và chờ tác vụ hoàn tất, hoặc chọn ảnh tích hợp/cục bộ, rồi truyền filePath ảnh này cho công cụ.",
+      "applied": "Đã áp dụng ảnh làm bìa Markdown và ghi vào frontmatter.",
+      "failed": "Áp dụng bìa thất bại: {error}"
     },
     "listCapabilities": {
       "description": "List the aesthetic enhancement capabilities currently supported by the Beautify tool.",
