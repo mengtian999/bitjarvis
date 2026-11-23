@@ -1569,22 +1569,22 @@
       "addPlaceholder": "Add a pinned memory..."
     },
     "experience": {
-      "title": "Experience",
-      "hint": "Lessons the agent has learned, organized by category. The agent checks relevant experience before starting work",
-      "toggleLabel": "Enable experience",
-      "toggleHint": "Off by default. When enabled, the assistant automatically summarizes work lessons and keeps growing, but this can pollute context.",
-      "paused": "Experience is paused. Existing entries are kept, but the assistant cannot read or record them.",
-      "empty": "No experience yet",
-      "edit": "Edit",
-      "deleteCategory": "Delete category"
+      "title": "ניסיון",
+      "hint": "סדרות שהסוכן למד, מיונות לפי קטגוריה. הסוכן בודק ניסיון רלוונטי לפני תחילת העבודה",
+      "toggleLabel": "הפעלת ניסיון",
+      "toggleHint": "כבוי כברירת מחדל. בעת ההפעלה, העוזר מסכם אוטומטית סדרות עבודה וממשיך לגדול, אך הדבר עלול ללכלך את ההקשר.",
+      "paused": "הניסיון מופסק. הקריאות הקיימות נשמרות, אך העוזר אינו יכול לקרות אותן או להקליט אותן.",
+      "empty": "עוד אין ניסיון",
+      "edit": "עריכה",
+      "deleteCategory": "מחיקת קטגוריה"
     },
     "search": {
-      "verify": "Verify",
-      "verifying": "Verifying...",
-      "verified": "Verified & saved ✿",
-      "verifyFailed": "Verification failed",
-      "noProvider": "Please select a search engine first",
-      "noKey": "Please enter an API Key first"
+      "verify": "אימות",
+      "verifying": "מתאים…",
+      "verified": "מתאים ושנשמר ✿",
+      "verifyFailed": "האימות נכשל",
+      "noProvider": "יש קודם לבחור מנוע חיפוש",
+      "noKey": "יש קודם להזין API Key"
     },
     "work": {
       "title": "Patrol",
@@ -2089,13 +2089,13 @@
   "cover": {
     "make": "הוספת תמונת שער",
     "agentGenerate": {
-      "beautifyDisabled": "הפעל את 小花美术 בהגדרות הכלים של הסוכן הראשי קודם.",
-      "defaultModelMissing": "קבע קודם מודל תמונות ברירת מחדל בהגדרות.",
-      "defaultModelInvalid": "מודל ברירת המחדל לתמונות אינו זמין. הגדר אותו מחדש בהגדרות.",
-      "imageGenUnavailable": "כלי יצירת התמונות מנוטרל. הפעל אותו בהגדרות קודם.",
-      "agentUnavailable": "הסוכן הראשי אינו זמין כרגע, לכן אי אפשר להתחיל את יצירת הסוכן.",
-      "disabled": "יצירת סוכן אינה זמינה כעת.",
-      "label": "יצירת סוכן"
+      "beautifyDisabled": "יש קודם להפעיל את 小花美术 בהגדרות הכלים של הסוכן הראשי.",
+      "defaultModelMissing": "יש קודם להגדיר מודל תמונה כברירת מחדל בהגדרות.",
+      "defaultModelInvalid": "מודל התמונה כברירת מחדל אינו זמין. יש להגדיר אותו מחדש בהגדרות.",
+      "imageGenUnavailable": "כלי יצירת התמונות כבוי. יש קודם להפעילו בהגדרות.",
+      "agentUnavailable": "הסוכן הראשי אינו זמין באופן זמני, ולכן לא ניתן להשקיע יצירה באמצעות Agent.",
+      "disabled": "יצירת Agent אינה זמינה כעת.",
+      "label": "יצירת Agent"
     },
     "gallery": {
       "title": "גלריית Jarvis",
@@ -2103,12 +2103,12 @@
       "close": "סגירת גלריית Jarvis"
     },
     "notice": {
-      "taskCreated": "משימת רקע השער נוצרה.",
-      "generateFailed": "יצירת השער נכשלה: {error}",
-      "applySuccess": "התמונה שהועלתה הוחלה כשער.",
-      "applySuccessGallery": "הוחל \"{title}\" כשער.",
-      "applyFailed": "החלת השער נכשלה: {error}",
-      "selectImageFile": "נא לבחור קובץ תמונה עבור השער.",
+      "taskCreated": "משימת רקע לכיסוי נוצרה.",
+      "generateFailed": "יצירת הכיסוי נכשלה: {error}",
+      "applySuccess": "התמונה שהועלתה הופעלה ככיסוי.",
+      "applySuccessGallery": "\"{title}\" הופעל ככיסוי.",
+      "applyFailed": "הפעלת הכיסוי נכשלה: {error}",
+      "selectImageFile": "יש לבחור קובץ תמונה לכיסוי.",
       "readImageFailed": "קריאת התמונה נכשלה."
     }
   },
@@ -2834,19 +2834,19 @@
     "fileSummaryHeader": "קבצי�ים מיוצרים:",
     "interlude": {
       "subagent": {
-        "success": "{receiver} received a reply from {source}",
-        "failed": "{receiver} received a reply from {source}",
-        "aborted": "{receiver} received a reply from {source}"
+        "success": "{receiver} קיבל תשובה מ-{source}",
+        "failed": "{receiver} קיבל תשובה מ-{source}",
+        "aborted": "{receiver} קיבל תשובה מ-{source}"
       },
       "workflow": {
-        "success": "{receiver} received results from {source} workflow",
-        "failed": "{receiver} received results from {source} workflow",
-        "aborted": "{receiver} received results from {source} workflow"
+        "success": "{receiver} קיבל תוצאות מזרימת העבודה {source}",
+        "failed": "{receiver} קיבל תוצאות מזרימת העבודה {source}",
+        "aborted": "{receiver} קיבל תוצאות מזרימת העבודה {source}"
       },
       "tool": {
-        "success": "{receiver} received results from {source} tool",
-        "failed": "{receiver} received results from {source} tool",
-        "aborted": "{receiver} received results from {source} tool"
+        "success": "{receiver} קיבל תוצאות מהכלי {source}",
+        "failed": "{receiver} קיבל תוצאות מהכלי {source}",
+        "aborted": "{receiver} קיבל תוצאות מהכלי {source}"
       }
     },
     "mediaNoDisplayableFiles": "Generation result has no displayable files"
@@ -3327,12 +3327,12 @@
       "typeShort": "סוג"
     },
     "filter": {
-      "label": "Filter",
-      "images": "Images",
-      "text": "Text",
-      "videos": "Videos",
-      "clear": "Clear filter",
-      "activeShort": "{count} types"
+      "label": "סינון",
+      "images": "תמונות",
+      "text": "טקסט",
+      "videos": "וידאו",
+      "clear": "ניקוי הסינון",
+      "activeShort": "{count} סוגים"
     },
     "search": {
       "placeholder": "Search workspace",
@@ -3543,15 +3543,15 @@
       "submitted": "שולחה יצירת וידאו; התוצאה תופיע בכרטיס שמתחת עם השלמה."
     },
     "getCoverStyleGuide": {
-      "description": "When the user wants to generate, replace, or optimize a cover/header image for a Markdown document, call this tool first to read Jarvis's cover aesthetic guidelines; then write an image prompt or select an image based on the article content.",
-      "themeToneDesc": "Current UI theme brightness; pass light when unsure.",
-      "userGuidanceDesc": "Additional style direction from the user, optional.",
+      "description": "כאשר המשתמש רוצה ליצור, להחליף או לשפר תמונת כיסוי/ראש דף למסמך Markdown, יש קודם לבצע קריאה לכלי הזה כדי לקרות את הנחיות האסתטיקה של כיסויי Jarvis; ואז לכתוב prompt לתמונה או לבחור תמונה בהתבסס על תוכן המאמר.",
+      "themeToneDesc": "בהירות הנושא הנוכחי; אם לא בטוח, יש להעביר light.",
+      "userGuidanceDesc": "הנחיות סגנון נוספות מהמשתמש, רשות.",
       "workflow": {
-        "step1": "Confirm target Markdown path",
-        "step2": "Call beautify_get-cover-style-guide",
-        "step3": "Read the article and write an image prompt or select an image per the style guide",
-        "step4": "Prepare existing images",
-        "step5": "Call beautify_create-cover to apply the image"
+        "step1": "אישור נתיב Markdown היעד",
+        "step2": "ביצוע קריאה ל-beautify_get-cover-style-guide",
+        "step3": "קריאת המאמר וכתבת prompt לתמונה או בחירת תמונה לפי הנחיות הסגנון",
+        "step4": "הכנת תמונות קיימות",
+        "step5": "ביצוע קריאה ל-beautify_create-cover להפעלת התמונה"
       }
     },
     "getHtmlStyleGuide": {
