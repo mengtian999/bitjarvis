@@ -2719,20 +2719,20 @@
   "yuan": {
     "types": {
       "jarvis": {
-        "label": "Balanced assistant",
+        "label": "संतुलित सहायक",
         "avatar": "Jarvis.png"
       },
       "butter": {
-        "label": "More expressive",
+        "label": "अधिक अभिव्यक्तिशील",
         "avatar": "Butter.png"
       },
       "ming": {
-        "label": "More dependable",
+        "label": "अधिक भरोसेमंद",
         "avatar": "Ming.png"
       },
       "kong": {
-        "label": "No divergent-thinking module (such as MOOD) — the same experience as ordinary agents.",
-        "shortLabel": "No thinking block; answers directly.",
+        "label": "कोई divergent-thinking module नहीं (जैसे MOOD) — साधारण agents जैसा ही अनुभव।",
+        "shortLabel": "कोई thinking block नहीं; सीधे उत्तर।",
         "avatar": "Kong.png"
       }
     },
@@ -2921,32 +2921,32 @@
       "failed": "🔧 {name} का काम प्लान से अलग चला"
     },
     "checkDeferred": {
-      "storeNotInitialized": "Deferred task store not initialized.",
-      "noActiveSession": "No active session.",
-      "noTasks": "No background tasks in current conversation{qualifier}.",
+      "storeNotInitialized": "Deferred task store initialize नहीं हुआ।",
+      "noActiveSession": "कोई active session नहीं।",
+      "noTasks": "वर्तमान conversation में कोई background task नहीं{qualifier}।",
       "noTasksQualifier": " (status: {status})"
     },
     "loopControl": {
-      "serviceUnavailable": "Loop service is not available.",
-      "noActiveSession": "No active session.",
-      "noActiveLoop": "No active loop in this session. Start one with /loop <task>.",
-      "delayRequired": "delay_seconds is required for action=schedule.",
-      "scheduled": "Wakeup scheduled in {seconds}s (fires at {wakeAt}). It replaces any previous alarm.",
-      "completed": "Loop completed and closed."
+      "serviceUnavailable": "Loop service उपलब्ध नहीं है।",
+      "noActiveSession": "कोई active session नहीं।",
+      "noActiveLoop": "इस session में कोई active loop नहीं। /loop <task> से एक शुरू करें।",
+      "delayRequired": "action=schedule के लिए delay_seconds आवश्यक है।",
+      "scheduled": "{seconds}s में wakeup schedule किया गया ({wakeAt} पर fire होगा)। यह पिछली अलार्म को बदलता है।",
+      "completed": "Loop पूर्ण और बंद कर दी गई।"
     },
     "workflow": {
-      "running": "🔄 {name} is orchestrating a workflow",
-      "done": "🔄 {name} finished orchestrating the workflow",
+      "running": "🔄 {name} workflow संयोजन कर रहा है",
+      "done": "🔄 {name} ने workflow संयोजन खत्म कर दिया",
       "failed": "🔄 वर्कफ़्लो पूर्ण नहीं हुआ",
-      "scriptInvalid": "Workflow script invalid: {message}",
-      "dispatched": "Workflow \"{summary}\" has been dispatched for background execution (task {taskId}). Results will automatically return to the conversation when complete.",
-      "syncComplete": "Workflow \"{name}\" complete, dispatched {count} agents.\n\nResult:\n{result}",
-      "executionFailed": "Workflow execution failed: {message}",
-      "resumeFromRunIdDesc": "runId (taskId) of a previous workflow, used for checkpoint resume: completed agent nodes whose prompt+opts are unchanged return cached results instantly, re-execution starts from the first changed position.",
-      "journalResuming": "Resuming from {count} cached entries"
+      "scriptInvalid": "Workflow script अमान्य: {message}",
+      "dispatched": "Workflow \"{summary}\" को background execution के लिए dispatch किया गया (task {taskId})। परिणाम पूर्ण होने पर स्वतः conversation में लौटेंगे।",
+      "syncComplete": "Workflow \"{name}\" पूर्ण, {count} agents dispatch किए।\n\nपरिणाम:\n{result}",
+      "executionFailed": "Workflow execution विफल: {message}",
+      "resumeFromRunIdDesc": "पिछले workflow का runId (taskId), checkpoint resume के लिए: prompt+opts बिना बदले पूर्ण किए गए agent nodes तुरंत cached results लौटाते हैं, re-execution पहले बदले हुए स्थान से शुरू होती है।",
+      "journalResuming": "{count} cached entries से resume हो रहा"
     },
     "installSkill": {
-      "safetyBlocked": "[Security Policy] Skill safety review failed. Installation blocked.\nReason: {reason}\n\nPlease inform the user that this skill did not pass the safety review and explain the specific reason. The user can disable safety review in settings (not recommended)."
+      "safetyBlocked": "[Security Policy] Skill safety review विफल। इंस्टॉलेशन ब्लॉक किया गया।\nकारण: {reason}\n\nकृपया उपयोगकर्ता को बताएं कि यह skill safety review नहीं पार कर सकी और विशिष्ट कारण समझाएं। उपयोगकर्ता settings में safety review बंद कर सकता है (अनुशंसित नहीं)।"
     },
     "file": {
       "running": "📄 फ़ाइल पर काम हो रहा है",
