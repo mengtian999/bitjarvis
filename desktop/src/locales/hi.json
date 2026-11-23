@@ -2759,156 +2759,156 @@
   },
   "tool": {
     "web_search": {
-      "running": "🌐 {name} is surfing the web",
-      "done": "🌐 {name} is back from surfing",
-      "failed": "🌐 {name} couldn't catch a wave"
+      "running": "🌐 {name} वेब पर घूम रहा है",
+      "done": "🌐 {name} घूमकर लौट आया",
+      "failed": "🌐 {name} ने लहर पकड़ नहीं सकी"
     },
     "web_fetch": {
-      "running": "📄 {name} is peeking at a webpage",
-      "done": "📄 {name} got it all",
-      "failed": "📄 {name} couldn't reach the page"
+      "running": "📄 {name} webpage पर नज़र डाल रहा है",
+      "done": "📄 {name} सब पकड़ गया",
+      "failed": "📄 {name} तक webpage नहीं पहुँच सका"
     },
     "search_memory": {
-      "running": "💭 {name} is trying to remember",
-      "done": "💭 {name} remembered!",
-      "failed": "💭 {name} can't seem to remember"
+      "running": "💭 {name} याद करने की कोशिश कर रहा है",
+      "done": "💭 {name} को याद आ गया!",
+      "failed": "💭 {name} को याद नहीं आ रहा"
     },
     "bash": {
-      "running": "💻 {name} is tiptoeing through your computer",
-      "done": "💻 {name} is done with the computer",
-      "failed": "💻 {name}'s computer didn't cooperate"
+      "running": "💻 {name} आपके computer पर धीरे-धीरे चल रहा है",
+      "done": "💻 {name} का computer का काम खत्म",
+      "failed": "💻 {name} का computer सहमत नहीं हुआ"
     },
     "read": {
-      "running": "📖 {name} is flipping through a file",
-      "done": "📖 {name} done flipping",
-      "failed": "📖 {name} found nothing there"
+      "running": "📖 {name} फ़ाइल पलट रहा है",
+      "done": "📖 {name} पलटकर खत्म",
+      "failed": "📖 {name} को वहां कुछ नहीं मिला"
     },
     "write": {
-      "running": "✏️ {name} is putting pen to paper",
-      "done": "✏️ {name} ink's down",
-      "failed": "✏️ {name} ran out of ink"
+      "running": "✏️ {name} कलम उठा रहा है",
+      "done": "✏️ {name} की स्याही सूख चुकी",
+      "failed": "✏️ {name} की स्याही खत्म हो गई"
     },
     "edit": {
-      "running": "✏️ {name} is making edits",
-      "done": "✏️ {name} all fixed up",
-      "failed": "✏️ {name} made a bit of a mess"
+      "running": "✏️ {name} edits कर रहा है",
+      "done": "✏️ {name} सब ठीक कर दिया",
+      "failed": "✏️ {name} ने थोड़ा बहाल मचा दिया"
     },
     "grep": {
-      "running": "🔍 {name} is rummaging through files",
-      "done": "🔍 {name} found something",
-      "failed": "🔍 {name} rummaged through everything, nope"
+      "running": "🔍 {name} फ़ाइलों में खोज रहा है",
+      "done": "🔍 {name} ने कुछ पा लिया",
+      "failed": "🔍 {name} ने सब देखा, कुछ नहीं"
     },
     "find": {
-      "running": "🔍 {name} is looking for files",
-      "done": "🔍 {name} found them",
-      "failed": "🔍 {name} searched high and low, nothing"
+      "running": "🔍 {name} फ़ाइलें ढूंढ रहा है",
+      "done": "🔍 {name} ने पा लीं",
+      "failed": "🔍 {name} ने ऊपर-नीचे खोजा, कुछ नहीं"
     },
     "ls": {
-      "running": "📂 {name} is peeking inside a folder",
-      "done": "📂 {name} all seen",
-      "failed": "📂 {name} couldn't open this folder"
+      "running": "📂 {name} folder के अंदर झांक रहा है",
+      "done": "📂 {name} सब देख लिया",
+      "failed": "📂 {name} ने यह folder नहीं खोल पाया"
     },
     "stage_files": {
-      "running": "📎 Getting the file ready",
-      "done": "📎 File is ready",
-      "failed": "📎 The file wasn't ready"
+      "running": "📎 फ़ाइल तैयार की जा रही है",
+      "done": "📎 फ़ाइल तैयार है",
+      "failed": "📎 फ़ाइल तैयार नहीं हुई"
     },
     "browser": {
-      "running": "🌐 {name} is browsing the web",
-      "done": "🌐 {name} done with the browser",
-      "failed": "🌐 {name}'s browser wouldn't cooperate"
+      "running": "🌐 {name} वेब पर ब्राउज़ कर रहा है",
+      "done": "🌐 {name} का browser का काम खत्म",
+      "failed": "🌐 {name} का browser सहमत नहीं हुआ"
     },
     "subagent": {
-      "running": "🧭 The subagent is working",
-      "done": "🧭 The subagent finished",
-      "failed": "🧭 The subagent didn't finish"
+      "running": "🧭 Subagent काम में लगा है",
+      "done": "🧭 Subagent का काम खत्म",
+      "failed": "🧭 Subagent का काम पूरा नहीं हुआ"
     },
     "check_pending_tasks": {
-      "running": "📋 Checking on the background tasks",
-      "done": "📋 Caught up on the background tasks",
-      "failed": "📋 The background tasks wouldn't report"
+      "running": "📋 बैकग्राउंड कार्यों की जाँच हो रही है",
+      "done": "📋 बैकग्राउंड कार्यों की जानकारी मिल गई",
+      "failed": "📋 बैकग्राउंड कार्यों ने रिपोर्ट नहीं दी"
     },
     "notify": {
-      "running": "🔔 {name} is sending a notification",
-      "done": "🔔 {name} sent the notification",
-      "failed": "🔔 The notification didn't go through"
+      "running": "🔔 {name} notification भेज रहा है",
+      "done": "🔔 {name} ने notification भेज दिया",
+      "failed": "🔔 notification नहीं पहुँचा"
     },
     "create_artifact": {
-      "running": "🖼️ {name} is making an image",
-      "done": "🖼️ {name} finished the image",
-      "failed": "🖼️ The image didn't come out"
+      "running": "🖼️ {name} image बना रहा है",
+      "done": "🖼️ {name} का image तैयार",
+      "failed": "🖼️ image नहीं बन पाया"
     },
     "dm": {
-      "running": "✉️ {name} is sending a DM",
-      "done": "✉️ {name} sent the DM",
-      "failed": "✉️ The DM didn't go through"
+      "running": "✉️ {name} DM भेज रहा है",
+      "done": "✉️ {name} ने DM भेज दी",
+      "failed": "✉️ DM नहीं पहुँची"
     },
     "channel": {
-      "running": "📢 {name} is posting to the channel",
-      "done": "📢 {name} posted to the channel",
-      "failed": "📢 The message didn't reach the channel",
+      "running": "📢 {name} channel पर पोस्ट कर रहा है",
+      "done": "📢 {name} ने channel पर पोस्ट कर दी",
+      "failed": "📢 संदेश channel तक नहीं पहुँचा",
       "heading": "# Channels",
       "ambiguousName": "Channel name \"{name}\" is not unique. Please use a channel ID instead: {choices}"
     },
     "install_skill": {
-      "running": "📥 {name} is installing a skill",
-      "done": "📥 {name} installed the skill",
-      "failed": "📥 The skill didn't install"
+      "running": "📥 {name} skill इंस्टॉल कर रहा है",
+      "done": "📥 {name} ने skill इंस्टॉल कर ली",
+      "failed": "📥 skill इंस्टॉल नहीं हुई"
     },
     "update_settings": {
-      "running": "⚙️ {name} is changing settings",
-      "done": "⚙️ {name} changed the settings",
-      "failed": "⚙️ The settings didn't change"
+      "running": "⚙️ {name} settings बदल रहा है",
+      "done": "⚙️ {name} ने settings बदल दीं",
+      "failed": "⚙️ settings नहीं बदलीं"
     },
     "automation": {
-      "running": "🤖 {name} is setting up an automation",
-      "done": "🤖 {name} set up the automation",
-      "failed": "🤖 The automation didn't get set up"
+      "running": "🤖 {name} automation सेटअप कर रहा है",
+      "done": "🤖 {name} ने automation सेटअप कर ली",
+      "failed": "🤖 automation सेटअप नहीं हुई"
     },
     "computer": {
-      "running": "🖥️ {name} is driving the computer",
-      "done": "🖥️ {name} finished on the computer",
-      "failed": "🖥️ The computer wouldn't cooperate"
+      "running": "🖥️ {name} computer चला रहा है",
+      "done": "🖥️ {name} का computer का काम खत्म",
+      "failed": "🖥️ computer सहमत नहीं हुआ"
     },
     "terminal": {
-      "running": "💻 {name} is typing commands",
-      "done": "💻 {name} finished typing commands",
-      "failed": "💻 The command didn't run"
+      "running": "💻 {name} कमांड टाइप कर रहा है",
+      "done": "💻 {name} ने कमांड टाइप खत्म कीं",
+      "failed": "💻 कमांड नहीं चली"
     },
     "current_status": {
-      "running": "🕐 Checking what's going on",
-      "done": "🕐 Got the lay of the land",
-      "failed": "🕐 Couldn't tell what's going on"
+      "running": "🕐 देखा जा रहा है कि क्या चल रहा है",
+      "done": "🕐 हालात पकड़ लिए",
+      "failed": "🕐 समझ नहीं आया कि क्या चल रहा है"
     },
     "pin_memory": {
-      "running": "📌 {name} is committing this to memory",
-      "done": "📌 {name} committed this to memory",
-      "failed": "📌 {name} couldn't hold on to it"
+      "running": "📌 {name} इसे memory में दबोड़ रहा है",
+      "done": "📌 {name} ने इसे memory में दबोड़ दिया",
+      "failed": "📌 {name} इसे पकड़ नहीं पाया"
     },
     "unpin_memory": {
-      "running": "📌 {name} is letting this go",
-      "done": "📌 {name} is no longer holding on to this",
-      "failed": "📌 {name} couldn't let it go"
+      "running": "📌 {name} इसे छोड़ रहा है",
+      "done": "📌 {name} अब इसे पकड़े नहीं रख रहा",
+      "failed": "📌 {name} इसे छोड़ नहीं पाया"
     },
     "recall_experience": {
-      "running": "🧠 Flipping through past notes",
-      "done": "🧠 Found something in the notes",
-      "failed": "🧠 Nothing relevant in the notes"
+      "running": "🧠 पुरानी notes पलटी जा रही हैं",
+      "done": "🧠 notes में कुछ मिला",
+      "failed": "🧠 notes में कुछ related नहीं"
     },
     "record_experience": {
-      "running": "🧠 {name} is writing this one down",
-      "done": "🧠 {name} wrote this one down",
-      "failed": "🧠 The note didn't get saved"
+      "running": "🧠 {name} इसे note कर रहा है",
+      "done": "🧠 {name} ने इसे note कर लिया",
+      "failed": "🧠 note सेव नहीं हुआ"
     },
     "session_folders": {
-      "running": "📁 {name} is adjusting folder access",
-      "done": "📁 {name} adjusted folder access",
-      "failed": "📁 Folder access didn't change"
+      "running": "📁 {name} folder access समायोजित कर रहा है",
+      "done": "📁 {name} ने folder access समायोजित कर ली",
+      "failed": "📁 folder access नहीं बदली"
     },
     "stop_task": {
-      "running": "🛑 {name} is calling off a background task",
-      "done": "🛑 {name} called off the background task",
-      "failed": "🛑 The background task wouldn't stop"
+      "running": "🛑 {name} बैकग्राउंड कार्य को रोकने का आदेश दे रहा है",
+      "done": "🛑 {name} ने बैकग्राउंड कार्य रोक दिया",
+      "failed": "🛑 बैकग्राउंड कार्य रुका नहीं"
     },
     "todo_write": {
       "running": "📝 {name} चेकलिस्ट लिख रहा है",
