@@ -1619,7 +1619,7 @@
       "agentDeskSection": "एजेंšट डे�स्�क सेटिंग्स"
     },
     "toolCaps": {
-      "title": "Skill Installation Permissions"
+      "title": "कौशल इंस्टॉलेशन अनुमतियाँ"
     },
     "skills": {
       "title": "स्कील",
@@ -2379,8 +2379,8 @@
   },
   "cron": {
     "weekPrefix": "",
-    "typeAt": "Once",
-    "typeEvery": "Interval",
+    "typeAt": "एक बार",
+    "typeEvery": "अंतराल",
     "typeCron": "निर्धारित",
     "confirm": {
       "approve": "पुष्टि करें",
@@ -3080,31 +3080,31 @@
     }
   },
   "activity": {
-    "title": "Activity",
-    "empty": "No activity yet. Patrol runs and scheduled tasks will appear here.",
-    "back": "Back",
-    "heartbeat": "Routine patrol",
-    "subagent": "Sub-agent task",
-    "cron": "Scheduled task",
-    "automationRuns": "Custom automations",
-    "patrolRuns": "Patrols",
-    "otherRuns": "Other background work",
-    "agentTabs": "Filter activity by Agent",
-    "previousAgent": "Show previous Agents",
-    "nextAgent": "Show more Agents",
-    "categoryTabs": "Filter by activity type",
-    "emptyForCategory": "No activity in this category yet.",
-    "patrolDone": "Patrol completed",
-    "cronDone": "Scheduled task completed",
-    "error": "Execution error",
-    "viewSession": "Expand run",
-    "expand": "Expand run",
-    "collapse": "Collapse run",
-    "loadingSession": "Loading this background session...",
-    "sessionLoadFailed": "This background session cannot be loaded right now.",
-    "noSessionMessages": "No messages to show for this background session.",
-    "duration": "Took {text}",
-    "promote": "Keep as chat"
+    "title": "गतिविधि",
+    "empty": "अभी कोई गतिविधि नहीं। पैट्रोल चलाएँ और निर्धारित कार्य यहाँ दिखाई देंगे।",
+    "back": "वापस",
+    "heartbeat": "नियमित पैट्रोल",
+    "subagent": "सब-एजेंट कार्य",
+    "cron": "निर्धारित कार्य",
+    "automationRuns": "कस्टम ऑटोमेशन",
+    "patrolRuns": "पैट्रोल",
+    "otherRuns": "अन्य बैकग्राउंड कार्य",
+    "agentTabs": "एजेंट अनुसार गतिविधि फ़िल्टर करें",
+    "previousAgent": "पिछले एजेंट दिखाएँ",
+    "nextAgent": "और एजेंट दिखाएँ",
+    "categoryTabs": "गतिविधि प्रकार अनुसार फ़िल्टर",
+    "emptyForCategory": "इस श्रेणी में अभी कोई गतिविधि नहीं।",
+    "patrolDone": "पैट्रोल पूर्ण",
+    "cronDone": "निर्धारित कार्य पूर्ण",
+    "error": "संचालन त्रुटि",
+    "viewSession": "चलाना विस्तारित करें",
+    "expand": "चलाना विस्तारित करें",
+    "collapse": "चलाना सिकोड़ें",
+    "loadingSession": "यह बैकग्राउंड सत्र लोड हो रहा है...",
+    "sessionLoadFailed": "यह बैकग्राउंड सत्र अभी लोड नहीं हो सकता।",
+    "noSessionMessages": "इस बैकग्राउंड सत्र के लिए कोई संदेश नहीं।",
+    "duration": "लगा {text}",
+    "promote": "बातचीत के रूप में रखें"
   },
   "ctx": {
     "cut": "Cut",
@@ -3131,8 +3131,8 @@
       "title": "Activity"
     },
     "todo": {
-      "title": "Progress",
-      "waitForOutput": "Wait for output to finish"
+      "title": "प्रगति",
+      "waitForOutput": "आउटपुट समाप्त होने की प्रतीक्षा करें"
     },
     "subagent": {
       "title": "Sub-agents"
@@ -3187,8 +3187,8 @@
       }
     },
     "jian": {
-      "collapse": "Collapse Jian",
-      "expand": "Expand Jian"
+      "collapse": "Jian सिकोड़ें",
+      "expand": "Jian विस्तारित करें"
     }
   },
   "desk": {
@@ -3348,8 +3348,8 @@
       "repairArtifactsUnavailable": "अभी संघटकों की मरम्मत नहीं की जा सकती: {reason}"
     },
     "notification": {
-      "ready": "Notifications enabled",
-      "componentQuarantined": "A component was automatically rolled back to the previous version; functionality is unaffected"
+      "ready": "सूचनाएँ सक्षम",
+      "componentQuarantined": "एक घटक स्वतः पिछली संस्करण पर लौटाया गया; कार्यप्रणाली प्रभावित नहीं हुई"
     }
   },
   "devtools": {
