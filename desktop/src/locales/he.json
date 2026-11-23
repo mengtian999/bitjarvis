@@ -1361,26 +1361,26 @@
       "sherpaModelBusy": "הורדה אחרת בתהליך"
     },
     "voice": {
-      "language": "Voice language",
-      "languageHint": "Global default across five languages (Simplified Chinese, Traditional Chinese, Japanese, Korean, English): drives the TTS voice, speech recognition language, and local model selection. Defaults to the interface language.",
-      "languageLabel": "Voice language",
+      "language": "שפת הקול",
+      "languageHint": "ברירת מחדל גלובלית עבור חמש שפות (סינית פשטית, סינית מסורתית, יפנית, קוריאנית, אנגלית): מנחה את קול ה-TTS, את שפת הזיהוי הקולי ואת בחירת המודל המקומי. כברירת מחדל — שפת הממשק.",
+      "languageLabel": "שפת הקול",
       "languages": {
-        "zh-CN": "Simplified Chinese",
-        "zh-TW": "Traditional Chinese",
-        "ja": "Japanese",
-        "ko": "Korean",
+        "zh-CN": "简体中文",
+        "zh-TW": "繁體中文",
+        "ja": "日本語",
+        "ko": "한국어",
         "en": "English",
-        "fr": "French",
-        "de": "German"
+        "fr": "Français",
+        "de": "Deutsch"
       },
-      "currentLanguage": "Current language",
-      "preview": "Preview",
-      "previewButton": "Play sample",
-      "previewing": "Playing…",
-      "previewFailed": "Preview failed. Check the speech model configuration",
-      "previewFallbackText": "Hello, this is a text-to-speech preview.",
-      "localModelsByLanguage": "Local models by language",
-      "localModelsHint": "🔊/🎧 means local models are ready for that language; other languages use the online engine (network required)"
+      "currentLanguage": "השפה הנוכחית",
+      "preview": "תצוגה מקדימה",
+      "previewButton": "הפעלת דוגמה",
+      "previewing": "מפעיל…",
+      "previewFailed": "התצוגה המקדימה נכשלה. יש לבדוק את התצורה של מודל הקול",
+      "previewFallbackText": "שלום, זו תצוגה מקדימה של הפיכת טקסט לקול.",
+      "localModelsByLanguage": "מודלים מקומיים לפי שפה",
+      "localModelsHint": "🔊/🎧 משמעותו שיש מודלים מקומיים מוכנים לשפה זו; בשפות אחרות מופעל המנוע המקוון (נדרשת רשת)"
     },
     "oauth": {
       "title": "Quick Login",
