@@ -1569,22 +1569,22 @@
       "addPlaceholder": "Add a pinned memory..."
     },
     "experience": {
-      "title": "Experience",
-      "hint": "Lessons the agent has learned, organized by category. The agent checks relevant experience before starting work",
-      "toggleLabel": "Enable experience",
-      "toggleHint": "Off by default. When enabled, the assistant automatically summarizes work lessons and keeps growing, but this can pollute context.",
-      "paused": "Experience is paused. Existing entries are kept, but the assistant cannot read or record them.",
-      "empty": "No experience yet",
-      "edit": "Edit",
-      "deleteCategory": "Delete category"
+      "title": "अनुभव",
+      "hint": "एजेंट द्वारा सीखे गए पाठ, श्रेणी अनुसार व्यवस्थित। एजेंट कार्य शुरू करने से पहले संबंधित अनुभव जांचता है",
+      "toggleLabel": "अनुभव सक्षम करें",
+      "toggleHint": "डिफ़ॉल्ट रूप से बंद। सक्षम होने पर, सहायक स्वतः कार्य पाठों का सारांश बनाता है और बढ़ता रहता है, लेकिन इससे context प्रदूषित हो सकता है।",
+      "paused": "अनुभव रुका हुआ है। मौजूदा प्रविष्टियाँ रखी जाती हैं, लेकिन सहायक उन्हें पढ़ या दर्ज नहीं कर सकता।",
+      "empty": "अभी तक कोई अनुभव नहीं",
+      "edit": "संपादित करें",
+      "deleteCategory": "श्रेणी हटाएँ"
     },
     "search": {
-      "verify": "Verify",
-      "verifying": "Verifying...",
-      "verified": "Verified & saved ✿",
-      "verifyFailed": "Verification failed",
-      "noProvider": "Please select a search engine first",
-      "noKey": "Please enter an API Key first"
+      "verify": "पुष्टि करें",
+      "verifying": "पुष्टि हो रही है…",
+      "verified": "पुष्टि और सहेजा गया ✿",
+      "verifyFailed": "पुष्टि विफल",
+      "noProvider": "कृपया पहले सर्च इंजन चुनें",
+      "noKey": "कृपया पहले API Key दर्ज करें"
     },
     "work": {
       "title": "गस्ती",
@@ -2089,13 +2089,13 @@
   "cover": {
     "make": "Add cover",
     "agentGenerate": {
-      "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
-      "defaultModelMissing": "Configure a default image model in settings first.",
-      "defaultModelInvalid": "The default image model is unavailable. Reconfigure it in settings.",
-      "imageGenUnavailable": "The image generation tool is disabled. Enable it in settings first.",
-      "agentUnavailable": "The main agent is temporarily unavailable, so Agent generation can't start.",
-      "disabled": "Agent generation is currently unavailable.",
-      "label": "Agent generate"
+      "beautifyDisabled": "पहले मुख्य एजेंट की टूल सेटिंग में 小花美术 सक्षम करें।",
+      "defaultModelMissing": "पहले सेटिंग में डिफ़ॉल्ट image मॉडल कन्फ़िगर करें।",
+      "defaultModelInvalid": "डिफ़ॉल्ट image मॉडल उपलब्ध नहीं है। सेटिंग में दोबारा कन्फ़िगर करें।",
+      "imageGenUnavailable": "image जनरेशन टूल बंद है। पहले सेटिंग में सक्षम करें।",
+      "agentUnavailable": "मुख्य एजेंट अस्थायी रूप से अनुपलब्ध है, इसलिए Agent जनरेशन शुरू नहीं हो सकता।",
+      "disabled": "Agent जनरेशन वर्तमान में अनुपलब्ध है।",
+      "label": "Agent जनरेट"
     },
     "gallery": {
       "title": "Jarvis Gallery",
@@ -2103,13 +2103,13 @@
       "close": "Close Jarvis Gallery"
     },
     "notice": {
-      "taskCreated": "Cover background task created.",
-      "generateFailed": "Cover generation failed: {error}",
-      "applySuccess": "Uploaded image applied as cover.",
-      "applySuccessGallery": "Applied \"{title}\" as cover.",
-      "applyFailed": "Failed to apply cover: {error}",
-      "selectImageFile": "Please choose an image file for the cover.",
-      "readImageFailed": "Failed to read the image."
+      "taskCreated": "cover बैकग्राउंड कार्य बनाया गया।",
+      "generateFailed": "cover जनरेशन विफल: {error}",
+      "applySuccess": "अपलोड किया गया चित्र cover के रूप में लागू किया गया।",
+      "applySuccessGallery": "\"{title}\" को cover के रूप में लागू किया गया।",
+      "applyFailed": "cover लागू करना विफल: {error}",
+      "selectImageFile": "कृपया cover के लिए image फ़ाइल चुनें।",
+      "readImageFailed": "चित्र पढ़ना विफल रहा।"
     }
   },
   "channel": {
@@ -3249,12 +3249,12 @@
       "typeShort": "प्रकार"
     },
     "filter": {
-      "label": "Filter",
-      "images": "Images",
-      "text": "Text",
-      "videos": "Videos",
-      "clear": "Clear filter",
-      "activeShort": "{count} types"
+      "label": "फ़िल्टर",
+      "images": "चित्र",
+      "text": "पाठ",
+      "videos": "वीडियो",
+      "clear": "फ़िल्टर साफ़ करें",
+      "activeShort": "{count} प्रकार"
     },
     "search": {
       "placeholder": "Search workspace",
@@ -3465,15 +3465,15 @@
       "submitted": "वीडियो जनरेशन सबमिट किया गया; परिणाम पूर्ण होने पर नीचे कार्ड में दिखेगा।"
     },
     "getCoverStyleGuide": {
-      "description": "When the user wants to generate, replace, or optimize a cover/header image for a Markdown document, call this tool first to read Jarvis's cover aesthetic guidelines; then write an image prompt or select an image based on the article content.",
-      "themeToneDesc": "Current UI theme brightness; pass light when unsure.",
-      "userGuidanceDesc": "Additional style direction from the user, optional.",
+      "description": "जब उपयोगकर्ता किसी Markdown दस्तावेज़ के लिए cover/header चित्र बनाना, बदलना या बेहतर बनाना चाहता हो, तो पहले Jarvis के cover सौंदर्य दिशानिर्देश पढ़ने के लिए इस टूल का कॉल करें; फिर लेख सामग्री के आधार पर image prompt लिखें या चित्र चुनें।",
+      "themeToneDesc": "वर्तमान UI theme की रोशनी; अनिश्चित होने पर light पास करें।",
+      "userGuidanceDesc": "उपयोगकर्ता से अतिरिक्त शैली दिशा, वैकल्पिक।",
       "workflow": {
-        "step1": "Confirm target Markdown path",
-        "step2": "Call beautify_get-cover-style-guide",
-        "step3": "Read the article and write an image prompt or select an image per the style guide",
-        "step4": "Prepare existing images",
-        "step5": "Call beautify_create-cover to apply the image"
+        "step1": "लक्ष्य Markdown path की पुष्टि करें",
+        "step2": "beautify_get-cover-style-guide कॉल करें",
+        "step3": "लेख पढ़ें और style guide के अनुसार image prompt लिखें या चित्र चुनें",
+        "step4": "मौजूदा चित्र तैयार करें",
+        "step5": "चित्र लागू करने के लिए beautify_create-cover कॉल करें"
       }
     },
     "getHtmlStyleGuide": {
@@ -3768,19 +3768,19 @@
     },
     "interlude": {
       "subagent": {
-        "success": "{receiver} received a reply from {source}",
-        "failed": "{receiver} received a reply from {source}",
-        "aborted": "{receiver} received a reply from {source}"
+        "success": "{receiver} ने {source} से जवाब प्राप्त किया",
+        "failed": "{receiver} ने {source} से जवाब प्राप्त किया",
+        "aborted": "{receiver} ने {source} से जवाब प्राप्त किया"
       },
       "workflow": {
-        "success": "{receiver} received results from {source} workflow",
-        "failed": "{receiver} received results from {source} workflow",
-        "aborted": "{receiver} received results from {source} workflow"
+        "success": "{receiver} ने {source} वर्कफ़्लो से परिणाम प्राप्त किए",
+        "failed": "{receiver} ने {source} वर्कफ़्लो से परिणाम प्राप्त किए",
+        "aborted": "{receiver} ने {source} वर्कफ़्लो से परिणाम प्राप्त किए"
       },
       "tool": {
-        "success": "{receiver} received results from {source} tool",
-        "failed": "{receiver} received results from {source} tool",
-        "aborted": "{receiver} received results from {source} tool"
+        "success": "{receiver} ने {source} टूल से परिणाम प्राप्त किए",
+        "failed": "{receiver} ने {source} टूल से परिणाम प्राप्त किए",
+        "aborted": "{receiver} ने {source} टूल से परिणाम प्राप्त किए"
       }
     },
     "noReason": "The background task did not return a displayable reason.",
