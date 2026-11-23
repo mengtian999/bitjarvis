@@ -782,70 +782,70 @@
       "externalProbeMissing": "Không tìm thấy điểm gỡ lỗi. Đảm bảo trình duyệt đang chạy với remote debugging được bật."
     },
     "experiments": {
-      "title": "Experiments",
-      "compactionTitle": "Context Compaction",
-      "compactionSectionDescription": "Choose whether compact prioritizes prompt-cache preservation or broad history compatibility.",
-      "modelPersonaTitle": "Models & Persona",
-      "modelPersonaDescription": "Observe how providers adapt to Jarvis's persona, mood, and output contracts.",
-      "memoryTitle": "Memory Experiments",
-      "memorySectionDescription": "Experimental memory-system capabilities. Once stable, they move into the memory settings where they belong.",
-      "toolsTitle": "Agent Tools",
-      "toolsSectionDescription": "Control the file access path used by agent tools. When enabled, only new sessions use the new path.",
-      "description": "Forward-looking features land here first. Once stable, they move to the settings page where they belong.",
-      "empty": "No visible experiments",
+      "title": "Thử nghiệm",
+      "compactionTitle": "Nén ngữ cảnh",
+      "compactionSectionDescription": "Chọn việc nén ưu tiên giữ bộ nhớ đệm prompt hay tương thích lịch sử rộng.",
+      "modelPersonaTitle": "Mô hình & Nhân vật",
+      "modelPersonaDescription": "Quan sát cách nhà cung cấp thích ứng với nhân vật, tâm trạng và hợp đồng đầu ra của Jarvis.",
+      "memoryTitle": "Thử nghiệm bộ nhớ",
+      "memorySectionDescription": "Tính năng hệ thống bộ nhớ thử nghiệm. Khi ổn định, chúng sẽ chuyển vào cài đặt bộ nhớ đúng chỗ của chúng.",
+      "toolsTitle": "Công cụ Agent",
+      "toolsSectionDescription": "Điều khiển đường dẫn truy cập tệp do công cụ agent sử dụng. Khi bật, chỉ phiên mới dùng đường dẫn mới.",
+      "description": "Tính năng tiên phong đến đây trước. Khi ổn định, chúng sẽ chuyển sang trang cài đặt đúng chỗ của chúng.",
+      "empty": "Không có thử nghiệm hiển thị",
       "owner": {
-        "memory": "Memory",
-        "session": "Session",
-        "provider": "Provider"
+        "memory": "Bộ nhớ",
+        "session": "Phiên",
+        "provider": "Nhà cung cấp"
       },
       "status": {
         "alpha": "Alpha",
         "beta": "Beta",
-        "deprecated": "Deprecated",
-        "retired": "Retired"
+        "deprecated": "Đã loại bỏ",
+        "retired": "Đã ngừng"
       },
       "risk": {
-        "low": "Low risk",
-        "medium": "Medium risk",
-        "high": "High risk"
+        "low": "Rủi ro thấp",
+        "medium": "Rủi ro trung bình",
+        "high": "Rủi ro cao"
       },
       "restart": {
-        "immediate": "Applies immediately",
-        "new_session": "New sessions only",
-        "restart_server": "Restart server",
-        "restart_app": "Restart app"
+        "immediate": "Áp dụng ngay lập tức",
+        "new_session": "Chỉ phiên mới",
+        "restart_server": "Khởi động lại máy chủ",
+        "restart_app": "Khởi động lại ứng dụng"
       },
       "cacheSnapshot": {
-        "title": "Cache Memory System",
-        "description": "Build memory with cached context to improve cache hit rate and reduce spend.",
-        "off": "Off",
-        "shadow": "Observe",
-        "write": "Write",
-        "observeOnly": "Observe only, do not write memory",
-        "observationNote": "Observation mode has no effect on formal memory. It only shows whether the new memory system behaves as expected.",
-        "writeWarning": "This mode writes to formal memory.",
-        "previewTitle": "Memory MD Preview",
-        "summaryTitle": "Rolling Summary Preview",
-        "emptyPreview": "No observation yet",
-        "clearObservation": "Clear observation"
+        "title": "Hệ thống bộ nhớ cache",
+        "description": "Xây dựng bộ nhớ bằng ngữ cảnh được đệm để cải thiện tỷ lệ hit cache và giảm chi phí.",
+        "off": "Tắt",
+        "shadow": "Quan sát",
+        "write": "Ghi",
+        "observeOnly": "Chỉ quan sát, không ghi bộ nhớ",
+        "observationNote": "Chế độ quan sát không ảnh hưởng đến bộ nhớ chính thức. Nó chỉ cho thấy hệ thống bộ nhớ mới có hoạt động như mong đợi không.",
+        "writeWarning": "Chế độ này ghi vào bộ nhớ chính thức.",
+        "previewTitle": "Xem trước MD bộ nhớ",
+        "summaryTitle": "Xem trước tóm tắt lăn",
+        "emptyPreview": "Chưa có quan sát nào",
+        "clearObservation": "Xóa quan sát"
       },
       "compaction": {
-        "title": "Compaction mode",
-        "description": "Auto prefers cache-preserving compaction. Normal compaction lets Pi SDK run its native summarizer, which is better for unstable history formats.",
-        "auto": "Auto",
-        "cachePreserving": "Cache-preserving compaction",
-        "piCompatible": "Normal compaction"
+        "title": "Chế độ nén",
+        "description": "Tự động ưu tiên nén giữ cache. Nén thông thường để Pi SDK chạy trình tóm tắt gốc của nó, tốt hơn cho định dạng lịch sử không ổn định.",
+        "auto": "Tự động",
+        "cachePreserving": "Nén giữ cache",
+        "piCompatible": "Nén thông thường"
       },
       "deepseekRoleplay": {
-        "title": "DeepSeek persona immersion patch",
-        "description": "When enabled, new DeepSeek V4 thinking sessions temporarily append a persona-immersion marker to the first outbound user message. It is not displayed, saved, or restored in chat history. Turning it off keeps the old behavior."
+        "title": "Patch nhập vai DeepSeek",
+        "description": "Khi bật, phiên suy luận DeepSeek V4 mới tạm thời thêm dấu hiệu nhập vai vào tin nhắn người dùng đầu tiên gửi đi. Nó không được hiển thị, lưu hay khôi phục trong lịch sử chat. Tắt giữ hành vi cũ."
       },
       "proactiveSubagent": {
-        "title": "Proactive subagent delegation",
-        "description": "When enabled, the agent proactively delegates broad exploration and research tasks to subagents, conserving the main chat's context attention. May yield better results for complex tasks."
+        "title": "Ủy quyền subagent chủ động",
+        "description": "Khi bật, agent chủ động ủy quyền các tác vụ khám phá và nghiên cứu rộng rãi cho subagent, tiết kiệm sự chú ý ngữ cảnh của chat chính. Có thể cho kết quả tốt hơn với tác vụ phức tạp."
       },
       "subagentTitle": "Subagent",
-      "subagentSectionDescription": "Control how the agent decides when to delegate work to subagents."
+      "subagentSectionDescription": "Điều khiển cách agent quyết định khi nào ủy quyền công việc cho subagent."
     },
     "appearance": {
       "title": "Giao diện",
