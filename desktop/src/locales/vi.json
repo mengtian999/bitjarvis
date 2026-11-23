@@ -3397,8 +3397,8 @@
   },
   "toolDef": {
     "todoWrite": {
-      "summaryEmpty": "Cleared todos",
-      "summaryStats": "{total} todos: {completed} completed, {in_progress} in progress, {pending} pending"
+      "summaryEmpty": "Đã xóa các todo",
+      "summaryStats": "{total} todo: {completed} hoàn thành, {in_progress} đang thực hiện, {pending} chờ"
     },
     "updateSettings": {
       "searchResult": "Tìm thấy {count} cài đặt khớp:\n\n{results}\n\nDùng thao tác \"apply\" với key và value để thay đổi cài đặt.",
@@ -3477,8 +3477,8 @@
       }
     },
     "getHtmlStyleGuide": {
-      "description": "Call this before generating any full-page HTML (web page, landing page, report, typeset article) to get Jarvis's default aesthetic guide. Call with no arguments for the section router; pass section to fetch real guidance section by section (color and typography are required reading). This tool only returns guidance text — it does not generate or save HTML, and it is unrelated to in-chat interactive cards.",
-      "sectionDesc": "The guide section to fetch. Omit to get the router (applicability + principles + section index, with no directly usable values)."
+      "description": "Gọi công cụ này trước khi tạo bất kỳ HTML toàn trang nào (trang web, trang giới thiệu, báo cáo, bài viết dàn trang) để nhận hướng dẫn thẩm mỹ mặc định của Jarvis. Gọi không có tham số để lấy bộ định tuyến phần; truyền section để lấy hướng dẫn thực tế từng phần (màu sắc và typography là bắt buộc đọc). Công cụ này chỉ trả về văn bản hướng dẫn — không tạo hay lưu HTML, và không liên quan đến thẻ tương tác trong chat.",
+      "sectionDesc": "Phần hướng dẫn cần lấy. Bỏ trống để lấy bộ định tuyến (phạm vi áp dụng + nguyên tắc + chỉ mục phần, không có giá trị dùng trực tiếp)."
     },
     "applyCoverCandidate": {
       "description": "Áp dụng một tệp ảnh có sẵn làm bìa Markdown và ghi lại vào frontmatter.",
@@ -3506,8 +3506,8 @@
       "failed": "Áp dụng bìa thất bại: {error}"
     },
     "listCapabilities": {
-      "description": "List the aesthetic enhancement capabilities currently supported by the Beautify tool.",
-      "text": "Beautify currently offers two capabilities. 1) Markdown cover workflow: read the cover style guide first, prepare an image (from Media Generation, a future built-in gallery, or a local file), then copy it into the attachments folder and write the cover frontmatter. 2) Full-page HTML aesthetic guide: before generating web pages / typeset pages / reports, call beautify_get-html-style-guide for Jarvis's default art direction (no-arg call returns the router, then fetch sections on demand)."
+      "description": "Liệt kê các khả năng tăng cường thẩm mỹ hiện được công cụ Beautify hỗ trợ.",
+      "text": "Beautify hiện cung cấp hai khả năng. 1) Quy trình bìa Markdown: đọc style guide bìa trước, chuẩn bị ảnh (từ Media Generation, thư viện tích hợp trong tương lai hoặc tệp cục bộ), sau đó sao vào thư mục đính kèm và viết frontmatter bìa. 2) Hướng dẫn thẩm mỹ HTML toàn trang: trước khi tạo trang web / trang dàn trang / báo cáo, gọi beautify_get-html-style-guide để nhận hướng dẫn nghệ thuật mặc định của Jarvis (gọi không tham số lấy bộ định tuyến, sau đó lấy các phần theo nhu cầu)."
     }
   },
   "cli": {
@@ -3601,8 +3601,8 @@
   },
   "computerUse": {
     "overlay": {
-      "foregroundTakeover": "Foreground Takeover",
-      "foregroundMessage": "The target app does not support background operation; foreground takeover is active. Press Esc to force quit."
+      "foregroundTakeover": "Tiếp quản tiền cảnh",
+      "foregroundMessage": "Ứng dụng đích không hỗ trợ chạy nền; tiếp quản tiền cảnh đang hoạt động. Nhấn Esc để thoát cưỡng bức."
     }
   },
   "plugin": {
@@ -3701,31 +3701,31 @@
   "mobile": {
     "startupFailed": "Jarvis failed to start",
     "auth": {
-      "scopeError": "Đăng nhập hiện tại không có quyền truy cập workspace. Vui lòng nhập lại access key.",
+      "scopeError": "Đăng nhập hiện tại không có quyền truy cập không gian làm việc. Vui lòng nhập lại access key.",
       "loginFailed": "Đăng nhập thất bại",
-      "title": "Truy cập Jarvis từ di động",
-      "deviceHelp": "Nhập access key được tạo bởi ứng dụng desktop cho thiết bị này. Sau khi đăng nhập, một session cookie HttpOnly sẽ tiếp quản.",
-      "passwordHelp": "Đăng nhập bằng tài khoản cục bộ đã thiết lập trên ứng dụng desktop. HTTP plaintext trên LAN sẽ bị server từ chối; hãy dùng localhost, HTTPS hoặc tunnel được tin cậy.",
+      "title": "Truy cập Jarvis từ điện thoại",
+      "deviceHelp": "Nhập access key do ứng dụng desktop tạo cho thiết bị này. Sau khi đăng nhập, phiên cookie HttpOnly sẽ tiếp quản.",
+      "passwordHelp": "Đăng nhập bằng tài khoản cục bộ đã đặt trong ứng dụng desktop. HTTP văn bản thuần trên LAN sẽ bị máy chủ từ chối; hãy dùng localhost, HTTPS hoặc tunnel đáng tin.",
       "tabLabel": "Phương thức đăng nhập",
       "deviceTab": "Access Key",
       "passwordTab": "Tên người dùng & Mật khẩu",
       "deviceField": "Access Key",
       "usernameField": "Tên người dùng",
       "passwordField": "Mật khẩu",
-      "plaintextWarning": "Kết nối plaintext từ xa không chấp nhận tên người dùng/mật khẩu, để tránh phơi bày thông tin đăng nhập dài hạn trên LAN hoặc tunnel.",
+      "plaintextWarning": "Kết nối văn bản thuần từ xa không chấp nhận tên người dùng/mật khẩu, để tránh lộ chứng từ dài hạn trên LAN hoặc tunnel.",
       "submit": "Đăng nhập"
     },
     "loading": "Connecting to Jarvis...",
     "closeSidebar": "Close sidebar",
     "update": {
-      "available": "A new Jarvis version is ready",
-      "reload": "Refresh"
+      "available": "Phiên bản Jarvis mới sẵn sàng",
+      "reload": "Làm mới"
     }
   },
   "approval": {
     "toolAction": {
-      "title": "Allow Jarvis to perform this action",
-      "body": "The current session is in ask-first mode. This action would modify local or external state."
+      "title": "Cho phép Jarvis thực hiện hành động này",
+      "body": "Phiên hiện tại ở chế độ hỏi trước. Hành động này sẽ thay đổi trạng thái cục bộ hoặc bên ngoài."
     },
     "confirm": "Approve",
     "reject": "Deny",
