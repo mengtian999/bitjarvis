@@ -2175,19 +2175,19 @@
     "weekPrefix": "",
     "typeAt": "Once",
     "typeEvery": "Interval",
-    "typeCron": "Scheduled",
+    "typeCron": "Lịch trình",
     "confirm": {
       "approve": "Xác nhận",
       "reject": "Hủy",
       "created": "✓ Đã tạo",
       "rejected": "Đã hủy"
     },
-    "everyHours": "Every {n} hours",
-    "everyMinutes": "Every {n} minutes",
-    "hourly": "Hourly",
-    "dailyAt": "Daily at {hour}:{min}",
+    "everyHours": "Mỗi {n} giờ",
+    "everyMinutes": "Mỗi {n} phút",
+    "hourly": "Hằng giờ",
+    "dailyAt": "Hằng ngày lúc {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
-    "monthlyAt": "Monthly on day {day} at {hour}:{min}",
+    "monthlyAt": "Hằng tháng ngày {day} lúc {hour}:{min}",
     "dayNames": " ้"
   },
   "error": {
@@ -2667,7 +2667,7 @@
       "executionFailed": "Thực thi workflow thất bại: {message}",
       "resumeFromRunIdDesc": "runId (taskId) của workflow trước, dùng để tiếp tục từ điểm kiểm: các nút agent đã xong với prompt+opts không đổi trả ngay kết quả cache, chạy lại bắt đầu từ vị trí thay đổi đầu tiên.",
       "journalResuming": "Tiếp tục từ {count} mục đã cache",
-      "failed": "🔄 The workflow didn't finish"
+      "failed": "🔄 Quy trình chưa hoàn tất"
     },
     "installSkill": {
       "safetyBlocked": "[Chính sách an toàn] Kỹ năng không qua kiểm tra an toàn. Cài đặt bị chặn.\nLý do: {reason}\n\nHãy báo cho người dùng rằng kỹ năng này không qua kiểm tra an toàn và giải thích lý do cụ thể. Người dùng có thể tắt kiểm tra an toàn trong cài đặt (không khuyến nghị)."
@@ -3010,33 +3010,33 @@
     }
   },
   "agentReview": {
-    "running": "Reviewing this Session",
-    "completed": "Review from another Agent",
-    "failed": "Review failed; the main Agent has not replied",
-    "cancelled": "Review cancelled",
-    "openSession": "Open review Session",
-    "sessionUnavailable": "Review Session not found",
-    "requestReceived": "Review request received from another Session",
-    "openReviewedSession": "Open reviewed Session",
-    "reviewedSessionFallback": "Source conversation",
-    "reviewSessionFallback": "{name}'s review conversation",
-    "interjectionUnavailable": "Agent review cannot be sent as an interjection; wait for the current reply to finish"
+    "running": "Đang xem xét phiên này",
+    "completed": "Nhận xét từ agent khác",
+    "failed": "Xem xét thất bại; agent chính chưa phản hồi",
+    "cancelled": "Đã hủy xem xét",
+    "openSession": "Mở phiên xem xét",
+    "sessionUnavailable": "Không tìm thấy phiên xem xét",
+    "requestReceived": "Đã nhận yêu cầu xem xét từ phiên khác",
+    "openReviewedSession": "Mở phiên đã xem xét",
+    "reviewedSessionFallback": "Hội thoại nguồn",
+    "reviewSessionFallback": "Hội thoại xem xét của {name}",
+    "interjectionUnavailable": "Không thể gửi xem xét agent như một lời chen ngang; hãy đợi phản hồi hiện tại kết thúc"
   },
   "slash": {
-    "diary": "Write today's diary",
-    "diaryBusy": "Writing diary...",
-    "diaryDone": "Diary saved under JARVIS-Works",
-    "diaryFailed": "Failed to write diary",
-    "xing": "Create skill from conversation",
-    "compact": "Compact context",
-    "compactBusy": "Compacting...",
-    "stop": "Stop current reply",
-    "new": "Start new session (archive history)",
-    "reset": "Reset session (clear history)",
-    "loop": "Run a recurring loop task in this session",
-    "commandError": "[Command error] {message}",
-    "usage": "Usage: {usage}",
-    "commandTimeout": "Command timed out (>{ms}ms)"
+    "diary": "Viết nhật ký hôm nay",
+    "diaryBusy": "Đang viết nhật ký...",
+    "diaryDone": "Nhật ký đã lưu vào JARVIS-Works",
+    "diaryFailed": "Viết nhật ký thất bại",
+    "xing": "Tạo kỹ năng từ hội thoại",
+    "compact": "Nén ngữ cảnh",
+    "compactBusy": "Đang nén...",
+    "stop": "Dừng phản hồi hiện tại",
+    "new": "Bắt đầu phiên mới (lưu trữ lịch sử)",
+    "reset": "Đặt lại phiên (xóa lịch sử)",
+    "loop": "Chạy tác vụ vòng lặp trong phiên này",
+    "commandError": "[Lỗi lệnh] {message}",
+    "usage": "Cách dùng: {usage}",
+    "commandTimeout": "Lỗi lệnh (>{ms}ms)"
   },
   "yuan": {
     "types": {
@@ -3076,8 +3076,8 @@
     "phrases": " ้",
     "butter": " ้",
     "ming": " ้",
-    "done": "Thinking complete",
-    "active": "Thinking"
+    "done": "Đã suy nghĩ xong",
+    "active": "Đang suy nghĩ"
   },
   "activity": {
     "title": "Activity",
