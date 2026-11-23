@@ -3185,35 +3185,35 @@
     "promote": "שמירה כשיחה"
   },
   "ctx": {
-    "cut": "Cut",
-    "copy": "Copy",
-    "paste": "Paste",
-    "selectAll": "Select All",
-    "undo": "Undo",
-    "redo": "Redo",
-    "bold": "Bold",
-    "italic": "Italic",
-    "strikethrough": "Strikethrough",
-    "inlineCode": "Inline Code",
-    "heading1": "Heading 1",
-    "heading2": "Heading 2",
-    "heading3": "Heading 3",
-    "blockquote": "Blockquote",
-    "codeBlock": "Code Block",
-    "horizontalRule": "Horizontal Rule",
-    "list": "List",
-    "blockActions": "Block actions"
+    "cut": "גזירה",
+    "copy": "העתקה",
+    "paste": "הדבקה",
+    "selectAll": "בחר הכל",
+    "undo": "בטל פעולה",
+    "redo": "בצע שוב",
+    "bold": "מודגש",
+    "italic": "מאורע",
+    "strikethrough": "קו דרך האמצע",
+    "inlineCode": "קוד inline",
+    "heading1": "כותרת 1",
+    "heading2": "כותרת 2",
+    "heading3": "כותרת 3",
+    "blockquote": "ציטוט בלוק",
+    "codeBlock": "בלוק קוד",
+    "horizontalRule": "קו אופקי",
+    "list": "רשימה",
+    "blockActions": "פעולות בלוק"
   },
   "rightWorkspace": {
     "activity": {
-      "title": "Activity"
+      "title": "פעילות"
     },
     "todo": {
       "title": "התקדמות",
       "waitForOutput": "ממתין לסייום הפלט"
     },
     "subagent": {
-      "title": "Sub-agents"
+      "title": "סוכנים משניים"
     },
     "workflow": {
       "title": "זרימת עבודה",
@@ -3270,8 +3270,8 @@
     }
   },
   "desk": {
-    "title": "Desk",
-    "workspaceTitle": "Workspace",
+    "title": "שולחן עבודה",
+    "workspaceTitle": "מערכת עבודה",
     "skills": "Skills",
     "cwdSkills": "Project Skills",
     "cwdSkillsEmpty": "No project skills in this folder",
