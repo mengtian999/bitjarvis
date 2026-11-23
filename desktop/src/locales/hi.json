@@ -2087,7 +2087,7 @@
   "preview.coverDeleted": "कवर हटा दिया गया।",
   "preview.coverDeleteFailed": "कवर हटाने में विफल। फ़ाइल बाहरी रूप से संशोधित हो सकती है।",
   "cover": {
-    "make": "Add cover",
+    "make": "cover जोड़ें",
     "agentGenerate": {
       "beautifyDisabled": "पहले मुख्य एजेंट की टूल सेटिंग में 小花美术 सक्षम करें।",
       "defaultModelMissing": "पहले सेटिंग में डिफ़ॉल्ट image मॉडल कन्फ़िगर करें।",
@@ -2199,9 +2199,9 @@
     "createIntroOptional": "Description"
   },
   "announcement": {
-    "title": "What's New · v{version}",
-    "fallbackBody": "Bit Jarvis has been updated to v{version}.",
-    "confirm": "Got it"
+    "title": "नया क्या है · v{version}",
+    "fallbackBody": "Bit Jarvis को v{version} तक अपडेट कर दिया गया है।",
+    "confirm": "समझ गया"
   },
   "skills": {
     "panel": {
@@ -2214,39 +2214,39 @@
   },
   "cyberegg": {
     "title": "Cyber Egg",
-    "subtitle": "Free LLM credits and APIs — collected automatically, verified by a human daily",
-    "refresh": "Refresh",
-    "refreshing": "Refreshing…",
-    "updatedAt": "Updated {time}",
-    "stale": "Data may not be up to date ({warning}), showing last successful fetch.",
-    "refreshAgain": "Retry",
-    "claim": "Claim",
-    "claimed": "Claimed",
-    "appliesTo": "Applies to",
-    "details": "Details",
+    "subtitle": "मुफ़्त LLM क्रेडिट और API — स्वतः एकत्रित, दैनिक मानव सत्यापन",
+    "refresh": "रीफ़्रेश",
+    "refreshing": "रीफ़्रेश हो रहा है…",
+    "updatedAt": "{time} पर अपडेट किया",
+    "stale": "डेटा नवीनतम नहीं हो सकता ({warning}), अंतिम सफल लोड दिखाया जा रहा है।",
+    "refreshAgain": "पुनः प्रयास",
+    "claim": "प्राप्त करें",
+    "claimed": "प्राप्त किया",
+    "appliesTo": "इस पर लागू",
+    "details": "विवरण",
     "section": {
-      "all": "All"
+      "all": "सभी"
     },
     "region": {
       "all": "All regions",
       "cn": "cn",
       "intl": "intl"
     },
-    "regionGroup": "Filter by region",
+    "regionGroup": "क्षेत्र अनुसार फ़िल्टर",
     "verify": {
       "verified": "सत्यापित",
       "stale": "समीक्षा आवश्यक",
       "unverified": "असत्यापित"
     },
-    "sourceBoth": "Both sources",
-    "sectionGroup": "Group filter",
-    "search": "Search",
-    "searchPlaceholder": "Search platforms, credits, requirements…",
-    "itemsTotal": "items total",
-    "expiredCount": "expired",
-    "loading": "Loading…",
-    "empty": "No matching items, try a different keyword.",
-    "source": "Source:",
+    "sourceBoth": "दोनों स्रोत",
+    "sectionGroup": "समूह फ़िल्टर",
+    "search": "खोजें",
+    "searchPlaceholder": "प्लेटफ़ॉर्म, क्रेडिट, आवश्यकताएँ खोजें…",
+    "itemsTotal": "कुल आइटम",
+    "expiredCount": "समाप्त",
+    "loading": "लोड हो रहा है…",
+    "empty": "कोई मेल खाता आइटम नहीं, अलग कीवर्ड आज़माएँ।",
+    "source": "स्रोत:",
     "origin": {
       "live": "लाइव",
       "disk": "डिस्क",
@@ -2259,11 +2259,11 @@
       "yearly": "वार्षिक",
       "once": "एक बार"
     },
-    "openOriginal": "View original page",
-    "expired": "Expired",
-    "validity": "Valid until",
-    "deadline": "Ends",
-    "verifiedAt": "Verified",
+    "openOriginal": "मूल पृष्ठ देखें",
+    "expired": "समाप्त",
+    "validity": "कितने समय तक मान्य",
+    "deadline": "समाप्ति",
+    "verifiedAt": "सत्यापित",
     "sectionLabels": {
       "daily": "दैनिक प्राप्त करें",
       "weekly": "साप्ताहिक प्राप्त करें",
