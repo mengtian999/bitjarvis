@@ -951,103 +951,103 @@
       "refresh": "Refresh"
     },
     "agent": {
-      "title": "Agent",
-      "changeAvatar": "Change",
-      "removeAvatar": "Remove avatar",
-      "avatarRemoved": "Restored default avatar",
-      "agentNameHint": "What they go by",
-      "identity": "Identity",
-      "identityHint": "A short description of who this agent is and what they're good at. Other agents use this to know them",
+      "title": "סוכן",
+      "changeAvatar": "שינוי",
+      "removeAvatar": "הסרת תמונת פרופיל",
+      "avatarRemoved": "תמונת הפרופיל כברירת מחדל שוחזרה",
+      "agentNameHint": "כיצד מכנים אותם",
+      "identity": "זהות",
+      "identityHint": "תיאור קצר מי הסוכן הזה ובמה הוא טוב. סוכנים אחרים משתמשים בכך כדי להכיר אותו",
       "ishiki": "Ishiki",
-      "ishikiHint": "Defines the assistant's character, tone and behavior. Separate from Yuan and does not affect it.",
-      "publicIshiki": "Public Ishiki",
-      "publicIshikiHint": "For privacy, the assistant cannot access memories, your personal info, or any files and tools on your computer when talking to visitors.\nYou can set the assistant's reply style and guidelines for visitor conversations here.",
-      "chatModel": "Model",
-      "chatModelHint": "The model used for conversations and tasks",
-      "modelUnavailable": "Unavailable: {model}",
-      "modelUnavailableHint": "The current model is no longer available. Select another model, or save the provider config again and fetch models.",
-      "imageModel": "Image Model",
-      "imageModelHint": "The model used for image generation",
-      "ttsVoice": "Voice",
-      "ttsVoiceHint": "Uses the global default voice when unset",
-      "ttsVoiceDefault": "Follow global default",
-      "addAgent": "New Agent",
-      "createTitle": "New Agent",
-      "namePlaceholder": "Give them a name",
-      "cancel": "Cancel",
-      "confirm": "Create",
-      "creating": "Creating…",
-      "nameRequired": "Please enter a name",
-      "created": "{name} created ✿",
-      "createFailed": "Create failed",
-      "createTimeout": "Request timed out, but the agent may have been created in the background. Please check the list before retrying",
-      "switched": "Switched to {name} ✿",
-      "switchFailed": "Switch failed",
-      "deleteBtn": "Delete agent",
-      "deleteTitle1": "Delete {name}?",
-      "deleteDesc1": "This will permanently delete all config, memory and conversations. This cannot be undone.",
-      "deleteNext": "Continue",
-      "deleteTitle2": "Type \"{name}\" to confirm",
-      "deletePlaceholder": "Type agent name",
-      "deleteConfirm": "Delete permanently",
-      "deleteCancel": "Cancel",
-      "deleted": "{name} deleted",
-      "deleteFailed": "Delete failed",
-      "setPrimary": "Set as primary",
-      "setPrimaryFailed": "Set primary failed",
-      "lastAgent": "Must keep at least one agent",
+      "ishikiHint": "מגדיר את האישיות, הטון וההתנהגות של האסיסטן. מופרד מ-Yuan ואינו משפיע עליו.",
+      "publicIshiki": "Ishiki ציבורי",
+      "publicIshikiHint": "מסיבות פרטיות, האסיסטן אינו יכול לגשת לזיכרונות, למידע אישי שלך, או לכל קובץ או כלים במחשב שלך בזמן שיחה עם מבקרים.\nניתן להגדיר כאן את סגנון התשובה של האסיסטן וההנחיות לשיחות עם מבקרים.",
+      "chatModel": "מודל",
+      "chatModelHint": "המודל המשמש לשיחות ולמשימות",
+      "modelUnavailable": "לא זמין: {model}",
+      "modelUnavailableHint": "המודל הנוכחי אינו זמין עוד. יש לבחור מודל אחר, או לשמור את הגדרות הספק שוב ולעדכן מודלים.",
+      "imageModel": "מודל תמונות",
+      "imageModelHint": "המודל המשמש ליצירת תמונות",
+      "ttsVoice": "קול",
+      "ttsVoiceHint": "כשאין הגדרה, מוחל קול הגלובלי כברירת מחדל",
+      "ttsVoiceDefault": "מעקב אחר ברירת המחדל הגלובלית",
+      "addAgent": "סוכן חדש",
+      "createTitle": "סוכן חדש",
+      "namePlaceholder": "יש לתת להם שם",
+      "cancel": "ביטול",
+      "confirm": "יצירה",
+      "creating": "יוצר…",
+      "nameRequired": "יש להזין שם",
+      "created": "{name} נוצר ✿",
+      "createFailed": "היצירה נכשלה",
+      "createTimeout": "הבקשה נעשתה בתיעות, אך ייתכן שהסוכן נוצר ברקע. יש לבדוק את הרשימה לפני ניסיון חוזר",
+      "switched": "עברתי ל-{name} ✿",
+      "switchFailed": "המעבר נכשל",
+      "deleteBtn": "מחיקת סוכן",
+      "deleteTitle1": "למחוק את {name}?",
+      "deleteDesc1": "פעולה זו תמחק לצמיתות את כל ההגדרות, הזיכרונות והשיחות. פעולה זו אינה ניתנת לביטול.",
+      "deleteNext": "המשך",
+      "deleteTitle2": "יש להקליד \"{name}\" לאישור",
+      "deletePlaceholder": "יש להקליד את שם הסוכן",
+      "deleteConfirm": "מחיקה לצמיתות",
+      "deleteCancel": "ביטול",
+      "deleted": "{name} נמחק",
+      "deleteFailed": "המחיקה נכשלה",
+      "setPrimary": "הגדרה כראשי",
+      "setPrimaryFailed": "הגדרת הראשי נכשלה",
+      "lastAgent": "יש לשמור לפחות סוכן אחד",
       "yuan": "Yuan",
-      "yuanHint": "\"Yuan\" is the agent's subconscious. Build your unique companion from this foundation.",
+      "yuanHint": "\"Yuan\" הוא הבלתי-מודע של הסוכן. יש לבנות את בן-ליוויך הייחודי מתוך בסיס זה.",
       "tools": {
-        "title": "Tools",
-        "description": "Tool switches take effect after restarting or starting a conversation. Active conversations keep using the tool set they started with.",
+        "title": "כלים",
+        "description": "מתגים של כלים נכנסים לתוקף לאחר הפעלה מחדש או תחילת שיחה. שיחות פעילות ממשיכות להשתמש בקבוצת הכלים שבה התחילו.",
         "items": {
           "automation": {
-            "label": "Automation",
-            "summary": "Let the agent create scheduled notifications and plugin actions"
+            "label": "אוטומציה",
+            "summary": "אפשר לסוכן ליצור התראות מזומנות ופעולות פלאגינים"
           },
           "beautify": {
             "label": "小花美术",
-            "summary": "Let the agent generate document covers and aesthetic enhancements"
+            "summary": "אפשר לסוכן ליצור כריכות מסמכים ושיפור אסתטי"
           },
           "browser": {
-            "label": "Browser",
-            "summary": "Control a headless browser to navigate web pages"
+            "label": "דפדפן",
+            "summary": "שליטה בדפדפן ללא ממשק ניווט של דפי אינטרנט"
           },
           "cron": {
-            "label": "Scheduled Tasks",
-            "summary": "Run tasks automatically at specified times"
+            "label": "משימות מזומנות",
+            "summary": "הפעלת משימות באופן אוטומטי בשעות מסוימות"
           },
           "dm": {
-            "label": "Direct Message",
-            "summary": "Send a one-on-one message to another agent"
+            "label": "הודעה ישירה",
+            "summary": "שליחת הודעה אחד-על-אחד לסוכן אחר"
           },
           "install_skill": {
-            "label": "Install Skill",
-            "summary": "Install new skills from GitHub or the skill library"
+            "label": "התקנת סקייל",
+            "summary": "התקנת סקיילים חדשים מ-GitHub או מספריית הסקיילים"
           },
           "office": {
             "label": "Office",
-            "summary": "Let the agent read documents and convert HTML to PDF"
+            "summary": "אפשר לסוכן לקרוא מסמכים ולהמיר HTML ל-PDF"
           },
           "session": {
-            "label": "Session collaboration",
-            "summary": "List and read other sessions; send messages or create sessions via confirmation cards"
+            "label": "שיתוף פעולה של שיחות",
+            "summary": "הצגת רשימת שיחות אחרות וקריאתן; שליחת הודעות או יצירת שיחות דרך כרטיס אישור"
           },
           "update_settings": {
-            "label": "Update Settings",
-            "summary": "Allow the agent to modify application configuration"
+            "label": "עדכון הגדרות",
+            "summary": "אפשר לסוכן לשנות את תצורת היישומון"
           },
           "workflow": {
-            "label": "Workflow",
-            "summary": "Let the agent orchestrate multi-agent workflow scripts as background tasks"
+            "label": "זרימת עבודה",
+            "summary": "אפשר לסוכן לאורכן סקריפטי זרימות עבודה מרובי-סוכנים כמשימות רקע"
           }
         }
       },
-      "generatingPreview": "Generating preview",
-      "exportAgent": "Export Agent",
-      "generatingCardPreview": "Generating character card preview",
-      "exportedTo": "Exported to {path}"
+      "generatingPreview": "יוצר תצוגה מקדימה",
+      "exportAgent": "ייצוא סוכן",
+      "generatingCardPreview": "יוצר תצוגה מקדימה לכרטיס דמות",
+      "exportedTo": "יוצא ל-{path}"
     },
     "about": {
       "title": "עליהם",
