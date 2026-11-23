@@ -2890,7 +2890,7 @@
     "createIntroOptional": "Mô tả"
   },
   "cover": {
-    "make": "Add cover",
+    "make": "Thêm bìa",
     "agentGenerate": {
       "beautifyDisabled": "Hãy bật 小花美术 trong cài đặt công cụ của agent chính trước.",
       "defaultModelMissing": "Hãy cấu hình model ảnh mặc định trong cài đặt trước.",
@@ -2916,9 +2916,9 @@
     }
   },
   "announcement": {
-    "title": "What's New · v{version}",
-    "fallbackBody": "Bit Jarvis has been updated to v{version}.",
-    "confirm": "Got it"
+    "title": "Cái mới · v{version}",
+    "fallbackBody": "Bit Jarvis đã được cập nhật lên v{version}.",
+    "confirm": "Đã rõ"
   },
   "skills": {
     "panel": {
@@ -2931,39 +2931,39 @@
   },
   "cyberegg": {
     "title": "Cyber Egg",
-    "subtitle": "Free LLM credits and APIs — collected automatically, verified by a human daily",
-    "refresh": "Refresh",
-    "refreshing": "Refreshing…",
-    "updatedAt": "Updated {time}",
-    "stale": "Data may not be up to date ({warning}), showing last successful fetch.",
-    "refreshAgain": "Retry",
-    "claim": "Claim",
-    "claimed": "Claimed",
-    "appliesTo": "Applies to",
-    "details": "Details",
+    "subtitle": "Miễn phí tín dụng LLM và API — tự động thu thập, xác minh bởi con người hằng ngày",
+    "refresh": "Làm mới",
+    "refreshing": "Đang làm mới…",
+    "updatedAt": "Đã cập nhật {time}",
+    "stale": "Dữ liệu có thể không mới ({warning}), hiển thị lần lấy thành công cuối cùng.",
+    "refreshAgain": "Thử lại",
+    "claim": "Nhận",
+    "claimed": "Đã nhận",
+    "appliesTo": "Áp dụng cho",
+    "details": "Chi tiết",
     "section": {
-      "all": "All"
+      "all": "Tất cả"
     },
     "region": {
       "all": "All regions",
       "cn": "cn",
       "intl": "intl"
     },
-    "regionGroup": "Filter by region",
+    "regionGroup": "Lọc theo khu vực",
     "verify": {
       "verified": "Đã xác minh",
       "stale": "Cần xem xét",
       "unverified": "Chưa xác minh"
     },
-    "sourceBoth": "Both sources",
-    "sectionGroup": "Group filter",
-    "search": "Search",
-    "searchPlaceholder": "Search platforms, credits, requirements…",
-    "itemsTotal": "items total",
-    "expiredCount": "expired",
-    "loading": "Loading…",
-    "empty": "No matching items, try a different keyword.",
-    "source": "Source:",
+    "sourceBoth": "Cả hai nguồn",
+    "sectionGroup": "Bộ lọc nhóm",
+    "search": "Tìm kiếm",
+    "searchPlaceholder": "Tìm nền tảng, tín dụng, yêu cầu…",
+    "itemsTotal": "mục tổng cộng",
+    "expiredCount": "hết hạn",
+    "loading": "Đang tải…",
+    "empty": "Không có mục phù hợp, thử từ khóa khác.",
+    "source": "Nguồn:",
     "origin": {
       "live": "Trực tiếp",
       "disk": "Đĩa",
@@ -2976,11 +2976,11 @@
       "yearly": "Hằng năm",
       "once": "Một lần"
     },
-    "openOriginal": "View original page",
-    "expired": "Expired",
-    "validity": "Valid until",
-    "deadline": "Ends",
-    "verifiedAt": "Verified",
+    "openOriginal": "Xem trang gốc",
+    "expired": "Đã hết hạn",
+    "validity": "Hiệu lực đến",
+    "deadline": "Kết thúc",
+    "verifiedAt": "Đã xác minh",
     "sectionLabels": {
       "daily": "Nhận hằng ngày",
       "weekly": "Nhận hằng tuần",
