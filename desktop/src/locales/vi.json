@@ -952,102 +952,102 @@
     },
     "agent": {
       "title": "Agent",
-      "changeAvatar": "Change",
-      "removeAvatar": "Remove avatar",
-      "avatarRemoved": "Restored default avatar",
-      "agentNameHint": "What they go by",
-      "identity": "Identity",
-      "identityHint": "A short description of who this agent is and what they're good at. Other agents use this to know them",
+      "changeAvatar": "Đổi",
+      "removeAvatar": "Gỡ ảnh đại diện",
+      "avatarRemoved": "Đã khôi phục ảnh đại diện mặc định",
+      "agentNameHint": "Tên gọi của họ",
+      "identity": "Danh tính",
+      "identityHint": "Mô tả ngắn về agent này là ai và giỏi gì. Các agent khác dùng điều này để hiểu họ",
       "ishiki": "Ishiki",
-      "ishikiHint": "Defines the assistant's character, tone and behavior. Separate from Yuan and does not affect it.",
-      "publicIshiki": "Public Ishiki",
-      "publicIshikiHint": "For privacy, the assistant cannot access memories, your personal info, or any files and tools on your computer when talking to visitors.\nYou can set the assistant's reply style and guidelines for visitor conversations here.",
-      "chatModel": "Model",
-      "chatModelHint": "The model used for conversations and tasks",
-      "modelUnavailable": "Unavailable: {model}",
-      "modelUnavailableHint": "The current model is no longer available. Select another model, or save the provider config again and fetch models.",
-      "imageModel": "Image Model",
-      "imageModelHint": "The model used for image generation",
-      "ttsVoice": "Voice",
-      "ttsVoiceHint": "Uses the global default voice when unset",
-      "ttsVoiceDefault": "Follow global default",
-      "addAgent": "New Agent",
-      "createTitle": "New Agent",
-      "namePlaceholder": "Give them a name",
-      "cancel": "Cancel",
-      "confirm": "Create",
-      "creating": "Creating…",
-      "nameRequired": "Please enter a name",
-      "created": "{name} created ✿",
-      "createFailed": "Create failed",
-      "createTimeout": "Request timed out, but the agent may have been created in the background. Please check the list before retrying",
-      "switched": "Switched to {name} ✿",
-      "switchFailed": "Switch failed",
-      "deleteBtn": "Delete agent",
-      "deleteTitle1": "Delete {name}?",
-      "deleteDesc1": "This will permanently delete all config, memory and conversations. This cannot be undone.",
-      "deleteNext": "Continue",
-      "deleteTitle2": "Type \"{name}\" to confirm",
-      "deletePlaceholder": "Type agent name",
-      "deleteConfirm": "Delete permanently",
-      "deleteCancel": "Cancel",
-      "deleted": "{name} deleted",
-      "deleteFailed": "Delete failed",
-      "setPrimary": "Set as primary",
-      "setPrimaryFailed": "Set primary failed",
-      "lastAgent": "Must keep at least one agent",
+      "ishikiHint": "Định nghĩa tính cách, giọng điệu và hành vi của trợ lý. Phân biệt với Yuan và không ảnh hưởng đến nó.",
+      "publicIshiki": "Ishiki công khai",
+      "publicIshikiHint": "Vì quyền riêng tư, trợ lý không thể truy cập bộ nhớ, thông tin cá nhân của bạn, hoặc bất kỳ tệp và công cụ nào trên máy tính khi trò chuyện với khách.\nBạn có thể đặt phong cách trả lời và hướng dẫn cho các cuộc trò chuyện với khách ở đây.",
+      "chatModel": "Mô hình",
+      "chatModelHint": "Mô hình dùng cho hội thoại và tác vụ",
+      "modelUnavailable": "Không khả dụng: {model}",
+      "modelUnavailableHint": "Mô hình hiện tại không còn khả dụng. Chọn mô hình khác, hoặc lưu lại cấu hình nhà cung cấp và tải mô hình.",
+      "imageModel": "Mô hình ảnh",
+      "imageModelHint": "Mô hình dùng cho tạo ảnh",
+      "ttsVoice": "Giọng",
+      "ttsVoiceHint": "Dùng giọng mặc định toàn cục khi chưa đặt",
+      "ttsVoiceDefault": "Theo mặc định toàn cục",
+      "addAgent": "Agent mới",
+      "createTitle": "Agent mới",
+      "namePlaceholder": "Đặt tên cho họ",
+      "cancel": "Hủy",
+      "confirm": "Tạo",
+      "creating": "Đang tạo…",
+      "nameRequired": "Vui lòng nhập tên",
+      "created": "Đã tạo {name} ✿",
+      "createFailed": "Tạo thất bại",
+      "createTimeout": "Yêu cầu đã quá thời gian, nhưng agent có thể đã được tạo ở nền. Vui lòng kiểm tra danh sách trước khi thử lại",
+      "switched": "Đã chuyển sang {name} ✿",
+      "switchFailed": "Chuyển thất bại",
+      "deleteBtn": "Xóa agent",
+      "deleteTitle1": "Xóa {name}?",
+      "deleteDesc1": "Thao tác này sẽ xóa vĩnh viễn tất cả cấu hình, bộ nhớ và hội thoại. Không thể hoàn tác.",
+      "deleteNext": "Tiếp tục",
+      "deleteTitle2": "Nhập \"{name}\" để xác nhận",
+      "deletePlaceholder": "Nhập tên agent",
+      "deleteConfirm": "Xóa vĩnh viễn",
+      "deleteCancel": "Hủy",
+      "deleted": "Đã xóa {name}",
+      "deleteFailed": "Xóa thất bại",
+      "setPrimary": "Đặt làm chính",
+      "setPrimaryFailed": "Đặt chính thất bại",
+      "lastAgent": "Phải giữ ít nhất một agent",
       "yuan": "Yuan",
-      "yuanHint": "\"Yuan\" is the agent's subconscious. Build your unique companion from this foundation.",
+      "yuanHint": "\"Yuan\" là tiềm thức của agent. Xây dựng người bạn đồng hành độc đáo của bạn từ nền tảng này.",
       "tools": {
-        "title": "Tools",
-        "description": "Tool switches take effect after restarting or starting a conversation. Active conversations keep using the tool set they started with.",
+        "title": "Công cụ",
+        "description": "Công tắc công cụ có hiệu lực sau khi khởi động lại hoặc bắt đầu hội thoại. Hội thoại đang hoạt động tiếp tục dùng bộ công cụ mà chúng đã bắt đầu.",
         "items": {
           "automation": {
-            "label": "Automation",
-            "summary": "Let the agent create scheduled notifications and plugin actions"
+            "label": "Tự động hóa",
+            "summary": "Cho agent tạo thông báo theo lịch và hành động plugin"
           },
           "beautify": {
             "label": "小花美术",
-            "summary": "Let the agent generate document covers and aesthetic enhancements"
+            "summary": "Cho agent tạo bìa tài liệu và tăng cường thẩm mỹ"
           },
           "browser": {
-            "label": "Browser",
-            "summary": "Control a headless browser to navigate web pages"
+            "label": "Trình duyệt",
+            "summary": "Điều khiển trình duyệt không giao diện để điều hướng trang web"
           },
           "cron": {
-            "label": "Scheduled Tasks",
-            "summary": "Run tasks automatically at specified times"
+            "label": "Tác vụ định kỳ",
+            "summary": "Chạy tác vụ tự động theo giờ chỉ định"
           },
           "dm": {
-            "label": "Direct Message",
-            "summary": "Send a one-on-one message to another agent"
+            "label": "Tin nhắn trực tiếp",
+            "summary": "Gửi tin nhắn một-một cho agent khác"
           },
           "install_skill": {
-            "label": "Install Skill",
-            "summary": "Install new skills from GitHub or the skill library"
+            "label": "Cài skill",
+            "summary": "Cài skill mới từ GitHub hoặc thư viện skill"
           },
           "office": {
             "label": "Office",
-            "summary": "Let the agent read documents and convert HTML to PDF"
+            "summary": "Cho agent đọc tài liệu và chuyển HTML sang PDF"
           },
           "session": {
-            "label": "Session collaboration",
-            "summary": "List and read other sessions; send messages or create sessions via confirmation cards"
+            "label": "Hợp tác phiên",
+            "summary": "Liệt kê và đọc các phiên khác; gửi tin nhắn hoặc tạo phiên qua thẻ xác nhận"
           },
           "update_settings": {
-            "label": "Update Settings",
-            "summary": "Allow the agent to modify application configuration"
+            "label": "Cập nhật cài đặt",
+            "summary": "Cho agent sửa cấu hình ứng dụng"
           },
           "workflow": {
-            "label": "Workflow",
-            "summary": "Let the agent orchestrate multi-agent workflow scripts as background tasks"
+            "label": "Quy trình",
+            "summary": "Cho agent điều phối kịch bản quy trình đa-agent như tác vụ nền"
           }
         }
       },
-      "generatingPreview": "Generating preview",
-      "exportAgent": "Export Agent",
-      "generatingCardPreview": "Generating character card preview",
-      "exportedTo": "Exported to {path}"
+      "generatingPreview": "Đang tạo xem trước",
+      "exportAgent": "Xuất agent",
+      "generatingCardPreview": "Đang tạo xem trước thẻ nhân vật",
+      "exportedTo": "Đã xuất tới {path}"
     },
     "about": {
       "title": "Về họ",
