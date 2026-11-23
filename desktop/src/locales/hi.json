@@ -3451,18 +3451,18 @@
       "submitted": "{count} इमेज जनरेशन सबमिट किया गया; परिणाम पूर्ण होने पर नीचे कार्ड में दिखेंगे।"
     },
     "generateVideo": {
-      "description": "Generate videos from text descriptions. Non-blocking: returns immediately after submission, displays automatically when complete.",
-      "promptDesc": "Video description (Chinese or English)",
-      "imageDesc": "Reference image for image-to-video. Prefer a current-session object like { kind: \"session_file\", fileId }.",
-      "durationDesc": "Video duration 4-15 seconds (default 5)",
+      "description": "पाठ विवरणों से वीडियो बनाएँ। Non-blocking: सबमिट के तुरंत बाद लौटता है, पूर्ण होने पर स्वतः प्रदर्शित होता है।",
+      "promptDesc": "वीडियो विवरण (चीनी या अंग्रेज़ी)",
+      "imageDesc": "image-to-video के लिए संदर्भ चित्र। वर्तमान-सेशन ऑब्जेक्ट जैसे { kind: \"session_file\", fileId } की प्राथमिकता दें।",
+      "durationDesc": "वीडियो अवधि 4-15 सेकंड (डिफ़ॉल्ट 5)",
       "ratioDesc": "Aspect ratio: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9",
-      "modelDesc": "Model ID or short name. Omit for ordinary generation so the configured default model is used; only set when the user explicitly names a model or an authorized override is needed",
-      "providerDesc": "Specify provider (optional). Omit for ordinary generation so the configured default provider is used; only set when the user explicitly names a provider or authorizes an override",
-      "notInitialized": "Video generation plugin not initialized",
-      "noProvider": "No available video generation provider",
-      "submitFailed": "Video submission failed: {error}",
-      "submitFailedUnknown": "Video submission failed: unknown error",
-      "submitted": "Video generation submitted; result will appear in the card below when complete."
+      "modelDesc": "Model ID या संक्षिप्त नाम। साधारण जनरेशन के लिए छोड़ दें ताकि कन्फ़िगर किया गया डिफ़ॉल्ट मॉडल उपयोग हो; केवल तभी सेट करें जब उपयोगकर्ता स्पष्ट रूप से मॉडल नाम ले या अधिकृत over-ride आवश्यक हो",
+      "providerDesc": "प्रोवाइडर निर्दिष्ट करें (वैकल्पिक)। साधारण जनरेशन के लिए छोड़ दें ताकि कन्फ़िगर किया गया डिफ़ॉल्ट प्रोवाइडर उपयोग हो; केवल तभी सेट करें जब उपयोगकर्ता स्पष्ट रूप से प्रोवाइडर नाम ले या over-ride अधिकृत करे",
+      "notInitialized": "वीडियो जनरेशन प्लगइन प्रारंभिकीकृत नहीं",
+      "noProvider": "कोई उपलब्ध वीडियो जनरेशन प्रोवाइडर नहीं",
+      "submitFailed": "वीडियो सबमिट विफल: {error}",
+      "submitFailedUnknown": "वीडियो सबमिट विफल: अज्ञात त्रुटि",
+      "submitted": "वीडियो जनरेशन सबमिट किया गया; परिणाम पूर्ण होने पर नीचे कार्ड में दिखेगा।"
     },
     "getCoverStyleGuide": {
       "description": "When the user wants to generate, replace, or optimize a cover/header image for a Markdown document, call this tool first to read Jarvis's cover aesthetic guidelines; then write an image prompt or select an image based on the article content.",
@@ -3492,18 +3492,18 @@
       "failed": "Failed to apply cover: {error}"
     },
     "createCover": {
-      "description": "Apply an existing image as a Markdown Notion-like cover. To generate a new cover, first call beautify_get-cover-style-guide, then call the image generation tool to prepare the image, and finally use this tool to write it into the Markdown.",
-      "targetFilePathDesc": "Absolute path to the Markdown file. Confirm with the user first if the path is uncertain.",
-      "filePathDesc": "Compatibility alias for targetFilePath.",
-      "generatedFilePathDesc": "Absolute path to an existing image, which can come from image generation tools, built-in covers, or user local images.",
-      "imageFilePathDesc": "Compatibility alias for generatedFilePath.",
-      "pixelWidthDesc": "Image pixel width, optional; the tool will try to read it from the image header if not provided.",
-      "pixelHeightDesc": "Image pixel height, optional; the tool will try to read it from the image header if not provided.",
-      "targetFilePathRequired": "An explicit absolute path to a Markdown file is required; if initiated from a regular chat, please confirm the target file path first.",
-      "mustBeMarkdown": "Target file must be a .md Markdown file.",
-      "generatedFilePathRequired": "An absolute path to an existing image (generatedFilePath) is required. Please call media_generate-image first and wait for the task to complete, or select a built-in/local image, then pass the image filePath to this tool.",
-      "applied": "Image applied as Markdown cover and written to frontmatter.",
-      "failed": "Failed to apply cover: {error}"
+      "description": "एक मौजूदा चित्र को Markdown Notion-शैली cover के रूप में लागू करें। नया cover बनाने के लिए, पहले beautify_get-cover-style-guide कॉल करें, फिर image जनरेशन टूल से चित्र तैयार करें, और अंत में इस टूल का उपयोग करके Markdown में लिखें।",
+      "targetFilePathDesc": "Markdown फ़ाइल का absolute path। path से अनिश्चित होने पर पहले उपयोगकर्ता से पुष्टि करें।",
+      "filePathDesc": "targetFilePath के लिए compatibility alias।",
+      "generatedFilePathDesc": "मौजूदा चित्र का absolute path, जो image जनरेशन टूल्स, built-in covers या उपयोगकर्ता local images से आ सकता है।",
+      "imageFilePathDesc": "generatedFilePath के लिए compatibility alias।",
+      "pixelWidthDesc": "चित्र की pixel चौड़ाई, वैकल्पिक; प्रदान न करने पर टूल image header से पढ़ने का प्रयास करेगा।",
+      "pixelHeightDesc": "चित्र की pixel ऊँचाई, वैकल्पिक; प्रदान न करने पर टूल image header से पढ़ने का प्रयास करेगा।",
+      "targetFilePathRequired": "Markdown फ़ाइल के लिए स्पष्ट absolute path आवश्यक है; साधारण चैट से शुरू होने पर पहले लक्ष्य फ़ाइल path की पुष्टि करें।",
+      "mustBeMarkdown": "लक्ष्य फ़ाइल .md Markdown फ़ाइल होनी चाहिए।",
+      "generatedFilePathRequired": "मौजूदा चित्र का absolute path (generatedFilePath) आवश्यक है। कृपया पहले media_generate-image कॉल करें और कार्य पूर्ण होने की प्रतीक्षा करें, या built-in/local image चुनें, फिर image filePath इस टूल को पास करें।",
+      "applied": "चित्र को Markdown cover के रूप में लागू किया गया और frontmatter में लिखा गया।",
+      "failed": "cover लागू करना विफल: {error}"
     },
     "listCapabilities": {
       "description": "List the aesthetic enhancement capabilities currently supported by the Beautify tool.",
