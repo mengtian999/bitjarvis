@@ -2471,8 +2471,8 @@
       "running": "📢 {name} פוסט לערוץ",
       "done": "📢 {name} פוסט לערוץ",
       "failed": "📢 ההודעה לא הגיעה לערוץ",
-      "heading": "# Channels",
-      "ambiguousName": "Channel name \"{name}\" is not unique. Please use a channel ID instead: {choices}"
+      "heading": "# ערוצים",
+      "ambiguousName": "שם הערוץ \"{name}\" אינו ייחודי. יש להשתמש במזהה ערוץ: {choices}"
     },
     "install_skill": {
       "running": "📥 {name} מתקין כישור",
@@ -2536,13 +2536,13 @@
     },
     "todo_write": {
       "running": "📝 {name} כותב רשימת בדיקה",
-      "done": "📝 Checklist is ready",
+      "done": "📝 רשימת המשימות מוכנה",
       "failed": "📝 רשימת הבדיקה לא נשמרה"
     },
     "_fallback": {
-      "running": "🔧 {name} is busy working…",
-      "done": "🔧 {name} all done",
-      "failed": "🔧 {name} that didn't go as planned"
+      "running": "🔧 {name} עסוק בעבודה…",
+      "done": "🔧 {name} סיים",
+      "failed": "🔧 {name} זה לא עבר כמתוכנן"
     },
     "checkDeferred": {
       "storeNotInitialized": "Deferred task store not initialized.",
@@ -2573,134 +2573,134 @@
       "safetyBlocked": "[Security Policy] Skill safety review failed. Installation blocked.\nReason: {reason}\n\nPlease inform the user that this skill did not pass the safety review and explain the specific reason. The user can disable safety review in settings (not recommended)."
     },
     "file": {
-      "running": "📄 Working with a file",
-      "done": "📄 File sorted out",
-      "failed": "📄 Couldn't sort out the file"
+      "running": "📄 עובדים על קובץ",
+      "done": "📄 הקובץ מסודר",
+      "failed": "📄 לא הסדרנו את הקובץ"
     },
     "session": {
-      "running": "💬 Looking into another session",
-      "done": "💬 Looked into another session",
-      "failed": "💬 Couldn't open that session"
+      "running": "💬 בודקים סשן אחר",
+      "done": "💬 בדקנו סשן אחר",
+      "failed": "💬 הסשן הזה לא נפתח"
     },
     "subagent_reply": {
-      "running": "🧭 {name} is handing the subagent a new task",
-      "done": "🧭 {name} handed the subagent a new task",
-      "failed": "🧭 The task didn't reach the subagent"
+      "running": "🧭 {name} נותן לסוכן המשנה משימה חדשה",
+      "done": "🧭 {name} נתן לסוכן המשנה משימה חדשה",
+      "failed": "🧭 המשימה לא הגיעה לסוכן המשנה"
     },
     "subagent_close": {
-      "running": "🧭 {name} is wrapping up the subagent",
-      "done": "🧭 {name} wrapped up the subagent",
-      "failed": "🧭 The subagent wouldn't close"
+      "running": "🧭 {name} סוגר את סוכן המשנה",
+      "done": "🧭 {name} סגר את סוכן המשנה",
+      "failed": "🧭 סוכן המשנה לא נסגר"
     },
     "loop_control": {
-      "running": "⏱️ {name} is setting the loop's alarm",
-      "done": "⏱️ The loop's alarm is set",
-      "failed": "⏱️ The loop's alarm didn't get set"
+      "running": "⏱️ {name} מגדיר אשף ללולאה",
+      "done": "⏱️ אשף הלולאה מוגדר",
+      "failed": "⏱️ אשף הלולאה לא הגדיר"
     },
     "materialize": {
-      "running": "🧲 Pulling the file down locally",
-      "done": "🧲 File is here locally",
-      "failed": "🧲 The file didn't come down"
+      "running": "🧲 מורידים את הקובץ ללוקל",
+      "done": "🧲 הקובץ כאן לוקלית",
+      "failed": "🧲 הקובץ לא ירד"
     },
     "channel_read_context": {
-      "running": "💬 Reading the channel",
-      "done": "💬 Caught up on the channel",
-      "failed": "💬 The channel messages wouldn't load"
+      "running": "💬 קוראים את הערוץ",
+      "done": "💬 מעודכנים על הערוץ",
+      "failed": "💬 ההודעות בערוץ לא נטענו"
     },
     "channel_reply": {
-      "running": "💬 {name} is posting to the channel",
-      "done": "💬 {name} posted to the channel",
-      "failed": "💬 The message didn't reach the channel"
+      "running": "💬 {name} פוסט לערוץ",
+      "done": "💬 {name} פוסט לערוץ",
+      "failed": "💬 ההודעה לא הגיעה לערוץ"
     },
     "channel_pass": {
-      "running": "⏭️ {name} is sitting this one out",
-      "done": "⏭️ {name} read them and stayed quiet this turn",
-      "failed": "⏭️ The pass didn't get recorded"
+      "running": "⏭️ {name} שומר על עצמו בסיבוב הזה",
+      "done": "⏭️ {name} קרא והיה שקט בסיבוב הזה",
+      "failed": "⏭️ ההעברה לא נרשמה"
     },
     "jarvis_card_guide": {
-      "running": "🎴 Looking up how cards are made",
-      "done": "🎴 Got how cards are made",
-      "failed": "🎴 Couldn't find the card guide"
+      "running": "🎴 בודקים איך מכינים כרטיסים",
+      "done": "🎴 הבנתי איך מכינים כרטיסים",
+      "failed": "🎴 לא נמצא מדריך הכרטיסים"
     },
     "show_card": {
-      "running": "🎴 {name} is laying out a card",
-      "done": "🎴 {name} laid out the card",
-      "failed": "🎴 The card wouldn't show"
+      "running": "🎴 {name} מציג כרטיס",
+      "done": "🎴 {name} הציג את הכרטיס",
+      "failed": "🎴 הכרטיס לא נראה"
     },
     "media_generate-image": {
-      "running": "🎨 {name} is drawing",
-      "done": "🎨 {name} finished the image",
-      "failed": "🎨 The image didn't come out"
+      "running": "🎨 {name} משתקף",
+      "done": "🎨 {name} סיים את התמונה",
+      "failed": "🎨 התמונה לא יצאה"
     },
     "media_generate-video": {
-      "running": "🎬 {name} is making a video",
-      "done": "🎬 {name} finished the video",
-      "failed": "🎬 The video didn't come out"
+      "running": "🎬 {name} יוצר סרטון",
+      "done": "🎬 {name} סיים את הסרטון",
+      "failed": "🎬 הסרטון לא יצא"
     },
     "media_describe-options": {
-      "running": "🎨 Checking the image options",
-      "done": "🎨 Got the image options",
-      "failed": "🎨 The image options wouldn't load"
+      "running": "🎨 בודקים את אפשרויות התמונה",
+      "done": "🎨 קיבלתי את אפשרויות התמונה",
+      "failed": "🎨 אפשרויות התמונה לא נטענו"
     },
     "media_get-guide": {
-      "running": "🎨 Reading up on image prompts",
-      "done": "🎨 Read up on image prompts",
-      "failed": "🎨 Couldn't find the prompt notes"
+      "running": "🎨 קוראים על image prompts",
+      "done": "🎨 קראתי על image prompts",
+      "failed": "🎨 לא נמצאו רישומי prompt"
     },
     "beautify_create-cover": {
-      "running": "🖼️ {name} is putting a cover on the piece",
-      "done": "🖼️ {name} gave the piece a cover",
-      "failed": "🖼️ The cover wouldn't go on"
+      "running": "🖼️ {name} מוסיף כריכה ליצירה",
+      "done": "🖼️ {name} נתן כריכה ליצירה",
+      "failed": "🖼️ הכריכה לא נמנתה"
     },
     "beautify_apply-cover-candidate": {
-      "running": "🖼️ {name} is swapping the cover",
-      "done": "🖼️ {name} swapped the cover",
-      "failed": "🖼️ The cover wouldn't swap"
+      "running": "🖼️ {name} מחליף כריכה",
+      "done": "🖼️ {name} החליף כריכה",
+      "failed": "🖼️ הכריכה לא החליפה"
     },
     "beautify_get-cover-style-guide": {
-      "running": "🖼️ Looking up how covers should look",
-      "done": "🖼️ Got how covers should look",
-      "failed": "🖼️ Couldn't find the cover notes"
+      "running": "🖼️ בודקים איך כריכות צריכות להיראות",
+      "done": "🖼️ הבנתי איך כריכות צריכות להיראות",
+      "failed": "🖼️ לא נמצאו רישומי כריכה"
     },
     "beautify_get-html-style-guide": {
-      "running": "🖼️ Looking up how the layout should look",
-      "done": "🖼️ Got how the layout should look",
-      "failed": "🖼️ Couldn't find the layout notes"
+      "running": "🖼️ בודקים איך התכנון צריך להיראות",
+      "done": "🖼️ הבנתי איך התכנון צריך להיראות",
+      "failed": "🖼️ לא נמצאו רישומי תכנון"
     },
     "beautify_list-capabilities": {
-      "running": "🖼️ Checking what can be polished",
-      "done": "🖼️ Got what can be polished",
-      "failed": "🖼️ Couldn't find what can be polished"
+      "running": "🖼️ בודקים מה אפשר לפנק",
+      "done": "🖼️ הבנתי מה אפשר לפנק",
+      "failed": "🖼️ לא הבנתי מה אפשר לפנק"
     },
     "office_read-document": {
-      "running": "📑 Reading the document",
-      "done": "📑 Finished the document",
-      "failed": "📑 The document wouldn't open"
+      "running": "📑 קוראים את המסמך",
+      "done": "📑 סיימתי עם המסמך",
+      "failed": "📑 המסמך לא נפתח"
     },
     "office_html-to-pdf": {
-      "running": "📑 {name} is exporting a PDF",
-      "done": "📑 {name} got the PDF out",
-      "failed": "📑 The PDF didn't export"
+      "running": "📑 {name} מייצא PDF",
+      "done": "📑 {name} הוציא את ה-PDF",
+      "failed": "📑 ה-PDF לא יוצא"
     },
     "office_list-capabilities": {
-      "running": "📑 Checking which documents can be handled",
-      "done": "📑 Got which documents can be handled",
-      "failed": "📑 Couldn't find which documents can be handled"
+      "running": "📑 בודקים אילו מסמכים אפשר לטפל בהם",
+      "done": "📑 הבנתי אילו מסמכים אפשר לטפל בהם",
+      "failed": "📑 לא הבנתי אילו מסמכים אפשר לטפל בהם"
     },
     "_plugin": {
-      "running": "🧩 {name} is working through a plugin",
-      "done": "🧩 {name} finished with the plugin",
-      "failed": "🧩 The plugin didn't help"
+      "running": "🧩 {name} עובד עם plugin",
+      "done": "🧩 {name} סיים עם ה-plugin",
+      "failed": "🧩 ה-plugin לא עזר"
     },
     "session_send": {
-      "running": "💬 Drafting a message to another session",
-      "done": "💬 Message drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the message"
+      "running": "💬 כותב הודעה לסשן אחר",
+      "done": "💬 הודעה נכתבה, מחכה לאישורך",
+      "failed": "💬 לא הצלחתי לכתוב הודעה"
     },
     "session_create": {
-      "running": "💬 Drafting a new session",
-      "done": "💬 New session drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the new session"
+      "running": "💬 כותב סשן חדש",
+      "done": "💬 סשן חדש נכתב, מחכה לאישורך",
+      "failed": "💬 לא הצלחתי לכתוב סשן חדש"
     }
   },
   "askUser": {
