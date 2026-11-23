@@ -3397,8 +3397,8 @@
   },
   "toolDef": {
     "todoWrite": {
-      "summaryEmpty": "Cleared todos",
-      "summaryStats": "{total} todos: {completed} completed, {in_progress} in progress, {pending} pending"
+      "summaryEmpty": "todos साफ़ कर दिए",
+      "summaryStats": "{total} todos: {completed} पूर्ण, {in_progress} प्रगति में, {pending} प्रतीक्षित"
     },
     "updateSettings": {
       "searchResult": "{count} मेल खाती सेटिंग(्स) मिलीं:\n\n{results}\n\nसेटिंग बदलने के लिए key और value के साथ \"apply\" कार्रवाई उपयोग करें।",
@@ -3477,8 +3477,8 @@
       }
     },
     "getHtmlStyleGuide": {
-      "description": "Call this before generating any full-page HTML (web page, landing page, report, typeset article) to get Jarvis's default aesthetic guide. Call with no arguments for the section router; pass section to fetch real guidance section by section (color and typography are required reading). This tool only returns guidance text — it does not generate or save HTML, and it is unrelated to in-chat interactive cards.",
-      "sectionDesc": "The guide section to fetch. Omit to get the router (applicability + principles + section index, with no directly usable values)."
+      "description": "किसी भी full-page HTML (वेब पेज, लैंडिंग पेज, रिपोर्ट, typeset लेख) बनाने से पहले Jarvis के डिफ़ॉल्ट सौंदर्य गाइड पाने के लिए इसे कॉल करें। section router पाने के लिए बिना argument कॉल करें; section पास करके वास्तविक गाइड भाग-दर-भाग लें (रंग और typography अनिवार्य पठन हैं)। यह टूल केवल guidance टेक्स्ट लौटता है — HTML नहीं बनाता या सहेजता, और in-chat interactive कार्ड से असंबंधित है।",
+      "sectionDesc": "जो गाइड section लेना है। router पाने के लिए छोड़ें (लागू परिदृश्य + सिद्धांत + section सूची, बिना सीधे उपयोग योग्य मानों)।"
     },
     "applyCoverCandidate": {
       "description": "एक मौजूदा image फ़ाइल को Markdown cover के रूप में लागू करें और frontmatter में वापस लिखें।",
@@ -3506,8 +3506,8 @@
       "failed": "cover लागू करना विफल: {error}"
     },
     "listCapabilities": {
-      "description": "List the aesthetic enhancement capabilities currently supported by the Beautify tool.",
-      "text": "Beautify currently offers two capabilities. 1) Markdown cover workflow: read the cover style guide first, prepare an image (from Media Generation, a future built-in gallery, or a local file), then copy it into the attachments folder and write the cover frontmatter. 2) Full-page HTML aesthetic guide: before generating web pages / typeset pages / reports, call beautify_get-html-style-guide for Jarvis's default art direction (no-arg call returns the router, then fetch sections on demand)."
+      "description": "Beautify टूल द्वारा वर्तमान में समर्थित सौंदर्य सुधार क्षमताएँ सूचीबद्ध करें।",
+      "text": "Beautify वर्तमान में दो क्षमताएँ प्रदान करता है। 1) Markdown cover वर्कफ़्लो: पहले cover style guide पढ़ें, एक image तैयार करें (Media Generation, भविष्य की built-in gallery या local file से), फिर उसे attachments फ़ोल्डर में कॉपी करें और cover frontmatter लिखें। 2) Full-page HTML सौंदर्य गाइड: वेब पेज / typeset पेज / रिपोर्ट बनाने से पहले Jarvis के डिफ़ॉल्ट art direction के लिए beautify_get-html-style-guide कॉल करें (बिना-argument कॉल router लौटता है, फिर sections की आवश्यकता अनुसार लें)।"
     }
   },
   "cli": {
@@ -3601,8 +3601,8 @@
   },
   "computerUse": {
     "overlay": {
-      "foregroundTakeover": "Foreground Takeover",
-      "foregroundMessage": "The target app does not support background operation; foreground takeover is active. Press Esc to force quit."
+      "foregroundTakeover": "फ़ोरग्राउड कब्जा",
+      "foregroundMessage": "लक्ष्य ऐप background operation का समर्थन नहीं करता; foreground takeover सक्रिय है। ज़बरदस्ती बंद करने के लिए Esc दबाएँ।"
     }
   },
   "plugin": {
@@ -3701,31 +3701,31 @@
   "mobile": {
     "startupFailed": "Jarvis failed to start",
     "auth": {
-      "scopeError": "वर्तमान लॉगिन में workspace प्रवेश नहीं है। कृपया access key दोबारा दर्ज करें।",
+      "scopeError": "वर्तमान लॉगिन में workspace access नहीं है। कृपया access key दोबारा दर्ज करें।",
       "loginFailed": "लॉगिन विफल",
-      "title": "Jarvis तक मोबाइल प्रवेश",
-      "deviceHelp": "इस डिवाइस के लिए desktop ऐप द्वारा जनरेटेड access key दर्ज करें। लॉगिन के बाद एक HttpOnly session cookie संभाल लेता है।",
-      "passwordHelp": "desktop ऐप पर सेट किए गए local खाते से साइन इन करें। LAN पर plaintext HTTP सर्वर द्वारा अस्वीकार किया जाएगा; localhost, HTTPS या विश्वसनीय टनल उपयोग करें।",
-      "tabLabel": "लॉगिन पद्धति",
+      "title": "Jarvis का मोबाइल एक्सेस",
+      "deviceHelp": "इस डिवाइस के लिए desktop ऐप द्वारा जनरेट की गई access key दर्ज करें। लॉगिन के बाद, HttpOnly session cookie लेता है।",
+      "passwordHelp": "desktop ऐप पर सेट local account से साइन इन करें। LAN पर plaintext HTTP सर्वर द्वारा अस्वीकृत किया जाएगा; localhost, HTTPS या भरोसेमंद tunnel का उपयोग करें।",
+      "tabLabel": "लॉगिन विधि",
       "deviceTab": "Access Key",
       "passwordTab": "यूज़रनेम और पासवर्ड",
       "deviceField": "Access Key",
       "usernameField": "यूज़रनेम",
       "passwordField": "पासवर्ड",
-      "plaintextWarning": "रिमोट plaintext कनेक्शन यूज़रनेम/पासवर्ड स्वीकार नहीं करते, ताकि LAN या टनल पर दीर्घकालिक क्रेडेंशियल प्रकट न हों।",
-      "submit": "साइन इन करें"
+      "plaintextWarning": "रिमोट plaintext connections username/password स्वीकार नहीं करते, ताकि LAN या tunnels पर दीर्घकालिक credentials उभरे नहीं।",
+      "submit": "साइन इन"
     },
     "loading": "Connecting to Jarvis...",
     "closeSidebar": "Close sidebar",
     "update": {
-      "available": "A new Jarvis version is ready",
-      "reload": "Refresh"
+      "available": "नई Jarvis संस्करण तैयार है",
+      "reload": "रीफ़्रेश"
     }
   },
   "approval": {
     "toolAction": {
-      "title": "Allow Jarvis to perform this action",
-      "body": "The current session is in ask-first mode. This action would modify local or external state."
+      "title": "Jarvis को यह कार्रवाई करने की अनुमति दें",
+      "body": "वर्तमान सत्र ask-first mode में है। यह कार्रवाई local या बाहरी स्थिति को बदलेगी।"
     },
     "confirm": "Approve",
     "reject": "Deny",
