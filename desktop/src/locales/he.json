@@ -2383,156 +2383,156 @@
   },
   "tool": {
     "web_search": {
-      "running": "🌐 {name} גולש באינטרנט",
+      "running": "🌐 {name} גולש ברשת",
       "done": "🌐 {name} חזר מהגלישה",
-      "failed": "🌐 {name} לא תפס גל"
+      "failed": "🌐 {name} לא הצליח לתפוס גל"
     },
     "web_fetch": {
-      "running": "📄 {name} מציץ בדף אינטרנט",
-      "done": "📄 {name} קיבל את הכול",
-      "failed": "📄 {name} לא הצליח להגיע לדף"
+      "running": "📄 {name} מביט בעמוד אינטרנט",
+      "done": "📄 {name} אסף הכל",
+      "failed": "📄 {name} לא הגיע לעמוד"
     },
     "search_memory": {
       "running": "💭 {name} מנסה להיזכר",
-      "done": "💭 {name} remembered!",
-      "failed": "💭 {name} can't seem to remember"
+      "done": "💭 {name} נזכר!",
+      "failed": "💭 {name} לא מצליח להיזכר"
     },
     "bash": {
-      "running": "💻 {name} is tiptoeing through your computer",
-      "done": "💻 {name} is done with the computer",
-      "failed": "💻 {name}'s computer didn't cooperate"
+      "running": "💻 {name} צועד בעריות במחשב שלך",
+      "done": "💻 {name} סיים עם המחשב",
+      "failed": "💻 המחשב של {name} לא שיתף פעולה"
     },
     "read": {
-      "running": "📖 {name} is flipping through a file",
-      "done": "📖 {name} done flipping",
-      "failed": "📖 {name} found nothing there"
+      "running": "📖 {name} עובר על קובץ",
+      "done": "📖 {name} סיים לעבור",
+      "failed": "📖 {name} לא מצא שם כלום"
     },
     "write": {
-      "running": "✏️ {name} is putting pen to paper",
-      "done": "✏️ {name} ink's down",
-      "failed": "✏️ {name} ran out of ink"
+      "running": "✏️ {name} מרים עט לנייר",
+      "done": "✏️ {name} סיים לכתוב",
+      "failed": "✏️ {name} נגמר לו הדיו"
     },
     "edit": {
-      "running": "✏️ {name} is making edits",
-      "done": "✏️ {name} all fixed up",
-      "failed": "✏️ {name} made a bit of a mess"
+      "running": "✏️ {name} עורך",
+      "done": "✏️ {name} תיקן הכל",
+      "failed": "✏️ {name} עשה קצת בלאגן"
     },
     "grep": {
-      "running": "🔍 {name} is rummaging through files",
-      "done": "🔍 {name} found something",
-      "failed": "🔍 {name} rummaged through everything, nope"
+      "running": "🔍 {name} חופר בקבצים",
+      "done": "🔍 {name} מצא משהו",
+      "failed": "🔍 {name} חפש בכל מקום, לא מצא"
     },
     "find": {
-      "running": "🔍 {name} is looking for files",
-      "done": "🔍 {name} found them",
-      "failed": "🔍 {name} searched high and low, nothing"
+      "running": "🔍 {name} מחפש קבצים",
+      "done": "🔍 {name} מצא אותם",
+      "failed": "🔍 {name} חיפש רחוק ורחב, ללא הצלחה"
     },
     "ls": {
-      "running": "📂 {name} is peeking inside a folder",
-      "done": "📂 {name} all seen",
-      "failed": "📂 {name} couldn't open this folder"
+      "running": "📂 {name} מביט לתוך תיקייה",
+      "done": "📂 {name} הכל נראה",
+      "failed": "📂 {name} לא הצליח לפתוח את התיקייה"
     },
     "stage_files": {
-      "running": "📎 Getting the file ready",
-      "done": "📎 File is ready",
-      "failed": "📎 The file wasn't ready"
+      "running": "📎 מכינים את הקובץ",
+      "done": "📎 הקובץ מוכן",
+      "failed": "📎 הקובץ לא היה מוכן"
     },
     "browser": {
-      "running": "🌐 {name} is browsing the web",
-      "done": "🌐 {name} done with the browser",
-      "failed": "🌐 {name}'s browser wouldn't cooperate"
+      "running": "🌐 {name} גולש ברשת",
+      "done": "🌐 {name} סיים עם הדפדפן",
+      "failed": "🌐 הדפדפן של {name} לא שיתף פעולה"
     },
     "subagent": {
-      "running": "🧭 The subagent is working",
-      "done": "🧭 The subagent finished",
-      "failed": "🧭 The subagent didn't finish"
+      "running": "🧭 סוכן המשנה עובד",
+      "done": "🧭 סוכן המשנה סיים",
+      "failed": "🧭 סוכן המשנה לא סיים"
     },
     "check_pending_tasks": {
-      "running": "📋 Checking on the background tasks",
-      "done": "📋 Caught up on the background tasks",
-      "failed": "📋 The background tasks wouldn't report"
+      "running": "📋 בודקים את משימות הרקע",
+      "done": "📋 מעודכנים על משימות הרקע",
+      "failed": "📋 משימות הרקע לא דיווחו"
     },
     "notify": {
-      "running": "🔔 {name} is sending a notification",
-      "done": "🔔 {name} sent the notification",
-      "failed": "🔔 The notification didn't go through"
+      "running": "🔔 {name} שולח התראה",
+      "done": "🔔 {name} שלח את ההתראה",
+      "failed": "🔔 ההתראה לא הגיעה"
     },
     "create_artifact": {
-      "running": "🖼️ {name} is making an image",
-      "done": "🖼️ {name} finished the image",
-      "failed": "🖼️ The image didn't come out"
+      "running": "🖼️ {name} יוצר תמונה",
+      "done": "🖼️ {name} סיים את התמונה",
+      "failed": "🖼️ התמונה לא יצאה"
     },
     "dm": {
-      "running": "✉️ {name} is sending a DM",
-      "done": "✉️ {name} sent the DM",
-      "failed": "✉️ The DM didn't go through"
+      "running": "✉️ {name} שולח DM",
+      "done": "✉️ {name} שלח את ה-DM",
+      "failed": "✉️ ה-DM לא הגיע"
     },
     "channel": {
-      "running": "📢 {name} is posting to the channel",
-      "done": "📢 {name} posted to the channel",
-      "failed": "📢 The message didn't reach the channel",
+      "running": "📢 {name} פוסט לערוץ",
+      "done": "📢 {name} פוסט לערוץ",
+      "failed": "📢 ההודעה לא הגיעה לערוץ",
       "heading": "# Channels",
       "ambiguousName": "Channel name \"{name}\" is not unique. Please use a channel ID instead: {choices}"
     },
     "install_skill": {
-      "running": "📥 {name} is installing a skill",
-      "done": "📥 {name} installed the skill",
-      "failed": "📥 The skill didn't install"
+      "running": "📥 {name} מתקין כישור",
+      "done": "📥 {name} התקין את הכישור",
+      "failed": "📥 הכישור לא התקין"
     },
     "update_settings": {
-      "running": "⚙️ {name} is changing settings",
-      "done": "⚙️ {name} changed the settings",
-      "failed": "⚙️ The settings didn't change"
+      "running": "⚙️ {name} משנה הגדרות",
+      "done": "⚙️ {name} שינה את ההגדרות",
+      "failed": "⚙️ ההגדרות לא השתנו"
     },
     "automation": {
-      "running": "🤖 {name} is setting up an automation",
-      "done": "🤖 {name} set up the automation",
-      "failed": "🤖 The automation didn't get set up"
+      "running": "🤖 {name} מקים אוטומציה",
+      "done": "🤖 {name} הקים את האוטומציה",
+      "failed": "🤖 האוטומציה לא הוקמה"
     },
     "computer": {
-      "running": "🖥️ {name} is driving the computer",
-      "done": "🖥️ {name} finished on the computer",
-      "failed": "🖥️ The computer wouldn't cooperate"
+      "running": "🖥️ {name} נוהג במחשב",
+      "done": "🖥️ {name} סיים במחשב",
+      "failed": "🖥️ המחשב לא שיתף פעולה"
     },
     "terminal": {
-      "running": "💻 {name} is typing commands",
-      "done": "💻 {name} finished typing commands",
-      "failed": "💻 The command didn't run"
+      "running": "💻 {name} מקליד פקודות",
+      "done": "💻 {name} סיים להקליד פקודות",
+      "failed": "💻 הפקודה לא רצה"
     },
     "current_status": {
-      "running": "🕐 Checking what's going on",
-      "done": "🕐 Got the lay of the land",
-      "failed": "🕐 Couldn't tell what's going on"
+      "running": "🕐 בודקים מה קורה",
+      "done": "🕐 התקבלה תמונת המצב",
+      "failed": "🕐 לא אפשר לדעת מה קורה"
     },
     "pin_memory": {
-      "running": "📌 {name} is committing this to memory",
-      "done": "📌 {name} committed this to memory",
-      "failed": "📌 {name} couldn't hold on to it"
+      "running": "📌 {name} חותם את זה בזיכרון",
+      "done": "📌 {name} חתם את זה בזיכרון",
+      "failed": "📌 {name} לא הצליח להחזיק בזה"
     },
     "unpin_memory": {
-      "running": "📌 {name} is letting this go",
-      "done": "📌 {name} is no longer holding on to this",
-      "failed": "📌 {name} couldn't let it go"
+      "running": "📌 {name} משחרר את זה",
+      "done": "📌 {name} לא מחזיק בזה יותר",
+      "failed": "📌 {name} לא הצליח לשחרר"
     },
     "recall_experience": {
-      "running": "🧠 Flipping through past notes",
-      "done": "🧠 Found something in the notes",
-      "failed": "🧠 Nothing relevant in the notes"
+      "running": "🧠 עוברים על רישומים קודמים",
+      "done": "🧠 נמצא משהו ברישומים",
+      "failed": "🧠 אין דבר רלוונטי ברישומים"
     },
     "record_experience": {
-      "running": "🧠 {name} is writing this one down",
-      "done": "🧠 {name} wrote this one down",
-      "failed": "🧠 The note didn't get saved"
+      "running": "🧠 {name} רושם את זה",
+      "done": "🧠 {name} רשם את זה",
+      "failed": "🧠 הרישום לא נשמר"
     },
     "session_folders": {
-      "running": "📁 {name} is adjusting folder access",
-      "done": "📁 {name} adjusted folder access",
-      "failed": "📁 Folder access didn't change"
+      "running": "📁 {name} מכוון גישה לתיקיות",
+      "done": "📁 {name} כיוון את גישה התיקיות",
+      "failed": "📁 גישה התיקיות לא השתנתה"
     },
     "stop_task": {
-      "running": "🛑 {name} is calling off a background task",
-      "done": "🛑 {name} called off the background task",
-      "failed": "🛑 The background task wouldn't stop"
+      "running": "🛑 {name} מבטל משימת רקע",
+      "done": "🛑 {name} ביטל את משימת הרקע",
+      "failed": "🛑 משימת הרקע לא נעצרה"
     },
     "todo_write": {
       "running": "📝 {name} כותב רשימת בדיקה",
