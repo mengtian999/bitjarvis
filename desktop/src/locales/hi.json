@@ -3756,8 +3756,8 @@
     "reviewNotePrefix": "स्वचालित समीक्षा ने पुष्टि मांगी: "
   },
   "auth": {
-    "oauthTimeout": "OAuth timed out: no browser callback received. Please check whether port 1455 is blocked by a firewall or already in use. Windows users should also verify that localhost is not resolving to IPv6.",
-    "oauthConnectFailed": "Cannot connect to OAuth server{detail}. Please configure the global outbound proxy in Settings > Security, or check the HTTPS_PROXY environment variable."
+    "oauthTimeout": "OAuth टाइम आउट: कोई browser callback प्राप्त नहीं हुआ। कृपया जांचें कि port 1455 firewall द्वारा ब्लॉक या पहले से उपयोग में तो नहीं। Windows उपयोगकर्ताओं को यह भी पुष्टि करनी चाहिए कि localhost IPv6 के लिए resolve नहीं हो रहा।",
+    "oauthConnectFailed": "OAuth सर्वर से कनेक्ट नहीं हो सका{detail}। कृपया Settings > Security में ग्लोबल outbound proxy कॉन्फ़िगर करें, या HTTPS_PROXY environment variable की जांच करें।"
   },
   "deferred": {
     "typeLabel": {
@@ -3783,41 +3783,41 @@
         "aborted": "{receiver} ने {source} टूल से परिणाम प्राप्त किए"
       }
     },
-    "noReason": "The background task did not return a displayable reason.",
-    "noPreviewText": "The background task completed but did not return previewable text.",
-    "fileSummaryMore": "- {count} more files",
-    "fileSummaryHeader": "Generated files:",
-    "mediaNoDisplayableFiles": "Generation result has no displayable files"
+    "noReason": "बैकग्राउंड कार्य ने कोई दिखाने लायक reason नहीं लौटाया।",
+    "noPreviewText": "बैकग्राउंड कार्य पूर्ण हुआ लेकिन कोई previewable text नहीं लौटाया।",
+    "fileSummaryMore": "- {count} और फ़ाइलें",
+    "fileSummaryHeader": "बनाई गई फ़ाइलें:",
+    "mediaNoDisplayableFiles": "जनरेटेड परिणाम में कोई दिखाने लायक फ़ाइलें नहीं"
   },
   "sessionCollab": {
-    "messagePrefix": "[Message from agent \"{name}\", not the user]",
-    "fromAgent": "Message from {name}",
-    "expand": "Expand",
-    "collapse": "Collapse",
-    "confirmSend": "Send",
-    "confirmCreate": "Create & send",
-    "ignore": "Ignore",
-    "expired": "Draft expired; ask the agent to recreate it",
-    "inFlight": "Already being applied",
-    "halfCreated": "Session created ({id}) but the first message failed; retry or open the session and send manually",
-    "createdSession": "Created session {id}",
-    "sendFailed": "Delivery failed: {error}",
-    "rejectFailed": "Failed to ignore: {error}",
-    "messageField": "Message"
+    "messagePrefix": "[agent \"{name}\" से message, उपयोगकर्ता का नहीं]",
+    "fromAgent": "{name} से message",
+    "expand": "विस्तार करें",
+    "collapse": "सिकोड़ें",
+    "confirmSend": "भेजें",
+    "confirmCreate": "बनाएं & भेजें",
+    "ignore": "अनदेखा करें",
+    "expired": "Draft की अवधि समाप्त; agent से दोबारा बनाने को कहें",
+    "inFlight": "पहले से लागू हो रहा है",
+    "halfCreated": "सत्र बना ({id}) लेकिन पहला message विफल; पुनः प्रयास करें या सत्र खोलकर मैनुअली भेजें",
+    "createdSession": "सत्र {id} बनाया गया",
+    "sendFailed": "डिलीवरी विफल: {error}",
+    "rejectFailed": "अनदेखना विफल: {error}",
+    "messageField": "संदेश"
   },
   "im": {
     "title": "Messages",
-    "notBound": "No IM account bound — log in on the Messages page",
-    "binding": "Binding device...",
-    "bound": "Bound to {userId}",
-    "bindFailed": "Binding failed, please retry"
+    "notBound": "कोई IM account bound नहीं — Messages पेज पर लॉग इन करें",
+    "binding": "डिवाइस बाइंड की जा रही है...",
+    "bound": "{userId} से bound",
+    "bindFailed": "बाइंडिंग विफल, कृपया पुनः प्रयास करें"
   },
   "diagnostics": {
-    "slowBootHintTitle": "Slow startup detected",
-    "slowBootHintBody": "Windows Defender real-time scanning may be slowing down startup. Adding the app directories to the exclusion list usually helps. Run the command below in an administrator PowerShell:",
-    "slowBootCopy": "Copy exclusion command",
-    "slowBootCopied": "Copied",
-    "slowBootDismiss": "Don't show again",
-    "slowBootClose": "Close"
+    "slowBootHintTitle": "धीमा बूट पहचाना गया",
+    "slowBootHintBody": "Windows Defender रियल-टाइम स्कैनिंग बूट को धीमा कर रही हो सकती है। एप डायरेक्टरी को exclusion list में जोड़ना आमतौर पर मदद करता है। नीचे की कमांड को administrator PowerShell में चलाएं:",
+    "slowBootCopy": "Exclusion कमांड कॉपी करें",
+    "slowBootCopied": "कॉपी किया",
+    "slowBootDismiss": "फिर न दिखाएं",
+    "slowBootClose": "बंद करें"
   }
 }
