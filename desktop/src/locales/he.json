@@ -3529,18 +3529,18 @@
       "submitted": "שולחו {count} יצירות תמונה; התוצאות יופיעו בכרטיס שמתחת עם השלמה."
     },
     "generateVideo": {
-      "description": "Generate videos from text descriptions. Non-blocking: returns immediately after submission, displays automatically when complete.",
-      "promptDesc": "Video description (Chinese or English)",
-      "imageDesc": "Reference image for image-to-video. Prefer a current-session object like { kind: \"session_file\", fileId }.",
-      "durationDesc": "Video duration 4-15 seconds (default 5)",
-      "ratioDesc": "Aspect ratio: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9",
-      "modelDesc": "Model ID or short name. Omit for ordinary generation so the configured default model is used; only set when the user explicitly names a model or an authorized override is needed",
-      "providerDesc": "Specify provider (optional). Omit for ordinary generation so the configured default provider is used; only set when the user explicitly names a provider or authorizes an override",
-      "notInitialized": "Video generation plugin not initialized",
-      "noProvider": "No available video generation provider",
-      "submitFailed": "Video submission failed: {error}",
-      "submitFailedUnknown": "Video submission failed: unknown error",
-      "submitted": "Video generation submitted; result will appear in the card below when complete."
+      "description": "יצירת וידאו מתוך תיאורי טקסט. לא חוסם: חוזר מיד לאחר השליחה, מוצג אוטומטית עם השלמה.",
+      "promptDesc": "תיאור וידאו (סינית או אנגלית)",
+      "imageDesc": "תמונת ייחוס ל-image-to-video. יש להעדיף אובייקט של השיחה הנוכחית כמו { kind: \"session_file\", fileId }.",
+      "durationDesc": "משך הוידאו 4-15 שניות (ברירת מחדל 5)",
+      "ratioDesc": "יחס היקף: 1:1, 16:9, 9:16, 4:3, 3:4, 21:9",
+      "modelDesc": "מזהה מודל או שם קצר. יש להשמיט ליצירה רגילה כך שהמודל המוגדר כברירת מחדל ישמש; יש להגדיר רק כאשר המשתמש ציין מודל במפורש או שנדרשת הצמדה מורשית",
+      "providerDesc": "יש להציין ספק (רשות). יש להשמיט ליצירה רגילה כך שהספק המוגדר כברירת מחדל ישמש; יש להגדיר רק כאשר המשתמש ציין ספק במפורש או האשר הצמדה",
+      "notInitialized": "Plugin ליצירת וידאו לא נשמר",
+      "noProvider": "אין ספק יצירת וידאו זמין",
+      "submitFailed": "שליחת הוידאו נכשלה: {error}",
+      "submitFailedUnknown": "שליחת הוידאו נכשלה: שגיאה לא ידועה",
+      "submitted": "שולחה יצירת וידאו; התוצאה תופיע בכרטיס שמתחת עם השלמה."
     },
     "getCoverStyleGuide": {
       "description": "When the user wants to generate, replace, or optimize a cover/header image for a Markdown document, call this tool first to read Jarvis's cover aesthetic guidelines; then write an image prompt or select an image based on the article content.",
@@ -3570,18 +3570,18 @@
       "failed": "Failed to apply cover: {error}"
     },
     "createCover": {
-      "description": "Apply an existing image as a Markdown Notion-like cover. To generate a new cover, first call beautify_get-cover-style-guide, then call the image generation tool to prepare the image, and finally use this tool to write it into the Markdown.",
-      "targetFilePathDesc": "Absolute path to the Markdown file. Confirm with the user first if the path is uncertain.",
-      "filePathDesc": "Compatibility alias for targetFilePath.",
-      "generatedFilePathDesc": "Absolute path to an existing image, which can come from image generation tools, built-in covers, or user local images.",
-      "imageFilePathDesc": "Compatibility alias for generatedFilePath.",
-      "pixelWidthDesc": "Image pixel width, optional; the tool will try to read it from the image header if not provided.",
-      "pixelHeightDesc": "Image pixel height, optional; the tool will try to read it from the image header if not provided.",
-      "targetFilePathRequired": "An explicit absolute path to a Markdown file is required; if initiated from a regular chat, please confirm the target file path first.",
-      "mustBeMarkdown": "Target file must be a .md Markdown file.",
-      "generatedFilePathRequired": "An absolute path to an existing image (generatedFilePath) is required. Please call media_generate-image first and wait for the task to complete, or select a built-in/local image, then pass the image filePath to this tool.",
-      "applied": "Image applied as Markdown cover and written to frontmatter.",
-      "failed": "Failed to apply cover: {error}"
+      "description": "יש להפעיל תמונה קיימת ככיסוי Markdown בסגנון Notion. ליצירת כיסוי חדש, יש קודם לקרוא את beautify_get-cover-style-guide, ואז להכין תמונה עם כלי יצירת התמונות, ולבסוף להשתמש בכלי הזה כדי לכתוב אותה ל-Markdown.",
+      "targetFilePathDesc": "נתיב מוחלט לקובץ Markdown. אם הנתיב אינו ודאי, יש לאשר קודם עם המשתמש.",
+      "filePathDesc": "Alias תואם ל-targetFilePath.",
+      "generatedFilePathDesc": "נתיב מוחלט לתמונה קיימת, שעלולה להגיע מכלי יצירת תמונות, מכיסויים מובנים או מתמונות מקומיות של המשתמש.",
+      "imageFilePathDesc": "Alias תואם ל-generatedFilePath.",
+      "pixelWidthDesc": "רוחב הפיקסלים של התמונה, רשות; אם לא מועבר, הכלי ינסה לקרוא זאת מכתר התמונה.",
+      "pixelHeightDesc": "גובה הפיקסלים של התמונה, רשות; אם לא מועבר, הכלי ינסה לקרוא זאת מכתר התמונה.",
+      "targetFilePathRequired": "נדרש נתיב מוחלט מפורש לקובץ Markdown; אם ההפעלה בוצעה משיחה רגילה, יש לאשר קודם את נתיב הקובץ היעד.",
+      "mustBeMarkdown": "קובץ היעד חייב להיות קובץ Markdown .md.",
+      "generatedFilePathRequired": "נדרש נתיב מוחלט לתמונה קיימת (generatedFilePath). יש קודם לבצע את media_generate-image ולהמתין להשלמת המשימה, או לבחור תמונה מובנית/מקומית, ואז להעביר את filePath של התמונה לכלי הזה.",
+      "applied": "התמונה הופעלה ככיסוי Markdown ונכתבה ל-frontmatter.",
+      "failed": "הפעלת הכיסוי נכשלה: {error}"
     },
     "listCapabilities": {
       "description": "List the aesthetic enhancement capabilities currently supported by the Beautify tool.",
