@@ -782,70 +782,70 @@
       "externalProbeMissing": "कोई डिब�गि�ंग एंडपॉइंट नहीं मि�ला सुनि�श्चित करें कevaluate ब्राउज़र remote debugging के साथ चल रहा है।"
     },
     "experiments": {
-      "title": "Experiments",
-      "compactionTitle": "Context Compaction",
-      "compactionSectionDescription": "Choose whether compact prioritizes prompt-cache preservation or broad history compatibility.",
-      "modelPersonaTitle": "Models & Persona",
-      "modelPersonaDescription": "Observe how providers adapt to Jarvis's persona, mood, and output contracts.",
-      "memoryTitle": "Memory Experiments",
-      "memorySectionDescription": "Experimental memory-system capabilities. Once stable, they move into the memory settings where they belong.",
-      "toolsTitle": "Agent Tools",
-      "toolsSectionDescription": "Control the file access path used by agent tools. When enabled, only new sessions use the new path.",
-      "description": "Forward-looking features land here first. Once stable, they move to the settings page where they belong.",
-      "empty": "No visible experiments",
+      "title": "परीक्षण",
+      "compactionTitle": "संदर्भ संपीकरण",
+      "compactionSectionDescription": "चुनें कि संपीकरण प्रॉम्प्ट-कैश संरक्षण या व्यापक इतिहास संगतता को प्राथमिकता देता है।",
+      "modelPersonaTitle": "मॉडल व व्यक्तित्व",
+      "modelPersonaDescription": "देखें कि प्रोवाइडर Jarvis के व्यक्तित्व, मनोभाव और आउटपुट अनुबंधों के कैसे अनुकूलित होते हैं।",
+      "memoryTitle": "स्मृति परीक्षण",
+      "memorySectionDescription": "परीक्षण स्मृति-सिस्टम क्षमताएँ। स्थिर होने पर, वे स्मृति सेटिंग में अपने स्थान पर चली जाती हैं।",
+      "toolsTitle": "एजेंट टूल",
+      "toolsSectionDescription": "एजेंट टूल द्वारा उपयोग की जाने वाली फ़ाइल एक्सेस पथ को नियंत्रित करें। सक्षम होने पर, केवल नए सेशन नई पथ उपयोग करते हैं।",
+      "description": "अग्रमुखी सुविधाएँ यहाँ पहले आती हैं। स्थिर होने पर, वे सेटिंग पेज पर अपने स्थान पर चली जाती हैं।",
+      "empty": "कोई दृश्यमान परीक्षण नहीं",
       "owner": {
-        "memory": "Memory",
-        "session": "Session",
-        "provider": "Provider"
+        "memory": "स्मृति",
+        "session": "सेशन",
+        "provider": "प्रोवाइडर"
       },
       "status": {
         "alpha": "Alpha",
         "beta": "Beta",
-        "deprecated": "Deprecated",
-        "retired": "Retired"
+        "deprecated": "अव्याहत",
+        "retired": "विलुप्त"
       },
       "risk": {
-        "low": "Low risk",
-        "medium": "Medium risk",
-        "high": "High risk"
+        "low": "कम जोखिम",
+        "medium": "मध्यम जोखिम",
+        "high": "उच्च जोखिम"
       },
       "restart": {
-        "immediate": "Applies immediately",
-        "new_session": "New sessions only",
-        "restart_server": "Restart server",
-        "restart_app": "Restart app"
+        "immediate": "तुरंत लागू होता है",
+        "new_session": "केवल नए सेशन",
+        "restart_server": "सर्वर पुनः आरंभ करें",
+        "restart_app": "एप्लिकेशन पुनः आरंभ करें"
       },
       "cacheSnapshot": {
-        "title": "Cache Memory System",
-        "description": "Build memory with cached context to improve cache hit rate and reduce spend.",
-        "off": "Off",
-        "shadow": "Observe",
-        "write": "Write",
-        "observeOnly": "Observe only, do not write memory",
-        "observationNote": "Observation mode has no effect on formal memory. It only shows whether the new memory system behaves as expected.",
-        "writeWarning": "This mode writes to formal memory.",
-        "previewTitle": "Memory MD Preview",
-        "summaryTitle": "Rolling Summary Preview",
-        "emptyPreview": "No observation yet",
-        "clearObservation": "Clear observation"
+        "title": "कैश स्मृति सिस्टम",
+        "description": "कैश किए गए संदर्भ से स्मृति बनाएं ताकि कैश हिट दर सुधरे और खर्च कम हो।",
+        "off": "बंद",
+        "shadow": "निरिक्षण",
+        "write": "लेखन",
+        "observeOnly": "केवल निरिक्षण करें, स्मृति में लिखें नहीं",
+        "observationNote": "निरिक्षण मोड आधिकारिक स्मृति पर प्रभाव नहीं डालता। यह केवल दर्शाता है कि नया स्मृति सिस्टम प्रत्याशा के अनुसार व्यवहार करता है या नहीं।",
+        "writeWarning": "यह मोड आधिकारिक स्मृति में लिखता है।",
+        "previewTitle": "स्मृति MD प्रीव्यू",
+        "summaryTitle": "रोलिंग सारांश प्रीव्यू",
+        "emptyPreview": "अभी कोई निरिक्षण नहीं",
+        "clearObservation": "निरिक्षण साफ़ करें"
       },
       "compaction": {
-        "title": "Compaction mode",
-        "description": "Auto prefers cache-preserving compaction. Normal compaction lets Pi SDK run its native summarizer, which is better for unstable history formats.",
-        "auto": "Auto",
-        "cachePreserving": "Cache-preserving compaction",
-        "piCompatible": "Normal compaction"
+        "title": "संपीकरण मोड",
+        "description": "ऑटो कैश-संरक्षण संपीकरण को प्राथमिकता देता है। सामान्य संपीकरण Pi SDK को अपने नेटिव सारांशक चलाता है, जो अस्थिर इतिहास प्रारूपों के लिए बेहतर है।",
+        "auto": "ऑटो",
+        "cachePreserving": "कैश-संरक्षण संपीकरण",
+        "piCompatible": "सामान्य संपीकरण"
       },
       "deepseekRoleplay": {
-        "title": "DeepSeek persona immersion patch",
-        "description": "When enabled, new DeepSeek V4 thinking sessions temporarily append a persona-immersion marker to the first outbound user message. It is not displayed, saved, or restored in chat history. Turning it off keeps the old behavior."
+        "title": "DeepSeek व्यक्तित्व निमग्नता पैच",
+        "description": "सक्षम होने पर, नए DeepSeek V4 विचार सेशन प्रारंभिक आउटबॉउंड यूज़र संदेश में अस्थायी रूप से एक व्यक्तित्व-निमग्नता मार्कर जोड़ते हैं। यह चैट इतिहास में प्रदर्शित, सहेजा या बहाल नहीं किया जाता। इसे बंद करने से पुरानी व्यवहार बना रहती है।"
       },
       "proactiveSubagent": {
-        "title": "Proactive subagent delegation",
-        "description": "When enabled, the agent proactively delegates broad exploration and research tasks to subagents, conserving the main chat's context attention. May yield better results for complex tasks."
+        "title": "प्रोएक्टिव सबएजेंट आबंटन",
+        "description": "सक्षम होने पर, एजेंट व्यापक अन्वेषण और शोध कार्य को सक्रिय रूप से सबएजेंट को आबंटित करता है, मुख्य चैट के संदर्भ-ध्यान का संरक्षण करता है। जटिल कार्यों के लिए बेहतर परिणाम दे सकता है।"
       },
-      "subagentTitle": "Subagent",
-      "subagentSectionDescription": "Control how the agent decides when to delegate work to subagents."
+      "subagentTitle": "सबएजेंट",
+      "subagentSectionDescription": "नियंत्रित करें कि एजेंट यह कैसे निर्धारित करता है कि कब काम सबएजेंट को आबंटित करना है।"
     },
     "appearance": {
       "title": "रूप-रंग",
