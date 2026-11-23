@@ -2265,10 +2265,10 @@
     "deadline": "Ends",
     "verifiedAt": "Verified",
     "sectionLabels": {
-      "daily": "Claimable daily",
-      "weekly": "Claimable weekly",
-      "monthly": "Claimable monthly",
-      "other": "Other freebies"
+      "daily": "दैनिक प्राप्त करें",
+      "weekly": "साप्ताहिक प्राप्त करें",
+      "monthly": "मासिक प्राप्त करें",
+      "other": "अन्य मुफ़्त"
     },
     "api": {
       "toggle": "API के रूप में उपयोग करें",
@@ -2370,9 +2370,9 @@
     },
     "executor": {
       "agentSession": "Agent",
-      "notify": "Notify",
-      "pluginAction": "Plugin action",
-      "directAction": "Direct action"
+      "notify": "सूचित करें",
+      "pluginAction": "प्लगइन कार्रवाई",
+      "directAction": "सीधी कार्रवाई"
     },
     "edit": "Edit",
     "delete": "Delete"
@@ -2383,10 +2383,10 @@
     "typeEvery": "Interval",
     "typeCron": "Scheduled",
     "confirm": {
-      "approve": "Confirm",
-      "reject": "Cancel",
-      "created": "✓ Created",
-      "rejected": "Cancelled"
+      "approve": "पुष्टि करें",
+      "reject": "रद्द करें",
+      "created": "✓ बनाया गया",
+      "rejected": "रद्द किया गया"
     },
     "everyHours": "Every {n} hours",
     "everyMinutes": "Every {n} minutes",
@@ -3257,11 +3257,11 @@
       "activeShort": "{count} प्रकार"
     },
     "search": {
-      "placeholder": "Search workspace",
-      "label": "Search workspace files",
-      "results": "Search results",
-      "empty": "No matching files",
-      "root": "Root"
+      "placeholder": "वर्कस्पेस खोजें",
+      "label": "वर्कस्पेस फ़ाइलें खोजें",
+      "results": "खोज परिणाम",
+      "empty": "कोई मेल खाने वाली फ़ाइल नहीं",
+      "root": "रूट"
     }
   },
   "window": {
@@ -3320,10 +3320,10 @@
   },
   "main": {
     "tray": {
-      "show": "Show Bit Jarvis",
-      "settings": "Settings",
-      "quit": "Quit",
-      "repairArtifacts": "Repair Components…"
+      "show": "Bit Jarvis दिखाएँ",
+      "settings": "सेटिंग",
+      "quit": "बंद करें",
+      "repairArtifacts": "संघटक मरम्मत करें…"
     },
     "dialog": {
       "selectFolder": "कार्य फ़ोल्डर चुनें",
@@ -3678,10 +3678,10 @@
     "restoreDone": "Restored",
     "error": "Operation failed",
     "origin": {
-      "event": "In-app edit",
-      "watcher": "External change",
-      "sweep": "Baseline snapshot",
-      "restore": "Restore"
+      "event": "ऐप-अंदर संपादन",
+      "watcher": "बाहरी परिवर्तन",
+      "sweep": "बेसलाइन स्नैपशॉट",
+      "restore": "पुनर्स्थापित"
     }
   },
   "preview": {
@@ -3730,16 +3730,16 @@
     "confirm": "Approve",
     "reject": "Deny",
     "computerApp": {
-      "title": "Allow Jarvis to use the computer",
-      "body": "Jarvis wants to control this app to continue the current task.",
-      "controlTitle": "Allow Jarvis to control {appName}",
-      "defaultAppName": "this app"
+      "title": "Jarvis को कंप्यूटर उपयोग करने की अनुमति दें",
+      "body": "Jarvis वर्तमान कार्य जारी रखने के लिए इस ऐप को नियंत्रित करना चाहता है।",
+      "controlTitle": "Jarvis को {appName} नियंत्रित करने की अनुमति दें",
+      "defaultAppName": "यह ऐप"
     },
     "sessionFolders": {
-      "title": "Allow Jarvis to modify folder authorization for this conversation",
-      "body": "Once confirmed, this folder will become an additional sandbox directory for the current conversation. It will not change the working directory or modify prompts.",
-      "addLabel": "Add authorized directory",
-      "removeLabel": "Remove authorized directory"
+      "title": "इस बातचीत के लिए Jarvis को फ़ोल्डर अधिकारिता बदलने की अनुमति दें",
+      "body": "पुष्टि के बाद, यह फ़ोल्डर वर्तमान बातचीत के लिए अतिरिक्त sandbox निर्देशक बन जाएगा। कार्य निर्देशक या prompt नहीं बदलेंगे।",
+      "addLabel": "अधिकृत निर्देशक जोड़ें",
+      "removeLabel": "अधिकृत निर्देशक हटाएँ"
     },
     "mcpElicitation": {
       "unsupportedField": "Unsupported field type",
@@ -3761,10 +3761,10 @@
   },
   "deferred": {
     "typeLabel": {
-      "subagent": "Sub-assistant",
-      "imageGeneration": "Image generation",
-      "videoGeneration": "Video generation",
-      "backgroundTask": "Background task"
+      "subagent": "सब-सहायक",
+      "imageGeneration": "इमेज जनरेशन",
+      "videoGeneration": "वीडियो जनरेशन",
+      "backgroundTask": "बैकग्राउंड कार्य"
     },
     "interlude": {
       "subagent": {
