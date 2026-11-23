@@ -3156,34 +3156,34 @@
       "workspace": "Workspace"
     },
     "sessionFiles": {
-      "title": "Conversation Files",
-      "empty": "This conversation has not created or uploaded any files yet.",
+      "title": "Tệp hội thoại",
+      "empty": "Hội thoại này chưa tạo hoặc tải lên tệp nào.",
       "actions": {
-        "preview": "Preview",
-        "open": "Open",
-        "reveal": "Reveal",
-        "downloadToDevice": "Download to this device",
-        "copyPath": "Copy path",
-        "copySelectedPaths": "Copy {n} paths",
-        "sendToBridge": "Send to...",
-        "sendToBridgeLoading": "Loading Bridge conversations...",
-        "sendToBridgeEmpty": "No Bridge conversation available",
-        "sendToBridgeLoadFailed": "Failed to load Bridge conversations"
+        "preview": "Xem trước",
+        "open": "Mở",
+        "reveal": "Hiện tại vị trí",
+        "downloadToDevice": "Tải xuống thiết bị này",
+        "copyPath": "Sao chép đường dẫn",
+        "copySelectedPaths": "Sao chép {n} đường dẫn",
+        "sendToBridge": "Gửi tới...",
+        "sendToBridgeLoading": "Đang tải hội thoại Bridge…",
+        "sendToBridgeEmpty": "Không có hội thoại Bridge nào",
+        "sendToBridgeLoadFailed": "Tải hội thoại Bridge thất bại"
       },
-      "bridgeLoadFailed": "Failed to load Bridge conversations: {error}",
-      "sendSuccess": "Sent to {target}",
-      "sendFailed": "Failed to send to {target}: {error}",
-      "list": "Conversation file list",
+      "bridgeLoadFailed": "Tải hội thoại Bridge thất bại: {error}",
+      "sendSuccess": "Đã gửi tới {target}",
+      "sendFailed": "Gửi tới {target} thất bại: {error}",
+      "list": "Danh sách tệp hội thoại",
       "sort": {
-        "label": "Sort conversation files",
-        "timeDesc": "Time ↓",
-        "nameAsc": "Name ↑",
-        "nameDesc": "Name ↓",
-        "typeAsc": "Type ↑"
+        "label": "Sắp xếp tệp hội thoại",
+        "timeDesc": "Thời gian ↓",
+        "nameAsc": "Tên ↑",
+        "nameDesc": "Tên ↓",
+        "typeAsc": "Loại ↑"
       },
       "status": {
-        "available": "Available",
-        "expired": "Expired"
+        "available": "Khả dụng",
+        "expired": "Đã hết hạn"
       }
     },
     "jian": {
