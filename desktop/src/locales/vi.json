@@ -1619,7 +1619,7 @@
       "agentDeskSection": "Cài đặt bàn Agent"
     },
     "toolCaps": {
-      "title": "Skill Installation Permissions"
+      "title": "Quyền cài đặt kỹ năng"
     },
     "skills": {
       "title": "Skill",
@@ -2173,8 +2173,8 @@
   },
   "cron": {
     "weekPrefix": "",
-    "typeAt": "Once",
-    "typeEvery": "Interval",
+    "typeAt": "Một lần",
+    "typeEvery": "Khoảng cách",
     "typeCron": "Lịch trình",
     "confirm": {
       "approve": "Xác nhận",
@@ -3080,31 +3080,31 @@
     "active": "Đang suy nghĩ"
   },
   "activity": {
-    "title": "Activity",
-    "empty": "No activity yet. Patrol runs and scheduled tasks will appear here.",
-    "back": "Back",
-    "heartbeat": "Routine patrol",
-    "subagent": "Sub-agent task",
-    "cron": "Scheduled task",
-    "automationRuns": "Custom automations",
-    "patrolRuns": "Patrols",
-    "otherRuns": "Other background work",
-    "agentTabs": "Filter activity by Agent",
-    "previousAgent": "Show previous Agents",
-    "nextAgent": "Show more Agents",
-    "categoryTabs": "Filter by activity type",
-    "emptyForCategory": "No activity in this category yet.",
-    "patrolDone": "Patrol completed",
-    "cronDone": "Scheduled task completed",
-    "error": "Execution error",
-    "viewSession": "Expand run",
-    "expand": "Expand run",
-    "collapse": "Collapse run",
-    "loadingSession": "Loading this background session...",
-    "sessionLoadFailed": "This background session cannot be loaded right now.",
-    "noSessionMessages": "No messages to show for this background session.",
-    "duration": "Took {text}",
-    "promote": "Keep as chat"
+    "title": "Hoạt động",
+    "empty": "Chưa có hoạt động nào. Các lượt tuần tra và tác vụ lịch trình sẽ hiện ở đây.",
+    "back": "Quay lại",
+    "heartbeat": "Tuần tra thường lệ",
+    "subagent": "Tác vụ agent phụ",
+    "cron": "Tác vụ lịch trình",
+    "automationRuns": "Tự động hóa tùy chỉnh",
+    "patrolRuns": "Tuần tra",
+    "otherRuns": "Công việc nền khác",
+    "agentTabs": "Lọc hoạt động theo Agent",
+    "previousAgent": "Hiện các Agent trước",
+    "nextAgent": "Hiện thêm các Agent",
+    "categoryTabs": "Lọc theo loại hoạt động",
+    "emptyForCategory": "Chưa có hoạt động nào trong danh mục này.",
+    "patrolDone": "Tuần tra hoàn tất",
+    "cronDone": "Tác vụ lịch trình hoàn tất",
+    "error": "Lỗi thực thi",
+    "viewSession": "Mở rộng lượt chạy",
+    "expand": "Mở rộng lượt chạy",
+    "collapse": "Thu gọn lượt chạy",
+    "loadingSession": "Đang tải phiên nền này...",
+    "sessionLoadFailed": "Không thể tải phiên nền này ngay lúc này.",
+    "noSessionMessages": "Không có tin nhắn nào để hiển thị cho phiên nền này.",
+    "duration": "Mất {text}",
+    "promote": "Giữ làm hội thoại"
   },
   "ctx": {
     "cut": "Cut",
@@ -3131,8 +3131,8 @@
       "title": "Activity"
     },
     "todo": {
-      "title": "Progress",
-      "waitForOutput": "Wait for output to finish"
+      "title": "Tiến độ",
+      "waitForOutput": "Chờ đầu ra kết thúc"
     },
     "subagent": {
       "title": "Sub-agents"
@@ -3187,8 +3187,8 @@
       }
     },
     "jian": {
-      "collapse": "Collapse Jian",
-      "expand": "Expand Jian"
+      "collapse": "Thu gọn Jian",
+      "expand": "Mở rộng Jian"
     }
   },
   "desk": {
@@ -3348,8 +3348,8 @@
       "repairArtifactsUnavailable": "Không thể sửa các thành phần ngay lúc này: {reason}"
     },
     "notification": {
-      "ready": "Notifications enabled",
-      "componentQuarantined": "A component was automatically rolled back to the previous version; functionality is unaffected"
+      "ready": "Đã bật thông báo",
+      "componentQuarantined": "Một thành phần đã được tự động hoàn tác về phiên bản trước; chức năng không bị ảnh hưởng"
     }
   },
   "devtools": {
