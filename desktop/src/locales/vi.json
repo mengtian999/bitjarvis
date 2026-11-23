@@ -895,11 +895,11 @@
       "leavesOverlayHint": "Ra chạm vào cỏ nào (và ánh nắng)"
     },
     "fonts": {
-      "followReading": "Follow Reading Font",
+      "followReading": "Theo phông đọc",
       "serifName": "Serif",
-      "serifDesc": "For body reading",
+      "serifDesc": "Dành cho đọc thân bài",
       "sansName": "Sans",
-      "sansDesc": "Closer to system UI"
+      "sansDesc": "Gần với UI hệ thống"
     },
     "editor": {
       "title": "Trình chỉnh sửa",
@@ -1562,11 +1562,11 @@
       "activeOnly": "Hãy đặt agent này làm active trước"
     },
     "pins": {
-      "title": "Pinned Memories",
-      "hint": "Always injected into conversations, never decay",
-      "empty": "No pinned memories yet",
-      "delete": "Delete",
-      "addPlaceholder": "Add a pinned memory..."
+      "title": "Ký ức đã ghim",
+      "hint": "Luôn được đưa vào hội thoại, không bao giờ phân rã",
+      "empty": "Chưa có ký ức nào được ghim",
+      "delete": "Xóa",
+      "addPlaceholder": "Thêm một ký ức đã ghim…"
     },
     "experience": {
       "title": "Kinh nghiệm",
@@ -2129,11 +2129,11 @@
     "createFailed": "Failed to create automation",
     "agentRequired": "Choose an Agent first",
     "field": {
-      "label": "Name",
+      "label": "Tên",
       "agent": "Agent",
-      "scheduleType": "Type",
-      "schedule": "Time",
-      "prompt": "Run prompt"
+      "scheduleType": "Loại",
+      "schedule": "Thời gian",
+      "prompt": "Prompt chạy"
     },
     "schedule": {
       "at": "Một lần",
@@ -2922,11 +2922,11 @@
   },
   "skills": {
     "panel": {
-      "title": "Skills",
-      "allTab": "All Skills",
-      "agentTabs": "View skills by assistant",
-      "previousAgent": "Previous assistant",
-      "nextAgent": "Next assistant"
+      "title": "Kỹ năng",
+      "allTab": "Tất cả kỹ năng",
+      "agentTabs": "Xem kỹ năng theo trợ lý",
+      "previousAgent": "Trợ lý trước",
+      "nextAgent": "Trợ lý sau"
     }
   },
   "cyberegg": {
@@ -2970,11 +2970,11 @@
       "bundled": "Baseline"
     },
     "period": {
-      "daily": "Daily",
-      "weekly": "Weekly",
-      "monthly": "Monthly",
-      "yearly": "Yearly",
-      "once": "Once"
+      "daily": "Hằng ngày",
+      "weekly": "Hằng tuần",
+      "monthly": "Hằng tháng",
+      "yearly": "Hằng năm",
+      "once": "Một lần"
     },
     "openOriginal": "View original page",
     "expired": "Expired",
@@ -3143,12 +3143,12 @@
       "agents": "{n} agents"
     },
     "session": {
-      "title": "This Conversation",
-      "cwd": "Workspace",
-      "model": "Model",
-      "files": "Files",
-      "authorizedFolders": "Authorized folders",
-      "addAuthorizedFolder": "Add authorized folder"
+      "title": "Hội thoại này",
+      "cwd": "Không gian làm việc",
+      "model": "Mô hình",
+      "files": "Tệp",
+      "authorizedFolders": "Thư mục đã cấp",
+      "addAuthorizedFolder": "Thêm thư mục đã cấp"
     },
     "tabs": {
       "label": "Right workspace",
@@ -3607,12 +3607,12 @@
   },
   "plugin": {
     "widget": {
-      "loadFailed": "Load failed",
-      "retry": "Retry",
-      "hiddenPlugins": "Hidden plugins",
-      "show": "Show",
-      "desk": "Desk",
-      "hideTitle": "Hide \"{title}\""
+      "loadFailed": "Tải thất bại",
+      "retry": "Thử lại",
+      "hiddenPlugins": "Plugin ẩn",
+      "show": "Hiện",
+      "desk": "Bàn làm việc",
+      "hideTitle": "Ẩn \"{title}\""
     },
     "page": {
       "notFound": "Plugin not found",
