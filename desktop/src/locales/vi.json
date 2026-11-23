@@ -1569,22 +1569,22 @@
       "addPlaceholder": "Add a pinned memory..."
     },
     "experience": {
-      "title": "Experience",
-      "hint": "Lessons the agent has learned, organized by category. The agent checks relevant experience before starting work",
-      "toggleLabel": "Enable experience",
-      "toggleHint": "Off by default. When enabled, the assistant automatically summarizes work lessons and keeps growing, but this can pollute context.",
-      "paused": "Experience is paused. Existing entries are kept, but the assistant cannot read or record them.",
-      "empty": "No experience yet",
-      "edit": "Edit",
-      "deleteCategory": "Delete category"
+      "title": "Kinh nghiệm",
+      "hint": "Bài học agent đã học, phân loại theo danh mục. Agent kiểm tra kinh nghiệm liên quan trước khi bắt đầu làm việc",
+      "toggleLabel": "Bật kinh nghiệm",
+      "toggleHint": "Mặc định tắt. Khi bật, trợ lý tự động tóm tắt bài học công việc và không ngừng phát triển, nhưng điều này có thể gây ô nhiễm ngữ cảnh.",
+      "paused": "Kinh nghiệm đang tạm dừng. Các mục hiện có được giữ lại, nhưng trợ lý không thể đọc hay ghi lại chúng.",
+      "empty": "Chưa có kinh nghiệm nào",
+      "edit": "Sửa",
+      "deleteCategory": "Xóa danh mục"
     },
     "search": {
-      "verify": "Verify",
-      "verifying": "Verifying...",
-      "verified": "Verified & saved ✿",
-      "verifyFailed": "Verification failed",
-      "noProvider": "Please select a search engine first",
-      "noKey": "Please enter an API Key first"
+      "verify": "Xác minh",
+      "verifying": "Đang xác minh…",
+      "verified": "Đã xác minh và lưu ✿",
+      "verifyFailed": "Xác minh thất bại",
+      "noProvider": "Vui lòng chọn công cụ tìm kiếm trước",
+      "noKey": "Vui lòng nhập API Key trước"
     },
     "work": {
       "title": "Tuần tra",
@@ -2892,13 +2892,13 @@
   "cover": {
     "make": "Add cover",
     "agentGenerate": {
-      "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
-      "defaultModelMissing": "Configure a default image model in settings first.",
-      "defaultModelInvalid": "The default image model is unavailable. Reconfigure it in settings.",
-      "imageGenUnavailable": "The image generation tool is disabled. Enable it in settings first.",
-      "agentUnavailable": "The main agent is temporarily unavailable, so Agent generation can't start.",
-      "disabled": "Agent generation is currently unavailable.",
-      "label": "Agent generate"
+      "beautifyDisabled": "Hãy bật 小花美术 trong cài đặt công cụ của agent chính trước.",
+      "defaultModelMissing": "Hãy cấu hình model ảnh mặc định trong cài đặt trước.",
+      "defaultModelInvalid": "Model ảnh mặc định không khả dụng. Hãy cấu hình lại trong cài đặt.",
+      "imageGenUnavailable": "Công cụ tạo ảnh đang bị tắt. Hãy bật trong cài đặt trước.",
+      "agentUnavailable": "Agent chính tạm thời không khả dụng, nên không thể khởi động tạo bằng Agent.",
+      "disabled": "Tạo bằng Agent hiện không khả dụng.",
+      "label": "Tạo bằng Agent"
     },
     "gallery": {
       "title": "Jarvis Gallery",
@@ -2906,13 +2906,13 @@
       "close": "Close Jarvis Gallery"
     },
     "notice": {
-      "taskCreated": "Cover background task created.",
-      "generateFailed": "Cover generation failed: {error}",
-      "applySuccess": "Uploaded image applied as cover.",
-      "applySuccessGallery": "Applied \"{title}\" as cover.",
-      "applyFailed": "Failed to apply cover: {error}",
-      "selectImageFile": "Please choose an image file for the cover.",
-      "readImageFailed": "Failed to read the image."
+      "taskCreated": "Đã tạo tác vụ nền cho bìa.",
+      "generateFailed": "Tạo bìa thất bại: {error}",
+      "applySuccess": "Đã áp dụng ảnh đã tải lên làm bìa.",
+      "applySuccessGallery": "Đã áp dụng \"{title}\" làm bìa.",
+      "applyFailed": "Áp dụng bìa thất bại: {error}",
+      "selectImageFile": "Vui lòng chọn tệp ảnh cho bìa.",
+      "readImageFailed": "Đọc ảnh thất bại."
     }
   },
   "announcement": {
@@ -3249,12 +3249,12 @@
       "typeShort": "Loại"
     },
     "filter": {
-      "label": "Filter",
-      "images": "Images",
-      "text": "Text",
-      "videos": "Videos",
-      "clear": "Clear filter",
-      "activeShort": "{count} types"
+      "label": "Lọc",
+      "images": "Ảnh",
+      "text": "Văn bản",
+      "videos": "Video",
+      "clear": "Xóa bộ lọc",
+      "activeShort": "{count} loại"
     },
     "search": {
       "placeholder": "Search workspace",
@@ -3465,15 +3465,15 @@
       "submitted": "Đã gửi tạo video; kết quả sẽ hiện trên thẻ bên dưới khi hoàn tất."
     },
     "getCoverStyleGuide": {
-      "description": "When the user wants to generate, replace, or optimize a cover/header image for a Markdown document, call this tool first to read Jarvis's cover aesthetic guidelines; then write an image prompt or select an image based on the article content.",
-      "themeToneDesc": "Current UI theme brightness; pass light when unsure.",
-      "userGuidanceDesc": "Additional style direction from the user, optional.",
+      "description": "Khi người dùng muốn tạo, thay thế hoặc tối ưu ảnh bìa/đầu trang cho tài liệu Markdown, hãy gọi công cụ này trước để đọc các hướng dẫn thẩm mỹ bìa của Jarvis; sau đó viết prompt ảnh hoặc chọn ảnh dựa trên nội dung bài viết.",
+      "themeToneDesc": "Độ sáng của theme UI hiện tại; nếu không chắc chắn, truyền light.",
+      "userGuidanceDesc": "Hướng dẫn phong cách bổ sung từ người dùng, tuỳ chọn.",
       "workflow": {
-        "step1": "Confirm target Markdown path",
-        "step2": "Call beautify_get-cover-style-guide",
-        "step3": "Read the article and write an image prompt or select an image per the style guide",
-        "step4": "Prepare existing images",
-        "step5": "Call beautify_create-cover to apply the image"
+        "step1": "Xác nhận đường dẫn Markdown đích",
+        "step2": "Gọi beautify_get-cover-style-guide",
+        "step3": "Đọc bài viết và viết prompt ảnh hoặc chọn ảnh theo style guide",
+        "step4": "Chuẩn bị ảnh có sẵn",
+        "step5": "Gọi beautify_create-cover để áp dụng ảnh"
       }
     },
     "getHtmlStyleGuide": {
@@ -3768,19 +3768,19 @@
     },
     "interlude": {
       "subagent": {
-        "success": "{receiver} received a reply from {source}",
-        "failed": "{receiver} received a reply from {source}",
-        "aborted": "{receiver} received a reply from {source}"
+        "success": "{receiver} đã nhận phản hồi từ {source}",
+        "failed": "{receiver} đã nhận phản hồi từ {source}",
+        "aborted": "{receiver} đã nhận phản hồi từ {source}"
       },
       "workflow": {
-        "success": "{receiver} received results from {source} workflow",
-        "failed": "{receiver} received results from {source} workflow",
-        "aborted": "{receiver} received results from {source} workflow"
+        "success": "{receiver} đã nhận kết quả từ quy trình {source}",
+        "failed": "{receiver} đã nhận kết quả từ quy trình {source}",
+        "aborted": "{receiver} đã nhận kết quả từ quy trình {source}"
       },
       "tool": {
-        "success": "{receiver} received results from {source} tool",
-        "failed": "{receiver} received results from {source} tool",
-        "aborted": "{receiver} received results from {source} tool"
+        "success": "{receiver} đã nhận kết quả từ công cụ {source}",
+        "failed": "{receiver} đã nhận kết quả từ công cụ {source}",
+        "aborted": "{receiver} đã nhận kết quả từ công cụ {source}"
       }
     },
     "noReason": "The background task did not return a displayable reason.",
