@@ -1361,26 +1361,26 @@
       "sherpaModelBusy": "एक अन्य डाउनलोड प्रगति पर है"
     },
     "voice": {
-      "language": "Voice language",
-      "languageHint": "Global default across five languages (Simplified Chinese, Traditional Chinese, Japanese, Korean, English): drives the TTS voice, speech recognition language, and local model selection. Defaults to the interface language.",
-      "languageLabel": "Voice language",
+      "language": "वॉइस भाषा",
+      "languageHint": "पाँच भाषाओं में से ग्लोबल डिफ़ॉल्ट (सरल चीनी, पारंपरिक चीनी, जापानी, कोरियाई, अंग्रेज़ी): यह TTS आवाज़, वॉइस रिकॉग्निशन भाषा और लोकल मॉडल चयन को नियंत्रित करता है। डिफ़ॉल्ट रूप से इंटरफ़ेस भाषा होती है।",
+      "languageLabel": "वॉइस भाषा",
       "languages": {
-        "zh-CN": "Simplified Chinese",
-        "zh-TW": "Traditional Chinese",
-        "ja": "Japanese",
-        "ko": "Korean",
+        "zh-CN": "简体中文",
+        "zh-TW": "繁體中文",
+        "ja": "日本語",
+        "ko": "한국어",
         "en": "English",
-        "fr": "French",
-        "de": "German"
+        "fr": "Français",
+        "de": "Deutsch"
       },
-      "currentLanguage": "Current language",
-      "preview": "Preview",
-      "previewButton": "Play sample",
-      "previewing": "Playing…",
-      "previewFailed": "Preview failed. Check the speech model configuration",
-      "previewFallbackText": "Hello, this is a text-to-speech preview.",
-      "localModelsByLanguage": "Local models by language",
-      "localModelsHint": "🔊/🎧 means local models are ready for that language; other languages use the online engine (network required)"
+      "currentLanguage": "वर्तमान भाषा",
+      "preview": "प्रीव्यू",
+      "previewButton": "नमूना चलाएँ",
+      "previewing": "चला रहे हैं…",
+      "previewFailed": "प्रीव्यू विफल। वॉइस मॉडल कन्फ़िग जांचें",
+      "previewFallbackText": "नमस्ते, यह टेक्स्ट-टू-स्पीच प्रीव्यू है।",
+      "localModelsByLanguage": "भाषाओं अनुसार लोकल मॉडल",
+      "localModelsHint": "🔊/🎧 का अर्थ है कि उस भाषा के लिए लोकल मॉडल तैयार हैं; अन्य भाषाएँ ऑनलाइन इंजन उपयोग करती हैं (नेटवर्क आवश्यक)"
     },
     "oauth": {
       "title": "Quick Login",
