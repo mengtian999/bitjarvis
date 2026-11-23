@@ -782,70 +782,70 @@
       "externalProbeMissing": "No debugging endpoint found. Make sure your browser is running with remote debugging enabled."
     },
     "experiments": {
-      "title": "Experiments",
-      "compactionTitle": "Context Compaction",
-      "compactionSectionDescription": "Choose whether compact prioritizes prompt-cache preservation or broad history compatibility.",
-      "modelPersonaTitle": "Models & Persona",
-      "modelPersonaDescription": "Observe how providers adapt to Jarvis's persona, mood, and output contracts.",
-      "memoryTitle": "Memory Experiments",
-      "memorySectionDescription": "Experimental memory-system capabilities. Once stable, they move into the memory settings where they belong.",
-      "toolsTitle": "Agent Tools",
-      "toolsSectionDescription": "Control the file access path used by agent tools. When enabled, only new sessions use the new path.",
-      "description": "Forward-looking features land here first. Once stable, they move to the settings page where they belong.",
-      "empty": "No visible experiments",
+      "title": "ניסויים",
+      "compactionTitle": "הדחסת הקשר",
+      "compactionSectionDescription": "יש לבחור האם ההדחסה מעדיפה שמירת prompt-cache או תאימות רחבה עם ההיסטוריה.",
+      "modelPersonaTitle": "מודלים ואישיות",
+      "modelPersonaDescription": "יש לצפות כיצד הספקות מתאימים את עצמם לאישיות, למצב הרגש ולחוזה היציאה של Jarvis.",
+      "memoryTitle": "ניסויי זיכרון",
+      "memorySectionDescription": "יכולות של מערכת הזיכרון הניסיונית. אחרי שהן ייוצבו, הן עוברות להגדרות הזיכרון במקומן.",
+      "toolsTitle": "כלי סוכן",
+      "toolsSectionDescription": "יש לשלוט בנתיב הגישה לקבצים שבו משתמשים כלי הסוכן. בעת ההפעלה, רק שיחות חדשות משתמשות בנתיב החדש.",
+      "description": "סוכנויות קדימה מגיעות לכאן קודם. אחרי שהן ייוצבו, הן עוברות לעמוד ההגדרות במקומן.",
+      "empty": "אין ניסויים נראים",
       "owner": {
-        "memory": "Memory",
-        "session": "Session",
-        "provider": "Provider"
+        "memory": "זיכרון",
+        "session": "שיחה",
+        "provider": "ספק"
       },
       "status": {
-        "alpha": "Alpha",
-        "beta": "Beta",
-        "deprecated": "Deprecated",
-        "retired": "Retired"
+        "alpha": "אלפה",
+        "beta": "בטא",
+        "deprecated": "לא מומלץ",
+        "retired": "הופסק"
       },
       "risk": {
-        "low": "Low risk",
-        "medium": "Medium risk",
-        "high": "High risk"
+        "low": "סיכון נמוך",
+        "medium": "סיכון בינוני",
+        "high": "סיכון גבוה"
       },
       "restart": {
-        "immediate": "Applies immediately",
-        "new_session": "New sessions only",
-        "restart_server": "Restart server",
-        "restart_app": "Restart app"
+        "immediate": "מתבצע מיד",
+        "new_session": "שיחות חדשות בלבד",
+        "restart_server": "להפעיל מחדש את השרת",
+        "restart_app": "להפעיל מחדש את היישומון"
       },
       "cacheSnapshot": {
-        "title": "Cache Memory System",
-        "description": "Build memory with cached context to improve cache hit rate and reduce spend.",
-        "off": "Off",
-        "shadow": "Observe",
-        "write": "Write",
-        "observeOnly": "Observe only, do not write memory",
-        "observationNote": "Observation mode has no effect on formal memory. It only shows whether the new memory system behaves as expected.",
-        "writeWarning": "This mode writes to formal memory.",
-        "previewTitle": "Memory MD Preview",
-        "summaryTitle": "Rolling Summary Preview",
-        "emptyPreview": "No observation yet",
-        "clearObservation": "Clear observation"
+        "title": "מערכת זיכרון מטמון",
+        "description": "יש לבנות זיכרון בהקשר מטומן כדי לשפר את קצב הפגיעה במטמון ולהפחית הוצאות.",
+        "off": "כבוי",
+        "shadow": "צפייה",
+        "write": "כתיבה",
+        "observeOnly": "צפייה בלבד, לא כותבים זיכרון",
+        "observationNote": "מצב הצפייה אינו משפיע על הזיכרון הרשמי. הוא מציג בלבד האם מערכת הזיכרון החדשה מתפקדת כצפוי.",
+        "writeWarning": "מצב זה כותב לזיכרון הרשמי.",
+        "previewTitle": "תצוגה מקדימה של זיכרון MD",
+        "summaryTitle": "תצוגה מקדימה של סיכום מתגלגל",
+        "emptyPreview": "אין עדיין צפייה",
+        "clearObservation": "ניקוי הצפייה"
       },
       "compaction": {
-        "title": "Compaction mode",
-        "description": "Auto prefers cache-preserving compaction. Normal compaction lets Pi SDK run its native summarizer, which is better for unstable history formats.",
-        "auto": "Auto",
-        "cachePreserving": "Cache-preserving compaction",
-        "piCompatible": "Normal compaction"
+        "title": "מצב הדחסה",
+        "description": "אוטומטי מעדיף הדחסה המשמרת מטמון. הדחסה רגילה מאפשרת ל-Pi SDK להפעיל את מסיכם הייחודי שלו, שיעיל יותר עבור פורמטי היסטוריה לא יציבים.",
+        "auto": "אוטומטי",
+        "cachePreserving": "הדחסה המשמרת מטמון",
+        "piCompatible": "הדחסה רגילה"
       },
       "deepseekRoleplay": {
-        "title": "DeepSeek persona immersion patch",
-        "description": "When enabled, new DeepSeek V4 thinking sessions temporarily append a persona-immersion marker to the first outbound user message. It is not displayed, saved, or restored in chat history. Turning it off keeps the old behavior."
+        "title": "טלאי טביעה של DeepSeek",
+        "description": "בעת ההפעלה, שיחות חשיבה של DeepSeek V4 חדשות מוסיפות זמנית סמן טביעה להודעת המשתמש המיוצאת הראשונה. היא אינה מוצגת, נשמרת או מוחזרת בהיסטוריית השיחה. כיבוי משמר את התנהגות ישן."
       },
       "proactiveSubagent": {
-        "title": "Proactive subagent delegation",
-        "description": "When enabled, the agent proactively delegates broad exploration and research tasks to subagents, conserving the main chat's context attention. May yield better results for complex tasks."
+        "title": "העברת משימות יזומה לסוכני משנה",
+        "description": "בעת ההפעלה, הסוכן מעביר באופן יזום משימות חפירה ומחקר רחבות לסוכני משנה, ומשמר את תשומת לב ההקשר של השיחה הראשית. ייתכן שיתן תוצאות טובות יותר למשימות מורכבות."
       },
-      "subagentTitle": "Subagent",
-      "subagentSectionDescription": "Control how the agent decides when to delegate work to subagents."
+      "subagentTitle": "סוכן משנה",
+      "subagentSectionDescription": "יש לשלוט כיצד הסוכן מחליט מתי להעביר משימות לסוכני משנה."
     },
     "appearance": {
       "title": "מראה",
