@@ -2545,32 +2545,32 @@
       "failed": "🔧 {name} זה לא עבר כמתוכנן"
     },
     "checkDeferred": {
-      "storeNotInitialized": "Deferred task store not initialized.",
-      "noActiveSession": "No active session.",
-      "noTasks": "No background tasks in current conversation{qualifier}.",
-      "noTasksQualifier": " (status: {status})"
+      "storeNotInitialized": "מאגר משימות ה-Deferred לא יוזם.",
+      "noActiveSession": "אין סשן פעיל.",
+      "noTasks": "אין משימות רקע בשיחה הנוכחית{qualifier}.",
+      "noTasksQualifier": " (סטטוס: {status})"
     },
     "loopControl": {
-      "serviceUnavailable": "Loop service is not available.",
-      "noActiveSession": "No active session.",
-      "noActiveLoop": "No active loop in this session. Start one with /loop <task>.",
-      "delayRequired": "delay_seconds is required for action=schedule.",
-      "scheduled": "Wakeup scheduled in {seconds}s (fires at {wakeAt}). It replaces any previous alarm.",
-      "completed": "Loop completed and closed."
+      "serviceUnavailable": "שירות הלולאה אינו זמין.",
+      "noActiveSession": "אין סשן פעיל.",
+      "noActiveLoop": "אין לולאה פעילה בסשן הזה. יש לפתוח אחת עם /loop <task>.",
+      "delayRequired": "delay_seconds נדרש ל-action=schedule.",
+      "scheduled": "העשרה מתוזמנת בעוד {seconds} שניות (תופעל בשעה {wakeAt}). היא מחליפה כל אזעקה קודמת.",
+      "completed": "הלולאה הושלמה ונסגרה."
     },
     "workflow": {
-      "running": "🔄 {name} is orchestrating a workflow",
-      "done": "🔄 {name} finished orchestrating the workflow",
+      "running": "🔄 {name} מנהל workflow",
+      "done": "🔄 {name} סיים לנהל את ה-workflow",
       "failed": "🔄 זרימת העבודה לא הסתיימה",
-      "scriptInvalid": "Workflow script invalid: {message}",
-      "dispatched": "Workflow \"{summary}\" has been dispatched for background execution (task {taskId}). Results will automatically return to the conversation when complete.",
-      "syncComplete": "Workflow \"{name}\" complete, dispatched {count} agents.\n\nResult:\n{result}",
-      "executionFailed": "Workflow execution failed: {message}",
-      "resumeFromRunIdDesc": "runId (taskId) of a previous workflow, used for checkpoint resume: completed agent nodes whose prompt+opts are unchanged return cached results instantly, re-execution starts from the first changed position.",
-      "journalResuming": "Resuming from {count} cached entries"
+      "scriptInvalid": "סקריפט ה-workflow לא תקין: {message}",
+      "dispatched": "ה-workflow \"{summary}\" נשלח להרצה ברקע (משימה {taskId}). התוצאות יחזרו אוטומטית לשיחה כשהוא ייגמר.",
+      "syncComplete": "ה-workflow \"{name}\" הושלם, נשלחו {count} סוכנים.\n\nתוצאה:\n{result}",
+      "executionFailed": "הרצת ה-workflow נכשלה: {message}",
+      "resumeFromRunIdDesc": "runId (taskId) של workflow קודם, לשימוש בהמשך מנקודת ביקורת: צמחי סוכן שהושלמו עם prompt+opts ללא שינוי מחזירים תוצאות מזיכרון במהירות, ההרצה מתחילה מהמיקום השתנה הראשון.",
+      "journalResuming": "ממשיכים מ-{count} רישומים ממזכורת"
     },
     "installSkill": {
-      "safetyBlocked": "[Security Policy] Skill safety review failed. Installation blocked.\nReason: {reason}\n\nPlease inform the user that this skill did not pass the safety review and explain the specific reason. The user can disable safety review in settings (not recommended)."
+      "safetyBlocked": "[מדיניות אבטחה] בדיקת אבטחת הכישור נכשלה. ההתקנה נחסמה.\nסיבה: {reason}\n\nיש להודיע למשתמש שהכישור לא עבר את בדיקת האבטחה ולהסביר את הסיבה הספציפית. המשתמש יכול לכבות את בדיקת האבטחה בהגדרות (לא מומלץ)."
     },
     "file": {
       "running": "📄 עובדים על קובץ",
@@ -3742,7 +3742,7 @@
         "light": "Light theme: soft warm light, low contrast, clean whitespace, visible paper fiber."
       },
       "userGuidancePrefix": "User additional direction: {guidance}",
-      "attachmentDirName": "Attachments"
+      "attachmentDirName": "קבצים מצורפים"
     }
   },
   "fileHistory": {
