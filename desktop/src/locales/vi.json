@@ -2636,8 +2636,8 @@
     },
     "todo_write": {
       "done": "📝 Danh sách việc đã xong",
-      "running": "📝 {name} is writing a checklist",
-      "failed": "📝 The checklist didn't save"
+      "running": "📝 {name} đang viết danh sách kiểm tra",
+      "failed": "📝 Danh sách kiểm tra không được lưu"
     },
     "_fallback": {
       "running": "🔧 {name} đang bận việc…",
@@ -2901,9 +2901,9 @@
       "label": "Tạo bằng Agent"
     },
     "gallery": {
-      "title": "Jarvis Gallery",
-      "upload": "Upload your own",
-      "close": "Close Jarvis Gallery"
+      "title": "Thư viện Jarvis",
+      "upload": "Tải lên của bạn",
+      "close": "Đóng thư viện Jarvis"
     },
     "notice": {
       "taskCreated": "Đã tạo tác vụ nền cho bìa.",
@@ -2951,9 +2951,9 @@
     },
     "regionGroup": "Filter by region",
     "verify": {
-      "verified": "Verified",
-      "stale": "Needs review",
-      "unverified": "Unverified"
+      "verified": "Đã xác minh",
+      "stale": "Cần xem xét",
+      "unverified": "Chưa xác minh"
     },
     "sourceBoth": "Both sources",
     "sectionGroup": "Group filter",
@@ -2965,9 +2965,9 @@
     "empty": "No matching items, try a different keyword.",
     "source": "Source:",
     "origin": {
-      "live": "Live",
-      "disk": "Disk",
-      "bundled": "Baseline"
+      "live": "Trực tiếp",
+      "disk": "Đĩa",
+      "bundled": "Chuẩn"
     },
     "period": {
       "daily": "Hằng ngày",
@@ -3004,9 +3004,9 @@
       "live": "lấy thành công gần nhất"
     },
     "err": {
-      "badData": "Unexpected response data",
-      "contract": "Feed contract validation failed",
-      "load": "Failed to load"
+      "badData": "Dữ liệu phản hồi không như mong đợi",
+      "contract": "Xác minh hợp đồng feed thất bại",
+      "load": "Tải thất bại"
     }
   },
   "agentReview": {
@@ -3068,8 +3068,8 @@
       "ming": " ้"
     },
     "placeholder": {
-      "butter": "Say whatever's on your mind...",
-      "ming": "Go ahead..."
+      "butter": "Nói bất cứ điều gì trong lòng...",
+      "ming": "Cứ tiếp tục..."
     }
   },
   "thinking": {
@@ -3138,9 +3138,9 @@
       "title": "Sub-agents"
     },
     "workflow": {
-      "title": "Workflow",
-      "running": "Running {text}",
-      "agents": "{n} agents"
+      "title": "Quy trình",
+      "running": "Đang chạy {text}",
+      "agents": "{n} agent"
     },
     "session": {
       "title": "Hội thoại này",
@@ -3151,9 +3151,9 @@
       "addAuthorizedFolder": "Thêm thư mục đã cấp"
     },
     "tabs": {
-      "label": "Right workspace",
-      "sessionFiles": "Conversation Files",
-      "workspace": "Workspace"
+      "label": "Không gian làm việc bên phải",
+      "sessionFiles": "Tệp hội thoại",
+      "workspace": "Không gian làm việc"
     },
     "sessionFiles": {
       "title": "Tệp hội thoại",
@@ -3615,9 +3615,9 @@
       "hideTitle": "Ẩn \"{title}\""
     },
     "page": {
-      "notFound": "Plugin not found",
-      "loadFailed": "Plugin load failed",
-      "retry": "Retry"
+      "notFound": "Không tìm thấy plugin",
+      "loadFailed": "Tải plugin thất bại",
+      "retry": "Thử lại"
     },
     "tab": {
       "pinToBar": "Pin to tab bar"
@@ -3687,9 +3687,9 @@
   "preview": {
     "fileHistory": "File history",
     "cover": {
-      "saveImage": "Save image",
-      "regenerateWithPrompt": "Generate image with custom prompt",
-      "deleteCover": "Delete cover"
+      "saveImage": "Lưu ảnh",
+      "regenerateWithPrompt": "Tạo ảnh với prompt tùy chỉnh",
+      "deleteCover": "Xóa bìa"
     }
   },
   "mediaViewer": {
@@ -3742,14 +3742,14 @@
       "removeLabel": "Gỡ thư mục đã cấp"
     },
     "mcpElicitation": {
-      "unsupportedField": "Unsupported field type",
-      "choose": "Choose…",
-      "requiredMissing": "Fill in the fields marked *"
+      "unsupportedField": "Loại trường không được hỗ trợ",
+      "choose": "Chọn…",
+      "requiredMissing": "Hãy điền các trường được đánh dấu *"
     },
     "mcpTool": {
-      "allowForSession": "Don’t ask again this session",
-      "allowAlways": "Always allow this tool",
-      "grantFailed": "Could not remember this decision"
+      "allowForSession": "Không hỏi lại trong phiên này",
+      "allowAlways": "Luôn cho phép công cụ này",
+      "grantFailed": "Không thể ghi nhớ quyết định này"
     },
     "rememberThisSession": "Don't ask again for this action this session",
     "allowThisAction": "Don't ask again for this action",
