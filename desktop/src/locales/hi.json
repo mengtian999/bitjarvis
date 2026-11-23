@@ -3156,34 +3156,34 @@
       "workspace": "Workspace"
     },
     "sessionFiles": {
-      "title": "Conversation Files",
-      "empty": "This conversation has not created or uploaded any files yet.",
+      "title": "बातचीत फ़ाइलें",
+      "empty": "इस बातचीत ने अभी तक कोई फ़ाइल नहीं बनाई या अपलोड की।",
       "actions": {
-        "preview": "Preview",
-        "open": "Open",
-        "reveal": "Reveal",
-        "downloadToDevice": "Download to this device",
-        "copyPath": "Copy path",
-        "copySelectedPaths": "Copy {n} paths",
-        "sendToBridge": "Send to...",
-        "sendToBridgeLoading": "Loading Bridge conversations...",
-        "sendToBridgeEmpty": "No Bridge conversation available",
-        "sendToBridgeLoadFailed": "Failed to load Bridge conversations"
+        "preview": "प्रीव्यू",
+        "open": "खोलें",
+        "reveal": "पता पर दिखाएँ",
+        "downloadToDevice": "इस डिवाइस पर डाउनलोड करें",
+        "copyPath": "पथ कॉपी करें",
+        "copySelectedPaths": "{n} पथ कॉपी करें",
+        "sendToBridge": "भेजें...",
+        "sendToBridgeLoading": "Bridge बातचीतें लोड हो रही हैं…",
+        "sendToBridgeEmpty": "कोई Bridge बातचीत उपलब्ध नहीं",
+        "sendToBridgeLoadFailed": "Bridge बातचीतें लोड करना विफल"
       },
-      "bridgeLoadFailed": "Failed to load Bridge conversations: {error}",
-      "sendSuccess": "Sent to {target}",
-      "sendFailed": "Failed to send to {target}: {error}",
-      "list": "Conversation file list",
+      "bridgeLoadFailed": "Bridge बातचीतें लोड करना विफल: {error}",
+      "sendSuccess": "{target} पर भेज दिया गया",
+      "sendFailed": "{target} पर भेजना विफल: {error}",
+      "list": "बातचीत फ़ाइल सूची",
       "sort": {
-        "label": "Sort conversation files",
-        "timeDesc": "Time ↓",
-        "nameAsc": "Name ↑",
-        "nameDesc": "Name ↓",
-        "typeAsc": "Type ↑"
+        "label": "बातचीत फ़ाइलें क्रमबद्ध करें",
+        "timeDesc": "समय ↓",
+        "nameAsc": "नाम ↑",
+        "nameDesc": "नाम ↓",
+        "typeAsc": "प्रकार ↑"
       },
       "status": {
-        "available": "Available",
-        "expired": "Expired"
+        "available": "उपलब्ध",
+        "expired": "समाप्त"
       }
     },
     "jian": {
