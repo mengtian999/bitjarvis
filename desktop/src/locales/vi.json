@@ -3218,16 +3218,16 @@
     "newMarkdownFileName": "Untitled.md",
     "newFolder": "New Folder",
     "ctx": {
-      "open": "Open",
-      "openInFinder": "Open Folder",
-      "rename": "Rename",
-      "copyPath": "Copy Path",
-      "delete": "Delete",
-      "deleteSelected": "Delete {count} items",
-      "deleteN": "Delete {n} items",
-      "newMdFile": "New Markdown Document",
-      "newFolder": "New Folder",
-      "history": "File history"
+      "open": "Mở",
+      "openInFinder": "Mở thư mục",
+      "rename": "Đổi tên",
+      "copyPath": "Sao chép đường dẫn",
+      "delete": "Xóa",
+      "deleteSelected": "Xóa {count} mục",
+      "deleteN": "Xóa {n} mục",
+      "newMdFile": "Tạo tài liệu Markdown mới",
+      "newFolder": "Thư mục mới",
+      "history": "Lịch sử tệp"
     },
     "deleteConfirm": "Move \"{name}\" to the system Trash?",
     "deleteSelectedConfirm": "Move {count} selected items to the system Trash?",
@@ -3236,17 +3236,17 @@
     "renameInvalid": "File names cannot contain path separators",
     "renameFailed": "Rename failed",
     "sort": {
-      "label": "Sort",
-      "mtime": "Modified",
-      "nameAsc": "Name A→Z",
-      "nameDesc": "Name Z→A",
-      "size": "File size",
-      "type": "File type",
-      "mtimeShort": "Time",
-      "nameAscShort": "Name↑",
-      "nameDescShort": "Name↓",
-      "sizeShort": "Size",
-      "typeShort": "Type"
+      "label": "Sắp xếp",
+      "mtime": "Đã sửa",
+      "nameAsc": "Tên A→Z",
+      "nameDesc": "Tên Z→A",
+      "size": "Kích thước tệp",
+      "type": "Loại tệp",
+      "mtimeShort": "Thời gian",
+      "nameAscShort": "Tên↑",
+      "nameDescShort": "Tên↓",
+      "sizeShort": "Kích thước",
+      "typeShort": "Loại"
     },
     "filter": {
       "label": "Filter",
@@ -3481,15 +3481,15 @@
       "sectionDesc": "The guide section to fetch. Omit to get the router (applicability + principles + section index, with no directly usable values)."
     },
     "applyCoverCandidate": {
-      "description": "Apply an existing image file as a Markdown cover and write it back to frontmatter.",
-      "targetFilePathDesc": "Absolute path to the Markdown file.",
-      "generatedFilePathDesc": "Absolute path to an existing image, which can come from image generation tools, built-in covers, or user local images.",
-      "pixelWidthDesc": "Image pixel width, optional.",
-      "pixelHeightDesc": "Image pixel height, optional.",
-      "targetFilePathRequired": "targetFilePath must be an absolute path to a Markdown file.",
-      "generatedFilePathRequired": "generatedFilePath must be an absolute path to an image file.",
-      "applied": "Cover applied and written to Markdown frontmatter.",
-      "failed": "Failed to apply cover: {error}"
+      "description": "Áp dụng một tệp ảnh có sẵn làm bìa Markdown và ghi lại vào frontmatter.",
+      "targetFilePathDesc": "Đường dẫn tuyệt đối đến tệp Markdown.",
+      "generatedFilePathDesc": "Đường dẫn tuyệt đối đến một ảnh có sẵn, có thể đến từ công cụ tạo ảnh, bìa tích hợp hoặc ảnh cục bộ của người dùng.",
+      "pixelWidthDesc": "Chiều rộng pixel của ảnh, tuỳ chọn.",
+      "pixelHeightDesc": "Chiều cao pixel của ảnh, tuỳ chọn.",
+      "targetFilePathRequired": "targetFilePath phải là đường dẫn tuyệt đối đến tệp Markdown.",
+      "generatedFilePathRequired": "generatedFilePath phải là đường dẫn tuyệt đối đến tệp ảnh.",
+      "applied": "Đã áp dụng bìa và ghi vào frontmatter của Markdown.",
+      "failed": "Áp dụng bìa thất bại: {error}"
     },
     "createCover": {
       "description": "Áp dụng một ảnh có sẵn làm bìa kiểu Notion cho Markdown. Để tạo bìa mới, hãy gọi beautify_get-cover-style-guide trước, sau đó dùng công cụ tạo ảnh để chuẩn bị ảnh, và cuối cùng dùng công cụ này để ghi vào Markdown.",
@@ -3588,15 +3588,15 @@
   },
   "subagent": {
     "status": {
-      "interrupted": "Interrupted",
-      "aborted": "Stopped",
-      "done": "Done",
-      "failed": "Failed",
-      "dispatched": "Dispatched",
-      "preparing": "Preparing...",
-      "thinking": "Thinking...",
-      "callingTool": "Calling {name}...",
-      "executing": "Executing..."
+      "interrupted": "Đã bị gián đoạn",
+      "aborted": "Đã dừng",
+      "done": "Hoàn thành",
+      "failed": "Thất bại",
+      "dispatched": "Đã điều phối",
+      "preparing": "Đang chuẩn bị…",
+      "thinking": "Đang suy nghĩ…",
+      "callingTool": "Đang gọi {name}…",
+      "executing": "Đang thực thi…"
     }
   },
   "computerUse": {
