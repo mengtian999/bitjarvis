@@ -2164,9 +2164,9 @@
     },
     "executor": {
       "agentSession": "Agent",
-      "notify": "Notify",
-      "pluginAction": "Plugin action",
-      "directAction": "Direct action"
+      "notify": "Thông báo",
+      "pluginAction": "Hành động plugin",
+      "directAction": "Hành động trực tiếp"
     },
     "edit": "Edit",
     "delete": "Delete"
@@ -2177,10 +2177,10 @@
     "typeEvery": "Interval",
     "typeCron": "Scheduled",
     "confirm": {
-      "approve": "Confirm",
-      "reject": "Cancel",
-      "created": "✓ Created",
-      "rejected": "Cancelled"
+      "approve": "Xác nhận",
+      "reject": "Hủy",
+      "created": "✓ Đã tạo",
+      "rejected": "Đã hủy"
     },
     "everyHours": "Every {n} hours",
     "everyMinutes": "Every {n} minutes",
@@ -2982,10 +2982,10 @@
     "deadline": "Ends",
     "verifiedAt": "Verified",
     "sectionLabels": {
-      "daily": "Claimable daily",
-      "weekly": "Claimable weekly",
-      "monthly": "Claimable monthly",
-      "other": "Other freebies"
+      "daily": "Nhận hằng ngày",
+      "weekly": "Nhận hằng tuần",
+      "monthly": "Nhận hằng tháng",
+      "other": "Miễn phí khác"
     },
     "api": {
       "toggle": "Dùng làm API",
@@ -3257,11 +3257,11 @@
       "activeShort": "{count} loại"
     },
     "search": {
-      "placeholder": "Search workspace",
-      "label": "Search workspace files",
-      "results": "Search results",
-      "empty": "No matching files",
-      "root": "Root"
+      "placeholder": "Tìm trong không gian làm việc",
+      "label": "Tìm tệp không gian làm việc",
+      "results": "Kết quả tìm kiếm",
+      "empty": "Không có tệp phù hợp",
+      "root": "Gốc"
     }
   },
   "window": {
@@ -3320,10 +3320,10 @@
   },
   "main": {
     "tray": {
-      "show": "Show Bit Jarvis",
-      "settings": "Settings",
-      "quit": "Quit",
-      "repairArtifacts": "Repair Components…"
+      "show": "Hiện Bit Jarvis",
+      "settings": "Cài đặt",
+      "quit": "Thoát",
+      "repairArtifacts": "Sửa các thành phần…"
     },
     "dialog": {
       "selectFolder": "Chọn thư mục làm việc",
@@ -3678,10 +3678,10 @@
     "restoreDone": "Restored",
     "error": "Operation failed",
     "origin": {
-      "event": "In-app edit",
-      "watcher": "External change",
-      "sweep": "Baseline snapshot",
-      "restore": "Restore"
+      "event": "Sửa trong ứng dụng",
+      "watcher": "Thay đổi bên ngoài",
+      "sweep": "Ảnh chụp chuẩn",
+      "restore": "Khôi phục"
     }
   },
   "preview": {
@@ -3730,16 +3730,16 @@
     "confirm": "Approve",
     "reject": "Deny",
     "computerApp": {
-      "title": "Allow Jarvis to use the computer",
-      "body": "Jarvis wants to control this app to continue the current task.",
-      "controlTitle": "Allow Jarvis to control {appName}",
-      "defaultAppName": "this app"
+      "title": "Cho phép Jarvis sử dụng máy tính",
+      "body": "Jarvis muốn điều khiển ứng dụng này để tiếp tục tác vụ hiện tại.",
+      "controlTitle": "Cho phép Jarvis điều khiển {appName}",
+      "defaultAppName": "ứng dụng này"
     },
     "sessionFolders": {
-      "title": "Allow Jarvis to modify folder authorization for this conversation",
-      "body": "Once confirmed, this folder will become an additional sandbox directory for the current conversation. It will not change the working directory or modify prompts.",
-      "addLabel": "Add authorized directory",
-      "removeLabel": "Remove authorized directory"
+      "title": "Cho phép Jarvis thay đổi ủy quyền thư mục cho hội thoại này",
+      "body": "Sau khi xác nhận, thư mục này sẽ trở thành thư mục sandbox bổ sung cho hội thoại hiện tại. Không thay đổi thư mục làm việc hay sửa prompt.",
+      "addLabel": "Thêm thư mục đã cấp",
+      "removeLabel": "Gỡ thư mục đã cấp"
     },
     "mcpElicitation": {
       "unsupportedField": "Unsupported field type",
@@ -3761,10 +3761,10 @@
   },
   "deferred": {
     "typeLabel": {
-      "subagent": "Sub-assistant",
-      "imageGeneration": "Image generation",
-      "videoGeneration": "Video generation",
-      "backgroundTask": "Background task"
+      "subagent": "Trợ lý phụ",
+      "imageGeneration": "Tạo ảnh",
+      "videoGeneration": "Tạo video",
+      "backgroundTask": "Tác vụ nền"
     },
     "interlude": {
       "subagent": {
