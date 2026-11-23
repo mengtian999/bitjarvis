@@ -3107,35 +3107,35 @@
     "promote": "Giữ làm hội thoại"
   },
   "ctx": {
-    "cut": "Cut",
-    "copy": "Copy",
-    "paste": "Paste",
-    "selectAll": "Select All",
-    "undo": "Undo",
-    "redo": "Redo",
-    "bold": "Bold",
-    "italic": "Italic",
-    "strikethrough": "Strikethrough",
-    "inlineCode": "Inline Code",
-    "heading1": "Heading 1",
-    "heading2": "Heading 2",
-    "heading3": "Heading 3",
-    "blockquote": "Blockquote",
-    "codeBlock": "Code Block",
-    "horizontalRule": "Horizontal Rule",
-    "list": "List",
-    "blockActions": "Block actions"
+    "cut": "Cắt",
+    "copy": "Sao chép",
+    "paste": "Dán",
+    "selectAll": "Chọn tất cả",
+    "undo": "Hoàn tác",
+    "redo": "Làm lại",
+    "bold": "Đậm",
+    "italic": "Nghiêng",
+    "strikethrough": "Gạch ngang",
+    "inlineCode": "Code inline",
+    "heading1": "Tiêu đề 1",
+    "heading2": "Tiêu đề 2",
+    "heading3": "Tiêu đề 3",
+    "blockquote": "Trích dẫn",
+    "codeBlock": "Khối code",
+    "horizontalRule": "Đường ngang",
+    "list": "Danh sách",
+    "blockActions": "Thao tác khối"
   },
   "rightWorkspace": {
     "activity": {
-      "title": "Activity"
+      "title": "Hoạt động"
     },
     "todo": {
       "title": "Tiến độ",
       "waitForOutput": "Chờ đầu ra kết thúc"
     },
     "subagent": {
-      "title": "Sub-agents"
+      "title": "Agent phụ"
     },
     "workflow": {
       "title": "Quy trình",
@@ -3192,8 +3192,8 @@
     }
   },
   "desk": {
-    "title": "Desk",
-    "workspaceTitle": "Workspace",
+    "title": "Bàn làm việc",
+    "workspaceTitle": "Không gian làm việc",
     "skills": "Skills",
     "cwdSkills": "Project Skills",
     "cwdSkillsEmpty": "No project skills in this folder",
