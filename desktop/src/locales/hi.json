@@ -2098,9 +2098,9 @@
       "label": "Agent जनरेट"
     },
     "gallery": {
-      "title": "Jarvis Gallery",
-      "upload": "Upload your own",
-      "close": "Close Jarvis Gallery"
+      "title": "Jarvis गैलरी",
+      "upload": "अपना अपलोड करें",
+      "close": "Jarvis गैलरी बंद करें"
     },
     "notice": {
       "taskCreated": "cover बैकग्राउंड कार्य बनाया गया।",
@@ -2234,9 +2234,9 @@
     },
     "regionGroup": "Filter by region",
     "verify": {
-      "verified": "Verified",
-      "stale": "Needs review",
-      "unverified": "Unverified"
+      "verified": "सत्यापित",
+      "stale": "समीक्षा आवश्यक",
+      "unverified": "असत्यापित"
     },
     "sourceBoth": "Both sources",
     "sectionGroup": "Group filter",
@@ -2248,9 +2248,9 @@
     "empty": "No matching items, try a different keyword.",
     "source": "Source:",
     "origin": {
-      "live": "Live",
-      "disk": "Disk",
-      "bundled": "Baseline"
+      "live": "लाइव",
+      "disk": "डिस्क",
+      "bundled": "बेसलाइन"
     },
     "period": {
       "daily": "प्रतिदिन",
@@ -2287,9 +2287,9 @@
       "live": "आखिरी सफल fetch"
     },
     "err": {
-      "badData": "Unexpected response data",
-      "contract": "Feed contract validation failed",
-      "load": "Failed to load"
+      "badData": "अप्रत्याशित प्रतिक्रिया डेटा",
+      "contract": "feed अनुबंध सत्यापन विफल",
+      "load": "लोड विफल"
     }
   },
   "askUser": {
@@ -2746,8 +2746,8 @@
       "ming": " ें"
     },
     "placeholder": {
-      "butter": "Say whatever's on your mind...",
-      "ming": "Go ahead..."
+      "butter": "जो मन में है बोलो...",
+      "ming": "आगे बढ़ो..."
     }
   },
   "thinking": {
@@ -2911,9 +2911,9 @@
       "failed": "🛑 The background task wouldn't stop"
     },
     "todo_write": {
-      "running": "📝 {name} is writing a checklist",
+      "running": "📝 {name} चेकलिस्ट लिख रहा है",
       "done": "📝 Checklist is ready",
-      "failed": "📝 The checklist didn't save"
+      "failed": "📝 चेकलिस्ट सहेजी नहीं गई"
     },
     "_fallback": {
       "running": "🔧 {name} is busy working…",
@@ -3138,9 +3138,9 @@
       "title": "Sub-agents"
     },
     "workflow": {
-      "title": "Workflow",
-      "running": "Running {text}",
-      "agents": "{n} agents"
+      "title": "वर्कफ़्लो",
+      "running": "{text} चल रहा है",
+      "agents": "{n} एजेंट"
     },
     "session": {
       "title": "यह बातचीत",
@@ -3151,9 +3151,9 @@
       "addAuthorizedFolder": "अधिकृत फ़ोल्डर जोड़ें"
     },
     "tabs": {
-      "label": "Right workspace",
-      "sessionFiles": "Conversation Files",
-      "workspace": "Workspace"
+      "label": "दायाँ वर्कस्पेस",
+      "sessionFiles": "बातचीत फ़ाइलें",
+      "workspace": "वर्कस्पेस"
     },
     "sessionFiles": {
       "title": "बातचीत फ़ाइलें",
@@ -3615,9 +3615,9 @@
       "hideTitle": "\"{title}\" छिपाएँ"
     },
     "page": {
-      "notFound": "Plugin not found",
-      "loadFailed": "Plugin load failed",
-      "retry": "Retry"
+      "notFound": "प्लगइन नहीं मिला",
+      "loadFailed": "प्लगइन लोड विफल",
+      "retry": "पुनः प्रयास"
     },
     "tab": {
       "pinToBar": "Pin to tab bar"
@@ -3687,9 +3687,9 @@
   "preview": {
     "fileHistory": "File history",
     "cover": {
-      "saveImage": "Save image",
-      "regenerateWithPrompt": "Generate image with custom prompt",
-      "deleteCover": "Delete cover"
+      "saveImage": "चित्र सहेजें",
+      "regenerateWithPrompt": "कस्टम prompt से चित्र बनाएँ",
+      "deleteCover": "cover हटाएँ"
     }
   },
   "mediaViewer": {
@@ -3742,14 +3742,14 @@
       "removeLabel": "अधिकृत निर्देशक हटाएँ"
     },
     "mcpElicitation": {
-      "unsupportedField": "Unsupported field type",
-      "choose": "Choose…",
-      "requiredMissing": "Fill in the fields marked *"
+      "unsupportedField": "असमर्थित फ़ील्ड प्रकार",
+      "choose": "चुनें…",
+      "requiredMissing": "चिह्नित * फ़ील्ड भरें"
     },
     "mcpTool": {
-      "allowForSession": "Don’t ask again this session",
-      "allowAlways": "Always allow this tool",
-      "grantFailed": "Could not remember this decision"
+      "allowForSession": "इस सत्र में दोबारा न पूछें",
+      "allowAlways": "इस टूल को सदैव अनुमति दें",
+      "grantFailed": "यह निर्णय याद नहीं किया जा सका"
     },
     "rememberThisSession": "Don't ask again for this action this session",
     "allowThisAction": "Don't ask again for this action",
