@@ -2847,8 +2847,8 @@
       "running": "📢 {name} channel पर पोस्ट कर रहा है",
       "done": "📢 {name} ने channel पर पोस्ट कर दी",
       "failed": "📢 संदेश channel तक नहीं पहुँचा",
-      "heading": "# Channels",
-      "ambiguousName": "Channel name \"{name}\" is not unique. Please use a channel ID instead: {choices}"
+      "heading": "# चैनल",
+      "ambiguousName": "Channel name \"{name}\" अद्वितीय नहीं है। कृपया channel ID का उपयोग करें: {choices}"
     },
     "install_skill": {
       "running": "📥 {name} skill इंस्टॉल कर रहा है",
@@ -2912,13 +2912,13 @@
     },
     "todo_write": {
       "running": "📝 {name} चेकलिस्ट लिख रहा है",
-      "done": "📝 Checklist is ready",
+      "done": "📝 checklist तैयार है",
       "failed": "📝 चेकलिस्ट सहेजी नहीं गई"
     },
     "_fallback": {
-      "running": "🔧 {name} is busy working…",
-      "done": "🔧 {name} all done",
-      "failed": "🔧 {name} that didn't go as planned"
+      "running": "🔧 {name} काम में लगा है…",
+      "done": "🔧 {name} का काम खत्म",
+      "failed": "🔧 {name} का काम प्लान से अलग चला"
     },
     "checkDeferred": {
       "storeNotInitialized": "Deferred task store not initialized.",
@@ -2949,134 +2949,134 @@
       "safetyBlocked": "[Security Policy] Skill safety review failed. Installation blocked.\nReason: {reason}\n\nPlease inform the user that this skill did not pass the safety review and explain the specific reason. The user can disable safety review in settings (not recommended)."
     },
     "file": {
-      "running": "📄 Working with a file",
-      "done": "📄 File sorted out",
-      "failed": "📄 Couldn't sort out the file"
+      "running": "📄 फ़ाइल पर काम हो रहा है",
+      "done": "📄 फ़ाइल साफ़ हो गई",
+      "failed": "📄 फ़ाइल साफ़ नहीं हुई"
     },
     "session": {
-      "running": "💬 Looking into another session",
-      "done": "💬 Looked into another session",
-      "failed": "💬 Couldn't open that session"
+      "running": "💬 दूसरे session का जायजा लिया जा रहा है",
+      "done": "💬 दूसरे session का जायजा लिया",
+      "failed": "💬 वह session नहीं खुल पाया"
     },
     "subagent_reply": {
-      "running": "🧭 {name} is handing the subagent a new task",
-      "done": "🧭 {name} handed the subagent a new task",
-      "failed": "🧭 The task didn't reach the subagent"
+      "running": "🧭 {name} subagent को नया काम दे रहा है",
+      "done": "🧭 {name} ने subagent को नया काम दे दिया",
+      "failed": "🧭 काम subagent तक नहीं पहुँचा"
     },
     "subagent_close": {
-      "running": "🧭 {name} is wrapping up the subagent",
-      "done": "🧭 {name} wrapped up the subagent",
-      "failed": "🧭 The subagent wouldn't close"
+      "running": "🧭 {name} subagent को खत्म कर रहा है",
+      "done": "🧭 {name} ने subagent खत्म कर दिया",
+      "failed": "🧭 subagent बंद नहीं हुआ"
     },
     "loop_control": {
-      "running": "⏱️ {name} is setting the loop's alarm",
-      "done": "⏱️ The loop's alarm is set",
-      "failed": "⏱️ The loop's alarm didn't get set"
+      "running": "⏱️ {name} loop की अलार्म सेट कर रहा है",
+      "done": "⏱️ Loop की अलार्म सेट हो गई",
+      "failed": "⏱️ Loop की अलार्म सेट नहीं हुई"
     },
     "materialize": {
-      "running": "🧲 Pulling the file down locally",
-      "done": "🧲 File is here locally",
-      "failed": "🧲 The file didn't come down"
+      "running": "🧲 फ़ाइल locally ली जा रही है",
+      "done": "🧲 फ़ाइल locally मिल गई",
+      "failed": "🧲 फ़ाइल नहीं आई"
     },
     "channel_read_context": {
-      "running": "💬 Reading the channel",
-      "done": "💬 Caught up on the channel",
-      "failed": "💬 The channel messages wouldn't load"
+      "running": "💬 channel पढ़ा जा रहा है",
+      "done": "💬 channel की जानकारी मिल गई",
+      "failed": "💬 channel संदेश लोड नहीं हुए"
     },
     "channel_reply": {
-      "running": "💬 {name} is posting to the channel",
-      "done": "💬 {name} posted to the channel",
-      "failed": "💬 The message didn't reach the channel"
+      "running": "💬 {name} channel पर पोस्ट कर रहा है",
+      "done": "💬 {name} ने channel पर पोस्ट कर दी",
+      "failed": "💬 संदेश channel तक नहीं पहुँचा"
     },
     "channel_pass": {
-      "running": "⏭️ {name} is sitting this one out",
-      "done": "⏭️ {name} read them and stayed quiet this turn",
-      "failed": "⏭️ The pass didn't get recorded"
+      "running": "⏭️ {name} इस बार pass कर रहा है",
+      "done": "⏭️ {name} ने पढ़ा और इस बार चुप रहा",
+      "failed": "⏭️ Pass record नहीं हुआ"
     },
     "jarvis_card_guide": {
-      "running": "🎴 Looking up how cards are made",
-      "done": "🎴 Got how cards are made",
-      "failed": "🎴 Couldn't find the card guide"
+      "running": "🎴 cards कैसे बनते हैं, यह देखा जा रहा है",
+      "done": "🎴 cards बनाना समझ आ गया",
+      "failed": "🎴 card guide नहीं मिला"
     },
     "show_card": {
-      "running": "🎴 {name} is laying out a card",
-      "done": "🎴 {name} laid out the card",
-      "failed": "🎴 The card wouldn't show"
+      "running": "🎴 {name} card लगा रहा है",
+      "done": "🎴 {name} ने card लगा दिया",
+      "failed": "🎴 card नहीं दिखा"
     },
     "media_generate-image": {
-      "running": "🎨 {name} is drawing",
-      "done": "🎨 {name} finished the image",
-      "failed": "🎨 The image didn't come out"
+      "running": "🎨 {name} drawing बना रहा है",
+      "done": "🎨 {name} की image तैयार",
+      "failed": "🎨 image नहीं बन पाया"
     },
     "media_generate-video": {
-      "running": "🎬 {name} is making a video",
-      "done": "🎬 {name} finished the video",
-      "failed": "🎬 The video didn't come out"
+      "running": "🎬 {name} video बना रहा है",
+      "done": "🎬 {name} की video तैयार",
+      "failed": "🎬 video नहीं बन पाया"
     },
     "media_describe-options": {
-      "running": "🎨 Checking the image options",
-      "done": "🎨 Got the image options",
-      "failed": "🎨 The image options wouldn't load"
+      "running": "🎨 image options देखे जा रहे हैं",
+      "done": "🎨 image options मिल गए",
+      "failed": "🎨 image options लोड नहीं हुए"
     },
     "media_get-guide": {
-      "running": "🎨 Reading up on image prompts",
-      "done": "🎨 Read up on image prompts",
-      "failed": "🎨 Couldn't find the prompt notes"
+      "running": "🎨 image prompts के बारे में पढ़ा जा रहा है",
+      "done": "🎨 image prompts पढ़ लिए",
+      "failed": "🎨 prompt notes नहीं मिले"
     },
     "beautify_create-cover": {
-      "running": "🖼️ {name} is putting a cover on the piece",
-      "done": "🖼️ {name} gave the piece a cover",
-      "failed": "🖼️ The cover wouldn't go on"
+      "running": "🖼️ {name} piece पर cover लगा रहा है",
+      "done": "🖼️ {name} ने piece को cover दे दिया",
+      "failed": "🖼️ cover नहीं लगा"
     },
     "beautify_apply-cover-candidate": {
-      "running": "🖼️ {name} is swapping the cover",
-      "done": "🖼️ {name} swapped the cover",
-      "failed": "🖼️ The cover wouldn't swap"
+      "running": "🖼️ {name} cover बदल रहा है",
+      "done": "🖼️ {name} ने cover बदल दिया",
+      "failed": "🖼️ cover नहीं बदला"
     },
     "beautify_get-cover-style-guide": {
-      "running": "🖼️ Looking up how covers should look",
-      "done": "🖼️ Got how covers should look",
-      "failed": "🖼️ Couldn't find the cover notes"
+      "running": "🖼️ covers कैसी दिखनी चाहिए, यह देखा जा रहा है",
+      "done": "🖼️ covers कैसी दिखनी चाहिए, यह पता चला",
+      "failed": "🖼️ cover notes नहीं मिले"
     },
     "beautify_get-html-style-guide": {
-      "running": "🖼️ Looking up how the layout should look",
-      "done": "🖼️ Got how the layout should look",
-      "failed": "🖼️ Couldn't find the layout notes"
+      "running": "🖼️ layout कैसा दिखना चाहिए, यह देखा जा रहा है",
+      "done": "🖼️ layout कैसा दिखना चाहिए, यह पता चला",
+      "failed": "🖼️ layout notes नहीं मिले"
     },
     "beautify_list-capabilities": {
-      "running": "🖼️ Checking what can be polished",
-      "done": "🖼️ Got what can be polished",
-      "failed": "🖼️ Couldn't find what can be polished"
+      "running": "🖼️ देखा जा रहा है कि क्या polish हो सकता है",
+      "done": "🖼️ पता चला कि क्या polish हो सकता है",
+      "failed": "🖼️ पता नहीं चला कि क्या polish हो सकता है"
     },
     "office_read-document": {
-      "running": "📑 Reading the document",
-      "done": "📑 Finished the document",
-      "failed": "📑 The document wouldn't open"
+      "running": "📑 document पढ़ा जा रहा है",
+      "done": "📑 document का काम खत्म",
+      "failed": "📑 document नहीं खुल पाया"
     },
     "office_html-to-pdf": {
-      "running": "📑 {name} is exporting a PDF",
-      "done": "📑 {name} got the PDF out",
-      "failed": "📑 The PDF didn't export"
+      "running": "📑 {name} PDF export कर रहा है",
+      "done": "📑 {name} ने PDF निकाल दी",
+      "failed": "📑 PDF export नहीं हुई"
     },
     "office_list-capabilities": {
-      "running": "📑 Checking which documents can be handled",
-      "done": "📑 Got which documents can be handled",
-      "failed": "📑 Couldn't find which documents can be handled"
+      "running": "📑 देखा जा रहा है कि कौन से documents हैं",
+      "done": "📑 पता चला कि कौन से documents हैं",
+      "failed": "📑 पता नहीं चला कि कौन से documents हैं"
     },
     "_plugin": {
-      "running": "🧩 {name} is working through a plugin",
-      "done": "🧩 {name} finished with the plugin",
-      "failed": "🧩 The plugin didn't help"
+      "running": "🧩 {name} plugin में काम कर रहा है",
+      "done": "🧩 {name} का plugin का काम खत्म",
+      "failed": "🧩 plugin काम नहीं आया"
     },
     "session_send": {
-      "running": "💬 Drafting a message to another session",
-      "done": "💬 Message drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the message"
+      "running": "💬 दूसरे session के लिए संदेश लिखा जा रहा है",
+      "done": "💬 संदेश तैयार, आपकी मंजूरी का इंतज़ार",
+      "failed": "💬 संदेश नहीं लिखा जा सका"
     },
     "session_create": {
-      "running": "💬 Drafting a new session",
-      "done": "💬 New session drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the new session"
+      "running": "💬 नया session draft हो रहा है",
+      "done": "💬 नया session draft, आपकी मंजूरी का इंतज़ार",
+      "failed": "💬 नया session draft नहीं हो सका"
     }
   },
   "activity": {
