@@ -2753,30 +2753,30 @@
       "prompt": "Run prompt"
     },
     "schedule": {
-      "at": "Once",
-      "every": "Every",
-      "unit": "Unit",
-      "time": "Time",
-      "hour": "Hour",
-      "minute": "Minute",
-      "weekday": "Day",
-      "monthDay": "Date",
-      "dateTime": "Date and time",
-      "cronExpression": "Cron expression",
-      "onceAt": "Once: {date}",
-      "advancedCron": "Advanced Cron: {cron}",
+      "at": "פעם אחת",
+      "every": "כל",
+      "unit": "יחידה",
+      "time": "שעה",
+      "hour": "שעה",
+      "minute": "דקה",
+      "weekday": "יום בשבוע",
+      "monthDay": "תאריך",
+      "dateTime": "תאריך ושעה",
+      "cronExpression": "ביטוי Cron",
+      "onceAt": "פעם אחת: {date}",
+      "advancedCron": "Cron מתקדם: {cron}",
       "mode": {
-        "interval": "Every interval",
-        "daily": "Daily",
-        "weekly": "Weekly",
-        "monthly": "Monthly",
-        "once": "Once",
-        "advanced": "Advanced Cron"
+        "interval": "כל אינטרוול",
+        "daily": "יומי",
+        "weekly": "שבועי",
+        "monthly": "חודשי",
+        "once": "פעם אחת",
+        "advanced": "Cron מתקדם"
       },
       "unitLabel": {
-        "minutes": "minutes",
-        "hours": "hours",
-        "days": "days"
+        "minutes": "דקות",
+        "hours": "שעות",
+        "days": "ימים"
       }
     },
     "executor": {
