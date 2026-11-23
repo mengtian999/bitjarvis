@@ -2828,10 +2828,10 @@
       "videoGeneration": "יצירת וידאו",
       "backgroundTask": "משימת רקע"
     },
-    "noReason": "משימת הרקע לא החזרה סיבה לתצוגה.",
-    "noPreviewText": "משימת הרקע הסתיי�מה אך לא החזרה טקסט לתצוגה מקדימה.",
-    "fileSummaryMore": "- עוד {count} קבצים",
-    "fileSummaryHeader": "קבצי�ים מיוצרים:",
+    "noReason": "המשימה ברקע לא החזירה סיבה שניתן להצגה.",
+    "noPreviewText": "המשימה ברקע הושלמה אך לא החזירה טקסט שניתן לתצוגה מוקדמת.",
+    "fileSummaryMore": "- {count} קבצים נוספים",
+    "fileSummaryHeader": "קבצים שנוצרו:",
     "interlude": {
       "subagent": {
         "success": "{receiver} קיבל תשובה מ-{source}",
@@ -2849,22 +2849,22 @@
         "aborted": "{receiver} קיבל תוצאות מהכלי {source}"
       }
     },
-    "mediaNoDisplayableFiles": "Generation result has no displayable files"
+    "mediaNoDisplayableFiles": "תוצאת היצירה אינה מכילה קבצים להצגה"
   },
   "im": {
     "title": "הודעות",
-    "notBound": "לא מקושר חשבונות IM — היכנס בדף ההודעות",
-    "binding": "מקשר מכשיר...",
-    "bound": "מקושר ל- {userId}",
-    "bindFailed": "הקישור נכשל, נסה שוב"
+    "notBound": "אין חשבון IM מקושר — יש להתחבר בדף ההודעות",
+    "binding": "מקשר את המכשיר...",
+    "bound": "מקושר ל-{userId}",
+    "bindFailed": "הקישור נכשל, יש לנסות שוב"
   },
   "diagnostics": {
-    "slowBootHintTitle": "זוהת אתחוד איטי",
-    "slowBootHintBody": "סריקה בזמן אמת ב-Windows Defender עשויה להאט את האתחול. הוספת ספריות היישום לרשימת החריגים בדרך כלל עו�זרת. הרץ את הפקודה למטה ב-PowerShell של מנהל:",
-    "slowBootCopy": "העתק פקודת חריגים",
+    "slowBootHintTitle": "נצפה הפעלה איטית",
+    "slowBootHintBody": "סריקה בזמן אמת של Windows Defender עשויה לאטות את ההפעלה. הוספת תיקיות האפליקציה לרשימת ההוצאות מבחנה בדרך כלל עוזרת. יש להפעיל את הפקודה להלן ב-PowerShell מוסמך:",
+    "slowBootCopy": "העתקת פקודת ההוצאה",
     "slowBootCopied": "הועתק",
-    "slowBootDismiss": "אל תציג שוב",
-    "slowBootClose": "סגור"
+    "slowBootDismiss": "לא להציג שוב",
+    "slowBootClose": "סגירה"
   },
   "error": {
     "pathsRequired": "נדרש paths",
@@ -3805,19 +3805,19 @@
     "oauthConnectFailed": "Cannot connect to OAuth server{detail}. Please configure the global outbound proxy in Settings > Security, or check the HTTPS_PROXY environment variable."
   },
   "sessionCollab": {
-    "messagePrefix": "[Message from agent \"{name}\", not the user]",
-    "fromAgent": "Message from {name}",
-    "expand": "Expand",
-    "collapse": "Collapse",
-    "confirmSend": "Send",
-    "confirmCreate": "Create & send",
-    "ignore": "Ignore",
-    "expired": "Draft expired; ask the agent to recreate it",
-    "inFlight": "Already being applied",
-    "halfCreated": "Session created ({id}) but the first message failed; retry or open the session and send manually",
-    "createdSession": "Created session {id}",
-    "sendFailed": "Delivery failed: {error}",
-    "rejectFailed": "Failed to ignore: {error}",
-    "messageField": "Message"
+    "messagePrefix": "[הודעה מסוכן \"{name}\", לא מהמשתמש]",
+    "fromAgent": "הודעה מ-{name}",
+    "expand": "הרחבה",
+    "collapse": "קיפול",
+    "confirmSend": "שליחה",
+    "confirmCreate": "יצירה ושליחה",
+    "ignore": "התעלמות",
+    "expired": "הטיוטה פגה; יש לבקש מהסוכן ליצור מחדש",
+    "inFlight": "כבר נמצא ביישום",
+    "halfCreated": "הסשן נוצר ({id}) אך ההודעה הראשונה נכשלה; יש לנסות שוב או לפתוח את הסשן ולהזין ידנית",
+    "createdSession": "נוצר סשן {id}",
+    "sendFailed": "ההגעה נכשלה: {error}",
+    "rejectFailed": "ההתעלמות נכשלה: {error}",
+    "messageField": "הודעה"
   }
 }
