@@ -3756,8 +3756,8 @@
     "reviewNotePrefix": "Xem xét tự động yêu cầu xác nhận: "
   },
   "auth": {
-    "oauthTimeout": "OAuth timed out: no browser callback received. Please check whether port 1455 is blocked by a firewall or already in use. Windows users should also verify that localhost is not resolving to IPv6.",
-    "oauthConnectFailed": "Cannot connect to OAuth server{detail}. Please configure the global outbound proxy in Settings > Security, or check the HTTPS_PROXY environment variable."
+    "oauthTimeout": "OAuth hết thời gian chờ: không nhận được callback từ trình duyệt. Vui lòng kiểm tra xem cổng 1455 có bị tường lửa chặn hoặc đã đang được sử dụng không. Người dùng Windows cũng nên xác minh rằng localhost không được giải phân tích thành IPv6.",
+    "oauthConnectFailed": "Không thể kết nối với máy chủ OAuth{detail}. Vui lòng cấu hình proxy ra toàn cục trong Cài đặt > Bảo mật, hoặc kiểm tra biến môi trường HTTPS_PROXY."
   },
   "deferred": {
     "typeLabel": {
@@ -3783,41 +3783,41 @@
         "aborted": "{receiver} đã nhận kết quả từ công cụ {source}"
       }
     },
-    "noReason": "The background task did not return a displayable reason.",
-    "noPreviewText": "The background task completed but did not return previewable text.",
-    "fileSummaryMore": "- {count} more files",
-    "fileSummaryHeader": "Generated files:",
-    "mediaNoDisplayableFiles": "Generation result has no displayable files"
+    "noReason": "Nhiệm vụ nền không trả về lý do nào hiển thị được.",
+    "noPreviewText": "Nhiệm vụ nền đã hoàn tất nhưng không trả về văn bản xem trước được.",
+    "fileSummaryMore": "- {count} tệp khác",
+    "fileSummaryHeader": "Tệp đã tạo:",
+    "mediaNoDisplayableFiles": "Kết quả tạo không có tệp nào hiển thị được"
   },
   "sessionCollab": {
-    "messagePrefix": "[Message from agent \"{name}\", not the user]",
-    "fromAgent": "Message from {name}",
-    "expand": "Expand",
-    "collapse": "Collapse",
-    "confirmSend": "Send",
-    "confirmCreate": "Create & send",
-    "ignore": "Ignore",
-    "expired": "Draft expired; ask the agent to recreate it",
-    "inFlight": "Already being applied",
-    "halfCreated": "Session created ({id}) but the first message failed; retry or open the session and send manually",
-    "createdSession": "Created session {id}",
-    "sendFailed": "Delivery failed: {error}",
-    "rejectFailed": "Failed to ignore: {error}",
-    "messageField": "Message"
+    "messagePrefix": "[Tin nhắn từ agent \"{name}\", không phải từ người dùng]",
+    "fromAgent": "Tin nhắn từ {name}",
+    "expand": "Mở rộng",
+    "collapse": "Thu gọn",
+    "confirmSend": "Gửi",
+    "confirmCreate": "Tạo & gửi",
+    "ignore": "Bỏ qua",
+    "expired": "Bản nháp đã hết hạn; hãy yêu cầu agent tạo lại",
+    "inFlight": "Đang được áp dụng",
+    "halfCreated": "Đã tạo phiên ({id}) nhưng tin nhắn đầu tiên thất bại; hãy thử lại hoặc mở phiên và gửi thủ công",
+    "createdSession": "Đã tạo phiên {id}",
+    "sendFailed": "Gửi thất bại: {error}",
+    "rejectFailed": "Bỏ qua thất bại: {error}",
+    "messageField": "Tin nhắn"
   },
   "im": {
     "title": "Messages",
-    "notBound": "No IM account bound — log in on the Messages page",
-    "binding": "Binding device...",
-    "bound": "Bound to {userId}",
-    "bindFailed": "Binding failed, please retry"
+    "notBound": "Chưa liên kết tài khoản IM — hãy đăng nhập ở trang Tin nhắn",
+    "binding": "Đang liên kết thiết bị...",
+    "bound": "Đã liên kết với {userId}",
+    "bindFailed": "Liên kết thất bại, vui lòng thử lại"
   },
   "diagnostics": {
-    "slowBootHintTitle": "Slow startup detected",
-    "slowBootHintBody": "Windows Defender real-time scanning may be slowing down startup. Adding the app directories to the exclusion list usually helps. Run the command below in an administrator PowerShell:",
-    "slowBootCopy": "Copy exclusion command",
-    "slowBootCopied": "Copied",
-    "slowBootDismiss": "Don't show again",
-    "slowBootClose": "Close"
+    "slowBootHintTitle": "Phát hiện khởi động chậm",
+    "slowBootHintBody": "Quét thời gian thực của Windows Defender có thể đang làm chậm khởi động. Thêm các thư mục ứng dụng vào danh sách ngoại lệ thường giúp ích. Hãy chạy lệnh bên dưới trong PowerShell quản trị viên:",
+    "slowBootCopy": "Sao chép lệnh ngoại lệ",
+    "slowBootCopied": "Đã sao chép",
+    "slowBootDismiss": "Không hiển thị lại",
+    "slowBootClose": "Đóng"
   }
 }
