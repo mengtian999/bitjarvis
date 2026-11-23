@@ -951,103 +951,103 @@
       "refresh": "Refresh"
     },
     "agent": {
-      "title": "Agent",
-      "changeAvatar": "Change",
-      "removeAvatar": "Remove avatar",
-      "avatarRemoved": "Restored default avatar",
-      "agentNameHint": "What they go by",
-      "identity": "Identity",
-      "identityHint": "A short description of who this agent is and what they're good at. Other agents use this to know them",
+      "title": "एजेंट",
+      "changeAvatar": "बदलें",
+      "removeAvatar": "एवेटार हटाएँ",
+      "avatarRemoved": "डिफ़ॉल्ट एवेटार बहाल कर दिया गया",
+      "agentNameHint": "उनका उपयोग किया जाने वाला नाम",
+      "identity": "पहचान",
+      "identityHint": "कि यह एजेंट कौन है और किसमें माहिर है, उसका छोटा विवरण। अन्य एजेंट इसे उनसे परिचित होने के लिए उपयोग करते हैं",
       "ishiki": "Ishiki",
-      "ishikiHint": "Defines the assistant's character, tone and behavior. Separate from Yuan and does not affect it.",
-      "publicIshiki": "Public Ishiki",
-      "publicIshikiHint": "For privacy, the assistant cannot access memories, your personal info, or any files and tools on your computer when talking to visitors.\nYou can set the assistant's reply style and guidelines for visitor conversations here.",
-      "chatModel": "Model",
-      "chatModelHint": "The model used for conversations and tasks",
-      "modelUnavailable": "Unavailable: {model}",
-      "modelUnavailableHint": "The current model is no longer available. Select another model, or save the provider config again and fetch models.",
-      "imageModel": "Image Model",
-      "imageModelHint": "The model used for image generation",
-      "ttsVoice": "Voice",
-      "ttsVoiceHint": "Uses the global default voice when unset",
-      "ttsVoiceDefault": "Follow global default",
-      "addAgent": "New Agent",
-      "createTitle": "New Agent",
-      "namePlaceholder": "Give them a name",
-      "cancel": "Cancel",
-      "confirm": "Create",
-      "creating": "Creating…",
-      "nameRequired": "Please enter a name",
-      "created": "{name} created ✿",
-      "createFailed": "Create failed",
-      "createTimeout": "Request timed out, but the agent may have been created in the background. Please check the list before retrying",
-      "switched": "Switched to {name} ✿",
-      "switchFailed": "Switch failed",
-      "deleteBtn": "Delete agent",
-      "deleteTitle1": "Delete {name}?",
-      "deleteDesc1": "This will permanently delete all config, memory and conversations. This cannot be undone.",
-      "deleteNext": "Continue",
-      "deleteTitle2": "Type \"{name}\" to confirm",
-      "deletePlaceholder": "Type agent name",
-      "deleteConfirm": "Delete permanently",
-      "deleteCancel": "Cancel",
-      "deleted": "{name} deleted",
-      "deleteFailed": "Delete failed",
-      "setPrimary": "Set as primary",
-      "setPrimaryFailed": "Set primary failed",
-      "lastAgent": "Must keep at least one agent",
+      "ishikiHint": "सहायक की स्वभाव, टोन और व्यवहार की परिभाषा। Yuan से अलग है और उस पर प्रभाव नहीं डालता।",
+      "publicIshiki": "सार्वजनिक Ishiki",
+      "publicIshikiHint": "गोपनीयता के लिए, सहायक विजिटर्स से बात करते समय स्मृतियों, आपके व्यक्तिगत जानकारी, या आपके कंप्यूटर पर किसी भी फ़ाइल और टूल तक नहीं पहुंच सकता।\nआप यहाँ विज़िटर बातचीत के लिए सहायक का उत्तर शैली और दिशानिर्देश सेट कर सकते हैं।",
+      "chatModel": "मॉडल",
+      "chatModelHint": "बातचीत और कार्य के लिए उपयोग किया जाने वाला मॉडल",
+      "modelUnavailable": "उपलब्ध नहीं: {model}",
+      "modelUnavailableHint": "वर्तमान मॉडल अब उपलब्ध नहीं है। किसी अन्य मॉडल को चुनें, या प्रोवाइडर कन्फ़िग को पुनः सहेजें और मॉडल प्राप्त करें।",
+      "imageModel": "इमेज मॉडल",
+      "imageModelHint": "चित्र निर्माण के लिए उपयोग किया जाने वाला मॉडल",
+      "ttsVoice": "आवाज़",
+      "ttsVoiceHint": "अनसेट होने पर ग्लोबल डिफ़ॉल्ट आवाज़ उपयोग होती है",
+      "ttsVoiceDefault": "ग्लोबल डिफ़ॉल्ट का अनुसरण करें",
+      "addAgent": "नया एजेंट",
+      "createTitle": "नया एजेंट",
+      "namePlaceholder": "उनका नाम रखें",
+      "cancel": "रद्द करें",
+      "confirm": "बनाएँ",
+      "creating": "बनाया जा रहा है…",
+      "nameRequired": "कृपया नाम दर्ज करें",
+      "created": "{name} बनाया गया ✿",
+      "createFailed": "निर्माण विफल",
+      "createTimeout": "अनुरोध टाइमआउट हो गया, लेकिन एजेंट पृष्ठभूमि में बनाया जा चुका हो सकता है। पुनः प्रयास से पहले सूची जाँचें",
+      "switched": "{name} पर स्विच कर लिया गया ✿",
+      "switchFailed": "स्विच विफल",
+      "deleteBtn": "एजेंट हटाएँ",
+      "deleteTitle1": "{name} हटाएँ?",
+      "deleteDesc1": "यह सभी कन्फ़िग, स्मृति और बातचीत को स्थायी रूप से हटा देगा। इसे पूर्ववत नहीं किया जा सकता।",
+      "deleteNext": "जारी रखें",
+      "deleteTitle2": "पुष्टि के लिए \"{name}\" लिखें",
+      "deletePlaceholder": "एजेंट नाम लिखें",
+      "deleteConfirm": "स्थायी रूप से हटाएँ",
+      "deleteCancel": "रद्द करें",
+      "deleted": "{name} हटाया गया",
+      "deleteFailed": "हटाना विफल",
+      "setPrimary": "प्राथमिक सेट करें",
+      "setPrimaryFailed": "प्राथमिक सेट करना विफल",
+      "lastAgent": "कम से कम एक एजेंट बनाए रखना अनिवार्य है",
       "yuan": "Yuan",
-      "yuanHint": "\"Yuan\" is the agent's subconscious. Build your unique companion from this foundation.",
+      "yuanHint": "\"Yuan\" एजेंट का अवचेतन है। इस नींव से अपना अद्वितीय साथी बनाएँ।",
       "tools": {
-        "title": "Tools",
-        "description": "Tool switches take effect after restarting or starting a conversation. Active conversations keep using the tool set they started with.",
+        "title": "टूल",
+        "description": "टूल स्विच पुनः आरंभ करने या नई बातचीत शुरू करने के बाद प्रभावी होते हैं। सक्रिय बातचीत वही टूल सेट उपयोग करती रहती हैं जिनसे उन्होंने शुरू किया था।",
         "items": {
           "automation": {
-            "label": "Automation",
-            "summary": "Let the agent create scheduled notifications and plugin actions"
+            "label": "स्वचालन",
+            "summary": "एजेंट को शेड्यूल सूचनाएँ और प्लगइन क्रियाएँ बनाने दें"
           },
           "beautify": {
             "label": "小花美术",
-            "summary": "Let the agent generate document covers and aesthetic enhancements"
+            "summary": "एजेंट को दस्तावेज़ कवर और सौंदर्य बहाली बनाने दें"
           },
           "browser": {
-            "label": "Browser",
-            "summary": "Control a headless browser to navigate web pages"
+            "label": "ब्राउज़र",
+            "summary": "वेब पेजों को नेविगेट करने हेतु हेडलेस ब्राउज़र नियंत्रित करें"
           },
           "cron": {
-            "label": "Scheduled Tasks",
-            "summary": "Run tasks automatically at specified times"
+            "label": "शेड्यूल टास्क",
+            "summary": "निर्दिष्ट समय पर टास्क स्वतः चलाएँ"
           },
           "dm": {
-            "label": "Direct Message",
-            "summary": "Send a one-on-one message to another agent"
+            "label": "प्रत्यक्ष संदेश",
+            "summary": "दूसरे एजेंट को एक-से-एक संदेश भेजें"
           },
           "install_skill": {
-            "label": "Install Skill",
-            "summary": "Install new skills from GitHub or the skill library"
+            "label": "स्कील इंस्टॉल करें",
+            "summary": "GitHub या स्कील लाइब्रेरी से नई स्कील इंस्टॉल करें"
           },
           "office": {
             "label": "Office",
-            "summary": "Let the agent read documents and convert HTML to PDF"
+            "summary": "एजेंट को दस्तावेज़ पढ़ने और HTML को PDF में बदलने दें"
           },
           "session": {
-            "label": "Session collaboration",
-            "summary": "List and read other sessions; send messages or create sessions via confirmation cards"
+            "label": "सेशन सहयोग",
+            "summary": "अन्य सेशन सूचीबद्ध और पढ़ें; पुष्टि कार्ड के माध्यम से संदेश भेजें या सेशन बनाएँ"
           },
           "update_settings": {
-            "label": "Update Settings",
-            "summary": "Allow the agent to modify application configuration"
+            "label": "सेटिंग अपडेट करें",
+            "summary": "एजेंट को एप्लिकेशन कन्फ़िग बदलने की अनुमति दें"
           },
           "workflow": {
-            "label": "Workflow",
-            "summary": "Let the agent orchestrate multi-agent workflow scripts as background tasks"
+            "label": "वर्कफ़्लो",
+            "summary": "एजेंट को बैकग्राउंड टास्क के रूप में मल्टी-एजेंट वर्कफ़्लो स्क्रिप्ट ऑर्केस्ट्रेट करने दें"
           }
         }
       },
-      "generatingPreview": "Generating preview",
-      "exportAgent": "Export Agent",
-      "generatingCardPreview": "Generating character card preview",
-      "exportedTo": "Exported to {path}"
+      "generatingPreview": "प्रीव्यू बन रहा है",
+      "exportAgent": "एजेंट निर्यात करें",
+      "generatingCardPreview": "कैरेक्टर कार्ड प्रीव्यू बन रहा है",
+      "exportedTo": "{path} पर निर्यात किया गया"
     },
     "about": {
       "title": "उनके बारे में",
