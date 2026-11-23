@@ -1619,7 +1619,7 @@
       "agentDeskSection": "Agent desk settings"
     },
     "toolCaps": {
-      "title": "Skill Installation Permissions"
+      "title": "הרשאות התקנת כישורים"
     },
     "skills": {
       "title": "סקילים",
@@ -2322,8 +2322,8 @@
     "commandTimeout": "פקודה פגה (>{ms}ms)"
   },
   "cron": {
-    "typeAt": "חד פעמי",
-    "typeEvery": "מרווח",
+    "typeAt": "פעם אחת",
+    "typeEvery": "טווח",
     "typeCron": "מתוזמן",
     "confirm": {
       "approve": "אישור",
@@ -3158,31 +3158,31 @@
     }
   },
   "activity": {
-    "title": "Activity",
-    "empty": "No activity yet. Patrol runs and scheduled tasks will appear here.",
-    "back": "Back",
-    "heartbeat": "Routine patrol",
-    "subagent": "Sub-agent task",
-    "cron": "Scheduled task",
-    "automationRuns": "Custom automations",
-    "patrolRuns": "Patrols",
-    "otherRuns": "Other background work",
-    "agentTabs": "Filter activity by Agent",
-    "previousAgent": "Show previous Agents",
-    "nextAgent": "Show more Agents",
-    "categoryTabs": "Filter by activity type",
-    "emptyForCategory": "No activity in this category yet.",
-    "patrolDone": "Patrol completed",
-    "cronDone": "Scheduled task completed",
-    "error": "Execution error",
-    "viewSession": "Expand run",
-    "expand": "Expand run",
-    "collapse": "Collapse run",
-    "loadingSession": "Loading this background session...",
-    "sessionLoadFailed": "This background session cannot be loaded right now.",
-    "noSessionMessages": "No messages to show for this background session.",
-    "duration": "Took {text}",
-    "promote": "Keep as chat"
+    "title": "פעילות",
+    "empty": "אין פעילות עדיין. ריצות סיור ומשימות מתוזמנות יופיעו כאן.",
+    "back": "חזרה",
+    "heartbeat": "סיור שגרה",
+    "subagent": "משימת סוכן משנה",
+    "cron": "משימה מתוזמנת",
+    "automationRuns": "אוטומציות מותאמות",
+    "patrolRuns": "סיורים",
+    "otherRuns": "עבודה ברקע אחרת",
+    "agentTabs": "סינון פעילות לפי סוכן",
+    "previousAgent": "הצגת סוכנים קודמים",
+    "nextAgent": "הצגת סוכנים נוספים",
+    "categoryTabs": "סינון לפי סוג פעילות",
+    "emptyForCategory": "אין פעילות בקטגוריה הזו עדיין.",
+    "patrolDone": "הסיור הושלם",
+    "cronDone": "המשימה המתוזמנת הושלמה",
+    "error": "שגיאת הרצה",
+    "viewSession": "הרחבת ריצה",
+    "expand": "הרחבת ריצה",
+    "collapse": "קיפול ריצה",
+    "loadingSession": "טוען את סשן הרקע הזה...",
+    "sessionLoadFailed": "לא ניתן לטעון את סשן הרקע הזה כרגע.",
+    "noSessionMessages": "אין הודעות להצגה לסשן הרקע הזה.",
+    "duration": "נמשך {text}",
+    "promote": "שמירה כשיחה"
   },
   "ctx": {
     "cut": "Cut",
@@ -3209,8 +3209,8 @@
       "title": "Activity"
     },
     "todo": {
-      "title": "Progress",
-      "waitForOutput": "Wait for output to finish"
+      "title": "התקדמות",
+      "waitForOutput": "ממתין לסייום הפלט"
     },
     "subagent": {
       "title": "Sub-agents"
@@ -3265,8 +3265,8 @@
       }
     },
     "jian": {
-      "collapse": "Collapse Jian",
-      "expand": "Expand Jian"
+      "collapse": "קיפול Jian",
+      "expand": "הרחבת Jian"
     }
   },
   "desk": {
@@ -3426,8 +3426,8 @@
       "repairArtifactsUnavailable": "לא ניתן לתיקן מרכיבים כעת: {reason}"
     },
     "notification": {
-      "ready": "Notifications enabled",
-      "componentQuarantined": "A component was automatically rolled back to the previous version; functionality is unaffected"
+      "ready": "התראות מופעלות",
+      "componentQuarantined": "רכיב הוחזר אוטומטית לגרסה הקודמת; הפונקציונליות אינה מושפעת"
     }
   },
   "devtools": {
