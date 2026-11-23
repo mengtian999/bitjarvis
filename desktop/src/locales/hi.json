@@ -3107,35 +3107,35 @@
     "promote": "बातचीत के रूप में रखें"
   },
   "ctx": {
-    "cut": "Cut",
-    "copy": "Copy",
-    "paste": "Paste",
-    "selectAll": "Select All",
-    "undo": "Undo",
-    "redo": "Redo",
-    "bold": "Bold",
-    "italic": "Italic",
-    "strikethrough": "Strikethrough",
-    "inlineCode": "Inline Code",
-    "heading1": "Heading 1",
-    "heading2": "Heading 2",
-    "heading3": "Heading 3",
-    "blockquote": "Blockquote",
-    "codeBlock": "Code Block",
-    "horizontalRule": "Horizontal Rule",
-    "list": "List",
-    "blockActions": "Block actions"
+    "cut": "कट",
+    "copy": "कॉपी",
+    "paste": "पेस्ट",
+    "selectAll": "सभी चुनें",
+    "undo": "पूर्ववत्",
+    "redo": "पुनः करें",
+    "bold": "बोल्ड",
+    "italic": "इटैलिक",
+    "strikethrough": "स्ट्राइक-थ्रू",
+    "inlineCode": "इंलाइन code",
+    "heading1": "हेडिंग 1",
+    "heading2": "हेडिंग 2",
+    "heading3": "हेडिंग 3",
+    "blockquote": "ब्लॉककोट",
+    "codeBlock": "कोड ब्लॉक",
+    "horizontalRule": "क्षैतिज रेखा",
+    "list": "सूची",
+    "blockActions": "ब्लॉक कार्रवाई"
   },
   "rightWorkspace": {
     "activity": {
-      "title": "Activity"
+      "title": "गतिविधि"
     },
     "todo": {
       "title": "प्रगति",
       "waitForOutput": "आउटपुट समाप्त होने की प्रतीक्षा करें"
     },
     "subagent": {
-      "title": "Sub-agents"
+      "title": "सब-एजेंट"
     },
     "workflow": {
       "title": "वर्कफ़्लो",
@@ -3192,8 +3192,8 @@
     }
   },
   "desk": {
-    "title": "Desk",
-    "workspaceTitle": "Workspace",
+    "title": "डेस्क",
+    "workspaceTitle": "वर्कस्पेस",
     "skills": "Skills",
     "cwdSkills": "Project Skills",
     "cwdSkillsEmpty": "No project skills in this folder",
