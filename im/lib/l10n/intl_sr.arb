@@ -1,16 +1,16 @@
 {
     "@@last_modified": "2021-08-14 12:41:09.857024",
-    "about": "О програму",
+    "about": "O",
     "@about": {
         "type": "String",
         "placeholders": {}
     },
-    "accept": "Прихвати",
+    "accept": "Prihvati",
     "@accept": {
         "type": "String",
         "placeholders": {}
     },
-    "acceptedTheInvitation": "{username} прихвата позивницу",
+    "acceptedTheInvitation": "👍 {username} je prihvatio pozivnicu",
     "@acceptedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -19,12 +19,12 @@
             }
         }
     },
-    "account": "Налог",
+    "account": "Nalog",
     "@account": {
         "type": "String",
         "placeholders": {}
     },
-    "activatedEndToEndEncryption": "{username} укључи шифровање с краја на крај",
+    "activatedEndToEndEncryption": "🔐 {username} je aktivirao enkripciju od kraja do kraja",
     "@activatedEndToEndEncryption": {
         "type": "String",
         "placeholders": {
@@ -33,27 +33,27 @@
             }
         }
     },
-    "addEmail": "Додај е-адресу",
+    "addEmail": "Dodaj e-mail",
     "@addEmail": {
         "type": "String",
         "placeholders": {}
     },
-    "admin": "Админ",
+    "admin": "Admin",
     "@admin": {
         "type": "String",
         "placeholders": {}
     },
-    "alias": "алијас",
+    "alias": "alias",
     "@alias": {
         "type": "String",
         "placeholders": {}
     },
-    "all": "Сви",
+    "all": "Sve",
     "@all": {
         "type": "String",
         "placeholders": {}
     },
-    "answeredTheCall": "{senderName} одговори на позив",
+    "answeredTheCall": "{senderName} je odgovorio na poziv",
     "@answeredTheCall": {
         "type": "String",
         "placeholders": {
@@ -62,42 +62,42 @@
             }
         }
     },
-    "anyoneCanJoin": "свако може да се придружи",
+    "anyoneCanJoin": "Svi se mogu pridružiti",
     "@anyoneCanJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "appLock": "Закључавање апликације",
+    "appLock": "Zaključavanje aplikacije",
     "@appLock": {
         "type": "String",
         "placeholders": {}
     },
-    "archive": "Архива",
+    "archive": "Arhiva",
     "@archive": {
         "type": "String",
         "placeholders": {}
     },
-    "areGuestsAllowedToJoin": "Да ли је гостима дозвољен приступ",
+    "areGuestsAllowedToJoin": "Da li gosti mogu da se pridruže?",
     "@areGuestsAllowedToJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "areYouSure": "Сигурни сте?",
+    "areYouSure": "Da li ste sigurni?",
     "@areYouSure": {
         "type": "String",
         "placeholders": {}
     },
-    "areYouSureYouWantToLogout": "Заиста желите да се одјавите?",
+    "areYouSureYouWantToLogout": "Da li ste sigurni da želite da se odjavite?",
     "@areYouSureYouWantToLogout": {
         "type": "String",
         "placeholders": {}
     },
-    "askSSSSSign": "Да бисте могли да пријавите другу особу, унесите своју безбедносну фразу или кључ опоравка.",
+    "askSSSSSign": "Da potvrdite, unesite svoju lozinku ili ključ za oporavak.",
     "@askSSSSSign": {
         "type": "String",
         "placeholders": {}
     },
-    "askVerificationRequest": "Прихватате ли захтев за верификацију од корисника {username}?",
+    "askVerificationRequest": "Želite li da prihvatite zahtev za verifikaciju od {username}?",
     "@askVerificationRequest": {
         "type": "String",
         "placeholders": {
@@ -106,7 +106,7 @@
             }
         }
     },
-    "badServerLoginTypesException": "Домаћи сервер подржава начине пријаве:\n{serverVersions}\nали ова апликација подржава само:\n{supportedVersions}",
+    "badServerLoginTypesException": "Homeserver podržava sledeće vrste prijave:\n{serverVersions}\nal ova aplikacija podržava:\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -118,17 +118,17 @@
             }
         }
     },
-    "banFromChat": "Забрани у ћаскању",
+    "banFromChat": "Zabrani iz razgovora",
     "@banFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "banned": "Забрањен",
+    "banned": "Zabranjeno",
     "@banned": {
         "type": "String",
         "placeholders": {}
     },
-    "bannedUser": "{username} забрани корисника {targetName}",
+    "bannedUser": "{username} je zabranio {targetName}",
     "@bannedUser": {
         "type": "String",
         "placeholders": {
@@ -140,27 +140,27 @@
             }
         }
     },
-    "blockDevice": "Блокирај уређај",
+    "blockDevice": "Blokiraj uređaj",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "blocked": "Блокиран",
+    "blocked": "Blokirano",
     "@blocked": {
         "type": "String",
         "placeholders": {}
     },
-    "cancel": "Откажи",
+    "cancel": "Otkaži",
     "@cancel": {
         "type": "String",
         "placeholders": {}
     },
-    "changeDeviceName": "Промени назив уређаја",
+    "changeDeviceName": "Promeni ime uređaja",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatAvatar": "{username} промени аватар ћаскања",
+    "changedTheChatAvatar": "{username} je promenio avatar razgovora",
     "@changedTheChatAvatar": {
         "type": "String",
         "placeholders": {
@@ -169,7 +169,7 @@
             }
         }
     },
-    "changedTheChatPermissions": "{username} измени дозволе ћаскања",
+    "changedTheChatPermissions": "{username} je promenio dozvole razgovora",
     "@changedTheChatPermissions": {
         "type": "String",
         "placeholders": {
@@ -178,7 +178,7 @@
             }
         }
     },
-    "changedTheDisplaynameTo": "{username} промени приказно име на: „{displayname}“",
+    "changedTheDisplaynameTo": "{username} je promenio prikazano ime u '{displayname}'",
     "@changedTheDisplaynameTo": {
         "type": "String",
         "placeholders": {
@@ -190,7 +190,7 @@
             }
         }
     },
-    "changedTheGuestAccessRules": "{username} измени правила за приступ гостију",
+    "changedTheGuestAccessRules": "{username} je promenio pravila pristupa gostiju",
     "@changedTheGuestAccessRules": {
         "type": "String",
         "placeholders": {
@@ -199,7 +199,7 @@
             }
         }
     },
-    "changedTheGuestAccessRulesTo": "{username} измени правила за приступ гостију на: {rules}",
+    "changedTheGuestAccessRulesTo": "{username} je promenio pravila pristupa gostiju u {rules}",
     "@changedTheGuestAccessRulesTo": {
         "type": "String",
         "placeholders": {
@@ -211,7 +211,7 @@
             }
         }
     },
-    "changedTheHistoryVisibility": "{username} измени видљивост историје",
+    "changedTheHistoryVisibility": "{username} je promenio vidljivost istorije",
     "@changedTheHistoryVisibility": {
         "type": "String",
         "placeholders": {
@@ -220,7 +220,7 @@
             }
         }
     },
-    "changedTheHistoryVisibilityTo": "{username} измени видљивост историје на: {rules}",
+    "changedTheHistoryVisibilityTo": "{username} je promenio vidljivost istorije u {rules}",
     "@changedTheHistoryVisibilityTo": {
         "type": "String",
         "placeholders": {
@@ -232,7 +232,7 @@
             }
         }
     },
-    "changedTheJoinRules": "{username} измени правила приступања",
+    "changedTheJoinRules": "{username} je promenio pravila pridruživanja",
     "@changedTheJoinRules": {
         "type": "String",
         "placeholders": {
@@ -241,7 +241,7 @@
             }
         }
     },
-    "changedTheJoinRulesTo": "{username} измени правила приступања на: {joinRules}",
+    "changedTheJoinRulesTo": "{username} je promenio pravila pridruživanja u {joinRules}",
     "@changedTheJoinRulesTo": {
         "type": "String",
         "placeholders": {
@@ -253,7 +253,7 @@
             }
         }
     },
-    "changedTheProfileAvatar": "{username} измени свој аватар",
+    "changedTheProfileAvatar": "{username} je promenio avatar profila",
     "@changedTheProfileAvatar": {
         "type": "String",
         "placeholders": {
@@ -262,7 +262,7 @@
             }
         }
     },
-    "changedTheRoomAliases": "{username} измени алијас собе",
+    "changedTheRoomAliases": "{username} je promenio aliase sobe",
     "@changedTheRoomAliases": {
         "type": "String",
         "placeholders": {
@@ -271,7 +271,7 @@
             }
         }
     },
-    "changedTheRoomInvitationLink": "{username} измени везу позивнице",
+    "changedTheRoomInvitationLink": "{username} je promenio link pozivnice sobe",
     "@changedTheRoomInvitationLink": {
         "type": "String",
         "placeholders": {
@@ -280,173 +280,173 @@
             }
         }
     },
-    "changePassword": "Измени лозинку",
+    "changePassword": "Promeni lozinku",
     "@changePassword": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheHomeserver": "Промени домаћи сервер",
+    "changeTheHomeserver": "Promeni homeserver",
     "@changeTheHomeserver": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheme": "Измените изглед",
+    "changeTheme": "Promeni temu",
     "@changeTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheNameOfTheGroup": "Измени назив групе",
+    "changeTheNameOfTheGroup": "Promeni ime grupe",
     "@changeTheNameOfTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "changeYourAvatar": "Измените свој аватар",
+    "changeYourAvatar": "Promeni svoj avatar",
     "@changeYourAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "channelCorruptedDecryptError": "Шифровање је покварено",
+    "channelCorruptedDecryptError": "Enkripcija je oštećena",
     "@channelCorruptedDecryptError": {
         "type": "String",
         "placeholders": {}
     },
-    "chat": "Ћаскање",
+    "chat": "Razgovor",
     "@chat": {
         "type": "String",
         "placeholders": {}
     },
-    "chatBackup": "Копија ћаскања",
+    "chatBackup": "Backup razgovora",
     "@chatBackup": {
         "type": "String",
         "placeholders": {}
     },
-    "chatDetails": "Детаљи ћаскања",
+    "chatDetails": "Detalji razgovora",
     "@chatDetails": {
         "type": "String",
         "placeholders": {}
     },
-    "chats": "Ћаскања",
+    "chats": "Razgovori",
     "@chats": {
         "type": "String",
         "placeholders": {}
     },
-    "chooseAStrongPassword": "Изаберите јаку лозинку",
+    "chooseAStrongPassword": "Izaberi jaku lozinku",
     "@chooseAStrongPassword": {
         "type": "String",
         "placeholders": {}
     },
-    "clearArchive": "Очисти архиву",
-    "close": "Затвори",
+    "clearArchive": "Obriši arhivu",
+    "close": "Zatvori",
     "@close": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_ban": "Блокирај задатог корисника за ову собу",
+    "commandHint_ban": "Zabrani datog korisnika iz ove sobe",
     "@commandHint_ban": {
         "type": "String",
         "description": "Usage hint for the command /ban"
     },
-    "commandHint_html": "Шаљи ХТМЛ обликован текст",
+    "commandHint_html": "Pošalji HTML formatiran tekst",
     "@commandHint_html": {
         "type": "String",
         "description": "Usage hint for the command /html"
     },
-    "commandHint_invite": "Позови задатог корисника у собу",
+    "commandHint_invite": "Pozovi datog korisnika u ovu sobu",
     "@commandHint_invite": {
         "type": "String",
         "description": "Usage hint for the command /invite"
     },
-    "commandHint_join": "Придружи се наведеној соби",
+    "commandHint_join": "Pridruži se datoj sobi",
     "@commandHint_join": {
         "type": "String",
         "description": "Usage hint for the command /join"
     },
-    "commandHint_kick": "Уклони задатог корисника из собе",
+    "commandHint_kick": "Izbaci datog korisnika iz ove sobe",
     "@commandHint_kick": {
         "type": "String",
         "description": "Usage hint for the command /kick"
     },
-    "commandHint_leave": "Напусти ову собу",
+    "commandHint_leave": "Napusti ovu sobu",
     "@commandHint_leave": {
         "type": "String",
         "description": "Usage hint for the command /leave"
     },
-    "commandHint_me": "Опишите себе",
+    "commandHint_me": "Reci da radiš nešto",
     "@commandHint_me": {
         "type": "String",
         "description": "Usage hint for the command /me"
     },
-    "commandHint_myroomnick": "Поставља ваш надимак за ову собу",
+    "commandHint_myroomnick": "Podesi svoj nadimak za ovu sobu",
     "@commandHint_myroomnick": {
         "type": "String",
         "description": "Usage hint for the command /myroomnick"
     },
-    "commandHint_op": "Подеси ниво задатог корисника (подразумевано: 50)",
+    "commandHint_op": "Podesi nivo moći datog korisnika (podrazumevano- 50)",
     "@commandHint_op": {
         "type": "String",
         "description": "Usage hint for the command /op"
     },
-    "commandHint_plain": "Шаљи неформатиран текст",
+    "commandHint_plain": "Pošalji običan tekst",
     "@commandHint_plain": {
         "type": "String",
         "description": "Usage hint for the command /plain"
     },
-    "commandHint_react": "Шаљи одговор као реакцију",
+    "commandHint_react": "Pošalji reakciju kao odgovor",
     "@commandHint_react": {
         "type": "String",
         "description": "Usage hint for the command /react"
     },
-    "commandHint_send": "Пошаљи текст",
+    "commandHint_send": "Pošalji tekst",
     "@commandHint_send": {
         "type": "String",
         "description": "Usage hint for the command /send"
     },
-    "commandHint_unban": "Скини забрану задатом кориснику за ову собу",
+    "commandHint_unban": "Otkloni zabranu datog korisnika",
     "@commandHint_unban": {
         "type": "String",
         "description": "Usage hint for the command /unban"
     },
-    "compareEmojiMatch": "Упоредите и проверите да су емоџији идентични као на другом уређају:",
+    "compareEmojiMatch": "Poredi emodžije",
     "@compareEmojiMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "compareNumbersMatch": "Упоредите и проверите да су следећи бројеви идентични као на другом уређају:",
+    "compareNumbersMatch": "Poredi brojeve",
     "@compareNumbersMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "configureChat": "Подешавање ћаскања",
+    "configureChat": "Konfiguriši razgovor",
     "@configureChat": {
         "type": "String",
         "placeholders": {}
     },
-    "contactHasBeenInvitedToTheGroup": "Особа је позвана у групу",
+    "contactHasBeenInvitedToTheGroup": "Kontakt je pozvan u grupu",
     "@contactHasBeenInvitedToTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "contentHasBeenReported": "Садржај је пријављен администраторима сервера",
+    "contentHasBeenReported": "Sadržaj je prijavljen admin-u servera",
     "@contentHasBeenReported": {
         "type": "String",
         "placeholders": {}
     },
-    "copiedToClipboard": "Копирано у клипборд",
+    "copiedToClipboard": "Kopirano u klipbord",
     "@copiedToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "copy": "Копирај",
+    "copy": "Kopiraj",
     "@copy": {
         "type": "String",
         "placeholders": {}
     },
-    "copyToClipboard": "Копирај у клипборд",
+    "copyToClipboard": "Kopiraj u klipbord",
     "@copyToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "couldNotDecryptMessage": "Не могу да дешифрујем поруку: {error}",
+    "couldNotDecryptMessage": "Ne mogu dekriptovati poruku: {error}",
     "@couldNotDecryptMessage": {
         "type": "String",
         "placeholders": {
@@ -455,7 +455,7 @@
             }
         }
     },
-    "countParticipants": "учесника: {count}",
+    "countParticipants": "{count, plural, one{1 učesnik} few{{count} učesnika} many{{count} učesnika} other{{count} učesnika}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -464,12 +464,12 @@
             }
         }
     },
-    "create": "Направи",
+    "create": "Kreiraj",
     "@create": {
         "type": "String",
         "placeholders": {}
     },
-    "createdTheChat": "{username} направи ћаскање",
+    "createdTheChat": "💬 {username} je kreirao razgovor",
     "@createdTheChat": {
         "type": "String",
         "placeholders": {
@@ -478,12 +478,12 @@
             }
         }
     },
-    "currentlyActive": "Тренутно активно",
+    "currentlyActive": "Trenutno aktivan",
     "@currentlyActive": {
         "type": "String",
         "placeholders": {}
     },
-    "darkTheme": "тамни",
+    "darkTheme": "Tamna",
     "@darkTheme": {
         "type": "String",
         "placeholders": {}
@@ -500,127 +500,127 @@
             }
         }
     },
-    "deactivateAccountWarning": "Ово ће деактивирати ваш кориснички налог. Не може се повратити! Сигурни сте?",
+    "deactivateAccountWarning": "Ovo će deaktivirati tvoj nalog. To se ne može poništiti! Da li si siguran?",
     "@deactivateAccountWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "defaultPermissionLevel": "Подразумевани ниво приступа",
+    "defaultPermissionLevel": "Podrazumevani nivo dozvola za nove korisnike",
     "@defaultPermissionLevel": {
         "type": "String",
         "placeholders": {}
     },
-    "delete": "Обриши",
+    "delete": "Obriši",
     "@delete": {
         "type": "String",
         "placeholders": {}
     },
-    "deleteAccount": "Обриши налог",
+    "deleteAccount": "Obriši nalog",
     "@deleteAccount": {
         "type": "String",
         "placeholders": {}
     },
-    "deleteMessage": "Брисање поруке",
+    "deleteMessage": "Obriši poruku",
     "@deleteMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "devices": "Уређаји",
+    "devices": "Uređaji",
     "@devices": {
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Директна ћаскања",
+    "directChats": "Direktni razgovori",
     "@directChats": {
         "type": "String",
         "placeholders": {}
     },
-    "displaynameHasBeenChanged": "Име за приказ је измењено",
+    "displaynameHasBeenChanged": "Prikazano ime je promenjeno",
     "@displaynameHasBeenChanged": {
         "type": "String",
         "placeholders": {}
     },
-    "downloadFile": "Преузми фајл",
+    "downloadFile": "Preuzmi fajl",
     "@downloadFile": {
         "type": "String",
         "placeholders": {}
     },
-    "edit": "Уреди",
+    "edit": "Uredi",
     "@edit": {
         "type": "String",
         "placeholders": {}
     },
-    "editBlockedServers": "Уреди блокиране сервере",
+    "editBlockedServers": "Uredi blokiranu servere",
     "@editBlockedServers": {
         "type": "String",
         "placeholders": {}
     },
-    "editDisplayname": "Уреди име за приказ",
+    "editDisplayname": "Uredi prikazano ime",
     "@editDisplayname": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAliases": "Уреди алијасе собе",
+    "editRoomAliases": "Uredi aliase sobe",
     "@editRoomAliases": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAvatar": "Уређује аватар собе",
+    "editRoomAvatar": "Uredi avatar sobe",
     "@editRoomAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteExists": "Емоти већ постоји!",
+    "emoteExists": "Ovaj emot već postoji!",
     "@emoteExists": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteInvalid": "Неисправна скраћеница за емоти!",
+    "emoteInvalid": "Nevalidan shortcode emota!",
     "@emoteInvalid": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteShortcode": "скраћеница",
+    "emoteShortcode": "Shortcode emota",
     "@emoteShortcode": {
         "type": "String",
         "placeholders": {}
     },
-    "emptyChat": "празно ћаскање",
+    "emptyChat": "Praazan razgovor",
     "@emptyChat": {
         "type": "String",
         "placeholders": {}
     },
-    "enableEmotesGlobally": "Глобално укључи пакет емотија",
+    "enableEmotesGlobally": "Aktiviraj paket emotija globalno",
     "@enableEmotesGlobally": {
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryption": "Укључује шифровање",
+    "enableEncryption": "Aktiviraj enkripciju",
     "@enableEncryption": {
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryptionWarning": "Шифровање више нећете моћи да искључите. Сигурни сте?",
+    "enableEncryptionWarning": "Ne možete onemogućiti enkripciju. Da li ste sigurni?",
     "@enableEncryptionWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "encrypted": "Шифровано",
+    "encrypted": "Enkriptovano",
     "@encrypted": {
         "type": "String",
         "placeholders": {}
     },
-    "encryption": "Шифровање",
+    "encryption": "Enkripcija",
     "@encryption": {
         "type": "String",
         "placeholders": {}
     },
-    "encryptionNotEnabled": "Шифровање није укључено",
+    "encryptionNotEnabled": "Nema aktivne enkripcije",
     "@encryptionNotEnabled": {
         "type": "String",
         "placeholders": {}
     },
-    "endedTheCall": "{senderName} заврши позив",
+    "endedTheCall": "{senderName} je prekinuo poziv",
     "@endedTheCall": {
         "type": "String",
         "placeholders": {
@@ -629,47 +629,47 @@
             }
         }
     },
-    "enterAnEmailAddress": "Унесите адресу е-поште",
+    "enterAnEmailAddress": "Unesite e-mail adresu",
     "@enterAnEmailAddress": {
         "type": "String",
         "placeholders": {}
     },
-    "fontSize": "Величина фонта",
+    "fontSize": "Veličina fonta",
     "@fontSize": {
         "type": "String",
         "placeholders": {}
     },
-    "forward": "Напред",
+    "forward": "Prosledi",
     "@forward": {
         "type": "String",
         "placeholders": {}
     },
-    "fromJoining": "од приступања",
+    "fromJoining": "Od pridruživanja",
     "@fromJoining": {
         "type": "String",
         "placeholders": {}
     },
-    "fromTheInvitation": "од позивања",
+    "fromTheInvitation": "Od pozivnice",
     "@fromTheInvitation": {
         "type": "String",
         "placeholders": {}
     },
-    "group": "Група",
+    "group": "Grupa",
     "@group": {
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Група је јавна",
+    "groupIsPublic": "Ova grupa je javna",
     "@groupIsPublic": {
         "type": "String",
         "placeholders": {}
     },
-    "groups": "Групе",
+    "groups": "Grupa",
     "@groups": {
         "type": "String",
         "placeholders": {}
     },
-    "groupWith": "Група са корисником {displayname}",
+    "groupWith": "Grupa sa {displayname}",
     "@groupWith": {
         "type": "String",
         "placeholders": {
@@ -678,17 +678,17 @@
             }
         }
     },
-    "guestsAreForbidden": "гости су забрањени",
+    "guestsAreForbidden": "Gosti su zabranjeni",
     "@guestsAreForbidden": {
         "type": "String",
         "placeholders": {}
     },
-    "guestsCanJoin": "гости могу приступити",
+    "guestsCanJoin": "Gosti mogu da se pridruže",
     "@guestsCanJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "hasWithdrawnTheInvitationFor": "{username} поништи позивницу за корисника {targetName}",
+    "hasWithdrawnTheInvitationFor": "{username} je povukao pozivnicu za {targetName}",
     "@hasWithdrawnTheInvitationFor": {
         "type": "String",
         "placeholders": {
@@ -700,7 +700,7 @@
             }
         }
     },
-    "help": "Помоћ",
+    "help": "Pomoć",
     "@help": {
         "type": "String",
         "placeholders": {}
@@ -720,22 +720,22 @@
         "type": "String",
         "placeholders": {}
     },
-    "iHaveClickedOnLink": "Кликнуо сам на везу",
+    "iHaveClickedOnLink": "Kliknuo sam na link",
     "@iHaveClickedOnLink": {
         "type": "String",
         "placeholders": {}
     },
-    "incorrectPassphraseOrKey": "Неисправна фраза или кључ опоравка",
+    "incorrectPassphraseOrKey": "Pogrešna lozinka ili ključ za oporavak",
     "@incorrectPassphraseOrKey": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteContact": "Позивање особа",
+    "inviteContact": "Pozovi kontakt",
     "@inviteContact": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteContactToGroup": "Позови особу у групу {groupName}",
+    "inviteContactToGroup": "Pozovi kontakt u {groupName}",
     "@inviteContactToGroup": {
         "type": "String",
         "placeholders": {
@@ -744,12 +744,12 @@
             }
         }
     },
-    "invited": "Позван",
+    "invited": "Pozvan",
     "@invited": {
         "type": "String",
         "placeholders": {}
     },
-    "invitedUser": "{username} позва корисника {targetName}",
+    "invitedUser": "📩 {username} je pozvao {targetName}",
     "@invitedUser": {
         "type": "String",
         "placeholders": {
@@ -761,12 +761,12 @@
             }
         }
     },
-    "invitedUsersOnly": "само позвани корисници",
+    "invitedUsersOnly": "Samo pozvani korisnici",
     "@invitedUsersOnly": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteText": "{username} вас позива у Bit Jarvis. \n1. Инсталирајте Bit Jarvis: https://bitjarvis.chat \n2. Региструјте се или пријавите \n3. Отворите везу позивнице: {link}",
+    "inviteText": "{username} vas poziva u Bit Jarvis.\n1. Posetite bitjarvis.chat i preuzmite aplikaciju\n2. Kreirajte nalog ili se prijavite\n3. Otvorite link pozivnice: \n {link}",
     "@inviteText": {
         "type": "String",
         "placeholders": {
@@ -778,12 +778,12 @@
             }
         }
     },
-    "isTyping": "куца…",
+    "isTyping": "kuca",
     "@isTyping": {
         "type": "String",
         "placeholders": {}
     },
-    "joinedTheChat": "{username} се придружи ћаскању",
+    "joinedTheChat": "👋 {username} se pridružio razgovoru",
     "@joinedTheChat": {
         "type": "String",
         "placeholders": {
@@ -792,12 +792,12 @@
             }
         }
     },
-    "joinRoom": "Придружи се соби",
+    "joinRoom": "Pridruži se sobi",
     "@joinRoom": {
         "type": "String",
         "placeholders": {}
     },
-    "kicked": "{username} избаци корисника {targetName}",
+    "kicked": "👞 {username} je izbacio {targetName}",
     "@kicked": {
         "type": "String",
         "placeholders": {
@@ -809,7 +809,7 @@
             }
         }
     },
-    "kickedAndBanned": "{username} избаци и забрани корисника {targetName}",
+    "kickedAndBanned": "🙅 {username} je izbacio i zabranio {targetName}",
     "@kickedAndBanned": {
         "type": "String",
         "placeholders": {
@@ -821,12 +821,12 @@
             }
         }
     },
-    "kickFromChat": "Избаци из ћаскања",
+    "kickFromChat": "Izbaci iz razgovora",
     "@kickFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "lastActiveAgo": "Последња активност: {localizedTimeShort}",
+    "lastActiveAgo": "Zadnja aktivnost: {localizedTimeShort}",
     "@lastActiveAgo": {
         "type": "String",
         "placeholders": {
@@ -835,22 +835,22 @@
             }
         }
     },
-    "leave": "Напусти",
+    "leave": "Napusti",
     "@leave": {
         "type": "String",
         "placeholders": {}
     },
-    "leftTheChat": "Напусти ћаскање",
+    "leftTheChat": "napustio razgovor",
     "@leftTheChat": {
         "type": "String",
         "placeholders": {}
     },
-    "lightTheme": "светли",
+    "lightTheme": "Svetla",
     "@lightTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "loadCountMoreParticipants": "Учитај још {count} учесника",
+    "loadCountMoreParticipants": "Učitaj {count} dodatnih učesnika",
     "@loadCountMoreParticipants": {
         "type": "String",
         "placeholders": {
@@ -859,22 +859,22 @@
             }
         }
     },
-    "loadingPleaseWait": "Учитавам… Сачекајте.",
+    "loadingPleaseWait": "Učitavanje... Molimo, sačekajte.",
     "@loadingPleaseWait": {
         "type": "String",
         "placeholders": {}
     },
-    "loadMore": "Учитај још…",
+    "loadMore": "Učitaj više...",
     "@loadMore": {
         "type": "String",
         "placeholders": {}
     },
-    "login": "Пријава",
+    "login": "Prijavi se",
     "@login": {
         "type": "String",
         "placeholders": {}
     },
-    "logInTo": "Пријава на {homeserver}",
+    "logInTo": "Prijavi se u {homeserver}",
     "@logInTo": {
         "type": "String",
         "placeholders": {
@@ -883,97 +883,97 @@
             }
         }
     },
-    "logout": "Одјава",
+    "logout": "Odjava",
     "@logout": {
         "type": "String",
         "placeholders": {}
     },
-    "mention": "Спомени",
+    "mention": "Pomenućeno",
     "@mention": {
         "type": "String",
         "placeholders": {}
     },
-    "messages": "Поруке",
+    "messages": "Poruke",
     "@messages": {
         "type": "String",
         "placeholders": {}
     },
-    "moderator": "Модератор",
+    "moderator": "Moderator",
     "@moderator": {
         "type": "String",
         "placeholders": {}
     },
-    "muteChat": "Ућуткај ћаскање",
+    "muteChat": "Utišaj razgovor",
     "@muteChat": {
         "type": "String",
         "placeholders": {}
     },
-    "newChat": "Ново ћаскање",
+    "newChat": "Novi razgovor",
     "@newChat": {
         "type": "String",
         "placeholders": {}
     },
-    "newMessageInFluffyChat": "Нова порука — Bit Jarvis",
+    "newMessageInFluffyChat": "💬 Nova poruka u Bit Jarvis",
     "@newMessageInFluffyChat": {
         "type": "String",
         "placeholders": {}
     },
-    "newVerificationRequest": "Нови захтев за верификацију!",
+    "newVerificationRequest": "Novi zahtev za verifikaciju!",
     "@newVerificationRequest": {
         "type": "String",
         "placeholders": {}
     },
-    "next": "Следеће",
+    "next": "Dalje",
     "@next": {
         "type": "String",
         "placeholders": {}
     },
-    "no": "Не",
+    "no": "Ne",
     "@no": {
         "type": "String",
         "placeholders": {}
     },
-    "noConnectionToTheServer": "Нема везе са сервером",
+    "noConnectionToTheServer": "Nema veze sa serverom",
     "@noConnectionToTheServer": {
         "type": "String",
         "placeholders": {}
     },
-    "noEmotesFound": "Нема емотија. 😕",
+    "noEmotesFound": "Nije pronađen nijedan emot. 😕",
     "@noEmotesFound": {
         "type": "String",
         "placeholders": {}
     },
-    "noEncryptionForPublicRooms": "Шифровање се може активирати након што соба престане да буде јавно доступна.",
+    "noEncryptionForPublicRooms": "Ne možete dodati enkripciju dok soba nije javna.",
     "@noEncryptionForPublicRooms": {
         "type": "String",
         "placeholders": {}
     },
-    "noGoogleServicesWarning": "Чини се да немате Гугл услуге на телефону. То је добра одлука за вашу приватност! Да би се протурале нотификације у Bit Jarvis, препоручујемо коришћење https://microg.org/ или https://unifiedpush.org/",
+    "noGoogleServicesWarning": "Firebase Cloud Messaging nije konfigurisan na vašem uređaju. Da biste zadržali push obaveštenja, koristite ntfy. Sa ntfy ili drugim Unified Push distributerom, možete primati privatna push obaveštenja. Preuzmite ntfy sa PlayStore-a ili F-Droid-a.",
     "@noGoogleServicesWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "noPasswordRecoveryDescription": "Још нисте одредили начин за опоравак лозинке.",
+    "noPasswordRecoveryDescription": "Nema načina da se oporavi lozinka.",
     "@noPasswordRecoveryDescription": {
         "type": "String",
         "placeholders": {}
     },
-    "noPermission": "Нема дозвола",
+    "noPermission": "Nema dozvole",
     "@noPermission": {
         "type": "String",
         "placeholders": {}
     },
-    "noRoomsFound": "Нисам нашао собе…",
+    "noRoomsFound": "Nije pronađena nijedna soba...",
     "@noRoomsFound": {
         "type": "String",
         "placeholders": {}
     },
-    "notifications": "Обавештења",
+    "notifications": "Obaveštenja",
     "@notifications": {
         "type": "String",
         "placeholders": {}
     },
-    "numUsersTyping": "{count} корисника куца…",
+    "numUsersTyping": "{count} kuca...",
     "@numUsersTyping": {
         "type": "String",
         "placeholders": {
@@ -982,122 +982,122 @@
             }
         }
     },
-    "ok": "у реду",
+    "ok": "OK",
     "@ok": {
         "type": "String",
         "placeholders": {}
     },
-    "onlineKeyBackupEnabled": "Резерва кључева на мрежи је укључена",
+    "onlineKeyBackupEnabled": "Online backup ključeva je aktiviran",
     "@onlineKeyBackupEnabled": {
         "type": "String",
         "placeholders": {}
     },
-    "oopsPushError": "Нажалост, дошло је до грешке при подешавању дотурања обавештења.",
+    "oopsPushError": "Ups! Došlo je do greške pri konfigurisanju push obaveštenja.",
     "@oopsPushError": {
         "type": "String",
         "placeholders": {}
     },
-    "oopsSomethingWentWrong": "Нешто је пошло наопако…",
+    "oopsSomethingWentWrong": "Ups, nešto je pošlo po zlu...",
     "@oopsSomethingWentWrong": {
         "type": "String",
         "placeholders": {}
     },
-    "openAppToReadMessages": "Отворите апликацију да прочитате поруке",
+    "openAppToReadMessages": "Otvorite aplikaciju da biste pročitali poruke",
     "@openAppToReadMessages": {
         "type": "String",
         "placeholders": {}
     },
-    "openCamera": "Отвори камеру",
+    "openCamera": "Otvori kameru",
     "@openCamera": {
         "type": "String",
         "placeholders": {}
     },
-    "or": "или",
+    "or": "ili",
     "@or": {
         "type": "String",
         "placeholders": {}
     },
-    "participant": "Учесник",
+    "participant": "Učesnik",
     "@participant": {
         "type": "String",
         "placeholders": {}
     },
-    "passphraseOrKey": "фраза или кључ опоравка",
+    "passphraseOrKey": "Lozinka ili ključ za oporavak",
     "@passphraseOrKey": {
         "type": "String",
         "placeholders": {}
     },
-    "password": "Лозинка",
+    "password": "Lozinka",
     "@password": {
         "type": "String",
         "placeholders": {}
     },
-    "passwordForgotten": "Заборављена лозинка",
+    "passwordForgotten": "Zaboravljena lozinka",
     "@passwordForgotten": {
         "type": "String",
         "placeholders": {}
     },
-    "passwordHasBeenChanged": "Лозинка је промењена",
+    "passwordHasBeenChanged": "Lozinka je promenjena",
     "@passwordHasBeenChanged": {
         "type": "String",
         "placeholders": {}
     },
-    "passwordRecovery": "Опоравак лозинке",
+    "passwordRecovery": "Oporavak lozinke",
     "@passwordRecovery": {
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Закачи",
+    "pin": "Prikvači",
     "@pin": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseChooseAPasscode": "Изаберите код за пролаз",
+    "pleaseChooseAPasscode": "Molimo, izaberite kod",
     "@pleaseChooseAPasscode": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseClickOnLink": "Кликните на везу у примљеној е-пошти па наставите.",
+    "pleaseClickOnLink": "Molimo, kliknite na link u e-mailu i nastavite.",
     "@pleaseClickOnLink": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPassword": "Унесите своју лозинку",
+    "pleaseEnterYourPassword": "Molimo, unesite svoju lozinku",
     "@pleaseEnterYourPassword": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "Унесите свој пин",
+    "pleaseEnterYourPin": "Molimo, unesite svoj PIN",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourUsername": "Унесите своје корисничко име",
+    "pleaseEnterYourUsername": "Molimo, unesite svoje korisničko ime",
     "@pleaseEnterYourUsername": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseFollowInstructionsOnWeb": "Испратите упутства на веб сајту и тапните на „Следеће“.",
+    "pleaseFollowInstructionsOnWeb": "Molimo, pratite uputstva na veb stranici i kliknite Dalje.",
     "@pleaseFollowInstructionsOnWeb": {
         "type": "String",
         "placeholders": {}
     },
-    "privacy": "Приватност",
+    "privacy": "Privatnost",
     "@privacy": {
         "type": "String",
         "placeholders": {}
     },
-    "publicRooms": "Јавне собе",
+    "publicRooms": "Javne sobe",
     "@publicRooms": {
         "type": "String",
         "placeholders": {}
     },
-    "reason": "Разлог",
+    "reason": "Razlog",
     "@reason": {
         "type": "String",
         "placeholders": {}
     },
-    "redactedAnEvent": "{username} редигова догађај",
+    "redactedAnEvent": "{username} je redaktovao događaj",
     "@redactedAnEvent": {
         "type": "String",
         "placeholders": {
@@ -1106,17 +1106,17 @@
             }
         }
     },
-    "redactMessage": "Редигуј поруку",
+    "redactMessage": "Redaktuj poruku",
     "@redactMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "reject": "Одбиј",
+    "reject": "Odbij",
     "@reject": {
         "type": "String",
         "placeholders": {}
     },
-    "rejectedTheInvitation": "{username} одби позивницу",
+    "rejectedTheInvitation": "{username} je odbio pozivnicu",
     "@rejectedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -1125,97 +1125,97 @@
             }
         }
     },
-    "remove": "Уклони",
+    "remove": "Ukloni",
     "@remove": {
         "type": "String",
         "placeholders": {}
     },
-    "removeAllOtherDevices": "Уклони све остале уређаје",
+    "removeAllOtherDevices": "Ukloni sve ostale uređaje",
     "@removeAllOtherDevices": {
         "type": "String",
         "placeholders": {}
     },
-    "unbanFromChat": "Уклони изгнанство",
+    "unbanFromChat": "Otkloni zabranu iz razgovora",
     "@unbanFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "removeYourAvatar": "Уклоните свој аватар",
+    "removeYourAvatar": "Ukloni svoj avatar",
     "@removeYourAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "replaceRoomWithNewerVersion": "Замени собу новијом верзијом",
+    "replaceRoomWithNewerVersion": "Zameni sobu novijom verzijom",
     "@replaceRoomWithNewerVersion": {
         "type": "String",
         "placeholders": {}
     },
-    "reply": "Одговори",
+    "reply": "Odgovori",
     "@reply": {
         "type": "String",
         "placeholders": {}
     },
-    "reportMessage": "Пријави поруку",
+    "reportMessage": "Prijavi poruku",
     "@reportMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "roomHasBeenUpgraded": "Соба је надограђена",
+    "roomHasBeenUpgraded": "Soba je ažurirana",
     "@roomHasBeenUpgraded": {
         "type": "String",
         "placeholders": {}
     },
-    "roomVersion": "Верзија собе",
+    "roomVersion": "Verzija sobe",
     "@roomVersion": {
         "type": "String",
         "placeholders": {}
     },
-    "search": "Претражи",
+    "search": "Pretraži",
     "@search": {
         "type": "String",
         "placeholders": {}
     },
-    "security": "Безбедност",
+    "security": "Bezbednost",
     "@security": {
         "type": "String",
         "placeholders": {}
     },
-    "send": "Пошаљи",
+    "send": "Pošalji",
     "@send": {
         "type": "String",
         "placeholders": {}
     },
-    "sendAMessage": "Пошаљи поруку",
+    "sendAMessage": "Pošalji poruku",
     "@sendAMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "sendAudio": "Пошаљи аудио",
+    "sendAudio": "Pošalji audio",
     "@sendAudio": {
         "type": "String",
         "placeholders": {}
     },
-    "sendFile": "Пошаљи фајл",
+    "sendFile": "Pošalji fajl",
     "@sendFile": {
         "type": "String",
         "placeholders": {}
     },
-    "sendImage": "Пошаљи слику",
+    "sendImage": "Pošalji sliku",
     "@sendImage": {
         "type": "String",
         "placeholders": {}
     },
-    "sendMessages": "Слање порука",
+    "sendMessages": "Pošalji poruke",
     "@sendMessages": {
         "type": "String",
         "placeholders": {}
     },
-    "sendVideo": "Пошаљи видео",
+    "sendVideo": "Pošalji video",
     "@sendVideo": {
         "type": "String",
         "placeholders": {}
     },
-    "sentAFile": "{username} посла фајл",
+    "sentAFile": "📁 {username} je poslao fajl",
     "@sentAFile": {
         "type": "String",
         "placeholders": {
@@ -1224,7 +1224,7 @@
             }
         }
     },
-    "sentAnAudio": "{username} посла аудио",
+    "sentAnAudio": "🎤 {username} je poslao audio",
     "@sentAnAudio": {
         "type": "String",
         "placeholders": {
@@ -1233,7 +1233,7 @@
             }
         }
     },
-    "sentAPicture": "{username} посла слику",
+    "sentAPicture": "🖼️ {username} je poslao sliku",
     "@sentAPicture": {
         "type": "String",
         "placeholders": {
@@ -1242,7 +1242,7 @@
             }
         }
     },
-    "sentASticker": "{username} посла налепницу",
+    "sentASticker": "😊 {username} je poslao nalepticu",
     "@sentASticker": {
         "type": "String",
         "placeholders": {
@@ -1251,7 +1251,7 @@
             }
         }
     },
-    "sentAVideo": "{username} посла видео",
+    "sentAVideo": "🎥 {username} je poslao video",
     "@sentAVideo": {
         "type": "String",
         "placeholders": {
@@ -1260,7 +1260,7 @@
             }
         }
     },
-    "sentCallInformations": "{senderName} посла податке о позиву",
+    "sentCallInformations": "{senderName} je poslao informacije o pozivu",
     "@sentCallInformations": {
         "type": "String",
         "placeholders": {
@@ -1269,27 +1269,27 @@
             }
         }
     },
-    "setAsCanonicalAlias": "Постави као главни алијас",
+    "setAsCanonicalAlias": "Podesi kao kanonski alias",
     "@setAsCanonicalAlias": {
         "type": "String",
         "placeholders": {}
     },
-    "setStatus": "Постави статус",
+    "setStatus": "Podesi status",
     "@setStatus": {
         "type": "String",
         "placeholders": {}
     },
-    "settings": "Поставке",
+    "settings": "Podešavanja",
     "@settings": {
         "type": "String",
         "placeholders": {}
     },
-    "share": "Подели",
+    "share": "Podeli",
     "@share": {
         "type": "String",
         "placeholders": {}
     },
-    "sharedTheLocation": "{username} подели локацију",
+    "sharedTheLocation": "{username} je podelio lokaciju",
     "@sharedTheLocation": {
         "type": "String",
         "placeholders": {
@@ -1298,17 +1298,17 @@
             }
         }
     },
-    "skip": "Прескочи",
+    "skip": "Preskoči",
     "@skip": {
         "type": "String",
         "placeholders": {}
     },
-    "sourceCode": "Изворни код",
+    "sourceCode": "Izvorni kod",
     "@sourceCode": {
         "type": "String",
         "placeholders": {}
     },
-    "startedACall": "{senderName} започе позив",
+    "startedACall": "{senderName} je započeo poziv",
     "@startedACall": {
         "type": "String",
         "placeholders": {
@@ -1317,47 +1317,47 @@
             }
         }
     },
-    "status": "Стање",
+    "status": "Status",
     "@status": {
         "type": "String",
         "placeholders": {}
     },
-    "statusExampleMessage": "Како сте данас?",
+    "statusExampleMessage": "Kako se osećate danas",
     "@statusExampleMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "submit": "Пошаљи",
+    "submit": "Pošalji",
     "@submit": {
         "type": "String",
         "placeholders": {}
     },
-    "systemTheme": "системски",
+    "systemTheme": "Sistemska",
     "@systemTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "theyDontMatch": "Не поклапају се",
+    "theyDontMatch": "Ne podudaraju se",
     "@theyDontMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "theyMatch": "Поклапају се",
+    "theyMatch": "Podudaraju se",
     "@theyMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "tooManyRequestsWarning": "Превише упита. Покушајте касније!",
+    "tooManyRequestsWarning": "Previše zahteva. Molimo, pokušajte ponovo kasnije!",
     "@tooManyRequestsWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "tryToSendAgain": "Покушај слање поново",
+    "tryToSendAgain": "Pokušajte ponovo da pošaljete",
     "@tryToSendAgain": {
         "type": "String",
         "placeholders": {}
     },
-    "unbannedUser": "{username} одблокира корисника {targetName}",
+    "unbannedUser": "{username} je otklonio zabranu za {targetName}",
     "@unbannedUser": {
         "type": "String",
         "placeholders": {
@@ -1369,22 +1369,22 @@
             }
         }
     },
-    "unblockDevice": "Одблокирај уређај",
+    "unblockDevice": "Odblokiraj uređaj",
     "@unblockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Непознат уређај",
+    "unknownDevice": "Nepoznat uređaj",
     "@unknownDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "unknownEncryptionAlgorithm": "Непознат алгоритам шифровања",
+    "unknownEncryptionAlgorithm": "Nepoznat enkripcioni algoritam",
     "@unknownEncryptionAlgorithm": {
         "type": "String",
         "placeholders": {}
     },
-    "unknownEvent": "Непознат догађај „{type}“",
+    "unknownEvent": "Nepoznat događaj '{type}'",
     "@unknownEvent": {
         "type": "String",
         "placeholders": {
@@ -1393,17 +1393,17 @@
             }
         }
     },
-    "unmuteChat": "Врати обавештења",
+    "unmuteChat": "Ponovo omogući zvuk razgovora",
     "@unmuteChat": {
         "type": "String",
         "placeholders": {}
     },
-    "unpin": "Откачи",
+    "unpin": "Otkvači",
     "@unpin": {
         "type": "String",
         "placeholders": {}
     },
-    "userAndOthersAreTyping": "{username} и {count} корисника куцају…",
+    "userAndOthersAreTyping": "{username} i {count} drugih kuca...",
     "@userAndOthersAreTyping": {
         "type": "String",
         "placeholders": {
@@ -1415,7 +1415,7 @@
             }
         }
     },
-    "userAndUserAreTyping": "{username} и {username2} куцају…",
+    "userAndUserAreTyping": "{username} i {username2} kucaju...",
     "@userAndUserAreTyping": {
         "type": "String",
         "placeholders": {
@@ -1427,7 +1427,7 @@
             }
         }
     },
-    "userIsTyping": "{username} куца…",
+    "userIsTyping": "{username} kuca...",
     "@userIsTyping": {
         "type": "String",
         "placeholders": {
@@ -1436,7 +1436,7 @@
             }
         }
     },
-    "userLeftTheChat": "{username} напусти ћаскање",
+    "userLeftTheChat": "🚪 {username} je napustio razgovor",
     "@userLeftTheChat": {
         "type": "String",
         "placeholders": {
@@ -1445,7 +1445,7 @@
             }
         }
     },
-    "userSentUnknownEvent": "{username} посла {type} догађај",
+    "userSentUnknownEvent": "{username} je poslao {type} događaj",
     "@userSentUnknownEvent": {
         "type": "String",
         "placeholders": {
@@ -1457,128 +1457,128 @@
             }
         }
     },
-    "verified": "Оверен",
+    "verified": "Verifikovano",
     "@verified": {
         "type": "String",
         "placeholders": {}
     },
-    "verifyStart": "Покрени верификацију",
+    "verifyStart": "Započni verifikaciju",
     "@verifyStart": {
         "type": "String",
         "placeholders": {}
     },
-    "verifySuccess": "Успешно сте верификовали!",
+    "verifySuccess": "Sada ste verifikovani!",
     "@verifySuccess": {
         "type": "String",
         "placeholders": {}
     },
-    "verifyTitle": "Верификујем други налог",
+    "verifyTitle": "Verifikuj nalog drugog korisnika",
     "@verifyTitle": {
         "type": "String",
         "placeholders": {}
     },
-    "videoCall": "Видео позив",
+    "videoCall": "Video poziv",
     "@videoCall": {
         "type": "String",
         "placeholders": {}
     },
-    "visibilityOfTheChatHistory": "Одреди видљивост историје",
+    "visibilityOfTheChatHistory": "Vidljivost istorije razgovora",
     "@visibilityOfTheChatHistory": {
         "type": "String",
         "placeholders": {}
     },
-    "visibleForAllParticipants": "видљиво свим учесницима",
+    "visibleForAllParticipants": "Vidljivo za sve učesnike",
     "@visibleForAllParticipants": {
         "type": "String",
         "placeholders": {}
     },
-    "visibleForEveryone": "видљиво свима",
+    "visibleForEveryone": "Vidljivo za sve",
     "@visibleForEveryone": {
         "type": "String",
         "placeholders": {}
     },
-    "voiceMessage": "Гласовна порука",
+    "voiceMessage": "Glasovna poruka",
     "@voiceMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "waitingPartnerAcceptRequest": "Чекам да саговорник прихвати захтев…",
+    "waitingPartnerAcceptRequest": "Čekanje: partner će prihvatiti zahtev...",
     "@waitingPartnerAcceptRequest": {
         "type": "String",
         "placeholders": {}
     },
-    "waitingPartnerEmoji": "Чекам да саговорник прихвати емоџије…",
+    "waitingPartnerEmoji": "Čekanje: partner će prihvatiti emodžij...",
     "@waitingPartnerEmoji": {
         "type": "String",
         "placeholders": {}
     },
-    "waitingPartnerNumbers": "Чекам да саговорник прихвати бројеве…",
+    "waitingPartnerNumbers": "Čekanje: partner će prihvatiti brojeve...",
     "@waitingPartnerNumbers": {
         "type": "String",
         "placeholders": {}
     },
-    "warning": "Упозорење!",
+    "warning": "Upozorenje!",
     "@warning": {
         "type": "String",
         "placeholders": {}
     },
-    "weSentYouAnEmail": "Послали смо вам е-пошту",
+    "weSentYouAnEmail": "Poslali smo vam e-mail",
     "@weSentYouAnEmail": {
         "type": "String",
         "placeholders": {}
     },
-    "whoCanPerformWhichAction": "ко може шта да ради",
+    "whoCanPerformWhichAction": "Ko može da izvrši koju radnju",
     "@whoCanPerformWhichAction": {
         "type": "String",
         "placeholders": {}
     },
-    "whoIsAllowedToJoinThisGroup": "Ко може да се придружи групи",
+    "whoIsAllowedToJoinThisGroup": "Ko može da se pridruži ovoj grupi",
     "@whoIsAllowedToJoinThisGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "whyDoYouWantToReportThis": "Зашто желите ово да пријавите?",
+    "whyDoYouWantToReportThis": "Zašto želite da prijavite ovo",
     "@whyDoYouWantToReportThis": {
         "type": "String",
         "placeholders": {}
     },
-    "withTheseAddressesRecoveryDescription": "Са овим адресама можете опоравити своју лозинку.",
+    "withTheseAddressesRecoveryDescription": "Ovim adresama možete oporaviti lozinku.",
     "@withTheseAddressesRecoveryDescription": {
         "type": "String",
         "placeholders": {}
     },
-    "writeAMessage": "напишите поруку…",
+    "writeAMessage": "Napišite poruku...",
     "@writeAMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "yes": "Да",
+    "yes": "Da",
     "@yes": {
         "type": "String",
         "placeholders": {}
     },
-    "you": "Ви",
+    "you": "Vi",
     "@you": {
         "type": "String",
         "placeholders": {}
     },
-    "youAreNoLongerParticipatingInThisChat": "Више не учествујете у овом ћаскању",
+    "youAreNoLongerParticipatingInThisChat": "Više ne učestvujete u ovom razgovoru",
     "@youAreNoLongerParticipatingInThisChat": {
         "type": "String",
         "placeholders": {}
     },
-    "youHaveBeenBannedFromThisChat": "Забрањено вам је ово ћаскање",
+    "youHaveBeenBannedFromThisChat": "Zabranjeni ste iz ovog razgovora",
     "@youHaveBeenBannedFromThisChat": {
         "type": "String",
         "placeholders": {}
     },
-    "yourPublicKey": "Ваш јавни кључ",
+    "yourPublicKey": "Vaš javni ključ",
     "@yourPublicKey": {
         "type": "String",
         "placeholders": {}
     },
-    "repeatPassword": "Ponovite lozinku",
-    "commandHint_cuddle": "Pošalji zagrljaj",
+    "repeatPassword": "Ponovi lozinku",
+    "commandHint_cuddle": "Zagrli",
     "@hugContent": {
         "type": "String",
         "placeholders": {
@@ -2109,9 +2109,540 @@
             }
         }
     },
-    "matrixId": "Корисничко име",
-    "changeAccountProvider": "Промени добављача налога",
+    "matrixId": "Korisničko ime",
+    "changeAccountProvider": "Promeni providera naloga",
     "@changeAccountProvider": {
         "description": "Label for the button to change the account provider (homeserver)."
-    }
+    },
+    "editImage": "Uredi sliku",
+    "rotateLeft": "Rotiraj ulevo",
+    "rotateRight": "Rotiraj udesno",
+    "mirror": "Ogledalo",
+    "save": "Sačuvaj",
+    "draw": "Crtaj",
+    "undo": "Poništi",
+    "clear": "Obriši",
+    "eraser": "Gumica",
+    "crop": "Skropi",
+    "notAnImage": "Ovo nije fajl slike.",
+    "importNow": "Uvezi odmah",
+    "importEmojis": "Uvezi emodžije",
+    "importFromZipFile": "Uvezi iz .zip fajla",
+    "exportEmotePack": "Izvezi paket emotija kao .zip",
+    "replace": "Zameni",
+    "aboutHomeserver": "O {homeserver}",
+    "confirmMatrixId": "Potvrdite svoj Matrix ID da deaktivirate nalog.",
+    "supposedMxid": "Treba da bude {mxid}",
+    "addToSpace": "Dodaj u prostor",
+    "commandHint_roomupgrade": "Ažuriraj ovu sobu na noviju verziju sobe",
+    "commandHint_googly": "Zmešaj oči",
+    "commandHint_hug": "Zagrli",
+    "googlyEyesContent": "{senderName} meša oči",
+    "cuddleContent": "{senderName} te zagrljava",
+    "hugContent": "{senderName} te zagrljava",
+    "appLockDescription": "Zaključaj aplikaciju PIN-om kada nije u upotrebi",
+    "discardEdits": "Imate nesačuvane izmene. Želite li da ih odbacite?",
+    "autoplayImages": "Automatski reprodukuji GIF i emote",
+    "sendTypingNotifications": "Pošalji obaveštenja o kucanju",
+    "swipeRightToLeftToReply": "Prevuci sa desna na levo da odgovoriš",
+    "sendOnEnter": "Pošalji sa Enter",
+    "noMoreChatsFound": "Nema više razgovora...",
+    "noChatsFoundHere": "Nema razgovora ovde. Počni novi razgovor donjim dugmetom. ⤵️",
+    "unread": "Neprocitano",
+    "space": "Prostor",
+    "cantOpenUri": "Ne mogu otvoriti URI {uri}",
+    "changedTheChatDescription": "{username} je promenio opis razgovora",
+    "changedTheChatName": "{username} je promenio ime razgovora",
+    "commandHint_markasdm": "Označi dani Matrix ID kao direktnu sobu",
+    "commandHint_markasgroup": "Označi kao grupu",
+    "commandHint_clearcache": "Obriši keš",
+    "commandHint_create": "Kreiraj grupnu sobu razgovora\nKoristi --no-encryption da onemogućiš enkripciju",
+    "commandHint_discardsession": "Odbaci sesiju",
+    "commandHint_dm": "Počni direktni razgovor\nKoristi --no-encryption da onemogućiš enkripciju",
+    "commandHint_myroomavatar": "Podesi svoj avatar za ovu sobu (sa mxc-uri)",
+    "commandInvalid": "Nevalidna komanda",
+    "commandMissing": "{command} nije komanda.",
+    "checkList": "Lista provera",
+    "countInvited": "{count} pozvanih",
+    "createGroup": "Kreiraj grupu",
+    "createNewSpace": "Novi prostor",
+    "chatPermissions": "Dozvole razgovora",
+    "emoteKeyboardNoRecents": "Nedavno korišćeni emoti će se pojaviti ovde...",
+    "globalChatId": "Globalni razgovorni ID",
+    "accessAndVisibility": "Pristup i vidljivost",
+    "accessAndVisibilityDescription": "Ko može da uđe u ovaj razgovor i kako se može pronaći.",
+    "calls": "Pozivi",
+    "customEmojisAndStickers": "Prilagođeni emodžiji i nalepnice",
+    "customEmojisAndStickersBody": "Dodajte ili delite prilagođene emodžije i nalepnice koje možete koristiti u bilo kom razgovoru.",
+    "errorObtainingLocation": "Greška pri dobijanju lokacije: {error}",
+    "chatDescription": "Opis razgovora",
+    "chatDescriptionHasBeenChanged": "Opis razgovora je promenjen",
+    "hideRedactedMessages": "Sakrij redaktovane poruke",
+    "hideRedactedMessagesBody": "Kada neko izmenjuje poruku, ona se neće pojaviti u razgovoru.",
+    "hideInvalidOrUnknownMessageFormats": "Sakrij nevalidne ili nepoznate formate poruka",
+    "block": "Blokiraj",
+    "blockedUsers": "Blokirani korisnici",
+    "blockListDescription": "Možete blokirati korisnike koje smatrate abuzivnim. Nećete primati poruke ili pozivnice od korisnika sa vaše liste blokade.",
+    "blockUsername": "Blokiraj korisnika",
+    "noChatDescriptionYet": "Opis razgovora još nije napisan.",
+    "tryAgain": "Pokušaj ponovo",
+    "invalidServerName": "Nevalidno ime servera",
+    "redactMessageDescription": "Poruka će biti uklonjena za sve učesnike razgovora. To se ne može poništiti.",
+    "optionalRedactReason": "(Opciono) razlog za izmenu ove poruke...",
+    "dehydrate": "Odjavi se i očisti uređaj",
+    "dehydrateWarning": "Ovo se ne može poništiti. Uverite se da je fajl backupa sačuvan na sigurnom mestu.",
+    "hydrate": "Oporavi iz backup fajla",
+    "locationDisabledNotice": "Usluga lokacije je onemogućena. Omogućite je da biste podelili svoju lokaciju.",
+    "locationPermissionDeniedNotice": "Dozvola za lokaciju je odbijena. Odobrite dozvolu da biste podelili svoju lokaciju.",
+    "messagesStyle": "Stil poruka",
+    "noMatrixServer": "{server1} nije Matrix server, da li želite da koristite {server2}?",
+    "shareInviteLink": "Podeli link pozivnice",
+    "scanQrCode": "Skeniraj QR kod",
+    "obtainingLocation": "Dobijanje lokacije...",
+    "oneClientLoggedOut": "Jedan od vaših klijenata je odjavljen",
+    "addAccount": "Dodaj nalog",
+    "editBundlesForAccount": "Uredi pakete za ovaj nalog",
+    "addToBundle": "Dodaj u paket",
+    "removeFromBundle": "Ukloni iz ovog paketa",
+    "bundleName": "Ime paketa",
+    "openInMaps": "Otvori u Mapama",
+    "link": "Link",
+    "passwordRecoverySettings": "Podešavanja oporavka lozinke",
+    "redactedBy": "redaktovano od {username}",
+    "redactedByBecause": "redaktovano od {username} - razlog: \"{reason}\"",
+    "sendingFilesDoNotExit": "Šaljem {count} fajlova... Ne izlazite!",
+    "compressingVideo": "Kompresovanje videa...",
+    "saveFile": "Sačuvaj fajl",
+    "sendAsText": "Pošalji kao tekst",
+    "sendImages": "Pošalji {count} slika",
+    "setChatDescription": "Podesi opis razgovora",
+    "shareLocation": "Podeli lokaciju",
+    "spaceIsPublic": "Ovaj prostor je javan",
+    "spaceName": "Ime prostora",
+    "synchronizingPleaseWait": "Sinkronizacija... Molimo, sačekajte.",
+    "synchronizingPleaseWaitCounter": "Sinkronizacija... ({percentage}%)",
+    "unverified": "Neverifikovano",
+    "messageInfo": "Informacije o poruci",
+    "time": "Vreme",
+    "sender": "Pošiljalac",
+    "openGallery": "Otvori galeriju",
+    "removeFromSpace": "Ukloni iz prostora",
+    "markAsRead": "Označi kao pročitano",
+    "reportUser": "Prijavi korisnika",
+    "reactedWith": "{sender} je reagovao sa {reaction}",
+    "pinMessage": "Prikvači poruku u sobi",
+    "confirmEventUnpin": "Da li ste sigurni da želite da otkačite ovaj događaj?",
+    "emojis": "Emodžiji",
+    "placeCall": "Napravi poziv",
+    "voiceCall": "Glasovni poziv",
+    "unsupportedAndroidVersion": "Nepodržana verzija Androida",
+    "unsupportedAndroidVersionLong": "Ova funkcija zahteva noviju verziju Androida. Molimo, proverite ažuriranja ili podršku za Lineage OS.",
+    "videoCallsBetaWarning": "Imajte na umu da su video pozivi trenutno u beta. Mogu raditi lošije nego što se očekuje ili ne raditi na drugim platformama.",
+    "experimentalVideoCalls": "Video pozivi",
+    "youRejectedTheInvitation": "Odbili ste pozivnicu",
+    "youJoinedTheChat": "Pridružili ste se razgovoru",
+    "youAcceptedTheInvitation": "👍 Prihvatili ste pozivnicu",
+    "youBannedUser": "Zabranili ste {user}",
+    "youHaveWithdrawnTheInvitationFor": "Povukli ste pozivnicu za {user}",
+    "youInvitedBy": "📩 {user} vas je pozvao",
+    "youInvitedUser": "📩 Pozvali ste {user}",
+    "youKicked": "👞 Izbacili ste {user}",
+    "youKickedAndBanned": "🙅 Izbacili i zabranili ste {user}",
+    "youUnbannedUser": "Otklonili ste zabranu za {user}",
+    "hasKnocked": "🚪 {user} kuca na vrata",
+    "usersMustKnock": "Korisnici moraju da kucaju na vrata",
+    "noOneCanJoin": "Niko se ne može pridružiti",
+    "knock": "Kucanje na vrata",
+    "users": "Korisnici",
+    "storeInAndroidKeystore": "Sačuvaj u Android Keystore",
+    "storeInAppleKeyChain": "Sačuvaj u Apple KeyChain",
+    "storeSecurlyOnThisDevice": "Sigurno sačuvaj na ovom uređaju",
+    "countFiles": "{count} fajlova",
+    "user": "Korisnik",
+    "custom": "Prilagođeno",
+    "whyIsThisMessageEncrypted": "Zašto je ova poruka enkriptovana",
+    "noKeyForThisMessage": "Ovo može da se desi ako niste bili prijavljeni na svoj nalog na ovom uređaju kada je poruka poslata.\n\nOvo se takođe može desiti ako pošiljalac blokira vaš uređaj ili ako je bio problem sa mrežom.\n\nMožete li da pročitate poruku u drugoj sesiji? Ako da, možete da radite odande! Idite u Podešavanja > Uređaji i uverite se da su vaši uređaji verifikovani. Ako otvorite novu sobu sa dve aktivne sesije, ključevi se automatski sinkronizuju.\n\nNe želite da izgubite ključeve pri odjavi ili promeni uređaja? Uverite se da je backup razgovora aktiviran u vašim podešavanjima.",
+    "newSpace": "Novi prostor",
+    "doNotShowAgain": "Ne prikazuj opet",
+    "wasDirectChatDisplayName": "Direktni razgovor (pre- {oldDisplayName})",
+    "newSpaceDescription": "Prostori vam omogućavaju da organizujete svoje razgovore i grupišete lične ili zajedničke grupe.",
+    "encryptThisChat": "Enkriptuj ovaj razgovor",
+    "disableEncryptionWarning": "Z bezbednosne razloge, ne možete onemogućiti enkripciju u razgovoru sa aktivnom enkripcijom.",
+    "sorryThatsNotPossible": "Izvinite... to nije moguće",
+    "reopenChat": "Ponovo otvori razgovor",
+    "noBackupWarning": "Upozorenje! Bez backupa razgovora, možete izgubiti pristup svojim enkriptovanim porukama. Preporučuje se da aktivirate backup razgovora pre odjave.",
+    "noOtherDevicesFound": "Nisu pronađeni drugi uređaji",
+    "fileIsTooBigForServer": "Ne može se poslati! Server podržava samo priloške fajlove do {max}.",
+    "fileHasBeenSavedAt": "Fajl je sačuvan na {path}",
+    "jumpToLastReadMessage": "Skoči na poslednju pročitana poruka",
+    "readUpToHere": "Pročitano do ovde",
+    "jump": "Skoči",
+    "openLinkInBrowser": "Otvori link u pregledaču",
+    "reportErrorDescription": "😭 Izvinite. Nešto je pošlo po zlu. Ako je potrebno, možete prijaviti ovu grešku developerima.",
+    "report": "Prijavi",
+    "setColorTheme": "Podesi temu boje:",
+    "invite": "Pozovi",
+    "inviteGroupChat": "📨 Pozivnica za grupni razgovor",
+    "invalidInput": "Nevalidan unos!",
+    "wrongPinEntered": "Pogrešan PIN! Pokušajte ponovo za {seconds}...",
+    "pleaseEnterANumber": "Molimo, unesite broj veći od 0",
+    "archiveRoomDescription": "Razgovor će biti arhiviran. Ostali korisnici će videti da ste napustili razgovor.",
+    "roomUpgradeDescription": "Razgovor će biti ponovo kreiran u novoj verziji sobe. Svi učesnici će videti da se moraju pridružiti novom razgovoru. Više o verzijama soba možete pročitati na https://spec.matrix.org/latest/rooms/.",
+    "removeDevicesDescription": "Odjavili ste se sa ovog uređaja i više nećete primati poruke.",
+    "banUserDescription": "Korisnik će biti zabranjen iz razgovora i ne može se pridružiti dok se zabrana ne otkloni.",
+    "unbanUserDescription": "Korisnik će se moći ponovo pridružiti razgovoru ako pokuša.",
+    "kickUserDescription": "Korisnik će biti izbačen iz razgovora, ali ne i zabranjen. U javnom razgovoru, korisnik se može ponovo pridružiti u bilo kom trenutku.",
+    "makeAdminDescription": "Ako ovog korisnika napravite adminom, nećete moći da ga uklonite, jer će njegove dozvole biti iste kao vaše.",
+    "pushNotificationsNotAvailable": "Push obaveštenja nisu dostupna",
+    "learnMore": "Saznaj više",
+    "yourGlobalUserIdIs": "Vaše globalno korisničko ID je: ",
+    "noUsersFoundWithQuery": "Izvinite, nije pronađen nijedan korisnik za '{query}'. Molimo, proverite da li nema greške u kucanju.",
+    "knocking": "Kucanje na vrata",
+    "chatCanBeDiscoveredViaSearchOnServer": "Razgovor se može pronaći pretragom na {server} serveru",
+    "searchChatsRooms": "Pretraži #razgovori, @korisnici...",
+    "nothingFound": "Ništa nije pronađeno...",
+    "groupName": "Ime grupe",
+    "createGroupAndInviteUsers": "Kreiraj grupu i pozovi korisnike",
+    "groupCanBeFoundViaSearch": "Grupa se može pronaći pretragom",
+    "wrongRecoveryKey": "Izvinite... ovo nije tačan ključ za oporavak.",
+    "commandHint_sendraw": "Pošalji sirov json",
+    "databaseMigrationTitle": "Baza podataka je migrirana",
+    "databaseMigrationBody": "Molimo, sačekajte. Ovo može potrajati nekoliko minuta.",
+    "leaveEmptyToClearStatus": "Ostavite prazno da biste obrisali status.",
+    "select": "Izaberi",
+    "searchForUsers": "Pretraži @korisnike...",
+    "pleaseEnterYourCurrentPassword": "Molimo, unesite svoju trenutnu lozinku",
+    "newPassword": "Nova lozinka",
+    "pleaseChooseAStrongPassword": "Molimo, izaberite jaku lozinku",
+    "passwordsDoNotMatch": "Lozinke se ne podudaraju",
+    "passwordIsWrong": "Uneta lozinka nije tačna",
+    "publicChatAddresses": "Javne adrese razgovora",
+    "createNewAddress": "Kreiraj novu adresu",
+    "joinSpace": "Pridruži se prostoru",
+    "publicSpaces": "Javni prostori",
+    "addChatOrSubSpace": "Dodaj razgovor ili podprostor",
+    "thisDevice": "Ovaj uređaj-",
+    "initAppError": "Došlo je do greške pri inicijalizaciji aplikacije",
+    "searchIn": "Pretraži u razgovoru \"{chat}\"...",
+    "searchMore": "Pretraži više...",
+    "gallery": "Galerija",
+    "files": "Fajlovi",
+    "sessionLostBody": "Vaša sesija je izgubljena. Molimo, prijavite ovu grešku developerima na {url}. Poruka greške: {error}",
+    "restoreSessionBody": "Aplikacija sada pokušava da oporavi vašu sesiju iz backupa. Molimo, prijavite ovu grešku developerima na {url}. Poruka greške: {error}",
+    "sendReadReceipts": "Pošalji potvrde o čitanju",
+    "sendTypingNotificationsDescription": "Kada kucate novu poruku, ostali učesnici razgovora to vide.",
+    "sendReadReceiptsDescription": "Kada pročitate poruku, ostali učesnici razgovora to vide.",
+    "formattedMessages": "Formatirane poruke",
+    "formattedMessagesDescription": "Prikaži dodatni sadržaj u porukama, npr. podebljani tekst pomoću markdown-a.",
+    "verifyOtherUser": "🔐 Verifikuj drugog korisnika",
+    "verifyOtherUserDescription": "Kada verifikujete korisnika, možete biti sigurni s kim razgovarate. 💪\n\nKada započnete verifikaciju, vi i drugi korisnik ćete videti pop-up u svojim aplikacijama. Tamo ćete videti nekoliko emodžija ili brojeva koji se moraju podudarati.\n\nNajbolji način za ovo je da budete blizu jedan drugom ili da napravite video poziv. 👭",
+    "verifyOtherDevice": "🔐 Verifikuj drugi uređaj",
+    "verifyOtherDeviceDescription": "Kada verifikujete drugi uređaj, ovi uređaji mogu da razmenjuju ključeve, što povećava vašu bezbednost. 💪 Kada započnete verifikaciju, pop-up će se pojaviti u aplikacijama oba uređaja. Tamo ćete videti nekoliko emodžija ili brojeva koji se moraju podudarati. Dobra ideja je da se uverite da su uređaji blizu kada verifikacija počne. 🤳",
+    "acceptedKeyVerification": "{sender} je prihvatio verifikaciju ključa",
+    "canceledKeyVerification": "{sender} je otkažio verifikaciju ključa",
+    "completedKeyVerification": "{sender} je završio verifikaciju ključa",
+    "isReadyForKeyVerification": "{sender} je spreman za verifikaciju ključa",
+    "requestedKeyVerification": "{sender} je zahtevao verifikaciju ključa",
+    "startedKeyVerification": "{sender} je započeo verifikaciju ključa",
+    "incomingMessages": "Dolazne poruke",
+    "stickers": "Nalepnice",
+    "discover": "Otkrij",
+    "commandHint_ignore": "Ignoriši dani Matrix ID",
+    "commandHint_unignore": "Prestani da ignorišeš dani Matrix ID",
+    "unreadChatsInApp": "{appname}- {unread} nepročitanih razgovora",
+    "noDatabaseEncryption": "Enkripcija baze podataka nije podržana na ovoj platformi",
+    "thereAreCountUsersBlocked": "Trenutno ima {count} blokiranog.",
+    "goToSpace": "Idi u prostor: {space}",
+    "markAsUnread": "Označi kao nepročitano",
+    "userLevel": "{level} - Korisnik",
+    "moderatorLevel": "{level} - Moderator",
+    "adminLevel": "{level} - Admin",
+    "changeGeneralChatSettings": "Promeni opšta podešavanja razgovora",
+    "inviteOtherUsers": "Pozovi druge korisnike u ovaj razgovor",
+    "changeTheChatPermissions": "Promeni dozvole razgovora",
+    "changeTheVisibilityOfChatHistory": "Promeni vidljivost istorije razgovora",
+    "changeTheCanonicalRoomAlias": "Promeni kanonski alias razgovora",
+    "sendRoomNotifications": "Pošalji @room obaveštenja",
+    "changeTheDescriptionOfTheGroup": "Promeni opis grupe",
+    "chatPermissionsDescription": "Izaberite nivo moći potreban za određene radnje u ovom razgovoru. Nivoi moći 0, 50, 100 se obično koriste za korisnike, moderatore i admina, ali bilo koji nivo može biti bilo šta.",
+    "updateInstalled": "🎉 Ažuriranje {version} je instalirano!",
+    "changelog": "Izmena beležnice",
+    "sendCanceled": "Slanje otkazano",
+    "loginWithMatrixId": "Prijavi se sa BitJarvis-ID",
+    "doesNotSeemToBeAValidHomeserver": "Ovo ne izgleda kao važeći homeserver. Da li je URL tačan?",
+    "calculatingFileSize": "Računavanje veličine fajla...",
+    "oneOfYourDevicesIsNotVerified": "Jedan od vaših uređaja nije verifikovan",
+    "noticeChatBackupDeviceVerification": "Napomena: Kada povežete sve svoje uređaje sa backupom razgovora, oni će biti automatski verifikovani.",
+    "continueText": "Nastavi",
+    "blur": "Zamućenost-",
+    "opacity": "Prozirnost-",
+    "setWallpaper": "Podesi pozadinu",
+    "manageAccount": "Upravljaj nalogom",
+    "noContactInformationProvided": "Server nije obezbedio važeće kontakt informacije",
+    "contactServerAdmin": "Kontaktiraj admina servera",
+    "contactServerSecurity": "Kontaktiraj bezbednost servera",
+    "supportPage": "Stranica za podršku",
+    "serverInformation": "Informacije o serveru-",
+    "name": "Ime",
+    "version": "Verzija",
+    "website": "Veb sajt",
+    "compress": "Kompresuj",
+    "boldText": "Podebljan tekst",
+    "italicText": "Kurzivni tekst",
+    "strikeThrough": "Precrtani tekst",
+    "pleaseFillOut": "Molimo, popunite",
+    "invalidUrl": "Nevalidan Url",
+    "addLink": "Dodaj link",
+    "unableToJoinChat": "Ne može se pridružiti razgovoru. Pozivnica može biti istekla.",
+    "previous": "Prethodno",
+    "otherPartyNotLoggedIn": "Druga strana trenutno nije prijavljena i zato ne prima poruke!",
+    "appWantsToUseForLogin": "Prijavi se sa '{server}'",
+    "appWantsToUseForLoginDescription": "Dajete aplikaciji i veb sajtu dozvolu da dele vaše podatke.",
+    "open": "Otvori",
+    "waitingForServer": "Čekanje servera...",
+    "newChatRequest": "📩 Novi zahtev za razgovor",
+    "contentNotificationSettings": "Podešavanja obaveštenja o sadržaju",
+    "generalNotificationSettings": "Opšta podešavanja obaveštenja",
+    "roomNotificationSettings": "Podešavanja obaveštenja sobe",
+    "userSpecificNotificationSettings": "Korisničkom specifična podešavanja obaveštenja",
+    "otherNotificationSettings": "Ostala podešavanja obaveštenja",
+    "notificationRuleContainsUserName": "Sadrži korisničko ime",
+    "notificationRuleContainsUserNameDescription": "Pošalji obaveštenje korisniku kada poruka sadrži korisničko ime.",
+    "notificationRuleMaster": "Isključi sva obaveštenja",
+    "notificationRuleMasterDescription": "Ovo prevazilazi ostala pravila i isključuje sva obaveštenja.",
+    "notificationRuleSuppressNotices": "Sakrij automatska obaveštenja",
+    "notificationRuleSuppressNoticesDescription": "Sakrij obaveštenja od automatskih klijenata poput botova.",
+    "notificationRuleInviteForMe": "Pozivnice za mene",
+    "notificationRuleInviteForMeDescription": "Pošalji obaveštenje kada korisnik pozove u sobu.",
+    "notificationRuleMemberEvent": "Događaj člana",
+    "notificationRuleMemberEventDescription": "Sakrij obaveštenja događaja članova.",
+    "notificationRuleIsUserMention": "Pomenućeno korisnika",
+    "notificationRuleIsUserMentionDescription": "Pošalji obaveštenje kada korisnik bude direktno pomenuo u poruci.",
+    "notificationRuleContainsDisplayName": "Sadrži prikazano ime",
+    "notificationRuleContainsDisplayNameDescription": "Pošalji obaveštenje kada poruka sadrži prikazano ime korisnika.",
+    "notificationRuleIsRoomMention": "Pomenućeno sobe",
+    "notificationRuleIsRoomMentionDescription": "Pošalji obaveštenje kada poruka sadrži pomen sobe.",
+    "notificationRuleRoomnotif": "Obaveštenje sobe",
+    "notificationRuleRoomnotifDescription": "Pošalji obaveštenje kada poruka sadrži '@room'.",
+    "notificationRuleTombstone": "Spomenik",
+    "notificationRuleTombstoneDescription": "Pošalji obaveštenje za poruku o kraju sobe.",
+    "notificationRuleReaction": "Reakcija",
+    "notificationRuleReactionDescription": "Sakrij obaveštenja reakcija.",
+    "notificationRuleRoomServerAcl": "ACL servera sobe",
+    "notificationRuleRoomServerAclDescription": "Sakrij obaveštenja događaja ACL pristupa serveru sobe.",
+    "notificationRuleSuppressEdits": "Sakrij izmene",
+    "notificationRuleSuppressEditsDescription": "Sakrij obaveštenja izmenjenih poruka.",
+    "notificationRuleCall": "Poziv",
+    "notificationRuleCallDescription": "Pošalji obaveštenje za pozive.",
+    "notificationRuleEncryptedRoomOneToOne": "Enkriptovana soba jedan-na-jedan",
+    "notificationRuleEncryptedRoomOneToOneDescription": "Pošalji obaveštenje za poruke u enkriptovanim sobama jedan-na-jedan.",
+    "notificationRuleRoomOneToOne": "Soba jedan-na-jedan",
+    "notificationRuleRoomOneToOneDescription": "Pošalji obaveštenje za poruke u sobama jedan-na-jedan.",
+    "notificationRuleMessage": "Poruka",
+    "notificationRuleMessageDescription": "Pošalji obaveštenje za bilo koju poruku.",
+    "notificationRuleEncrypted": "Enkriptovano",
+    "notificationRuleEncryptedDescription": "Pošalji obaveštenje za poruke u enkriptovanim sobama.",
+    "notificationRuleJitsi": "Jitsi",
+    "notificationRuleJitsiDescription": "Pošalji obaveštenje za Jitsi widget događaj.",
+    "notificationRuleServerAcl": "Sakrij događaje ACL servera",
+    "notificationRuleServerAclDescription": "Sakrij obaveštenja događaja ACL servera.",
+    "unknownPushRule": "Nepoznato push pravilo '{rule}'",
+    "sentVoiceMessage": "🎙️ {duration} - glasovna poruka od {sender}",
+    "deletePushRuleCanNotBeUndone": "Brisanje ovog podešavanja obaveštenja se ne može poništiti.",
+    "more": "Više",
+    "shareKeysWith": "Podeli ključeve sa...",
+    "shareKeysWithDescription": "Koje uređaje poveravate da mogu da čitaju vaše enkriptovane poruke u enkriptovanim razgovorima?",
+    "allDevices": "Svi uređaji",
+    "crossVerifiedDevicesIfEnabled": "Cross-verifikovani uređaji (ako je omogućeno)",
+    "crossVerifiedDevices": "Cross-verifikovani uređaji",
+    "verifiedDevicesOnly": "Samo verifikovani uređaji",
+    "takeAPhoto": "Sniži fotografiju",
+    "recordAVideo": "Snimi video",
+    "optionalMessage": "(Opciono) poruka...",
+    "notSupportedOnThisDevice": "Nepodržano na ovom uređaju",
+    "enterNewChat": "Uđi u novi razgovor",
+    "approve": "Odobri",
+    "youHaveKnocked": "Kucali ste na vrata",
+    "pleaseWaitUntilInvited": "Molimo, sačekajte da vas neko u sobi pozove.",
+    "commandHint_logout": "Odjava sa trenutnog uređaja",
+    "commandHint_logoutall": "Odjava sa svih aktivnih uređaja",
+    "displayNavigationRail": "Prikaži navigacionu traku na mobilnom",
+    "customReaction": "Prilagođena reakcija",
+    "moreEvents": "Više događaja",
+    "showMore": "Prikaži više",
+    "showLess": "Prikaži manje",
+    "declineInvitation": "Odbij pozivnicu",
+    "noMessagesYet": "Još nema poruka",
+    "longPressToRecordVoiceMessage": "Pritisnite i držite da biste snimili glasovnu poruku.",
+    "pause": "Pauza",
+    "resume": "Nastavi",
+    "removeFromSpaceDescription": "Razgovor će biti uklonjen iz prostora, ali će i dalje biti vidljiv na vašoj listi razgovora.",
+    "countChats": "{chats} razgovora",
+    "spaceMemberOf": "Član {spaces} prostora",
+    "spaceMemberOfCanKnock": "Članovi {spaces} prostora mogu da kucaju na vrata",
+    "startPoll": "Započni anketu",
+    "endPoll": "Završi anketu",
+    "answersVisible": "Odgovori su vidljivi",
+    "pollQuestion": "Pitanje ankete",
+    "answerOption": "Opcija odgovora",
+    "addAnswerOption": "Dodaj opciju odgovora",
+    "allowMultipleAnswers": "Dozvoli više odgovora",
+    "pollHasBeenEnded": "Anketa je završena",
+    "countVotes": "{count, plural, one{1 glas} few{{count} glasa} many{{count} glasova} other{{count} glasova}}",
+    "answersWillBeVisibleWhenPollHasEnded": "Odgovori će biti vidljivi kada anketa završi",
+    "replyInThread": "Odgovori u nitu",
+    "countReplies": "{count, plural, one{1 odgovor} few{{count} odgovora} many{{count} odgovora} other{{count} odgovora}}",
+    "thread": "Nit",
+    "backToMainChat": "Nazad u glavni razgovor",
+    "saveChanges": "Sačuvaj izmene",
+    "createSticker": "Kreiraj nalepicu ili emodžiji",
+    "useAsSticker": "Koristi kao nalepticu",
+    "useAsEmoji": "Koristi kao emodžiji",
+    "stickerPackNameAlreadyExists": "Ime paketa nalepnica već postoji",
+    "newStickerPack": "Novi paket nalepnica",
+    "stickerPackName": "Ime paketa nalepnica",
+    "attribution": "Atribucija",
+    "skipChatBackup": "Preskoči backup razgovora",
+    "skipChatBackupWarning": "Da li ste sigurni? Bez backupa razgovora, možete izgubiti pristup svojim porukama pri promeni uređaja.",
+    "noMoreResultsFound": "Nije pronađen nijedan drugi rezultat",
+    "chatSearchedUntil": "Razgovor je pretražen do {time}",
+    "federationBaseUrl": "Federation Base URL",
+    "clientWellKnownInformation": "Client-Well-Known Information:",
+    "baseUrl": "Base URL",
+    "identityServer": "Identity Server:",
+    "versionWithNumber": "Verzija: {version}",
+    "logs": "Logovi",
+    "advancedConfigs": "Napredne konfiguracije",
+    "advancedConfigurations": "Napredna podešavanja",
+    "signIn": "Prijavi se",
+    "createNewAccount": "Kreiraj novi nalog",
+    "signUpGreeting": "Bit Jarvis je decentralizovan! Izaberite server na kojem želite da kreirate svoj nalog i počnite!",
+    "signInGreeting": "Već imate nalog na Matrix-u? Dobrodošli! Izaberite svoj homeserver i prijavite se.",
+    "theProcessWasCanceled": "Proces je otkazan.",
+    "join": "Pridruži se",
+    "searchOrEnterHomeserverAddress": "Pretraži ili unesi adresu homeserver-a",
+    "setPowerLevel": "Podesi nivo moći",
+    "makeModerator": "Napravi moderatorom",
+    "makeAdmin": "Napravi adminom",
+    "removeModeratorRights": "Ukloni moderatorove dozvole",
+    "removeAdminRights": "Ukloni admin dozvole",
+    "powerLevel": "Nivo moći",
+    "setPowerLevelDescription": "Nivo moći određuje šta član može da uradi u ovoj sobi, obično od 0 do 100.",
+    "owner": "Vlasnik",
+    "mute": "Utišaj",
+    "createNewChat": "Kreiraj novi razgovor",
+    "reset": "Resetuj",
+    "supportFluffyChat": "Podrži Bit Jarvis",
+    "support": "Podrška",
+    "setLowPriority": "Podesi nisku prioritetnost",
+    "unsetLowPriority": "Ukloni nisku prioritetnost",
+    "playSoundOnNotification": "Reprodukuj zvuk pri obaveštenju",
+    "addTag": "Dodaj tag",
+    "removeTag": "Ukloni tag",
+    "tagName": "Ime taga",
+    "createNewTag": "Kreiraj novi tag",
+    "hideRoomsInSpaces": "Sakrij sobe u prostorima",
+    "possibleByYou": "Ovo izdanje je moguće samo zahvaljujući vašoj podršci. Bit Jarvis ostaje besplatan, open-source i potpuno vođen od zajednice.",
+    "showThumbnailsInTimeline": "Prikaži minijature slika i videa u vremenskoj liniji",
+    "appSubtitle": "Enkriptovano od kraja do kraja, decentralizovano",
+    "appDescription": "Vaše razgovore može da čita samo vi, bez drugih očiju.",
+    "interactiveVerification": "Interaktivna verifikacija",
+    "interactiveVerificationDescription": "Ako ste blizu jedan drugom ili komunicirate preko sigurnog kanala, možete da verifikujete sve uređaje odjednom upoređujući sigurnosne brojeve ili emodžije.",
+    "countUnverifiedDevices": "U razgovoru ima {count} neverifikovanih uređaja.",
+    "encryptedMessage": "Enkriptovana poruka",
+    "unencryptedMessage": "Nenkriptovana poruka",
+    "messageCanOnlyBeReadByUser": "Vaša poruka je enkriptovana od kraja do kraja i može je da čita samo ovaj korisnik:",
+    "messageCanOnlyBeReadByUsers": "Vaša poruka je enkriptovana od kraja do kraja i mogu je da čitaju samo ovi korisnici:",
+    "publicKey": "Javni ključ: {key}",
+    "deviceIdentityKey": "Ključ identiteta uređaja",
+    "restoreBootstrapEmptyDevicesDescription": "Molimo, unesite svoju lozinku ili ključ za oporavak da bi uređaj bio verifikovan i imao pristup vašem enkriptovanom backupu poruka.",
+    "restoreBootstrapDevicesDescription": "Molimo, izaberite jedan od vaših drugih uređaja da bi ova sesija bila verifikovana:",
+    "resetAccount": "Resetuj nalog",
+    "restoreCryptoIdentity": "Oporavi kripto identitet",
+    "resetCryptoIdentity": "Resetuj kripto identitet",
+    "setUpCryptoIdentity": "Podesi kripto identitet",
+    "waitingForKeys": "Čekanje ključeva... Uverite se da je drugi uređaj aktivan.",
+    "noKeysTransmitted": "Ključevi nisu preneseni. Molimo, pokušajte ponovo.",
+    "unlock": "Otključaj",
+    "openFile": "Otvori fajl",
+    "resetAccountWarning": "Kada resetujete nalog, trajno gubite pristup svojim starim porukama. Svi vaši trenutni uređaji moraju biti ponovo verifikovani. Izvršite ovu radnju samo ako nemate drugi uređaj koji može da verifikuje vašu sesiju i izgubili ste ključ za oporavak i lozinku!",
+    "newPassphraseDescription": "Bit Jarvis koristi enkripciju od kraja do kraja. Izaberite jaku lozinku da zaštitite svoj kripto identitet i enkriptovani backup poruka od krađe.",
+    "newPassphrase": "Nova lozinka",
+    "repeatPassphrase": "Ponovi lozinku",
+    "passphrasesMatch": "Lozinke se podudaraju",
+    "passphraseLengthRequirement": "Bar 12 znakova.",
+    "passphraseUpperAndLowerCaseRequirement": "Sadrži velika i mala slova.",
+    "passphraseSpecialCharactersRequirement": "Sadrži specijalne znakove.",
+    "passphraseNumberRequirement": "Sadrži broj.",
+    "storeRecoveryKeyDescription": "Molimo, zapišite svoj ključ za oporavak da biste mogli da oporavite svoje enkriptovane poruke i kripto identitet.",
+    "saveAsFile": "Sačuvaj kao fajl",
+    "youAreReadyToStart": "Spreman ste da počnete!",
+    "noUserKeyFound": "Nije pronađen ključ korisnika",
+    "knownSince": "poznat od: {date}",
+    "unsignedDevice": "Nepotpisani uređaj",
+    "signedDevice": "Potpisani uređaj",
+    "noCurve25519KeyFound": "Nije pronađen curve25519 ključ",
+    "messageNotDecryptable": "Poruka se ne može dekriptovati",
+    "today": "Danas",
+    "sending": "Slanje",
+    "generatingThumbnail": "Generisanje minijature",
+    "encrypting": "Enkripcija",
+    "uploading": "Postavljanje",
+    "edited": "(izmenjeno)",
+    "couldNotBeSent": "Ne može se poslati",
+    "yesterday": "Juče",
+    "resetRecoveryKey": "Resetuj ključ za oporavak",
+    "pleaseEnter6Digits": "Molimo, unesite 6 cifara da aktivirate zaključavanje aplikacije.",
+    "disableAppLock": "Onemogući zaključavanje aplikacije",
+    "disableAppLockAreYouSure": "Da li ste sigurni da želite da onemogućite zaključavanje aplikacije?",
+    "enableBiometrics": "Omogući biometrijsku verifikaciju",
+    "disableBiometrics": "Onemogući biometrijsku verifikaciju",
+    "biometricsDescription": "Sa biometrijskom verifikacijom možete otključati aplikaciju svojim licem ili otiskom prsta. Funkcionalnosti zavise od vašeg uređaja.",
+    "useAppLock": "Koristi zaključavanje aplikacije",
+    "unlockWithBiometrics": "Otključaj biometrijom",
+    "resetPin": "Resetuj PIN",
+    "forwardCountMessages": "Prosledi {count, plural, one{1 poruku} few{{count} poruke} many{{count} poruka} other{{count} poruka}}?",
+    "loadingMessages": "Učitavanje poruka...",
+    "buildDoesNotSupportFirebase": "Ovaj build ne podržava firebase cloud messaging.",
+    "unableToRegisterDeviceForFirebase": "Uređaj nije registrovan za firebase cloud messaging.",
+    "unifiedPushDistributors": "Unified Push distributeri-",
+    "doubleTapToReact": "Dupli tap za reakciju",
+    "doubleTapToReactDescription": "Dupli tap na poruku za reakciju umesto selekcije teksta",
+    "doubleTapReaction": "Reakcija duplog tap-a",
+    "jarvis": "Jarvis",
+    "translateMessage": "Prevedi",
+    "translating": "Prevođenje...",
+    "translationError": "Greška prevođenja",
+    "translationNotConfigured": "Prevođenje nije konfigurisano. Idite u Podešavanja > Razgovori da konfigurirate providera prevođenja.",
+    "translationSettings": "Prevođenje",
+    "translationProvider": "Prover prevođenja",
+    "translationApiKey": "API Key",
+    "translationTargetLanguage": "Prevedi u",
+    "translatedFrom": "Prevedeno iz {language}",
+    "hideTranslation": "Sakrij prevod",
+    "translationProviderOff": "Isključeno",
+    "translationNotConfiguredShort": "Nije konfigurisano",
+    "translationApiKeyHint": "Unesite svoj API ključ",
+    "translationSettingsDescription": "Prevodite poruke na svoj jezik kada je potrebno.",
+    "translationLanguageAuto": "Prati sistemski jezik ({language})",
+    "authErrorInvalidCredentials": "Korisničko ime ili lozinka nije tačna. Molimo, pokušajte ponovo.",
+    "authErrorUsernameTaken": "Ovo korisničko ime je već zauzeto. Pokušajte sa drugim.",
+    "authErrorInvalidUsername": "Korisnička imena mogu sadržati samo mala slova, brojeve i _ - . =",
+    "authErrorWeakPassword": "Lozinka je previše slaba. Molimo, pratite zahteve ispod.",
+    "authErrorRateLimited": "Previše pokušaja. Pokušajte ponovo za {seconds}s.",
+    "authErrorNetwork": "Nije moguće povezivanje sa serverom. Molimo, proverite svoju konekciju i pokušajte ponovo.",
+    "authErrorTls": "Sigurna konekcija nije uspela. Molimo, proverite sistemsko vreme i pokušajte ponovo.",
+    "authErrorServerUnavailable": "Server trenutno nije dostupan. Pokušajte kasnije.",
+    "authErrorRegistrationDisabled": "Registracija je onemogućena na ovom serveru. Molimo, kontaktirajte svog admina.",
+    "authErrorCaptchaRequired": "Server zahteva CAPTCHA, koji trenutno nije podržan.",
+    "authErrorUnknown": "Nešto je pošlo po zlu. Molimo, pokušajte ponovo.",
+    "authErrorRetry": "Pokušaj ponovo",
+    "authErrorDetails": "Detalji",
+    "authErrorCopyDetails": "Kopiraj detalje greške",
+    "authErrorCopied": "Kopirano",
+    "authErrorGoToLogin": "Idi na prijavu",
+    "authRegisterSuccess": "Nalog je kreiran. Prijavljivanje…",
+    "authUsernameRuleHint": "Mala slova, brojevi i _ - . =",
+    "authPasswordRuleLength": "Bar 8 znakova",
+    "authPasswordRuleMixed": "Sadrži slova i brojeve"
 }
