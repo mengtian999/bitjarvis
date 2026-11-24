@@ -1,4 +1,4 @@
-﻿{
+{
     "@@locale": "zh",
     "@@last_modified": "2021-08-14 12:41:09.767805",
     "about": "关于",
@@ -2802,7 +2802,6 @@
             }
         }
     },
-  
     "authErrorInvalidCredentials": "用户名或密码不正确，请重试。",
     "authErrorUsernameTaken": "该用户名已被注册，换一个试试。",
     "authErrorInvalidUsername": "用户名仅限小写字母、数字和 _ - . =",
@@ -2824,11 +2823,30 @@
     "authPasswordRuleLength": "至少 8 个字符",
     "authPasswordRuleMixed": "包含字母和数字",
     "@authErrorRateLimited": {
-      "description": "Shown when the homeserver rate-limits login/registration.",
-      "placeholders": {
-        "seconds": {
-          "type": "int"
+        "description": "Shown when the homeserver rate-limits login/registration.",
+        "placeholders": {
+            "seconds": {
+                "type": "int"
+            }
         }
-      }
-    }
-  }
+    },
+    "editImage": "编辑图片",
+    "rotateLeft": "向左旋转",
+    "rotateRight": "向右旋转",
+    "mirror": "镜像",
+    "save": "保存",
+    "draw": "绘制",
+    "undo": "撤销",
+    "clear": "清除",
+    "eraser": "橡皮擦",
+    "crop": "裁剪",
+    "sendingFilesDoNotExit": "正在发送 {count} 个文件……请勿退出！",
+    "compressingVideo": "正在压缩视频……",
+    "loadingMessages": "正在加载消息……",
+    "buildDoesNotSupportFirebase": "此构建版本不支持 firebase cloud messaging。",
+    "unableToRegisterDeviceForFirebase": "无法为 firebase cloud messaging 注册设备。",
+    "unifiedPushDistributors": "Unified Push 分发器：",
+    "doubleTapToReact": "双击以反应",
+    "doubleTapToReactDescription": "双击消息以反应，而不是选择文本",
+    "doubleTapReaction": "双击反应"
+}
