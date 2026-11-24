@@ -5,12 +5,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "accept": "קבל",
+    "accept": "קבלה",
     "@accept": {
         "type": "String",
         "placeholders": {}
     },
-    "acceptedTheInvitation": "{username} קיבל את ההזמנה",
+    "acceptedTheInvitation": "👍 {username} קיבל/ה את ההזמנה",
     "@acceptedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -24,7 +24,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "activatedEndToEndEncryption": "{username} הפעיל הצפנה מקצה לקצה",
+    "activatedEndToEndEncryption": "🔐 {username} הפעיל/ה הצפנת קצה-לקצה",
     "@activatedEndToEndEncryption": {
         "type": "String",
         "placeholders": {
@@ -33,7 +33,7 @@
             }
         }
     },
-    "admin": "מנהל",
+    "admin": "מנהל/ת",
     "@admin": {
         "type": "String",
         "placeholders": {}
@@ -43,7 +43,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "answeredTheCall": "{senderName} ענה לשיחה",
+    "answeredTheCall": "{senderName} ענה/ה לשיחה",
     "@answeredTheCall": {
         "type": "String",
         "placeholders": {
@@ -62,22 +62,22 @@
         "type": "String",
         "placeholders": {}
     },
-    "areGuestsAllowedToJoin": "האם משתמשים אורחים מורשים להצטרף",
+    "areGuestsAllowedToJoin": "האם אורחים מורשים להצטרף?",
     "@areGuestsAllowedToJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "areYouSure": "האם אתה בטוח?",
+    "areYouSure": "האם אתה בטוח/ה?",
     "@areYouSure": {
         "type": "String",
         "placeholders": {}
     },
-    "askSSSSSign": "כדי שתוכל לחתום על משתמש אחר , הזן את הסיסמה שלך או את מפתח השחזור.",
+    "askSSSSSign": "לאישור, הזן/י את הסיסמה שלך או את מפתח ההחלפה.",
     "@askSSSSSign": {
         "type": "String",
         "placeholders": {}
     },
-    "askVerificationRequest": "לקבל בקשת אימות זו מ- {username}?",
+    "askVerificationRequest": "האם ברצונך לקבל בקשת אימות מ-{username}?",
     "@askVerificationRequest": {
         "type": "String",
         "placeholders": {
@@ -86,7 +86,7 @@
             }
         }
     },
-    "changePassword": "שנה סיסמא",
+    "changePassword": "שינוי סיסמה",
     "@changePassword": {
         "type": "String",
         "placeholders": {}
@@ -101,7 +101,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "addEmail": "הוסף מייל",
+    "addEmail": "הוספת דוא\"ל",
     "@addEmail": {
         "type": "String",
         "placeholders": {}
@@ -111,13 +111,13 @@
         "type": "String",
         "placeholders": {}
     },
-    "banned": "חסום",
+    "banned": "אסור/ה",
     "@banned": {
         "type": "String",
         "placeholders": {}
     },
-    "sendOnEnter": "שלח בכניסה",
-    "badServerLoginTypesException": "שרת הבית תומך בסוגי הכניסה:\n{serverVersions}\nאבל אפליקציה זו תומכת רק ב:\n{supportedVersions}",
+    "sendOnEnter": "שליחה ב-Enter",
+    "badServerLoginTypesException": "שרת הבית תומך בסוגי התחברות הבאים:\n{serverVersions}\nאך אפליקציה זו תומכת ב:\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -129,7 +129,7 @@
             }
         }
     },
-    "changedTheGuestAccessRulesTo": "{username} שינה את כללי הגישה לאורחים ל: {rules}",
+    "changedTheGuestAccessRulesTo": "{username} שינה/ה את כללי גישה לאורחים ל-{rules}",
     "@changedTheGuestAccessRulesTo": {
         "type": "String",
         "placeholders": {
@@ -141,7 +141,7 @@
             }
         }
     },
-    "changedTheJoinRules": "{username} שינה את כללי ההצטרפות",
+    "changedTheJoinRules": "{username} שינה/ה את כללי ההצטרפות",
     "@changedTheJoinRules": {
         "type": "String",
         "placeholders": {
@@ -150,7 +150,7 @@
             }
         }
     },
-    "changedTheRoomInvitationLink": "{username} שינה את קישור ההזמנה",
+    "changedTheRoomInvitationLink": "{username} שינה/ה את קישור ההזמנה של החדר",
     "@changedTheRoomInvitationLink": {
         "type": "String",
         "placeholders": {
@@ -159,28 +159,28 @@
             }
         }
     },
-    "repeatPassword": "כתוב שוב את הסיסמה",
-    "areYouSureYouWantToLogout": "האם אתה בטוח שברצונך לצאת?",
+    "repeatPassword": "חזרה על סיסמה",
+    "areYouSureYouWantToLogout": "האם אתה בטוח/ה שברצונך להתנתק?",
     "@areYouSureYouWantToLogout": {
         "type": "String",
         "placeholders": {}
     },
-    "chat": "צ׳אט",
+    "chat": "שיחה",
     "@chat": {
         "type": "String",
         "placeholders": {}
     },
-    "autoplayImages": "הפעל אוטומטית מדבקות ואנימציות מונפשים",
+    "autoplayImages": "ניגון אוטומטי של GIF ואימוג'י",
     "@autoplayImages": {
         "type": "String",
         "placeholder": {}
     },
-    "banFromChat": "צאט חסום",
+    "banFromChat": "איסור מהשיחה",
     "@banFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "bannedUser": "{username} חסם את {targetName}",
+    "bannedUser": "{username} אסר/ה את {targetName}",
     "@bannedUser": {
         "type": "String",
         "placeholders": {
@@ -192,17 +192,17 @@
             }
         }
     },
-    "blockDevice": "חסום מכשיר",
+    "blockDevice": "חסימת מכשיר",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "blocked": "חסום",
+    "blocked": "חסום/ה",
     "@blocked": {
         "type": "String",
         "placeholders": {}
     },
-    "cantOpenUri": "לא ניתן לפתוח את ה-URI {uri}",
+    "cantOpenUri": "איני יכול/ה לפתוח את URI {uri}",
     "@cantOpenUri": {
         "type": "String",
         "placeholders": {
@@ -211,12 +211,12 @@
             }
         }
     },
-    "changeDeviceName": "שנה את שם המכשיר",
+    "changeDeviceName": "שינוי שם המכשיר",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatAvatar": "{username} שינה את האווטאר של הצ'אט",
+    "changedTheChatAvatar": "{username} שינה/ה את תמונת השיחה",
     "@changedTheChatAvatar": {
         "type": "String",
         "placeholders": {
@@ -225,7 +225,7 @@
             }
         }
     },
-    "changedTheChatPermissions": "{username} שינה את הרשאות הצ'אט",
+    "changedTheChatPermissions": "{username} שינה/ה את הרשאות השיחה",
     "@changedTheChatPermissions": {
         "type": "String",
         "placeholders": {
@@ -234,7 +234,7 @@
             }
         }
     },
-    "changedTheDisplaynameTo": "{username} שינה את שם התצוגה שלו ל: '{displayname}'",
+    "changedTheDisplaynameTo": "{username} שינה/ה את שם התצוגה ל'{displayname}'",
     "@changedTheDisplaynameTo": {
         "type": "String",
         "placeholders": {
@@ -246,7 +246,7 @@
             }
         }
     },
-    "changedTheGuestAccessRules": "{username} שינה את כללי הגישה לאורחים",
+    "changedTheGuestAccessRules": "{username} שינה/ה את כללי גישה לאורחים",
     "@changedTheGuestAccessRules": {
         "type": "String",
         "placeholders": {
@@ -255,7 +255,7 @@
             }
         }
     },
-    "changedTheHistoryVisibility": "{username} שינה את נראות ההיסטוריה",
+    "changedTheHistoryVisibility": "{username} שינה/ה את נראות ההיסטוריה",
     "@changedTheHistoryVisibility": {
         "type": "String",
         "placeholders": {
@@ -264,7 +264,7 @@
             }
         }
     },
-    "changedTheHistoryVisibilityTo": "{username} שינה את נראות ההיסטוריה ל: {rules}",
+    "changedTheHistoryVisibilityTo": "{username} שינה/ה את נראות ההיסטוריה ל-{rules}",
     "@changedTheHistoryVisibilityTo": {
         "type": "String",
         "placeholders": {
@@ -276,7 +276,7 @@
             }
         }
     },
-    "changedTheJoinRulesTo": "{username} שינה את כללי ההצטרפות ל: {joinRules}",
+    "changedTheJoinRulesTo": "{username} שינה/ה את כללי ההצטרפות ל-{joinRules}",
     "@changedTheJoinRulesTo": {
         "type": "String",
         "placeholders": {
@@ -288,7 +288,7 @@
             }
         }
     },
-    "changedTheProfileAvatar": "{username} שינה את האווטאר שלו",
+    "changedTheProfileAvatar": "{username} שינה/ה את תמונת הפרופיל",
     "@changedTheProfileAvatar": {
         "type": "String",
         "placeholders": {
@@ -297,7 +297,7 @@
             }
         }
     },
-    "changedTheRoomAliases": "{username} שינה את כינוי החדר",
+    "changedTheRoomAliases": "{username} שינה/ה את הכינויים של החדר",
     "@changedTheRoomAliases": {
         "type": "String",
         "placeholders": {
@@ -306,129 +306,129 @@
             }
         }
     },
-    "changeTheHomeserver": "שנה את שרת הבית",
+    "changeTheHomeserver": "שינוי שרת הבית",
     "@changeTheHomeserver": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheme": "שנה את הסגנון שלך",
+    "changeTheme": "שינוי העיצוב",
     "@changeTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheNameOfTheGroup": "שנה את שם הקבוצה",
+    "changeTheNameOfTheGroup": "שינוי שם הקבוצה",
     "@changeTheNameOfTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "changeYourAvatar": "שינוי האווטאר שלך",
+    "changeYourAvatar": "שינוי תמונתך",
     "@changeYourAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "channelCorruptedDecryptError": "ההצפנה נפגמה",
+    "channelCorruptedDecryptError": "ההצפנה פגומה",
     "@channelCorruptedDecryptError": {
         "type": "String",
         "placeholders": {}
     },
-    "chatBackup": "גיבוי צ'אט",
+    "chatBackup": "גיבוי שיחות",
     "@chatBackup": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_ban": "חסום את המשתמש הנתון מהחדר הזה",
+    "commandHint_ban": "איסור המשתמש מהחדר הזה",
     "@commandHint_ban": {
         "type": "String",
         "description": "Usage hint for the command /ban"
     },
-    "commandHint_clearcache": "נקה מטמון",
+    "commandHint_clearcache": "ניקוי מטמון",
     "@commandHint_clearcache": {
         "type": "String",
         "description": "Usage hint for the command /clearcache"
     },
-    "commandHint_create": "צור צ'אט קבוצתי ריק\nהשתמש ב--no-encryption כדי להשבית את ההצפנה",
+    "commandHint_create": "יצירת חדר שיחת קבוצה\nהשתמש ב-‎--no-encryption להשבתת הצפנה",
     "@commandHint_create": {
         "type": "String",
         "description": "Usage hint for the command /create"
     },
-    "commandHint_discardsession": "התעלם מהסשן",
+    "commandHint_discardsession": "מחיקת הסשן",
     "@commandHint_discardsession": {
         "type": "String",
         "description": "Usage hint for the command /discardsession"
     },
-    "commandHint_dm": "התחל צ'אט ישיר\nהשתמש ב--no-encryption כדי להשבית את ההצפנה",
+    "commandHint_dm": "התחלת שיחה ישירה\nהשתמש ב-‎--no-encryption להשבתת הצפנה",
     "@commandHint_dm": {
         "type": "String",
         "description": "Usage hint for the command /dm"
     },
-    "commandHint_html": "שלח טקסט בתבנית HTML",
+    "commandHint_html": "שליחת טקסט מפורמט HTML",
     "@commandHint_html": {
         "type": "String",
         "description": "Usage hint for the command /html"
     },
-    "commandHint_invite": "הזמן את המשתמש הנתון לחדר זה",
+    "commandHint_invite": "הזמנת המשתמש לחדר הזה",
     "@commandHint_invite": {
         "type": "String",
         "description": "Usage hint for the command /invite"
     },
-    "commandHint_join": "הצטרף לחדר הנתון",
+    "commandHint_join": "הצטרפות לחדר המצוין",
     "@commandHint_join": {
         "type": "String",
         "description": "Usage hint for the command /join"
     },
-    "commandHint_kick": "הסר את המשתמש הנתון מהחדר הזה",
+    "commandHint_kick": "גרירת המשתמש מהחדר הזה",
     "@commandHint_kick": {
         "type": "String",
         "description": "Usage hint for the command /kick"
     },
-    "commandHint_leave": "עזוב את החדר הזה",
+    "commandHint_leave": "עזיבה של החדר הזה",
     "@commandHint_leave": {
         "type": "String",
         "description": "Usage hint for the command /leave"
     },
-    "commandHint_me": "תאר את עצמך",
+    "commandHint_me": "לומר שמבצעים משהו",
     "@commandHint_me": {
         "type": "String",
         "description": "Usage hint for the command /me"
     },
-    "chatDetails": "פרטי צ'אט",
+    "chatDetails": "פרטי השיחה",
     "@chatDetails": {
         "type": "String",
         "placeholders": {}
     },
-    "chats": "צ'אטים",
+    "chats": "שיחות",
     "@chats": {
         "type": "String",
         "placeholders": {}
     },
-    "chooseAStrongPassword": "בחר סיסמה חזקה",
+    "chooseAStrongPassword": "בחר/י סיסמה חזקה",
     "@chooseAStrongPassword": {
         "type": "String",
         "placeholders": {}
     },
-    "clearArchive": "נקה ארכיון",
-    "close": "סגור",
+    "clearArchive": "ניקוי ארכיון",
+    "close": "סגירה",
     "@close": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_myroomavatar": "הגדר את התמונה שלך לחדר זה (על ידי mxc-uri)",
+    "commandHint_myroomavatar": "הגדרת תמונתך לחדר הזה (עם mxc-uri)",
     "@commandHint_myroomavatar": {
         "type": "String",
         "description": "Usage hint for the command /myroomavatar"
     },
-    "commandHint_myroomnick": "הגדר את שם התצוגה שלך עבור חדר זה",
+    "commandHint_myroomnick": "הגדרת כינויך לחדר הזה",
     "@commandHint_myroomnick": {
         "type": "String",
         "description": "Usage hint for the command /myroomnick"
     },
-    "addToSpace": "הוסף לחלל",
-    "commandHint_unban": "בטל את החסימה של המשתמש הנתון מהחדר הזה",
+    "addToSpace": "הוספה למרחב",
+    "commandHint_unban": "הסרת איסור המשתמש",
     "@commandHint_unban": {
         "type": "String",
         "description": "Usage hint for the command /unban"
     },
-    "countParticipants": "{count} משתתפים",
+    "countParticipants": "{count, plural, one{1 משתתף} other{{count} משתתפים}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -437,12 +437,12 @@
             }
         }
     },
-    "create": "צור",
+    "create": "יצירה",
     "@create": {
         "type": "String",
         "placeholders": {}
     },
-    "createdTheChat": "{username} יצר את הצ'אט",
+    "createdTheChat": "💬 {username} יצר/ה את השיחה",
     "@createdTheChat": {
         "type": "String",
         "placeholders": {
@@ -451,7 +451,7 @@
             }
         }
     },
-    "currentlyActive": "פעיל כעת",
+    "currentlyActive": "פועל/ת כעת",
     "@currentlyActive": {
         "type": "String",
         "placeholders": {}
@@ -473,57 +473,57 @@
             }
         }
     },
-    "defaultPermissionLevel": "רמת הרשאת ברירת מחדל",
+    "defaultPermissionLevel": "רמת הרשאה ברירת מחדל למשתמשים חדשים",
     "@defaultPermissionLevel": {
         "type": "String",
         "placeholders": {}
     },
-    "deleteAccount": "מחק חשבון",
+    "deleteAccount": "מחיקת חשבון",
     "@deleteAccount": {
         "type": "String",
         "placeholders": {}
     },
-    "deleteMessage": "מחק הודעה",
+    "deleteMessage": "מחיקת הודעה",
     "@deleteMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "devices": "התקנים",
+    "devices": "מכשירים",
     "@devices": {
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "צ'אטים ישירים",
+    "directChats": "שיחות ישירות",
     "@directChats": {
         "type": "String",
         "placeholders": {}
     },
-    "downloadFile": "הורד קובץ",
+    "downloadFile": "הורדת קובץ",
     "@downloadFile": {
         "type": "String",
         "placeholders": {}
     },
-    "edit": "ערוך",
+    "edit": "עריכה",
     "@edit": {
         "type": "String",
         "placeholders": {}
     },
-    "editDisplayname": "ערוך את שם התצוגה",
+    "editDisplayname": "עריכת שם התצוגה",
     "@editDisplayname": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAliases": "ערוך כינויים לחדר",
+    "editRoomAliases": "עריכת כינויי החדר",
     "@editRoomAliases": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteExists": "אימוט כבר קיים!",
+    "emoteExists": "אימוג'י זה כבר קיים!",
     "@emoteExists": {
         "type": "String",
         "placeholders": {}
     },
-    "emptyChat": "צ'אט ריק",
+    "emptyChat": "שיחה ריקה",
     "@emptyChat": {
         "type": "String",
         "placeholders": {}
@@ -533,7 +533,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "enterAnEmailAddress": "הזן כתובת דואר אלקטרוני",
+    "enterAnEmailAddress": "הזן כתובת דוא\"ל",
     "@enterAnEmailAddress": {
         "type": "String",
         "placeholders": {}
@@ -543,12 +543,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "forward": "העבר",
+    "forward": "הזנה",
     "@forward": {
         "type": "String",
         "placeholders": {}
     },
-    "fromJoining": "מהצטרפות",
+    "fromJoining": "מההצטרפות",
     "@fromJoining": {
         "type": "String",
         "placeholders": {}
@@ -558,7 +558,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "הקבוצה ציבורית",
+    "groupIsPublic": "הקבוצה הזו היא פומבית",
     "@groupIsPublic": {
         "type": "String",
         "placeholders": {}
@@ -587,22 +587,22 @@
         "type": "String",
         "placeholders": {}
     },
-    "incorrectPassphraseOrKey": "ביטוי סיסמה או מפתח שחזור שגויים",
+    "incorrectPassphraseOrKey": "מילת סיסמה או מפתח החלפה אינם נכונים",
     "@incorrectPassphraseOrKey": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteContact": "הזמן איש קשר",
+    "inviteContact": "הזמנת אישור",
     "@inviteContact": {
         "type": "String",
         "placeholders": {}
     },
-    "invited": "הזמין",
+    "invited": "מוזמנים",
     "@invited": {
         "type": "String",
         "placeholders": {}
     },
-    "invitedUser": "{username} הזמין את {targetName}",
+    "invitedUser": "📩 {username} הזמין/ה את {targetName}",
     "@invitedUser": {
         "type": "String",
         "placeholders": {
@@ -614,12 +614,12 @@
             }
         }
     },
-    "invitedUsersOnly": "משתמשים מוזמנים בלבד",
+    "invitedUsersOnly": "מוזמנים בלבד",
     "@invitedUsersOnly": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteText": "{username} הזמין אותך ל-Bit Jarvis.\n1. התקן את Bit Jarvis: https://bitjarvis.chat\n2. הירשם או היכנס\n3. פתח את קישור ההזמנה: {link}",
+    "inviteText": "{username} הזמין/ה אותך ל-Bit Jarvis.\n1. עבור ל-bitjarvis.chat והורד את האפליקציה\n2. צור חשבון או התחבר\n3. פתח את קישור ההזמנה: \n {link}",
     "@inviteText": {
         "type": "String",
         "placeholders": {
@@ -631,12 +631,12 @@
             }
         }
     },
-    "isTyping": "מקליד/ה…",
+    "isTyping": "כותב/ת",
     "@isTyping": {
         "type": "String",
         "placeholders": {}
     },
-    "joinedTheChat": "{username} הצטרף לצ'אט",
+    "joinedTheChat": "👋 {username} הצטרף/ה לשיחה",
     "@joinedTheChat": {
         "type": "String",
         "placeholders": {
@@ -645,12 +645,12 @@
             }
         }
     },
-    "joinRoom": "הצטרף לחדר",
+    "joinRoom": "הצטרפות לחדר",
     "@joinRoom": {
         "type": "String",
         "placeholders": {}
     },
-    "kicked": "{username} בעט ב {targetName}",
+    "kicked": "👞 {username} גרר/ה את {targetName}",
     "@kicked": {
         "type": "String",
         "placeholders": {
@@ -662,7 +662,7 @@
             }
         }
     },
-    "kickedAndBanned": "{username} בעט וחסם {targetName}",
+    "kickedAndBanned": "🙅 {username} גרר/ה ואסר/ה את {targetName}",
     "@kickedAndBanned": {
         "type": "String",
         "placeholders": {
@@ -674,12 +674,12 @@
             }
         }
     },
-    "kickFromChat": "בעיטה מהצ'אט",
+    "kickFromChat": "גרירה מהשיחה",
     "@kickFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "lastActiveAgo": "פעילות אחרונה: {localizedTimeShort}",
+    "lastActiveAgo": "פעיל/ת לאחרונה: {localizedTimeShort}",
     "@lastActiveAgo": {
         "type": "String",
         "placeholders": {
@@ -688,62 +688,62 @@
             }
         }
     },
-    "leftTheChat": "עזב את הצ'אט",
+    "leftTheChat": "עזב/ה את השיחה",
     "@leftTheChat": {
         "type": "String",
         "placeholders": {}
     },
-    "loadingPleaseWait": "טוען אנא המתן.",
+    "loadingPleaseWait": "טוען... אנא המתן.",
     "@loadingPleaseWait": {
         "type": "String",
         "placeholders": {}
     },
-    "loadMore": "טען עוד…",
+    "loadMore": "טעינת עוד...",
     "@loadMore": {
         "type": "String",
         "placeholders": {}
     },
-    "locationDisabledNotice": "שירותי המיקום מושבתים. אנא הפעל אותם כדי לשתף את המיקום שלך.",
+    "locationDisabledNotice": "שירות המיקום כבוי. הפעל אותו כדי לשתף את מיקומך.",
     "@locationDisabledNotice": {
         "type": "String",
         "placeholders": {}
     },
-    "copy": "העתק",
+    "copy": "העתקה",
     "@copy": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_send": "שלח טקסט",
+    "commandHint_send": "שליחת טקסט",
     "@commandHint_send": {
         "type": "String",
         "description": "Usage hint for the command /send"
     },
-    "commandHint_op": "הגדרת רמת צריכת החשמל של המשתמש הנתון (ברירת מחדל: 50)",
+    "commandHint_op": "הגדרת רמת כוח המשתמש (ברירת מחדל- 50)",
     "@commandHint_op": {
         "type": "String",
         "description": "Usage hint for the command /op"
     },
-    "commandHint_plain": "שלח טקסט לא מעוצב",
+    "commandHint_plain": "שליחת טקסט רגיל",
     "@commandHint_plain": {
         "type": "String",
         "description": "Usage hint for the command /plain"
     },
-    "commandHint_react": "שלח תשובה כתגובה",
+    "commandHint_react": "שליחת תגובה כהודעה",
     "@commandHint_react": {
         "type": "String",
         "description": "Usage hint for the command /react"
     },
-    "createNewSpace": "חלל חדש",
+    "createNewSpace": "מרחב חדש",
     "@createNewSpace": {
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryption": "אפשר הצפנה",
+    "enableEncryption": "הפעלת הצפנה",
     "@enableEncryption": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteContactToGroup": "הזמן איש קשר אל {groupName}",
+    "inviteContactToGroup": "הזמנת אישור אל {groupName}",
     "@inviteContactToGroup": {
         "type": "String",
         "placeholders": {
@@ -752,7 +752,7 @@
             }
         }
     },
-    "deactivateAccountWarning": "פעולה זו תשבית את חשבון המשתמש שלך. אי אפשר לבטל את זה! האם אתה בטוח?",
+    "deactivateAccountWarning": "פעולה זו תמחק את החשבון שלך. לא ניתן לשחזר! האם אתה בטוח/ה?",
     "@deactivateAccountWarning": {
         "type": "String",
         "placeholders": {}
@@ -762,22 +762,22 @@
         "type": "String",
         "placeholders": {}
     },
-    "displaynameHasBeenChanged": "שם התצוגה השתנה",
+    "displaynameHasBeenChanged": "שם התצוגה שונה",
     "@displaynameHasBeenChanged": {
         "type": "String",
         "placeholders": {}
     },
-    "editBlockedServers": "ערוך שרתים חסומים",
+    "editBlockedServers": "עריכת שרתים חסומים",
     "@editBlockedServers": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAvatar": "עריכת אווטאר של חדר",
+    "editRoomAvatar": "עריכת תמונת החדר",
     "@editRoomAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "endedTheCall": "{senderName} סיים את השיחה",
+    "endedTheCall": "{senderName} הסתיימה השיחה",
     "@endedTheCall": {
         "type": "String",
         "placeholders": {
@@ -791,7 +791,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryptionWarning": "לא תוכל לבטל את ההצפנה יותר. האם אתה בטוח?",
+    "enableEncryptionWarning": "לא ניתן לשבת הצפנה. האם אתה בטוח/ה?",
     "@enableEncryptionWarning": {
         "type": "String",
         "placeholders": {}
@@ -810,7 +810,7 @@
             }
         }
     },
-    "hasWithdrawnTheInvitationFor": "{username} ביטל את ההזמנה עבור {targetName}",
+    "hasWithdrawnTheInvitationFor": "{username} בלע את ההזמנה של {targetName}",
     "@hasWithdrawnTheInvitationFor": {
         "type": "String",
         "placeholders": {
@@ -822,7 +822,7 @@
             }
         }
     },
-    "encryptionNotEnabled": "ההצפנה אינה מופעלת",
+    "encryptionNotEnabled": "אין הצפנה פעילה",
     "@encryptionNotEnabled": {
         "type": "String",
         "placeholders": {}
@@ -832,7 +832,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "loadCountMoreParticipants": "טען {count} משתתפים נוספים",
+    "loadCountMoreParticipants": "טעינת {count} משתתפים נוספים",
     "@loadCountMoreParticipants": {
         "type": "String",
         "placeholders": {
@@ -851,7 +851,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "leave": "לעזוב",
+    "leave": "עזיבה",
     "@leave": {
         "type": "String",
         "placeholders": {}
@@ -866,31 +866,31 @@
         "type": "String",
         "placeholders": {}
     },
-    "configureChat": "קביעת תצורה של צ'אט",
+    "configureChat": "הגדרת שיחה",
     "@configureChat": {
         "type": "String",
         "placeholders": {}
     },
-    "contactHasBeenInvitedToTheGroup": "איש הקשר הוזמן לקבוצה",
+    "contactHasBeenInvitedToTheGroup": "האישור הוזמן/ה לקבוצה",
     "@contactHasBeenInvitedToTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "contentHasBeenReported": "התוכן דווח למנהלי השרת",
+    "contentHasBeenReported": "התוכן דווח למנהל השרת",
     "@contentHasBeenReported": {
         "type": "String",
         "placeholders": {}
     },
-    "copiedToClipboard": "הועתק ללוח הגזירים",
+    "copiedToClipboard": "הועתק ללוח",
     "@copiedToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "commandInvalid": "הפקודה אינה חוקית",
+    "commandInvalid": "פקודה אינה תקינה",
     "@commandInvalid": {
         "type": "String"
     },
-    "commandMissing": "{command} אינו פקודה.",
+    "commandMissing": "‎{command} אינה פקודה.",
     "@commandMissing": {
         "type": "String",
         "placeholders": {
@@ -900,22 +900,22 @@
         },
         "description": "State that {command} is not a valid /command."
     },
-    "compareEmojiMatch": "השווה וודא שהאימוג'י הבאים תואמים לאלו של המכשיר השני:",
+    "compareEmojiMatch": "השוואת אמוג'י",
     "@compareEmojiMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "compareNumbersMatch": "השווה וודא שהמספרים הבאים תואמים לאלה של המכשיר השני:",
+    "compareNumbersMatch": "השוואת מספרים",
     "@compareNumbersMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "copyToClipboard": "העתק ללוח",
+    "copyToClipboard": "העתקה ללוח",
     "@copyToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "couldNotDecryptMessage": "לא ניתן לפענח הודעה: {error}",
+    "couldNotDecryptMessage": "לא ניתן לשחזר את ההודעה: {error}",
     "@couldNotDecryptMessage": {
         "type": "String",
         "placeholders": {
@@ -929,22 +929,22 @@
         "type": "String",
         "placeholders": {}
     },
-    "locationPermissionDeniedNotice": "הרשאת המיקום נדחתה. אנא אפשר את היכולת לשתף את מיקומך.",
+    "locationPermissionDeniedNotice": "הרשאת המיקום נדחתה. נתן הרשאה כדי לשתף את מיקומך.",
     "@locationPermissionDeniedNotice": {
         "type": "String",
         "placeholders": {}
     },
-    "login": "כניסה",
+    "login": "התחברות",
     "@login": {
         "type": "String",
         "placeholders": {}
     },
-    "moderator": "מנחה",
+    "moderator": "מנהל/ת שיחה",
     "@moderator": {
         "type": "String",
         "placeholders": {}
     },
-    "newChat": "צ'אט חדש",
+    "newChat": "שיחה חדשה",
     "@newChat": {
         "type": "String",
         "placeholders": {}
@@ -969,12 +969,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "noEncryptionForPublicRooms": "אתה יכול להפעיל הצפנה רק כשהחדר כבר לא נגיש לציבור.",
+    "noEncryptionForPublicRooms": "לא ניתן להוסיף הצפנה עד שהחדר יהיה פומבי.",
     "@noEncryptionForPublicRooms": {
         "type": "String",
         "placeholders": {}
     },
-    "noRoomsFound": "לא נמצאו חדרים…",
+    "noRoomsFound": "לא נמצאו חדרים...",
     "@noRoomsFound": {
         "type": "String",
         "placeholders": {}
@@ -984,7 +984,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "numUsersTyping": "{count} משתמשים מקלידים…",
+    "numUsersTyping": "{count} כותבים...",
     "@numUsersTyping": {
         "type": "String",
         "placeholders": {
@@ -993,7 +993,7 @@
             }
         }
     },
-    "obtainingLocation": "משיג מיקום…",
+    "obtainingLocation": "משגים מיקום...",
     "@obtainingLocation": {
         "type": "String",
         "placeholders": {}
@@ -1003,24 +1003,24 @@
         "type": "String",
         "placeholders": {}
     },
-    "oopsPushError": "אופס! למרבה הצער, אירעה שגיאה בעת הגדרת התראות.",
+    "oopsPushError": "אוויי! חל שגיאה בהגדרת ההתראות.",
     "@oopsPushError": {
         "type": "String",
         "placeholders": {}
     },
-    "oopsSomethingWentWrong": "אופס, משהו השתבש…",
+    "oopsSomethingWentWrong": "אוויי, משהו השתבש...",
     "@oopsSomethingWentWrong": {
         "type": "String",
         "placeholders": {}
     },
-    "openAppToReadMessages": "פתח את האפליקציה לקריאת הודעות",
+    "openAppToReadMessages": "פתח את האפליקציה כדי לקרוא הודעות",
     "@openAppToReadMessages": {
         "type": "String",
         "placeholders": {}
     },
-    "oneClientLoggedOut": "אחד מהמכשירים שלך התנתק",
-    "addAccount": "הוסף חשבון",
-    "editBundlesForAccount": "ערוך חבילות עבור חשבון זה",
+    "oneClientLoggedOut": "אחד מהלקוחות שלך התנתק",
+    "addAccount": "הוספת חשבון",
+    "editBundlesForAccount": "עריכת חבילות לחשבון זה",
     "participant": "משתתף",
     "@participant": {
         "type": "String",
@@ -1031,18 +1031,18 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseClickOnLink": "אנא לחץ על הקישור במייל ולאחר מכן המשך.",
+    "pleaseClickOnLink": "לחץ על הקישור בדוא\"ל והמשך.",
     "@pleaseClickOnLink": {
         "type": "String",
         "placeholders": {}
     },
-    "addToBundle": "הוסף לחבילה",
-    "passphraseOrKey": "ביטוי סיסמה או מפתח שחזור",
+    "addToBundle": "הוספה לחבילה",
+    "passphraseOrKey": "מילת סיסמה או מפתח החלפה",
     "@passphraseOrKey": {
         "type": "String",
         "placeholders": {}
     },
-    "passwordForgotten": "שכחתי סיסמה",
+    "passwordForgotten": "שכחת סיסמה",
     "@passwordForgotten": {
         "type": "String",
         "placeholders": {}
@@ -1057,42 +1057,42 @@
         "type": "String",
         "placeholders": {}
     },
-    "pleaseChooseAPasscode": "אנא בחר קוד גישה",
+    "pleaseChooseAPasscode": "בחר/י קוד סיסמה",
     "@pleaseChooseAPasscode": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPassword": "נא הזן את הסיסמה שלך",
+    "pleaseEnterYourPassword": "הזן את הסיסמה שלך",
     "@pleaseEnterYourPassword": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourPin": "אנא הזן את קוד הpin שלך",
+    "pleaseEnterYourPin": "הזן את קוד PIN שלך",
     "@pleaseEnterYourPin": {
         "type": "String",
         "placeholders": {}
     },
-    "pin": "קוד pin",
+    "pin": "סמנת סימון",
     "@pin": {
         "type": "String",
         "placeholders": {}
     },
-    "pleaseEnterYourUsername": "אנא הזן שם משתמש",
+    "pleaseEnterYourUsername": "הזן את שם המשתמש שלך",
     "@pleaseEnterYourUsername": {
         "type": "String",
         "placeholders": {}
     },
-    "newMessageInFluffyChat": "הודעה חדשה ב-Bit Jarvis",
+    "newMessageInFluffyChat": "💬 הודעה חדשה ב-Bit Jarvis",
     "@newMessageInFluffyChat": {
         "type": "String",
         "placeholders": {}
     },
-    "noGoogleServicesWarning": "נראה שאין לך שירותי גוגל בטלפון שלך. זו החלטה טובה לפרטיות שלך! כדי לקבל התרעות ב- Bit Jarvis אנו ממליצים להשתמש https://microg.org/ או https://unifiedpush.org/.",
+    "noGoogleServicesWarning": "Firebase Cloud Messaging לא מוגדר במכשיר שלך. כדי לשמור על התראות, השתמש ב-ntfy. עם ntfy או כל מחלק של Unified Push אחר תוכל לקבל התראות עם פרטיות. הורד את ntf מ-PlayStore או F-Droid.",
     "@noGoogleServicesWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "noMatrixServer": "{server1} אינו שרת מטריקס, השתמש ב-{server2} במקום זאת?",
+    "noMatrixServer": "{server1} אינו שרת מטריקס, האם ברצונך להשתמש ב-{server2}?",
     "@noMatrixServer": {
         "type": "String",
         "placeholders": {
@@ -1104,30 +1104,30 @@
             }
         }
     },
-    "noPasswordRecoveryDescription": "עדיין לא הוספת דרך לשחזר את הסיסמה שלך.",
+    "noPasswordRecoveryDescription": "אין דרך לשחזר את הסיסמה שלך.",
     "@noPasswordRecoveryDescription": {
         "type": "String",
         "placeholders": {}
     },
     "bundleName": "שם החבילה",
-    "removeFromBundle": "הסר מחבילה זו",
+    "removeFromBundle": "הסרה מחבילה זו",
     "openInMaps": "פתיחה במפות",
     "@openInMaps": {
         "type": "String",
         "placeholders": {}
     },
     "link": "קישור",
-    "logout": "יציאה",
+    "logout": "התנתקות",
     "@logout": {
         "type": "String",
         "placeholders": {}
     },
-    "muteChat": "השתקת הצ'אט",
+    "muteChat": "השתקת השיחה",
     "@muteChat": {
         "type": "String",
         "placeholders": {}
     },
-    "scanQrCode": "סרוק קוד QR",
+    "scanQrCode": "סריקת קוד QR",
     "noPermission": "אין הרשאה",
     "@noPermission": {
         "type": "String",
@@ -1138,7 +1138,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "logInTo": "היכנס אל {homeserver}",
+    "logInTo": "התחברות אל {homeserver}",
     "@logInTo": {
         "type": "String",
         "placeholders": {
@@ -1147,7 +1147,7 @@
             }
         }
     },
-    "mention": "הזכיר",
+    "mention": "זיכרון",
     "@mention": {
         "type": "String",
         "placeholders": {}
@@ -1157,12 +1157,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "openCamera": "פתח מצלמה",
+    "openCamera": "פתיחת מצלמה",
     "@openCamera": {
         "type": "String",
         "placeholders": {}
     },
-    "notAnImage": "הקובץ אינו תמונה.",
+    "notAnImage": "זוהי לא קובץ תמונה.",
     "@hugContent": {
         "type": "String",
         "placeholders": {
@@ -2051,8 +2051,602 @@
         "placeholders": {}
     },
     "matrixId": "שם משתמש",
-    "changeAccountProvider": "החלף ספק חשבון",
+    "changeAccountProvider": "שינוי ספק החשבון",
     "@changeAccountProvider": {
         "description": "Label for the button to change the account provider (homeserver)."
-    }
+    },
+    "editImage": "עריכת תמונה",
+    "rotateLeft": "סיבוב שמאלה",
+    "rotateRight": "סיבוב ימינה",
+    "mirror": "הפיכה אופקית",
+    "save": "שמירה",
+    "draw": "ציור",
+    "undo": "ביטול",
+    "clear": "ניקוי",
+    "eraser": "מחיקה",
+    "crop": "גיזוז",
+    "remove": "הסרה",
+    "importNow": "ייבוא עכשיו",
+    "importEmojis": "ייבוא אמוג'י",
+    "importFromZipFile": "ייבוא מקובץ ‎.zip",
+    "exportEmotePack": "ייצוא חבילת אימוג'י כקובץ ‎.zip",
+    "replace": "החלפה",
+    "aboutHomeserver": "אודות {homeserver}",
+    "confirmMatrixId": "אשר/י את מזהה המטריקס שלך כדי למחוק את החשבון שלך.",
+    "supposedMxid": "היה צריך להיות {mxid}",
+    "commandHint_roomupgrade": "שדרוג החדר הזה לגרסת חדר חדשה",
+    "commandHint_googly": "הפיכת העיניים למתולות",
+    "commandHint_cuddle": "חיבוק",
+    "commandHint_hug": "חיבוק",
+    "googlyEyesContent": "{senderName} מעניק/ה לך עיניים מתולות",
+    "cuddleContent": "{senderName} מחבק/ת אותך",
+    "hugContent": "{senderName} מחבק/ת אותך",
+    "appLockDescription": "נעילת האפליקציה עם קוד PIN כשהיא לא בשימוש",
+    "discardEdits": "יש לך עריכות שלא נשמרו. האם ברצונך לוותר עליהן?",
+    "sendTypingNotifications": "שליחת התראות כתיבה",
+    "swipeRightToLeftToReply": "גרירה מימין לשמאל כדי להגיב",
+    "noMoreChatsFound": "לא נמצאו שיחות נוספות...",
+    "noChatsFoundHere": "אין שיחות כאן. התחל/י שיחה חדשה מהכפתורים למטה. ⤵️",
+    "unread": "לא נקרא",
+    "space": "מרחב",
+    "changedTheChatDescription": "{username} שינה/ה את תיאור השיחה",
+    "changedTheChatName": "{username} שינה/ה את שם השיחה",
+    "commandHint_markasdm": "סימון המזהה כחדר דואר ישיר",
+    "commandHint_markasgroup": "סימון כקבוצה",
+    "checkList": "רשימת בדיקה",
+    "countInvited": "{count} מוזמנים",
+    "createGroup": "יצירת קבוצה",
+    "chatPermissions": "הרשאות שיחה",
+    "emoteInvalid": "אימוג'י קצר אינו תקין!",
+    "emoteKeyboardNoRecents": "אימוג'י שנשמרו לאחרונה יופיעו כאן...",
+    "globalChatId": "מזהה שיחה גלובלי",
+    "accessAndVisibility": "גישה ונראות",
+    "accessAndVisibilityDescription": "מי יכול להצטרף לשיחה הזו, ואיך השיחה תוכל להימצא.",
+    "calls": "שיחות טלפון",
+    "customEmojisAndStickers": "אמוג'י ומדבקות מותאמים",
+    "customEmojisAndStickersBody": "הוסף או שיתף אמוג'י ומדבקות מותאמים שתוכל להשתמש בכל שיחה.",
+    "emoteShortcode": "אימוג'י קצר",
+    "enableEmotesGlobally": "הפעלת חבילת אימוג'י בכלל האפליקציה",
+    "chatDescription": "תיאור השיחה",
+    "chatDescriptionHasBeenChanged": "תיאור השיחה שונה",
+    "hideRedactedMessages": "הסתרת הודעות נמחקות",
+    "hideRedactedMessagesBody": "אם מישהו ימחק הודעה, היא לא תופיע בשיחה.",
+    "hideInvalidOrUnknownMessageFormats": "הסתרת פורמטי הודעה לא תקינים או לא ידועים",
+    "block": "חסימה",
+    "blockedUsers": "משתמשים חסומים",
+    "blockListDescription": "אפשר לחסום משתמשים שנראים לך מטרידים. לא תקבל הודעות או הזמנות ממשתמשים ברשימת החסימה שלך.",
+    "blockUsername": "חסימת משתמש",
+    "noChatDescriptionYet": "אין תיאור שיחה שנוצר.",
+    "tryAgain": "נסה שוב",
+    "invalidServerName": "שם שרת לא תקין",
+    "redactMessageDescription": "ההודעה תימחק לכל משתתפי השיחה. לא ניתן לשחזר.",
+    "optionalRedactReason": "(לא חובה) סיבה למחיקת ההודעה הזו...",
+    "dehydrate": "התנתקות ומחיקת המכשיר",
+    "dehydrateWarning": "לא ניתן לשחזר. ודא שהגיבוי נשמר במקום מאובטח.",
+    "hydrate": "שחזור מגיבוי",
+    "messagesStyle": "סגנון הודעות",
+    "noEmotesFound": "לא נמצאו אימוג'י. 😕",
+    "shareInviteLink": "שיתוף קישור הזמנה",
+    "ok": "אוקיי",
+    "passwordRecoverySettings": "הגדרות שחזור סיסמה",
+    "pleaseFollowInstructionsOnWeb": "עקוב אחר ההוראות בדפדפן ולחץ על הבא.",
+    "privacy": "פרטיות",
+    "publicRooms": "חדרים פומביים",
+    "reason": "סיבה",
+    "redactedBy": "נמחק על ידי {username}",
+    "redactedByBecause": "נמחק על ידי {username} - סיבה: \"{reason}\"",
+    "redactedAnEvent": "{username} נמחק אירוע",
+    "redactMessage": "מחיקת הודעה",
+    "reject": "דחייה",
+    "rejectedTheInvitation": "{username} דחה/ה את ההזמנה",
+    "removeAllOtherDevices": "הסרת כל המכשירים האחרים",
+    "unbanFromChat": "ביטול איסור מהשיחה",
+    "removeYourAvatar": "הסרת תמונתך",
+    "replaceRoomWithNewerVersion": "החלפת החדר בגרסה חדשה",
+    "reply": "תגובה",
+    "reportMessage": "דיווח על הודעה",
+    "roomHasBeenUpgraded": "החדר שודרג",
+    "sendingFilesDoNotExit": "שולח {count} קבצים... אל תעזוב!",
+    "roomVersion": "גרסת החדר",
+    "compressingVideo": "מכווץ סרטון...",
+    "saveFile": "שמירת קובץ",
+    "search": "חיפוש",
+    "security": "אבטחה",
+    "send": "שליחה",
+    "sendAMessage": "שליחת הודעה",
+    "sendAsText": "שליחה כטקסט",
+    "sendAudio": "שליחת קול",
+    "sendFile": "שליחת קובץ",
+    "sendImage": "שליחת תמונה",
+    "sendImages": "שליחת {count} תמונות",
+    "sendMessages": "שליחת הודעות",
+    "sendVideo": "שליחת סרטון",
+    "sentAFile": "📁 {username} שלח/ה קובץ",
+    "sentAnAudio": "🎤 {username} שלח/ה קובץ קול",
+    "sentAPicture": "🖼️ {username} שלח/ה תמונה",
+    "sentASticker": "😊 {username} שלח/ה מדבקת",
+    "sentAVideo": "🎥 {username} שלח/ה סרטון",
+    "sentCallInformations": "{senderName} שלח/ה פרטי שיחה",
+    "setAsCanonicalAlias": "הגדרה ככינוי קנוני",
+    "setChatDescription": "הגדרת תיאור השיחה",
+    "setStatus": "הגדרת סטטוס",
+    "settings": "הגדרות",
+    "share": "שיתוף",
+    "sharedTheLocation": "{username} שתף/ה את מיקומו/ה",
+    "shareLocation": "שיתוף מיקום",
+    "skip": "דילוג",
+    "sourceCode": "קוד מקור",
+    "spaceIsPublic": "המרחב הזה הוא פומבי",
+    "spaceName": "שם המרחב",
+    "startedACall": "{senderName} פתח/ה שיחה",
+    "status": "סטטוס",
+    "statusExampleMessage": "איך אתה מרגיש/ה היום",
+    "submit": "הגשה",
+    "synchronizingPleaseWait": "מסנכרן... אנא המתן.",
+    "synchronizingPleaseWaitCounter": "מסנכרן... ({percentage}%)",
+    "systemTheme": "מערכת",
+    "theyDontMatch": "לא תואמים",
+    "theyMatch": "תואמים",
+    "tooManyRequestsWarning": "הרבה יתר בקשות. אנא נסה שוב מאוחר יותר!",
+    "tryToSendAgain": "נסה לשלוח שוב",
+    "unbannedUser": "{username} בטל/ה את איסורו/ה של {targetName}",
+    "unblockDevice": "ביטול חסימת המכשיר",
+    "unknownDevice": "מכשיר לא ידוע",
+    "unknownEncryptionAlgorithm": "אלגוריתם הצפנה לא ידוע",
+    "unknownEvent": "אירוע לא ידוע '{type}'",
+    "unmuteChat": "ביטול השתקת השיחה",
+    "unpin": "ביטול סימון",
+    "userAndOthersAreTyping": "{username} ועוד {count} כותבים...",
+    "userAndUserAreTyping": "{username} ו-{username2} כותבים...",
+    "userIsTyping": "{username} כותב/ת...",
+    "userLeftTheChat": "🚪 {username} עזב/ה את השיחה",
+    "userSentUnknownEvent": "{username} שלח/ה אירוע {type}",
+    "unverified": "לא מאומת",
+    "verified": "מאומת",
+    "verifyStart": "התחלת אימות",
+    "verifySuccess": "התאמת אימות בוצעה!",
+    "verifyTitle": "אימות חשבון של משתמש אחר",
+    "videoCall": "שיחת וידאו",
+    "visibilityOfTheChatHistory": "נראות היסטוריית השיחה",
+    "visibleForAllParticipants": "נראה לכל המשתתפים",
+    "visibleForEveryone": "נראה לכולם",
+    "voiceMessage": "הודעת קול",
+    "waitingPartnerAcceptRequest": "ממתין: בן הזוג יקבל את הבקשה...",
+    "waitingPartnerEmoji": "ממתין: בן הזוג יקבל את האמוג'י...",
+    "waitingPartnerNumbers": "ממתין: בן הזוג יקבל את המספרים...",
+    "warning": "אזהרה!",
+    "weSentYouAnEmail": "שלחנו לך דוא\"ל",
+    "whoCanPerformWhichAction": "מי יכול לבצע איזו פעולה",
+    "whoIsAllowedToJoinThisGroup": "מי מורשה להצטרף לקבוצה הזו",
+    "whyDoYouWantToReportThis": "מדוע אתה רוצה לדווח על זה",
+    "withTheseAddressesRecoveryDescription": "עם הכתובות האלה תוכל לשחזר את הסיסמה שלך.",
+    "writeAMessage": "כתוב הודעה...",
+    "yes": "כן",
+    "you": "אתה",
+    "youAreNoLongerParticipatingInThisChat": "אינך משתתף/ת יותר בשיחה הזו",
+    "youHaveBeenBannedFromThisChat": "נאסרת/ה מהשיחה הזו",
+    "yourPublicKey": "המפתח הפומבי שלך",
+    "messageInfo": "פרטי ההודעה",
+    "time": "זמן",
+    "sender": "שולח",
+    "openGallery": "פתיחת גלריה",
+    "removeFromSpace": "הסרה מהמרחב",
+    "markAsRead": "סימון כנקרא",
+    "reportUser": "דיווח על משתמש",
+    "reactedWith": "{sender} הגיב/ה עם {reaction}",
+    "pinMessage": "סמנת הודעה בחדר",
+    "confirmEventUnpin": "האם אתה בטוח/ה שברצונך לבטל את סימון האירוע הזה?",
+    "emojis": "אמוג'י",
+    "placeCall": "ביצוע שיחה",
+    "voiceCall": "שיחת קול",
+    "unsupportedAndroidVersion": "גרסת אנדרואיד לא נתמכת",
+    "unsupportedAndroidVersionLong": "פונקציה זו דורשת גרסת אנדרואיד חדשה יותר. אנא בדוק עדכונים או תמיכת Lineage OS.",
+    "videoCallsBetaWarning": "שימו לב ששיחות וידאו הן ביטא כרגע. ייתכן שהן לא יעבדו כמו שהן צריכות או לא בכל הפלטפורמות.",
+    "experimentalVideoCalls": "שיחות וידאו",
+    "youRejectedTheInvitation": "דחת/ה את ההזמנה",
+    "youJoinedTheChat": "התממשקת/ה לשיחה",
+    "youAcceptedTheInvitation": "👍 קיבל/ה את ההזמנה",
+    "youBannedUser": "איסרת את {user}",
+    "youHaveWithdrawnTheInvitationFor": "בלעת/ה את ההזמנה של {user}",
+    "youInvitedBy": "📩 {user} הזמין/ה אותך",
+    "youInvitedUser": "📩 הזמנת את {user}",
+    "youKicked": "👞 גררת/ה את {user}",
+    "youKickedAndBanned": "🙅 גררת/ה ואסרת את {user}",
+    "youUnbannedUser": "ביטלת את איסור {user}",
+    "hasKnocked": "🚪 {user} מדפק/ת",
+    "usersMustKnock": "משתמשים חייבים לדפוק",
+    "noOneCanJoin": "אף אחד לא יכול להצטרף",
+    "knock": "דפוקה",
+    "users": "משתמשים",
+    "storeInAndroidKeystore": "שמירה במאגר המפתחות של אנדרואיד",
+    "storeInAppleKeyChain": "שמירה בסדרת המפתחות של אפל",
+    "storeSecurlyOnThisDevice": "שמירה מאובטחת במכשיר הזה",
+    "countFiles": "{count} קבצים",
+    "user": "משתמש",
+    "custom": "מותאם אישית",
+    "whyIsThisMessageEncrypted": "מדוע ההודעה הזו מוצפנת",
+    "noKeyForThisMessage": "זה יכול לקרות אם לא היית מחובר/ה לחשבון שלך במכשיר הזה כשההודעה נשלחה.\n\nזה יכול לקרות גם אם השולח חסם את המכשיר שלך או אם היה בעיה ברשת.\n\nהאם אתה יכול/ה לקרוא את ההודעה בסשן אחר? אם כן, אתה יכול/ה לפעול משם! עבור להגדרות > מכשירים וודא שהמכשירים שלך מאומתים. אם תפתח חדר חדש עם שני סשנים פעילים, המפתחות ישוחדו אוטומטית.\n\nאינך רוצה שאבדו לך המפתחות כשתתנתק או תחליף מכשיר? ודא שגיבוי השיחה מופעל בהגדרות שלך.",
+    "newSpace": "מרחב חדש",
+    "doNotShowAgain": "אל תראה שוב",
+    "wasDirectChatDisplayName": "שיחה ישירה (לשעבר- {oldDisplayName})",
+    "newSpaceDescription": "מרחבים מאפשרים לך לארגן את השיחות שלך וליצור קבוצות אישיות או קהילתיות.",
+    "encryptThisChat": "הצפנת השיחה הזו",
+    "disableEncryptionWarning": "מסיבות אבטחה, אינך יכול/ה לכבות את ההצפנה בשיחה שההצפנה מופעלת בה.",
+    "sorryThatsNotPossible": "מצטער... זה לא אפשרי",
+    "reopenChat": "פתיחת שיחה מחדש",
+    "noBackupWarning": "אזהרה! ללא גיבוי שיחות, ייתכן שתאבד גישה להודעות המוצפנות שלך. מומלץ להפעיל את גיבוי השיחות לפני התנתקות.",
+    "noOtherDevicesFound": "לא נמצאו מכשירים אחרים",
+    "fileIsTooBigForServer": "לא ניתן לשלוח! השרת תומך רק בצירופים עד {max}.",
+    "fileHasBeenSavedAt": "הקובץ נשמר ב-{path}",
+    "jumpToLastReadMessage": "קפיצה להודעה האחרונה שנקראה",
+    "readUpToHere": "נקרא עד כאן",
+    "jump": "קפיצה",
+    "openLinkInBrowser": "פתיחת הקישור בדפדפן",
+    "reportErrorDescription": "😭 סליחה. משהו השתבש. אם יש צורך, תוכל לדווח על שגיאה זו לפותחים.",
+    "report": "דיווח",
+    "setColorTheme": "הגדרת ערכת הצבעים:",
+    "invite": "הזמנה",
+    "inviteGroupChat": "📨 הזמנת שיחת קבוצה",
+    "invalidInput": "קלט לא תקין!",
+    "wrongPinEntered": "קוד PIN שגוי! נסה שוב בעוד {seconds}...",
+    "pleaseEnterANumber": "הזן מספר גדול מ-0",
+    "archiveRoomDescription": "השיחה תארכיון. משתמשים אחרים יראו שאתה עזבת את השיחה.",
+    "roomUpgradeDescription": "השיחה תיווצר מחדש בגרסת חדר חדשה. כל המשתתפים יראו שצריך להצטרף לשיחה החדשה. ניתן לקרוא עוד על גרסאות חדר ב-https://spec.matrix.org/latest/rooms/.",
+    "removeDevicesDescription": "אתה תתנתק/ה מהמכשיר הזה ולא תקבל הודעות נוספות.",
+    "banUserDescription": "המשתמש יאסר מהשיחה ולא יוכל להצטרף עד שיבטל את האיסור.",
+    "unbanUserDescription": "המשתמש יוכל להצטרף שוב לשיחה אם ינסה.",
+    "kickUserDescription": "המשתמש יגורר מהשיחה אך לא יאסר. בשיחה פומבית, המשתמש יוכל להצטרף שוב בכל עת.",
+    "makeAdminDescription": "אם תעשה אותו למנהל, לא תוכל להסיר אותו, שכן הרשאותיו יהיו שוות לשלך.",
+    "pushNotificationsNotAvailable": "התראות לא זמינות",
+    "learnMore": "למידע נוסף",
+    "yourGlobalUserIdIs": "מזהה המשתמש הגלובלי שלך הוא: ",
+    "noUsersFoundWithQuery": "סליחה, לא נמצאו משתמשים עבור '{query}'. אנא ודא שאין טעויות כתיב.",
+    "knocking": "מדפק/ת",
+    "chatCanBeDiscoveredViaSearchOnServer": "השיחה תוכל להימצא באמצעות חיפוש ב-{server}-שרת",
+    "searchChatsRooms": "חיפוש #שיחות, @משתמשים...",
+    "nothingFound": "לא נמצא כלום...",
+    "groupName": "שם הקבוצה",
+    "createGroupAndInviteUsers": "יצירת קבוצה והזמנת משתמשים",
+    "groupCanBeFoundViaSearch": "הקבוצה תוכל להימצא באמצעות חיפוש",
+    "wrongRecoveryKey": "סליחה... זה לא מפתח ההחלפה הנכון.",
+    "commandHint_sendraw": "שליחת json גולמי",
+    "databaseMigrationTitle": "בסיס הנתונים מומסגר",
+    "databaseMigrationBody": "אנא המתן. זה יכול לקחת קצת זמן.",
+    "leaveEmptyToClearStatus": "השאירו ריק כדי לנקות את הסטטוס שלך.",
+    "select": "בחירה",
+    "searchForUsers": "חיפוש @משתמשים...",
+    "pleaseEnterYourCurrentPassword": "הזן את הסיסמה הנוכחית שלך",
+    "newPassword": "סיסמה חדשה",
+    "pleaseChooseAStrongPassword": "בחר/י סיסמה חזקה",
+    "passwordsDoNotMatch": "הסיסמאות אינן תואמות",
+    "passwordIsWrong": "הסיסמה שנוצרה אינה נכונה",
+    "publicChatAddresses": "כתובות שיחה פומביות",
+    "createNewAddress": "יצירת כתובת חדשה",
+    "joinSpace": "הצטרפות למרחב",
+    "publicSpaces": "מרחבים פומביים",
+    "addChatOrSubSpace": "הוספת שיחה או מרחב-תת",
+    "thisDevice": "המכשיר הזה-",
+    "initAppError": "חלה שגיאה בהתחלת האפליקציה",
+    "searchIn": "חיפוש בשיחה \"{chat}\"...",
+    "searchMore": "חיפוש נוסף...",
+    "gallery": "גלריה",
+    "files": "קבצים",
+    "sessionLostBody": "הסשן שלך אבד. אנא דווח על שגיאה זו לפותחים ב-{url}. תוכן השגיאה: {error}",
+    "restoreSessionBody": "האפליקציה נסיון לשחזר את הסשן שלך מגיבוי. אנא דווח על שגיאה זו לפותחים ב-{url}. תוכן השגיאה: {error}",
+    "sendReadReceipts": "שליחת אישורי קריאה",
+    "sendTypingNotificationsDescription": "כשאתה כותב הודעה חדשה, משתתפים אחרים בשיחה יראו את זה.",
+    "sendReadReceiptsDescription": "כשאתה קורא הודעה, משתתפים אחרים בשיחה יראו את זה.",
+    "formattedMessages": "הודעות מפורמטיות",
+    "formattedMessagesDescription": "הצגת תוכן נוסף בהודעות, למשל טקסט מודגש בעזרת markdown.",
+    "verifyOtherUser": "🔐 אימות משתמש אחר",
+    "verifyOtherUserDescription": "כשאתה מאמת משתמש, אתה יכול להיות בטוח עם מי אתה מדבר. 💪\n\nכשתתחיל את האימות, אתה והמשתמש האחר תראו חלון קופץ באפליקציות שלכם. שם תראו כמה אמוג'י או מספרים שצריכים להתאים.\n\nהדרך הטובה ביותר לעשות זאת היא להיות קרובים זה לזה או לבצע שיחת וידאו. 👭",
+    "verifyOtherDevice": "🔐 אימות מכשיר אחר",
+    "verifyOtherDeviceDescription": "כשאתה מאמת מכשיר אחר, מכשירים אלה יכולים להחליף מפתחות, מה שמגביר את האבטחה שלך. 💪 כשתתחיל את האימות, חלון קופץ יופיע באפליקציות של שני המכשירים. שם תראו כמה אמוג'י או מספרים שצריכים להתאים. רעיון טוב לוודא שהמכשירים קרובים כשהאימות מתחיל. 🤳",
+    "acceptedKeyVerification": "{sender} קיבל/ה אימות מפתח",
+    "canceledKeyVerification": "{sender} ביטל/ה אימות מפתח",
+    "completedKeyVerification": "{sender} הושלם אימות המפתח",
+    "isReadyForKeyVerification": "{sender} מוכן/ה לאימות מפתח",
+    "requestedKeyVerification": "{sender} ביקש/ה אימות מפתח",
+    "startedKeyVerification": "{sender} התחיל/ה אימות מפתח",
+    "incomingMessages": "הודעות נכנסות",
+    "stickers": "מדבקות",
+    "discover": "גילוי",
+    "commandHint_ignore": "התעלמות מהמזהה שצוין",
+    "commandHint_unignore": "ביטול התעלמות מהמזהה שצוין",
+    "unreadChatsInApp": "{appname}- {unread} שיחות שלא נקראו",
+    "noDatabaseEncryption": "הצפנת בסיס נתונים אינה נתמכת בפלטפורמה הזו",
+    "thereAreCountUsersBlocked": "יש {count} חסומים כרגע.",
+    "goToSpace": "עבור למרחב: {space}",
+    "markAsUnread": "סימון כלא נקרא",
+    "userLevel": "{level} - משתמש",
+    "moderatorLevel": "{level} - מנהל/ת",
+    "adminLevel": "{level} - מנהל/ת שיחה",
+    "changeGeneralChatSettings": "שינוי הגדרות השיחה הכלליות",
+    "inviteOtherUsers": "הזמנת משתמשים אחרים לשיחה הזו",
+    "changeTheChatPermissions": "שינוי הרשאות השיחה",
+    "changeTheVisibilityOfChatHistory": "שינוי נראות היסטוריית השיחה",
+    "changeTheCanonicalRoomAlias": "שינוי הכינוי הקנוני של השיחה",
+    "sendRoomNotifications": "שליחת התראות @room",
+    "changeTheDescriptionOfTheGroup": "שינוי תיאור הקבוצה",
+    "chatPermissionsDescription": "בחר את רמת הכוח הנדרשת לפעולות מסוימות בשיחה הזו. רמות כוח 0, 50, 100 מוגדרות בדרך כלל למשתמשים, מנהלים ומנהלי שיחה, אך כל רמה יכולה להיות כל דבר.",
+    "updateInstalled": "🎉 עדכון {version} הותקן!",
+    "changelog": "יומן שינויים",
+    "sendCanceled": "השליחה בוטלה",
+    "loginWithMatrixId": "התחברות עם BitJarvis-ID",
+    "doesNotSeemToBeAValidHomeserver": "זה לא נראה כמו שרת בית תקין. האם ה-URL נכון?",
+    "calculatingFileSize": "מחשבת גודל הקובץ...",
+    "oneOfYourDevicesIsNotVerified": "אחד מהמכשירים שלך לא מאומת",
+    "noticeChatBackupDeviceVerification": "הערה: כאשר חברת את כל המכשירים שלך עם גיבוי שיחות, הם יימחו אוטומטית.",
+    "continueText": "המשך",
+    "blur": "חיזוק-",
+    "opacity": "שקיפות-",
+    "setWallpaper": "הגדרת רקע",
+    "manageAccount": "ניהול חשבון",
+    "noContactInformationProvided": "השרת לא סיפק פרטי קשר תקינים",
+    "contactServerAdmin": "צור קשר עם מנהל השרת",
+    "contactServerSecurity": "צור קשר עם אבטחת השרת",
+    "supportPage": "עמוד תמיכה",
+    "serverInformation": "פרטי שרת-",
+    "name": "שם",
+    "version": "גרסה",
+    "website": "אתר",
+    "compress": "דחיסה",
+    "boldText": "טקסט מודגש",
+    "italicText": "טקסט מקווקו",
+    "strikeThrough": "טקסט מצומצם",
+    "pleaseFillOut": "אנא מלא/י",
+    "invalidUrl": "Url לא תקין",
+    "addLink": "הוספת קישור",
+    "unableToJoinChat": "לא ניתן להצטרף לשיחה. ייתכן שההזמנה פגה.",
+    "previous": "קודם",
+    "otherPartyNotLoggedIn": "הצד השני לא מחובר כרגע ולכן לא מקבל הודעות!",
+    "appWantsToUseForLogin": "התחברות עם '{server}'",
+    "appWantsToUseForLoginDescription": "אתה נותן לאפליקציה ולאתר רשות לשתף את הנתונים שלך.",
+    "open": "פתיחה",
+    "waitingForServer": "ממתין לשרת...",
+    "newChatRequest": "📩 בקשת שיחה חדשה",
+    "contentNotificationSettings": "הגדרות התראות תוכן",
+    "generalNotificationSettings": "הגדרות התראות כלליות",
+    "roomNotificationSettings": "הגדרות התראות חדר",
+    "userSpecificNotificationSettings": "הגדרות התראות למשתמס ספציפי",
+    "otherNotificationSettings": "הגדרות התראות אחרות",
+    "notificationRuleContainsUserName": "מכיל שם משתמש",
+    "notificationRuleContainsUserNameDescription": "שליחת התראה למשתמש כשההודעה מכילה את שם המשתמש.",
+    "notificationRuleMaster": "כיבוי כל ההתראות",
+    "notificationRuleMasterDescription": "זה מתנגד לכללים אחרים וכובע את כל ההתראות.",
+    "notificationRuleSuppressNotices": "הסתרת הודעות אוטומטיות",
+    "notificationRuleSuppressNoticesDescription": "הסתרת התראות מלקוחות אוטומטיים כמו בוטים.",
+    "notificationRuleInviteForMe": "הזמנה אליי",
+    "notificationRuleInviteForMeDescription": "שליחת התראה כשהמשתמש מוזמן לחדר.",
+    "notificationRuleMemberEvent": "אירוע חבר",
+    "notificationRuleMemberEventDescription": "הסתרת התראות מאירועי חברים.",
+    "notificationRuleIsUserMention": "זיכרון משתמש",
+    "notificationRuleIsUserMentionDescription": "שליחת התראה כשהמשתמש מזוכר ישירות בהודעה.",
+    "notificationRuleContainsDisplayName": "מכיל שם תצוגה",
+    "notificationRuleContainsDisplayNameDescription": "שליחת התראה כשההודעה מכילה את שם התצוגה של המשתמש.",
+    "notificationRuleIsRoomMention": "זיכרון חדר",
+    "notificationRuleIsRoomMentionDescription": "שליחת התראה כשיש זיכרון חדר בהודעה.",
+    "notificationRuleRoomnotif": "התראת חדר",
+    "notificationRuleRoomnotifDescription": "שליחת התראה כשההודעה מכילה '@room'.",
+    "notificationRuleTombstone": "לוחית קבר",
+    "notificationRuleTombstoneDescription": "שליחת התראה על הודעת סיום החדר.",
+    "notificationRuleReaction": "תגובה",
+    "notificationRuleReactionDescription": "הסתרת התראות מתגובות.",
+    "notificationRuleRoomServerAcl": "ACL של שרת החדר",
+    "notificationRuleRoomServerAclDescription": "הסתרת התראות מאירועי ACL גישה לשרת החדר.",
+    "notificationRuleSuppressEdits": "הסתרת עריכות",
+    "notificationRuleSuppressEditsDescription": "הסתרת התראות מהודעות שנערכו.",
+    "notificationRuleCall": "שיחה",
+    "notificationRuleCallDescription": "שליחת התראה על שיחות.",
+    "notificationRuleEncryptedRoomOneToOne": "חדר מוצפן אחד-על-אחד",
+    "notificationRuleEncryptedRoomOneToOneDescription": "שליחת התראה על הודעות בחדרים מוצפנים אחד-על-אחד.",
+    "notificationRuleRoomOneToOne": "חדר אחד-על-אחד",
+    "notificationRuleRoomOneToOneDescription": "שליחת התראה על הודעות בחדרים אחד-על-אחד.",
+    "notificationRuleMessage": "הודעה",
+    "notificationRuleMessageDescription": "שליחת התראה על כל הודעה.",
+    "notificationRuleEncrypted": "מוצפן",
+    "notificationRuleEncryptedDescription": "שליחת התראה על הודעות בחדרים מוצפנים.",
+    "notificationRuleJitsi": "Jitsi",
+    "notificationRuleJitsiDescription": "שליחת התראה על אירוע Jitsi-widget.",
+    "notificationRuleServerAcl": "הסתרת אירועי ACL שרת",
+    "notificationRuleServerAclDescription": "הסתרת התראות מאירועי ACL שרת.",
+    "unknownPushRule": "כלל push לא ידוע '{rule}'",
+    "sentVoiceMessage": "🎙️ {duration} - הודעת קול מ-{sender}",
+    "deletePushRuleCanNotBeUndone": "מחיקת הגדרת ההתראה הזו לא ניתנת לשחזור.",
+    "more": "עוד",
+    "shareKeysWith": "שיתוף מפתחות עם...",
+    "shareKeysWithDescription": "איזה מכשירים אתה רוצה שהם יוכלו לקרוא את ההודעות המוצפנות שלך בשיחות מוצפנות?",
+    "allDevices": "כל המכשירים",
+    "crossVerifiedDevicesIfEnabled": "מכשירים מאומתים ב-cross (אם מופעל)",
+    "crossVerifiedDevices": "מכשירים מאומתים ב-cross",
+    "verifiedDevicesOnly": "מכשירים מאומתים בלבד",
+    "takeAPhoto": "לצטת תמונה",
+    "recordAVideo": "להקליט סרטון",
+    "optionalMessage": "(לא חובה) הודעה...",
+    "notSupportedOnThisDevice": "לא נתמך במכשיר הזה",
+    "enterNewChat": "מעבר לשיחה חדשה",
+    "approve": "אישור",
+    "youHaveKnocked": "דפקת/ה",
+    "pleaseWaitUntilInvited": "אנא המתינו עד שמישהו בחדר יזמין אותך.",
+    "commandHint_logout": "התנתקות מהמכשיר הנוכחי שלך",
+    "commandHint_logoutall": "התנתקות מכל המכשירים הפעילים",
+    "displayNavigationRail": "הצגת מסילת ניווט במובייל",
+    "customReaction": "תגובה מותאמת אישית",
+    "moreEvents": "אירועים נוספים",
+    "showMore": "הצג עוד",
+    "showLess": "הצג פחות",
+    "declineInvitation": "דחיית ההזמנה",
+    "noMessagesYet": "אין עדיין הודעות",
+    "longPressToRecordVoiceMessage": "לחץ והחזק כדי להקליט הודעת קול.",
+    "pause": "השהיה",
+    "resume": "המשך",
+    "removeFromSpaceDescription": "השיחה תוסר מהמרחב, אך עדיין תישאר גלויה ברשימת השיחות שלך.",
+    "countChats": "{chats} שיחות",
+    "spaceMemberOf": "חבר/ה של {spaces} מרחבים",
+    "spaceMemberOfCanKnock": "חברי {spaces} מרחבים יכולים לדפוק",
+    "startPoll": "התחלת סקר",
+    "endPoll": "סיום סקר",
+    "answersVisible": "התשובות גלויות",
+    "pollQuestion": "שאלת סקר",
+    "answerOption": "אפשרות תשובה",
+    "addAnswerOption": "הוספת אפשרות תשובה",
+    "allowMultipleAnswers": "אישור תשובות מרובות",
+    "pollHasBeenEnded": "הסקר הסתיים",
+    "countVotes": "{count, plural, one{1 קול} other{{count} קולות}}",
+    "answersWillBeVisibleWhenPollHasEnded": "התשובות יהפכו לגלויות כשהסקר יסתיים",
+    "replyInThread": "תגובה בשלשלאית",
+    "countReplies": "{count, plural, one{1 תגובה} other{{count} תגובות}}",
+    "thread": "שלשלאית",
+    "backToMainChat": "חזרה לשיחה הראשית",
+    "saveChanges": "שמירת השינויים",
+    "createSticker": "יצירת מדבקת או אמוג'י",
+    "useAsSticker": "שימוש כמדבקת",
+    "useAsEmoji": "שימוש כאמוג'י",
+    "stickerPackNameAlreadyExists": "שם חבילת המדבקות כבר קיים",
+    "newStickerPack": "חבילת מדבקות חדשה",
+    "stickerPackName": "שם חבילת המדבקות",
+    "attribution": "קרדיט",
+    "skipChatBackup": "דילוג על גיבוי שיחות",
+    "skipChatBackupWarning": "האם אתה בטוח/ה? ללא גיבוי שיחות, ייתכן שתאבד גישה להודעות שלך כשתחליף מכשיר.",
+    "noMoreResultsFound": "לא נמצאו תוצאות נוספות",
+    "chatSearchedUntil": "השיחה נחפשה עד {time}",
+    "federationBaseUrl": "Federation Base URL",
+    "clientWellKnownInformation": "Client-Well-Known Information:",
+    "baseUrl": "Base URL",
+    "identityServer": "Identity Server:",
+    "versionWithNumber": "גרסה: {version}",
+    "logs": "יומן אירועים",
+    "advancedConfigs": "הגדרות מתקדמות",
+    "advancedConfigurations": "הגדרות מתקדמות",
+    "signIn": "התחברות",
+    "createNewAccount": "יצירת חשבון חדש",
+    "signUpGreeting": "Bit Jarvis הוא משותף! בחר את השרת שבו תרצה ליצור את החשבון שלך ונחיל את זה!",
+    "signInGreeting": "יש לך כבר חשבון ב-Matrix? ברוכים הבאים! בחר את שרת הבית שלך והתחבר.",
+    "theProcessWasCanceled": "התהליך בוטל.",
+    "join": "הצטרפות",
+    "searchOrEnterHomeserverAddress": "חיפוש או הזנת כתובת שרת הבית",
+    "setPowerLevel": "הגדרת רמת כוח",
+    "makeModerator": "הפיכה למנהל/ת",
+    "makeAdmin": "הפיכה למנהל/ת שיחה",
+    "removeModeratorRights": "הסרת הרשאות מנהל/ת",
+    "removeAdminRights": "הסרת הרשאות מנהל/ת שיחה",
+    "powerLevel": "רמת כוח",
+    "setPowerLevelDescription": "רמת הכוח קובעת מה חבר יכול לעשות בחדר הזה, בדרך כלל בין 0 ל-100.",
+    "owner": "בעלים",
+    "mute": "השתקה",
+    "createNewChat": "יצירת שיחה חדשה",
+    "reset": "איפוס",
+    "supportFluffyChat": "תמיכה ב-Bit Jarvis",
+    "support": "תמיכה",
+    "setLowPriority": "הגדרת עדיפות נמוכה",
+    "unsetLowPriority": "ביטול עדיפות נמוכה",
+    "playSoundOnNotification": "ניגון צליל בהתראה",
+    "addTag": "הוספת תג",
+    "removeTag": "הסרת תג",
+    "tagName": "שם תג",
+    "createNewTag": "יצירת תג חדש",
+    "hideRoomsInSpaces": "הסתרת חדרים במרחבים",
+    "possibleByYou": "השחרור הזה אפשרי רק בזכות התמיכה שלך. Bit Jarvis נשאר חינמי, בקוד פתוח, ומופעל לחלוטין על ידי הקהילה.",
+    "showThumbnailsInTimeline": "הצגת תמונות ממוזערות של תמונות וסרטונים ב-ציר הזמן",
+    "appSubtitle": "מוצפן קצה-לקצה, משותף",
+    "appDescription": "השיחות שלך ניתנות לקריאה רק על ידך, בלי עיניים אחרות.",
+    "interactiveVerification": "אימות אינטראקטיבי",
+    "interactiveVerificationDescription": "אם אתם קרובים זה לזה או מתקשרים בערוץ מאובטח, ניתן לאמת את כל המכשירים בבת אחת על ידי השוואת מספרי אבטחה או אמוג'י.",
+    "countUnverifiedDevices": "יש {count} מכשירים לא מאומתים בשיחה.",
+    "encryptedMessage": "הודעה מוצפנת",
+    "unencryptedMessage": "הודעה לא מוצפנת",
+    "messageCanOnlyBeReadByUser": "ההודעה שלך מוצפנת קצה-לקצה וניתנת לקריאה רק על ידי המשתמש הזה:",
+    "messageCanOnlyBeReadByUsers": "ההודעה שלך מוצפנת קצה-לקצה וניתנת לקריאה רק על ידי המשתמשים האלה:",
+    "publicKey": "מפתח פומבי: {key}",
+    "deviceIdentityKey": "מפתח זהות המכשיר",
+    "restoreBootstrapEmptyDevicesDescription": "אנא הזן/י את מילת הסיסמה או מפתח ההחלפה כדי לאמת את המכשיר ולאפשר גישה לגיבוי ההודעות המוצפנות שלך.",
+    "restoreBootstrapDevicesDescription": "אנא בחר/י אחד מהמכשירים האחרים שלך כדי לאמת את הסשן הזה:",
+    "resetAccount": "איפוס חשבון",
+    "restoreCryptoIdentity": "שחזור זהות קריפטו",
+    "resetCryptoIdentity": "איפוס זהות קריפטו",
+    "setUpCryptoIdentity": "הגדרת זהות קריפטו",
+    "waitingForKeys": "ממתין למפתחות... ודא שהמכשיר האחר פעיל.",
+    "noKeysTransmitted": "לא שולחו מפתחות. אנא נסה שוב.",
+    "unlock": "פתיחת נעילה",
+    "openFile": "פתיחת קובץ",
+    "resetAccountWarning": "כשאתה מאפס את החשבון שלך, אתה מאבד לצמיתות את הגישה להודעות הישנות שלך. כל המכשירים הנוכחיים שלך צריכים להיות מאומתים מחדש. בצע פעולה זו רק אם אין לך מכשיר אחר שיכול לאמת את הסשן שלך ואבדת את מפתח ההחלפה ומילת הסיסמה שלך!",
+    "newPassphraseDescription": "Bit Jarvis משתמש בהצפנה קצה-לקצה. בחר/י מילת סיסמה חזקה כדי להגן על זהות הקריפטו שלך ועל גיבוי ההודעות המוצפנות שלך מפני גניבה.",
+    "newPassphrase": "מילת סיסמה חדשה",
+    "repeatPassphrase": "חזרה על מילת הסיסמה",
+    "passphrasesMatch": "מילות הסיסמה תואמות",
+    "passphraseLengthRequirement": "לא קצר מ-12 תווים.",
+    "passphraseUpperAndLowerCaseRequirement": "מכיל אותיות גדולות וקטנות.",
+    "passphraseSpecialCharactersRequirement": "מכיל תווים מיוחדים.",
+    "passphraseNumberRequirement": "מכיל מספר אחד.",
+    "storeRecoveryKeyDescription": "אנא רשום/י את מפתח ההחלפה כדי שתוכל/י לשחזר את ההודעות המוצפנות שלך ואת זהות הקריפטו שלך.",
+    "saveAsFile": "שמירה כקובץ",
+    "youAreReadyToStart": "אתה מוכן/ה להתחיל!",
+    "noUserKeyFound": "לא נמצא מפתח משתמש",
+    "knownSince": "ידוע מאז: {date}",
+    "unsignedDevice": "מכשיר לא חתום",
+    "signedDevice": "מכשיר חתום",
+    "noCurve25519KeyFound": "לא נמצא מפתח curve25519",
+    "messageNotDecryptable": "לא ניתן לפענח את ההודעה",
+    "today": "היום",
+    "sending": "שולח",
+    "generatingThumbnail": "יוצר תמונה ממוזערת",
+    "encrypting": "מצפן",
+    "uploading": "עולה",
+    "edited": "(נערך)",
+    "couldNotBeSent": "לא ניתן היה לשלוח",
+    "yesterday": "אתמול",
+    "resetRecoveryKey": "איפוס מפתח ההחלפה",
+    "pleaseEnter6Digits": "אנא הזן/י 6 ספרות כדי להפעיל נעילת אפליקציה.",
+    "disableAppLock": "כיבוי נעילת אפליקציה",
+    "disableAppLockAreYouSure": "האם אתה בטוח/ה שברצונך לכבות את נעילת האפליקציה?",
+    "enableBiometrics": "הפעלת אימות ביומטרי",
+    "disableBiometrics": "כיבוי אימות ביומטרי",
+    "biometricsDescription": "עם אימות ביומטרי, תוכל/ה לפתוח את האפליקציה עם הפנים או טביעת האצבע שלך. הפונקציות תלויות במכשיר שלך.",
+    "useAppLock": "שימוש בנעילת אפליקציה",
+    "unlockWithBiometrics": "פתיחת נעילה עם ביומטריה",
+    "resetPin": "איפוס קוד PIN",
+    "forwardCountMessages": "להעביר {count, plural, one{1 הודעה} other{{count} הודעות}}?",
+    "loadingMessages": "טוען הודעות...",
+    "buildDoesNotSupportFirebase": "בנייה זו אינה תומכת ב-firebase cloud messaging.",
+    "unableToRegisterDeviceForFirebase": "לא ניתן להרשית את המכשיר ל-firebase cloud messaging.",
+    "unifiedPushDistributors": "מחלקי Unified Push-",
+    "doubleTapToReact": "לחיצה כפולה כדי להגיב",
+    "doubleTapToReactDescription": "לחץ כפול על הודעה כדי להגיב במקום לבחור בטקסט",
+    "doubleTapReaction": "תגובה ללחיצה כפולה",
+    "jarvis": "Jarvis",
+    "translateMessage": "תרגום",
+    "translating": "מתרגם...",
+    "translationError": "שגיאת תרגום",
+    "translationNotConfigured": "אין תרגום מוגדר. עבור להגדרות > שיחה כדי להגדיר ספק תרגום.",
+    "translationSettings": "תרגום",
+    "translationProvider": "ספק תרגום",
+    "translationApiKey": "API Key",
+    "translationTargetLanguage": "תרגום ל-",
+    "translatedFrom": "מתורגם מ-{language}",
+    "hideTranslation": "הסתרת תרגום",
+    "translationProviderOff": "כבוי",
+    "translationNotConfiguredShort": "לא מוגדר",
+    "translationApiKeyHint": "הזן את מפתח ה-API שלך",
+    "translationSettingsDescription": "תרגום הודעות לשפה שלך לפי הצורך.",
+    "translationLanguageAuto": "עקב אחרי שפת המערכת ({language})",
+    "authErrorInvalidCredentials": "שם המשתמש או הסיסמה אינם נכונים. אנא נסה שוב.",
+    "authErrorUsernameTaken": "שם המשתמש הזה כבר נלקח. נסה אחר.",
+    "authErrorInvalidUsername": "שמות משתמשים יכולים להכיל רק אותיות קטנות, מספרים ו-‎_ - . =",
+    "authErrorWeakPassword": "הסיסמה חלשה מדי. אנא עקוב אחר הדרישות מטה.",
+    "authErrorRateLimited": "הרבה יתר נסיונות. נסה שוב בעוד {seconds}s.",
+    "authErrorNetwork": "לא ניתן לחבר לשרת. בדוק את החיבור שלך ונסה שוב.",
+    "authErrorTls": "החיבור המאובטח נכשל. בדוק את זמן המערכת שלך ונסה שוב.",
+    "authErrorServerUnavailable": "השרת לא זמין כרגע. נסה שוב מאוחר יותר.",
+    "authErrorRegistrationDisabled": "הרשמה כבויה בשרת הזה. צור קשר עם המנהל שלך.",
+    "authErrorCaptchaRequired": "השרת דורש CAPTCHA, שלא נתמך כרגע.",
+    "authErrorUnknown": "משהו השתבש. אנא נסה שוב.",
+    "authErrorRetry": "נסה שוב",
+    "authErrorDetails": "פרטים",
+    "authErrorCopyDetails": "העתקת פרטי השגיאה",
+    "authErrorCopied": "הועתק",
+    "authErrorGoToLogin": "מעבר להתחברות",
+    "authRegisterSuccess": "החשבון נוצר. מתחבר…",
+    "authUsernameRuleHint": "אותיות קטנות, מספרים ו-‎_ - . =",
+    "authPasswordRuleLength": "לא קצר מ-8 תווים",
+    "authPasswordRuleMixed": "מכיל אותיות ומספרים"
 }
