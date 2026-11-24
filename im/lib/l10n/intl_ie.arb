@@ -1,35 +1,35 @@
 {
-    "group": "Gruppe",
+    "group": "Grupo",
     "@group": {
         "type": "String",
         "placeholders": {}
     },
-    "close": "Cluder",
+    "close": "Femar",
     "@close": {
         "type": "String",
         "placeholders": {}
     },
-    "admin": "Administrator",
+    "admin": "Admin",
     "@admin": {
         "type": "String",
         "placeholders": {}
     },
-    "chats": "Conversationes",
+    "chats": "Chati",
     "@chats": {
         "type": "String",
         "placeholders": {}
     },
-    "copiedToClipboard": "Copiat al Paperiere",
+    "copiedToClipboard": "Kopiita al portotabulo",
     "@copiedToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "copyToClipboard": "Copiar al Paperiere",
+    "copyToClipboard": "Kopiar al portotabulo",
     "@copyToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "countParticipants": "{count} participantes",
+    "countParticipants": "{count, plural, one{1 partoprenanto} other{{count} partoprenanti}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -38,12 +38,12 @@
             }
         }
     },
-    "createNewSpace": "Crear un spacie",
+    "createNewSpace": "Nova espaco",
     "@createNewSpace": {
         "type": "String",
         "placeholders": {}
     },
-    "currentlyActive": "Activ actualmen",
+    "currentlyActive": "Nun aktivigita",
     "@currentlyActive": {
         "type": "String",
         "placeholders": {}
@@ -60,42 +60,42 @@
             }
         }
     },
-    "deleteAccount": "Destructer li conto",
+    "deleteAccount": "Deletar la konto",
     "@deleteAccount": {
         "type": "String",
         "placeholders": {}
     },
-    "deleteMessage": "Remover li missage",
+    "deleteMessage": "Deletar la mesajo",
     "@deleteMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "editBlockedServers": "Modificar blocat servitores",
+    "editBlockedServers": "Modifyar la blokata servili",
     "@editBlockedServers": {
         "type": "String",
         "placeholders": {}
     },
-    "fontSize": "Dimension de fonde",
+    "fontSize": "Tiparo-grande",
     "@fontSize": {
         "type": "String",
         "placeholders": {}
     },
-    "fromJoining": "Pro adhesion",
+    "fromJoining": "De la entro",
     "@fromJoining": {
         "type": "String",
         "placeholders": {}
     },
-    "fromTheInvitation": "Pro invitation",
+    "fromTheInvitation": "De la invito",
     "@fromTheInvitation": {
         "type": "String",
         "placeholders": {}
     },
-    "groupIsPublic": "Gruppe es public",
+    "groupIsPublic": "Ca grupo esas publica",
     "@groupIsPublic": {
         "type": "String",
         "placeholders": {}
     },
-    "help": "Auxilie",
+    "help": "Helpo",
     "@help": {
         "type": "String",
         "placeholders": {}
@@ -110,32 +110,32 @@
         "type": "String",
         "placeholders": {}
     },
-    "invitedUsersOnly": "Solmen invitat usatores",
+    "invitedUsersOnly": "Nur invitita usaturbi",
     "@invitedUsersOnly": {
         "type": "String",
         "placeholders": {}
     },
-    "login": "Aperter li session",
+    "login": "Identigar",
     "@login": {
         "type": "String",
         "placeholders": {}
     },
-    "isTyping": "tippa…",
+    "isTyping": "skribas",
     "@isTyping": {
         "type": "String",
         "placeholders": {}
     },
-    "joinRoom": "Adherer al chambre",
+    "joinRoom": "Entrar a la chamo",
     "@joinRoom": {
         "type": "String",
         "placeholders": {}
     },
-    "loadMore": "Cargar plu…",
+    "loadMore": "Charjar pluse...",
     "@loadMore": {
         "type": "String",
         "placeholders": {}
     },
-    "lastActiveAgo": "Ultim activité: {localizedTimeShort}",
+    "lastActiveAgo": "Lasta aktiva: {localizedTimeShort}",
     "@lastActiveAgo": {
         "type": "String",
         "placeholders": {
@@ -144,17 +144,17 @@
             }
         }
     },
-    "mention": "Mentionar",
+    "mention": "Menconar",
     "@mention": {
         "type": "String",
         "placeholders": {}
     },
-    "next": "Sequent",
+    "next": "Sequante",
     "@next": {
         "type": "String",
         "placeholders": {}
     },
-    "no": "No",
+    "no": "Ne",
     "@no": {
         "type": "String",
         "placeholders": {}
@@ -164,97 +164,97 @@
         "type": "String",
         "placeholders": {}
     },
-    "muteChat": "Assurdar li conversation",
+    "muteChat": "Mutigar la chat",
     "@muteChat": {
         "type": "String",
         "placeholders": {}
     },
-    "newChat": "Crear un conversation",
+    "newChat": "Nova chat",
     "@newChat": {
         "type": "String",
         "placeholders": {}
     },
-    "newVerificationRequest": "Nov demanda de verification!",
+    "newVerificationRequest": "Nova verifiko-petaro!",
     "@newVerificationRequest": {
         "type": "String",
         "placeholders": {}
     },
-    "scanQrCode": "Scannar un code QR",
-    "noRoomsFound": "Null chambres trovat…",
+    "scanQrCode": "Skanar la QR-kodo",
+    "noRoomsFound": "Nul chami trovati...",
     "@noRoomsFound": {
         "type": "String",
         "placeholders": {}
     },
-    "openInMaps": "Aperter in mappas",
+    "openInMaps": "Aprenar en Mapo",
     "@openInMaps": {
         "type": "String",
         "placeholders": {}
     },
-    "password": "Contrasigne",
+    "password": "Pasavorto",
     "@password": {
         "type": "String",
         "placeholders": {}
     },
-    "passwordForgotten": "Li contrasigne esset obliviat",
+    "passwordForgotten": "Pasavorto forgotita",
     "@passwordForgotten": {
         "type": "String",
         "placeholders": {}
     },
-    "passwordRecovery": "Reganiar li contrasigne",
+    "passwordRecovery": "Pasavorto-rikuper",
     "@passwordRecovery": {
         "type": "String",
         "placeholders": {}
     },
-    "redactMessage": "Redacter li missage",
+    "redactMessage": "Redaktar la mesajo",
     "@redactMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "saveFile": "Gardar li file",
+    "saveFile": "Savar la dosiero",
     "@saveFile": {
         "type": "String",
         "placeholders": {}
     },
-    "sendMessages": "Inviar missages",
+    "sendMessages": "Sendar mesaji",
     "@sendMessages": {
         "type": "String",
         "placeholders": {}
     },
-    "sendVideo": "Inviar video",
+    "sendVideo": "Sendar video",
     "@sendVideo": {
         "type": "String",
         "placeholders": {}
     },
-    "shareLocation": "Partir un localisation",
+    "shareLocation": "Partager la lokato",
     "@shareLocation": {
         "type": "String",
         "placeholders": {}
     },
-    "spaceName": "Nómine de spacie",
+    "spaceName": "Espaco-nomo",
     "@spaceName": {
         "type": "String",
         "placeholders": {}
     },
-    "unblockDevice": "Deblocar li aparate",
+    "unblockDevice": "Debendar la aparato",
     "@unblockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "unknownDevice": "Ínconosset aparate",
+    "unknownDevice": "Ne-kanata aparato",
     "@unknownDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "voiceMessage": "Voce-missage",
+    "voiceMessage": "Voc-mesajo",
     "@voiceMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "messageInfo": "Information pri li missage",
-    "openGallery": "Aperter li galerie",
-    "reportUser": "Raportar li usator",
-    "voiceCall": "Telefonada",
-    "countFiles": "{count} files",
+    "messageInfo": "Mesajo-informaco",
+    "openGallery": "Aprenar la galorio",
+    "reportUser": "Raportar la usaturo",
+    "voiceCall": "Voc-voco",
+    "countFiles": "{count} dosiieri",
     "@countFiles": {
         "placeholders": {
             "count": {
@@ -267,123 +267,123 @@
         "type": "String",
         "placeholders": {}
     },
-    "create": "Crear",
+    "create": "Krear",
     "@create": {
         "type": "String",
         "placeholders": {}
     },
-    "copy": "Copiar",
+    "copy": "Kopiar",
     "@copy": {
         "type": "String",
         "placeholders": {}
     },
-    "darkTheme": "Obscur",
+    "darkTheme": "Obskura",
     "@darkTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "messages": "Missages",
+    "messages": "Mesaji",
     "@messages": {
         "type": "String",
         "placeholders": {}
     },
-    "remove": "Remover",
+    "remove": "Removar",
     "@remove": {
         "type": "String",
         "placeholders": {}
     },
-    "notifications": "Notificationes",
+    "notifications": "Notifikadi",
     "@notifications": {
         "type": "String",
         "placeholders": {}
     },
-    "reply": "Responder",
+    "reply": "Respondar",
     "@reply": {
         "type": "String",
         "placeholders": {}
     },
-    "delete": "Remover",
+    "delete": "Deletar",
     "@delete": {
         "type": "String",
         "placeholders": {}
     },
-    "search": "Sercha",
+    "search": "Sercar",
     "@search": {
         "type": "String",
         "placeholders": {}
     },
-    "devices": "Aparates",
+    "devices": "Aparati",
     "@devices": {
         "type": "String",
         "placeholders": {}
     },
-    "lightTheme": "Lucid",
+    "lightTheme": "Lumina",
     "@lightTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "edit": "Redacter",
+    "edit": "Modifyar",
     "@edit": {
         "type": "String",
         "placeholders": {}
     },
-    "security": "Securitá",
+    "security": "Sekureso",
     "@security": {
         "type": "String",
         "placeholders": {}
     },
-    "settings": "Parametres",
+    "settings": "Regulari",
     "@settings": {
         "type": "String",
         "placeholders": {}
     },
-    "share": "Partir",
+    "share": "Partager",
     "@share": {
         "type": "String",
         "placeholders": {}
     },
-    "systemTheme": "Del sistema",
+    "systemTheme": "Sistemo",
     "@systemTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "submit": "Inviar",
+    "submit": "Submitar",
     "@submit": {
         "type": "String",
         "placeholders": {}
     },
-    "unpin": "Defixar",
+    "unpin": "Defiksar",
     "@unpin": {
         "type": "String",
         "placeholders": {}
     },
-    "verified": "Verificat",
+    "verified": "Verifikata",
     "@verified": {
         "type": "String",
         "placeholders": {}
     },
-    "warning": "Avise!",
+    "warning": "Atentigo!",
     "@warning": {
         "type": "String",
         "placeholders": {}
     },
-    "yes": "Yes",
+    "yes": "Ye",
     "@yes": {
         "type": "String",
         "placeholders": {}
     },
-    "time": "Hora",
-    "sender": "Autor",
-    "custom": "Personalisat",
-    "emojis": "Emoji",
-    "users": "Usatores",
-    "user": "Usator",
-    "forward": "Avan",
+    "time": "Tempo",
+    "sender": "Sendinto",
+    "custom": "Kustom",
+    "emojis": "Emojis",
+    "users": "Usaturbi",
+    "user": "Usaturo",
+    "forward": "Transferar",
     "@forward": {
         "type": "String",
         "placeholders": {}
     },
-    "groups": "Gruppes",
+    "groups": "Grupi",
     "@groups": {
         "type": "String",
         "placeholders": {}
@@ -393,176 +393,176 @@
         "type": "String",
         "placeholders": {}
     },
-    "invited": "Invitat",
+    "invited": "Invitita",
     "@invited": {
         "type": "String",
         "placeholders": {}
     },
-    "leave": "Forlassar",
+    "leave": "Elisar",
     "@leave": {
         "type": "String",
         "placeholders": {}
     },
-    "or": "O",
+    "or": "o",
     "@or": {
         "type": "String",
         "placeholders": {}
     },
-    "link": "Ligament",
-    "participant": "Participante",
+    "link": "Ligo",
+    "participant": "Partoprenanto",
     "@participant": {
         "type": "String",
         "placeholders": {}
     },
-    "reason": "Cause",
+    "reason": "Kausalito",
     "@reason": {
         "type": "String",
         "placeholders": {}
     },
-    "pin": "Fixar",
+    "pin": "Fiksar",
     "@pin": {
         "type": "String",
         "placeholders": {}
     },
-    "privacy": "Privatie",
+    "privacy": "Privateco",
     "@privacy": {
         "type": "String",
         "placeholders": {}
     },
-    "reject": "Refuser",
+    "reject": "Rejektar",
     "@reject": {
         "type": "String",
         "placeholders": {}
     },
-    "repeatPassword": "Repetir li contrasigne",
-    "addEmail": "Adjunter e-post",
+    "repeatPassword": "Repetar la pasavorto",
+    "addEmail": "Aducar e-posto",
     "@addEmail": {
         "type": "String",
         "placeholders": {}
     },
-    "changePassword": "Cambiar li contrasigne",
+    "changePassword": "Chanjar la pasavorto",
     "@changePassword": {
         "type": "String",
         "placeholders": {}
     },
-    "clearArchive": "Vacuar li archive",
-    "commandHint_clearcache": "Vacuar li cache",
+    "clearArchive": "Nulesar la arkivo",
+    "commandHint_clearcache": "Nulesar la kachilo",
     "@commandHint_clearcache": {
         "type": "String",
         "description": "Usage hint for the command /clearcache"
     },
-    "commandHint_send": "Inviar li textu",
+    "commandHint_send": "Sendar texto",
     "@commandHint_send": {
         "type": "String",
         "description": "Usage hint for the command /send"
     },
-    "configureChat": "Configurar li conversation",
+    "configureChat": "Konfigurar la chat",
     "@configureChat": {
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Direct conversationes",
+    "directChats": "Direkti chati",
     "@directChats": {
         "type": "String",
         "placeholders": {}
     },
-    "enableEncryption": "Activar li ciffration",
+    "enableEncryption": "Aktivigar cifrado",
     "@enableEncryption": {
         "type": "String",
         "placeholders": {}
     },
-    "downloadFile": "Descargar li file",
+    "downloadFile": "Descargar la dosiero",
     "@downloadFile": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteShortcode": "Curt-code de emotion",
+    "emoteShortcode": "Emote-shortkodo",
     "@emoteShortcode": {
         "type": "String",
         "placeholders": {}
     },
-    "emptyChat": "Vacui conversation",
+    "emptyChat": "Vana chat",
     "@emptyChat": {
         "type": "String",
         "placeholders": {}
     },
-    "videoCall": "Videotelefonada",
+    "videoCall": "Video-voco",
     "@videoCall": {
         "type": "String",
         "placeholders": {}
     },
-    "reportMessage": "Raportar li missage",
+    "reportMessage": "Raportar la mesajo",
     "@reportMessage": {
         "type": "String",
         "placeholders": {}
     },
-    "noPermission": "Sin permission",
+    "noPermission": "Nul permiso",
     "@noPermission": {
         "type": "String",
         "placeholders": {}
     },
-    "openCamera": "Aperter li cámera",
+    "openCamera": "Aprenar la chamo",
     "@openCamera": {
         "type": "String",
         "placeholders": {}
     },
-    "sendFile": "Inviar un file",
+    "sendFile": "Sendar dosiero",
     "@sendFile": {
         "type": "String",
         "placeholders": {}
     },
-    "sendImage": "Inviar un image",
+    "sendImage": "Sendar imajo",
     "@sendImage": {
         "type": "String",
         "placeholders": {}
     },
-    "theyMatch": "Corresponde",
+    "theyMatch": "Ili kongruesas",
     "@theyMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "anyoneCanJoin": "Alquí posse adherer se",
+    "anyoneCanJoin": "Omna povas entrar",
     "@anyoneCanJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "obtainingLocation": "Obtenente li localisation…",
+    "obtainingLocation": "Obtenante la lokato...",
     "@obtainingLocation": {
         "type": "String",
         "placeholders": {}
     },
-    "addAccount": "Adjunter un conto",
-    "publicRooms": "Public chambres",
+    "addAccount": "Adukar konto",
+    "publicRooms": "Publika chami",
     "@publicRooms": {
         "type": "String",
         "placeholders": {}
     },
-    "verifyStart": "Iniciar li verification",
+    "verifyStart": "Komencar verifiko",
     "@verifyStart": {
         "type": "String",
         "placeholders": {}
     },
-    "roomVersion": "Version del chambre",
+    "roomVersion": "Chamo-versiono",
     "@roomVersion": {
         "type": "String",
         "placeholders": {}
     },
-    "sendAudio": "Inviar audio",
+    "sendAudio": "Sendar audio",
     "@sendAudio": {
         "type": "String",
         "placeholders": {}
     },
-    "setStatus": "Assignar li statu",
+    "setStatus": "Definir la stato",
     "@setStatus": {
         "type": "String",
         "placeholders": {}
     },
-    "sourceCode": "Code de fonte",
+    "sourceCode": "Fonto-kodo",
     "@sourceCode": {
         "type": "String",
         "placeholders": {}
     },
-    "about": "Pri",
+    "about": "Cirk",
     "@about": {
         "type": "String",
         "placeholders": {}
@@ -572,9 +572,9 @@
         "type": "String",
         "placeholders": {}
     },
-    "confirmMatrixId": "Ples confirmar vor Matrix ID por destructer vor conto.",
-    "addToSpace": "Adjunter al spacie",
-    "askVerificationRequest": "Esque acceptar ti demanda de verification de {username}?",
+    "confirmMatrixId": "Konfirmata la Matrix-ID por deletear la konto.",
+    "addToSpace": "Aducar a l'espaco",
+    "askVerificationRequest": "Volas vu acceptar verifiko-petaro da {username}?",
     "@askVerificationRequest": {
         "type": "String",
         "placeholders": {
@@ -583,78 +583,78 @@
             }
         }
     },
-    "autoplayImages": "Automaticmen reproducter animat images",
+    "autoplayImages": "Auto-reproduktar GIF e emotes",
     "@autoplayImages": {
         "type": "String",
         "placeholder": {}
     },
-    "sendOnEnter": "Inviar per Enter",
-    "blocked": "Blocat",
+    "sendOnEnter": "Sendar per Enter",
+    "blocked": "Blokata",
     "@blocked": {
         "type": "String",
         "placeholders": {}
     },
-    "blockDevice": "Blocar li aparate",
+    "blockDevice": "Blokar la aparato",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "changeDeviceName": "Cambiar li nómine de aparate",
+    "changeDeviceName": "Chanjar la aparato-nomo",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheHomeserver": "Cambiar li hem-servitor",
+    "changeTheHomeserver": "Chanjar la domo-servilo",
     "@changeTheHomeserver": {
         "type": "String",
         "placeholders": {}
     },
-    "chat": "Conversation",
+    "chat": "Chat",
     "@chat": {
         "type": "String",
         "placeholders": {}
     },
-    "changeYourAvatar": "Cambiar vor avatar",
+    "changeYourAvatar": "Chanjar vi avator",
     "@changeYourAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "chatBackup": "Archive de conversation",
+    "chatBackup": "Chat-bakopii",
     "@chatBackup": {
         "type": "String",
         "placeholders": {}
     },
-    "chatDetails": "Detallies del conversation",
+    "chatDetails": "Chat-detali",
     "@chatDetails": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_me": "Ples descrir vos",
+    "commandHint_me": "Dikar ke vi facas iko",
     "@commandHint_me": {
         "type": "String",
         "description": "Usage hint for the command /me"
     },
-    "commandHint_leave": "Forlassar ti chambre",
+    "commandHint_leave": "Elisar de ca chamo",
     "@commandHint_leave": {
         "type": "String",
         "description": "Usage hint for the command /leave"
     },
-    "commandInvalid": "Comande es ínvalid",
+    "commandInvalid": "Ne-valida komando",
     "@commandInvalid": {
         "type": "String"
     },
-    "banFromChat": "Bannir del conversation",
+    "banFromChat": "Banan de la chat",
     "@banFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheme": "Cambiar li stil",
+    "changeTheme": "Chanjar vi tema",
     "@changeTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_markasgroup": "Marcar quam gruppe",
-    "bannedUser": "{username} ha bannit {targetName}",
+    "commandHint_markasgroup": "Markar kom grupo",
+    "bannedUser": "{username} banis {targetName}",
     "@bannedUser": {
         "type": "String",
         "placeholders": {
@@ -666,32 +666,32 @@
             }
         }
     },
-    "commandHint_html": "Inviar contenete HTML",
+    "commandHint_html": "Sendar HTML-formatizita texto",
     "@commandHint_html": {
         "type": "String",
         "description": "Usage hint for the command /html"
     },
-    "commandHint_plain": "Inviar textu sin formate",
+    "commandHint_plain": "Sendar simpla texto",
     "@commandHint_plain": {
         "type": "String",
         "description": "Usage hint for the command /plain"
     },
-    "editRoomAliases": "Modificar pseudonimos del chambre",
+    "editRoomAliases": "Modifyar la chamo-aliasi",
     "@editRoomAliases": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteExists": "Emotion ja existe!",
+    "emoteExists": "Ca emote ja existas!",
     "@emoteExists": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAvatar": "Modificar li avatar del chambre",
+    "editRoomAvatar": "Modifyar la chamo-avator",
     "@editRoomAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "groupWith": "Gruppe con {displayname}",
+    "groupWith": "Grupo kun {displayname}",
     "@groupWith": {
         "type": "String",
         "placeholders": {
@@ -700,7 +700,7 @@
             }
         }
     },
-    "invitedUser": "{username} invitat {targetName}",
+    "invitedUser": "📩 {username} invitis {targetName}",
     "@invitedUser": {
         "type": "String",
         "placeholders": {
@@ -712,17 +712,17 @@
             }
         }
     },
-    "leftTheChat": "Surtit ex li conversation",
+    "leftTheChat": "elisis la chat",
     "@leftTheChat": {
         "type": "String",
         "placeholders": {}
     },
-    "loadingPleaseWait": "Cargante... ples atender.",
+    "loadingPleaseWait": "Charjante... Atenda pluam.",
     "@loadingPleaseWait": {
         "type": "String",
         "placeholders": {}
     },
-    "acceptedTheInvitation": "{username} ha acceptat li invitation",
+    "acceptedTheInvitation": "👍 {username} acceptis la invito",
     "@acceptedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -731,7 +731,7 @@
             }
         }
     },
-    "supposedMxid": "To deve esser {mxid}",
+    "supposedMxid": "Ic esis {mxid}",
     "@supposedMxid": {
         "type": "String",
         "placeholders": {
@@ -740,12 +740,12 @@
             }
         }
     },
-    "areYouSureYouWantToLogout": "Esque vu vole cluder li session?",
+    "areYouSureYouWantToLogout": "Esas vu certa ke vi volas elizar?",
     "@areYouSureYouWantToLogout": {
         "type": "String",
         "placeholders": {}
     },
-    "badServerLoginTypesException": "Li hem-servitor supporta ti tipes de autentication:\n{serverVersions}\nMa ti-ci application supporta solmen:\n{supportedVersions}",
+    "badServerLoginTypesException": "La domo-servilo suportas ca identigo-tipi:\n{serverVersions}\nma ca aplikado suportas:\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -757,7 +757,7 @@
             }
         }
     },
-    "cantOpenUri": "Ne successat aperter li adresse {uri}",
+    "cantOpenUri": "Me ne povas aprenar la URI {uri}",
     "@cantOpenUri": {
         "type": "String",
         "placeholders": {
@@ -766,37 +766,37 @@
             }
         }
     },
-    "account": "Conto",
+    "account": "Konto",
     "@account": {
         "type": "String",
         "placeholders": {}
     },
-    "alias": "pseudonim",
+    "alias": "alias",
     "@alias": {
         "type": "String",
         "placeholders": {}
     },
-    "archive": "Archive",
+    "archive": "Arkivo",
     "@archive": {
         "type": "String",
         "placeholders": {}
     },
-    "banned": "Bannit",
+    "banned": "Banata",
     "@banned": {
         "type": "String",
         "placeholders": {}
     },
-    "cancel": "Anullar",
+    "cancel": "Anular",
     "@cancel": {
         "type": "String",
         "placeholders": {}
     },
-    "encrypted": "Ciffrat",
+    "encrypted": "Cifrita",
     "@encrypted": {
         "type": "String",
         "placeholders": {}
     },
-    "encryption": "Ciffration",
+    "encryption": "Cifrado",
     "@encryption": {
         "type": "String",
         "placeholders": {}
@@ -806,13 +806,13 @@
         "type": "String",
         "placeholders": {}
     },
-    "newSpace": "Crear un spacie",
-    "logout": "Cluder li session",
+    "newSpace": "Nova espaco",
+    "logout": "Elizar",
     "@logout": {
         "type": "String",
         "placeholders": {}
     },
-    "send": "Inviar",
+    "send": "Sendar",
     "@send": {
         "type": "String",
         "placeholders": {}
@@ -822,28 +822,28 @@
         "type": "String",
         "placeholders": {}
     },
-    "skip": "Omisser",
+    "skip": "Salar",
     "@skip": {
         "type": "String",
         "placeholders": {}
     },
-    "status": "Statu",
+    "status": "Stato",
     "@status": {
         "type": "String",
         "placeholders": {}
     },
-    "unverified": "Ínverificat",
-    "editDisplayname": "Redacter li visibil nómine",
+    "unverified": "Ne-verifikata",
+    "editDisplayname": "Modifyar la montrata nomo",
     "@editDisplayname": {
         "type": "String",
         "placeholders": {}
     },
-    "inviteContact": "Invitar un contacte",
+    "inviteContact": "Invitar la kontakto",
     "@inviteContact": {
         "type": "String",
         "placeholders": {}
     },
-    "areYouSure": "Esque vu es cert?",
+    "areYouSure": "Esas vu certa?",
     "@areYouSure": {
         "type": "String",
         "placeholders": {}
@@ -2016,9 +2016,632 @@
         "type": "String",
         "placeholders": {}
     },
-    "matrixId": "Nòmi d'utilisator",
-    "changeAccountProvider": "Cambiar provider de conto",
+    "matrixId": "Usaturo-nomo",
+    "changeAccountProvider": "Chanjar la konto-providinto",
     "@changeAccountProvider": {
         "description": "Label for the button to change the account provider (homeserver)."
-    }
+    },
+    "editImage": "Modifyar la imajo",
+    "rotateLeft": "Rotar a sxemre",
+    "rotateRight": "Rotar a dextre",
+    "mirror": "Spekular",
+    "save": "Savar",
+    "draw": "Dedar",
+    "undo": "Annular",
+    "clear": "Nulesar",
+    "eraser": "Gamo",
+    "crop": "Kuprar",
+    "notAnImage": "Ica ne esas imajo-dosiero.",
+    "importNow": "Importar nu",
+    "importEmojis": "Importar emojis",
+    "importFromZipFile": "Importar de .zip-dosiero",
+    "exportEmotePack": "Exportar la emote-paketo kom .zip",
+    "replace": "Remplasar",
+    "aboutHomeserver": "Cirk {homeserver}",
+    "activatedEndToEndEncryption": "🔐 {username} aktivigis la kape-fin-kape cifrado",
+    "commandHint_roomupgrade": "Migri ca chamo a nova chamo-versiono",
+    "commandHint_googly": "Facar la okuli girar",
+    "commandHint_cuddle": "Bresar",
+    "commandHint_hug": "Bresar",
+    "googlyEyesContent": "{senderName} facas vi okuli girar",
+    "cuddleContent": "{senderName} bresas vu",
+    "hugContent": "{senderName} bresas vu",
+    "answeredTheCall": "{senderName} respondis la voco",
+    "appLock": "Ap-apliko-blokado",
+    "appLockDescription": "Blokar la aplikado per PIN kande ol ne uzas",
+    "areGuestsAllowedToJoin": "Povas invitati entrar?",
+    "discardEdits": "Vi havas ne-savata modifiki. Volas vu forjeter il?",
+    "askSSSSSign": "Por confirmar, skribata la pasavorto o la rikuper-klavo.",
+    "sendTypingNotifications": "Sendar skribo-notifikadi",
+    "swipeRightToLeftToReply": "Glitar de dextre a sxemre por respondar",
+    "noMoreChatsFound": "Nul altra chati trovati...",
+    "noChatsFoundHere": "Nul chati hike. Komencar nova chat per la butoni sube. ⤵️",
+    "unread": "Ne-legita",
+    "space": "Espaco",
+    "changedTheChatAvatar": "{username} chanjis la chat-avator",
+    "changedTheChatDescription": "{username} chanjis la chat-deskribo",
+    "changedTheChatName": "{username} chanjis la chat-nomo",
+    "changedTheChatPermissions": "{username} chanjis la chat-permisioni",
+    "changedTheDisplaynameTo": "{username} chanjis la montrata nomo ad '{displayname}'",
+    "changedTheGuestAccessRules": "{username} chanjis la invitato-akceso-reguli",
+    "changedTheGuestAccessRulesTo": "{username} chanjis la invitato-akceso-reguli a {rules}",
+    "changedTheHistoryVisibility": "{username} chanjis la historio-vidiveso",
+    "changedTheHistoryVisibilityTo": "{username} chanjis la historio-vidiveso a {rules}",
+    "changedTheJoinRules": "{username} chanjis la entro-reguli",
+    "changedTheJoinRulesTo": "{username} chanjis la entro-reguli a {joinRules}",
+    "changedTheProfileAvatar": "{username} chanjis la profilo-avator",
+    "changedTheRoomAliases": "{username} chanjis la chamo-aliasi",
+    "changedTheRoomInvitationLink": "{username} chanjis la chamo-invito-ligo",
+    "changeTheNameOfTheGroup": "Chanjar la grupo-nomo",
+    "channelCorruptedDecryptError": "La cifrado esas koruptita",
+    "chooseAStrongPassword": "Elektar forta pasavorto",
+    "commandHint_markasdm": "Markar la Matrix-ID donita kom direta-mesajo-chamo",
+    "commandHint_ban": "Banar la usaturo donita de ca chamo",
+    "commandHint_create": "Crear grupo-chat-chamo\nUzar --no-encryption por des-aktivigar cifrado",
+    "commandHint_discardsession": "Forjeter la seso",
+    "commandHint_dm": "Komencar direta chat\nUzar --no-encryption por des-aktivigar cifrado",
+    "commandHint_invite": "Invitar la usaturo donita a ca chamo",
+    "commandHint_join": "Entrar a la chamo donita",
+    "commandHint_kick": "Ekpular la usaturo donita de ca chamo",
+    "commandHint_myroomavatar": "Definir vi avator por ca chamo (per mxc-uri)",
+    "commandHint_myroomnick": "Definir vi chamo-nomino por ca chamo",
+    "commandHint_op": "Definir la forto-nivelo di la usaturo donita (defekto- 50)",
+    "commandHint_react": "Sendar reago kom respondo",
+    "commandHint_unban": "Revocar la bano di la usaturo donita",
+    "commandMissing": "{command} ne esas komando.",
+    "compareEmojiMatch": "Komparar emojis",
+    "compareNumbersMatch": "Komparar nombri",
+    "contactHasBeenInvitedToTheGroup": "La kontakto esis invitita al grupo",
+    "contentHasBeenReported": "La kontento esis raportita al la servilo-admin",
+    "couldNotDecryptMessage": "La mesajo ne povesis dekifrizar: {error}",
+    "checkList": "Kontro-loko",
+    "countInvited": "{count} invitati",
+    "createdTheChat": "💬 {username} kredis la chat",
+    "createGroup": "Krear grupo",
+    "deactivateAccountWarning": "Ico deleteos vi konto. Ol ne povas revokesar! Esas vu certa?",
+    "defaultPermissionLevel": "Defekta permission-nivelo por nova usaturbi",
+    "displaynameHasBeenChanged": "La montrata nomo esis chanjita",
+    "chatPermissions": "Chat-permisioni",
+    "emoteInvalid": "Ne-valida emote-shortkodo!",
+    "emoteKeyboardNoRecents": "Emotes recente uzata apareos hike...",
+    "globalChatId": "Globala chat-ID",
+    "accessAndVisibility": "Akceso e vidiveso",
+    "accessAndVisibilityDescription": "Qui povas entrar a ca chat, e kom la chat povas esar trovata.",
+    "calls": "Voci",
+    "customEmojisAndStickers": "Kustom emojis e stickers",
+    "customEmojisAndStickersBody": "Adukar o partager kustom emojis e stickers ke vi povas uzar en omna chat.",
+    "enableEmotesGlobally": "Aktivigar la emote-paketo global",
+    "enableEncryptionWarning": "Vi ne povas des-aktivigar cifrado. Esas vu certa?",
+    "encryptionNotEnabled": "Nul aktiva cifrado",
+    "endedTheCall": "{senderName} finis la voco",
+    "enterAnEmailAddress": "Skribata e-posto-adreso",
+    "errorObtainingLocation": "Erro en obtenar la lokato: {error}",
+    "chatDescription": "Chat-deskribo",
+    "chatDescriptionHasBeenChanged": "La chat-deskribo esis chanjita",
+    "guestsAreForbidden": "Invitati esas interdikta",
+    "guestsCanJoin": "Invitati povas entrar",
+    "hasWithdrawnTheInvitationFor": "{username} revokesis la invito por {targetName}",
+    "hideRedactedMessages": "Skundar la redaktita mesaji",
+    "hideRedactedMessagesBody": "Kande ula persono deleteas mesajo, ol ne apareos en la chat.",
+    "hideInvalidOrUnknownMessageFormats": "Skundar ne-valida o ne-kanata mesajo-formati",
+    "block": "Blokar",
+    "blockedUsers": "Blokata usaturbi",
+    "blockListDescription": "Vi povas blokar usaturbi ke vi credas esar molesta. Vi ne ricevos mesaji o invitationi de usaturbi en vi blokaro-listo.",
+    "blockUsername": "Blokar usaturo",
+    "iHaveClickedOnLink": "Me klikis sur la ligo",
+    "incorrectPassphraseOrKey": "Mistak fraze-klavo o rikuper-klavo",
+    "inviteContactToGroup": "Invitar la kontakto a {groupName}",
+    "noChatDescriptionYet": "Nul chat-deskribo skribita yam.",
+    "tryAgain": "Provar denove",
+    "invalidServerName": "Ne-valida servilo-nomo",
+    "redactMessageDescription": "La mesajo esos deleteita por omna partoprenanti di la chat. Ol ne povas revokesar.",
+    "optionalRedactReason": "(Elektala) kausalito por deletear ca mesajo...",
+    "inviteText": "{username} invitis vu a Bit Jarvis.\n1. Iretar a bitjarvis.chat e descargar la aplikado\n2. Krear konto o identigar\n3. Aprenar la invito-ligo: \n {link}",
+    "joinedTheChat": "👋 {username} entris a la chat",
+    "kicked": "👞 {username} ekkulis {targetName}",
+    "kickedAndBanned": "🙅 {username} ekkulis e banis {targetName}",
+    "kickFromChat": "Ekpular de la chat",
+    "loadCountMoreParticipants": "Charjar {count} addica partoprenanti",
+    "dehydrate": "Elizar e nulesar la aparato",
+    "dehydrateWarning": "Ico ne povas revokesar. Asurata ke la bakopii-dosiero esas savata en sekura loko.",
+    "hydrate": "Rikuperar de bakopii-dosiero",
+    "locationDisabledNotice": "La lokato-servico esas des-aktivigita. Aktivigar ol por partager vi lokato.",
+    "locationPermissionDeniedNotice": "La lokato-permiso esis rejektita. Donar la permiso por partager vi lokato.",
+    "logInTo": "Identigar a {homeserver}",
+    "messagesStyle": "Mesajo-stilo",
+    "newMessageInFluffyChat": "💬 Nova mesajo en Bit Jarvis",
+    "noConnectionToTheServer": "Nul konekto al la servilo",
+    "noEmotesFound": "Nul emotes trovati. 😕",
+    "noEncryptionForPublicRooms": "Vi ne povas adukar cifrado ante ke la chamo esas publica.",
+    "noGoogleServicesWarning": "Firebase Cloud Messaging ne esas konfigurita en vi aparato. Por mantenar push-notifikadi, uzar ntfy. Kun ntfy o altra Unified Push distribuito, vi povas recevizar push-notifikadi kun privateco. Descargar ntfy de PlayStore o F-Droid.",
+    "noMatrixServer": "{server1} ne esas Matrix-servilo, volas vu uzar {server2}?",
+    "shareInviteLink": "Partager la invito-ligo",
+    "noPasswordRecoveryDescription": "Nul ivo por rikuperar vi pasavorto.",
+    "numUsersTyping": "{count} skribas...",
+    "onlineKeyBackupEnabled": "La online klavo-bakopii esas aktivigita",
+    "oopsPushError": "Ups! Eraro ocuzis dum la konfigurizado di push-notifikadi.",
+    "oopsSomethingWentWrong": "Ups, iko malcelis...",
+    "openAppToReadMessages": "Aprenar la aplikado por lektar la mesaji",
+    "oneClientLoggedOut": "Un ek vi klienti elisis",
+    "editBundlesForAccount": "Modifyar la paketi por ca konto",
+    "addToBundle": "Aducar a la paketo",
+    "removeFromBundle": "Removar de ca paketo",
+    "bundleName": "Paketo-nomo",
+    "passphraseOrKey": "Fraze-klavo o rikuper-klavo",
+    "passwordHasBeenChanged": "La pasavorto esis chanjita",
+    "passwordRecoverySettings": "Pasavorto-rikuper-regulari",
+    "pleaseChooseAPasscode": "Elektar pasakodo",
+    "pleaseClickOnLink": "Klikar sur la ligo en la e-posto e continuar.",
+    "pleaseEnterYourPassword": "Skribata vi pasavorto",
+    "pleaseEnterYourPin": "Skribata vi PIN",
+    "pleaseEnterYourUsername": "Skribata vi usaturo-nomo",
+    "pleaseFollowInstructionsOnWeb": "Sequar la instrukci en la reto e klakar sur Sequante.",
+    "redactedBy": "redaktita da {username}",
+    "redactedByBecause": "redaktita da {username} - kausalito: \"{reason}\"",
+    "redactedAnEvent": "{username} redaktis evento",
+    "rejectedTheInvitation": "{username} rejektis la invito",
+    "removeAllOtherDevices": "Removar omna altra aparati",
+    "unbanFromChat": "Revocar la bano de la chat",
+    "removeYourAvatar": "Removar vi avator",
+    "replaceRoomWithNewerVersion": "Remplasar la chamo per nova versiono",
+    "roomHasBeenUpgraded": "La chamo esis migrita",
+    "sendingFilesDoNotExit": "Sendante {count} dosiieri... Ne elizar!",
+    "compressingVideo": "Kompresante la video...",
+    "sendAMessage": "Sendar mesajo",
+    "sendAsText": "Sendar kom texto",
+    "sendImages": "Sendar {count} imaji",
+    "sentAFile": "📁 {username} sendis dosiero",
+    "sentAnAudio": "🎤 {username} sendis audio",
+    "sentAPicture": "🖼️ {username} sendis imajo",
+    "sentASticker": "😊 {username} sendis sticker",
+    "sentAVideo": "🎥 {username} sendis video",
+    "sentCallInformations": "{senderName} sendis voco-informaci",
+    "setAsCanonicalAlias": "Definir kom kanonika alias",
+    "setChatDescription": "Definir la chat-deskribo",
+    "sharedTheLocation": "{username} shardis su lokato",
+    "spaceIsPublic": "Ca espaco esas publica",
+    "startedACall": "{senderName} komencis voco",
+    "statusExampleMessage": "Kom vi sentas hodie",
+    "synchronizingPleaseWait": "Synchronizante... Atenda pluam.",
+    "synchronizingPleaseWaitCounter": "Synchronizante... ({percentage}%)",
+    "theyDontMatch": "Ili ne kongruesas",
+    "tooManyRequestsWarning": "Tro multe de peti. Provezar plu tarde!",
+    "tryToSendAgain": "Provar sendar denove",
+    "unbannedUser": "{username} revokesis la bano di {targetName}",
+    "unknownEncryptionAlgorithm": "Ne-kanata cifrado-algoritmo",
+    "unknownEvent": "Ne-kanata evento '{type}'",
+    "unmuteChat": "Renaktivigar la sono di la chat",
+    "userAndOthersAreTyping": "{username} e {count} altra skribas...",
+    "userAndUserAreTyping": "{username} e {username2} skribas...",
+    "userIsTyping": "{username} skribas...",
+    "userLeftTheChat": "🚪 {username} elisis la chat",
+    "userSentUnknownEvent": "{username} sendis {type} evento",
+    "verifySuccess": "Vu nun esas verifikata!",
+    "verifyTitle": "Verifekar la konto di la altra usaturo",
+    "visibilityOfTheChatHistory": "Vidiveso di la chat-historio",
+    "visibleForAllParticipants": "Videbla por omna partoprenanti",
+    "visibleForEveryone": "Videbla por omna",
+    "waitingPartnerAcceptRequest": "Atendente: la partnero acceptos la petaro...",
+    "waitingPartnerEmoji": "Atendente: la partnero acceptos la emoji...",
+    "waitingPartnerNumbers": "Atendente: la partnero acceptos la nombri...",
+    "weSentYouAnEmail": "Ni sendis ad vi e-posto",
+    "whoCanPerformWhichAction": "Qui povas exekutar qua actiono",
+    "whoIsAllowedToJoinThisGroup": "Qui esas permisata entrar a ca grupo",
+    "whyDoYouWantToReportThis": "Pro quo vi volas raportar ca",
+    "withTheseAddressesRecoveryDescription": "Per ca adresi, vi povas rikuperar vi pasavorto.",
+    "writeAMessage": "Skribar mesajo...",
+    "youAreNoLongerParticipatingInThisChat": "Vu ne partoprenas plu en ca chat",
+    "youHaveBeenBannedFromThisChat": "Vu esis banita de ca chat",
+    "yourPublicKey": "Vi publika klavo",
+    "removeFromSpace": "Removar de la espaco",
+    "markAsRead": "Markar kom legita",
+    "reactedWith": "{sender} reagis per {reaction}",
+    "pinMessage": "Fiksar la mesajo en la chamo",
+    "confirmEventUnpin": "Esas vu certa ke vi volas defiksar ca evento?",
+    "placeCall": "Facar voco",
+    "unsupportedAndroidVersion": "Ne-suportata Android-versiono",
+    "unsupportedAndroidVersionLong": "Ca funkcio bezonas plu nova Android-versiono. Atentigar pri updagigo o Lineage OS supporto.",
+    "videoCallsBetaWarning": "Atentigite ke la video-voci nun esas beta. Oli povas malcelar ol o ne funcionar en altra platformi.",
+    "experimentalVideoCalls": "Video-voci",
+    "youRejectedTheInvitation": "Vu rejektis la invito",
+    "youJoinedTheChat": "Vu entris a la chat",
+    "youAcceptedTheInvitation": "👍 Vu acceptis la invito",
+    "youBannedUser": "Vu banis {user}",
+    "youHaveWithdrawnTheInvitationFor": "Vu revokesis la invito por {user}",
+    "youInvitedBy": "📩 {user} invitis vu",
+    "youInvitedUser": "📩 Vu invitis {user}",
+    "youKicked": "👞 Vu ekkulis {user}",
+    "youKickedAndBanned": "🙅 Vu ekkulis e banis {user}",
+    "youUnbannedUser": "Vu revokesis la bano di {user}",
+    "hasKnocked": "🚪 {user} batis al la pordo",
+    "usersMustKnock": "Usaturbi deve bater al la pordo",
+    "noOneCanJoin": "Nula povas entrar",
+    "knock": "Batar al la pordo",
+    "storeInAndroidKeystore": "Savar en la Android Keystore",
+    "storeInAppleKeyChain": "Savar en la Apple KeyChain",
+    "storeSecurlyOnThisDevice": "Savar sekure en ca aparato",
+    "whyIsThisMessageEncrypted": "Pro quo ca mesajo esas cifrita",
+    "noKeyForThisMessage": "Ico povas occurrar kande vi ne esis identigita a vi konto en ca aparato dum la mesajo esis sendata.\n\nIco anke povas occurrar kande la sendinto blokas vi aparato o kande esis retala problema.\n\nPovas vi lektar la mesajo en altra seso? Se ye, vi povas agir ex ilu! Iretar a Regulari > Aparati e asurata ke vi aparati esas verifikita. Se vi aprenas nova chamo kun du aktiva sesi, la klavi synchronizesas automatic.\n\nNe volas vi perder vi klavi kande vi elizas o chanjas aparato? Asurata ke la chat-bakopii esas aktivigita en vi regulari.",
+    "doNotShowAgain": "Ne monstrar denove",
+    "wasDirectChatDisplayName": "Direkti chat (ante- {oldDisplayName})",
+    "newSpaceDescription": "La spacoi permisas vi organizizar vi chati e grupar personala o komunitata grupi.",
+    "encryptThisChat": "Cifrizar ca chat",
+    "disableEncryptionWarning": "Pro sekureso-kauzi, vi ne povas des-aktivigar cifrado en chat kun aktiva cifrado.",
+    "sorryThatsNotPossible": "Pardono... il ne esas posible",
+    "reopenChat": "Reaprenar la chat",
+    "noBackupWarning": "Atentigo! Sen chat-bakopii, vi povas perder la acesso a vi cifrita mesaji. Recomendas aktivigar chat-bakopii ante elizar.",
+    "noOtherDevicesFound": "Nul altra aparati trovati",
+    "fileIsTooBigForServer": "Ne povas sendar! La servilo nur suportas attachesi max {max}.",
+    "fileHasBeenSavedAt": "La dosiero esis savata a {path}",
+    "jumpToLastReadMessage": "Saltar al la lasta legita mesajo",
+    "readUpToHere": "Legita til hike",
+    "jump": "Saltar",
+    "openLinkInBrowser": "Aprenar la ligo en la navigilo",
+    "reportErrorDescription": "😭 Pardono. Iko malcelis. Se necese, vi povas raportar ca eraro a la developanti.",
+    "report": "Raportar",
+    "setColorTheme": "Definir la koloro-tema:",
+    "invite": "Invitar",
+    "inviteGroupChat": "📨 Grupo-chat invito",
+    "invalidInput": "Ne-valida entrado!",
+    "wrongPinEntered": "Mistak PIN skribita! Provar denove en {seconds}...",
+    "pleaseEnterANumber": "Skribar numero plu granda kam 0",
+    "archiveRoomDescription": "La chat esos arkivita. Altra usaturbi vidos ke vi elisis la chat.",
+    "roomUpgradeDescription": "La chat esos rekreatata en nova chamo-versiono. Omna partoprenanti vidos ke ili deve entrar a la nova chat. Lektar pluse pri chamo-versioni a https://spec.matrix.org/latest/rooms/.",
+    "removeDevicesDescription": "Vi elizesos de ca aparato e ne ricevos plu mesaji.",
+    "banUserDescription": "La usaturo esos banita de la chat e ne povas entrar til ke la bano esas revokesita.",
+    "unbanUserDescription": "La usaturo povas denove entrar a la chat se ol provas.",
+    "kickUserDescription": "La usaturo esos ekkulita de la chat ma ne banita. En publika chat, la usaturo povas denove entrar ad iqua momento.",
+    "makeAdminDescription": "Se vi facas ca usaturo admin, vi ne povas remover il, proke su permisioni esos egal a vi.",
+    "pushNotificationsNotAvailable": "Push-notifikadi ne disponebla",
+    "learnMore": "Lernar pluse",
+    "yourGlobalUserIdIs": "Vi globala usaturo-ID es: ",
+    "noUsersFoundWithQuery": "Pardono, nul usaturbi trovati por '{query}'. Asurata ke ne esas skribo-eraro.",
+    "knocking": "Batas al la pordo",
+    "chatCanBeDiscoveredViaSearchOnServer": "La chat povas esar trovata per sercado en la {server}-servilo",
+    "searchChatsRooms": "Sercar #chati, @usaturbi...",
+    "nothingFound": "Nula trovita...",
+    "groupName": "Grupo-nomo",
+    "createGroupAndInviteUsers": "Krear grupo e invitar usaturbi",
+    "groupCanBeFoundViaSearch": "La grupo povas esar trovata per sercado",
+    "wrongRecoveryKey": "Pardono... ca ne esas la correta rikuper-klavo.",
+    "commandHint_sendraw": "Sendar kruda json",
+    "databaseMigrationTitle": "La databazo esis migrata",
+    "databaseMigrationBody": "Atenda pluam. Ico povas prenar multa tempo.",
+    "leaveEmptyToClearStatus": "Lassar vana por nulesar vi stato.",
+    "select": "Elektar",
+    "searchForUsers": "Sercar @usaturbi...",
+    "pleaseEnterYourCurrentPassword": "Skribata vi nuna pasavorto",
+    "newPassword": "Nova pasavorto",
+    "pleaseChooseAStrongPassword": "Elektar forta pasavorto",
+    "passwordsDoNotMatch": "La pasavorti ne kongruesas",
+    "passwordIsWrong": "La skribita pasavorto ne esas korrekte",
+    "publicChatAddresses": "Publika chat-adresi",
+    "createNewAddress": "Krear nova adres",
+    "joinSpace": "Entrar a la espaco",
+    "publicSpaces": "Publika spacoi",
+    "addChatOrSubSpace": "Adukar chat o subespaco",
+    "thisDevice": "Ca aparato-",
+    "initAppError": "Eraro ocuzis dum la initialigo di la aplikado",
+    "searchIn": "Sercar en la chat \"{chat}\"...",
+    "searchMore": "Sercar pluse...",
+    "gallery": "Galorio",
+    "files": "Dosiieri",
+    "sessionLostBody": "Vi seso esis perdita. Raportar ca eraro a la developanti a {url}. Eraro-mesajo: {error}",
+    "restoreSessionBody": "La aplikado nun provas rikuperar vi seso de bakopii. Raportar ca eraro a la developanti a {url}. Eraro-mesajo: {error}",
+    "sendReadReceipts": "Sendar lekt-koncesi",
+    "sendTypingNotificationsDescription": "Kande vi skribas nova mesajo, altra partoprenanti di la chat vidos ol.",
+    "sendReadReceiptsDescription": "Kande vi lektas mesajo, altra partoprenanti di la chat vidos ol.",
+    "formattedMessages": "Formatizita mesaji",
+    "formattedMessagesDescription": "Monstrar addica kontento en la mesaji, ex. grasa texto kun markdown.",
+    "verifyOtherUser": "🔐 Verifekar la altra usaturo",
+    "verifyOtherUserDescription": "Kande vi verifikas usaturo, vi povas esar certa pri qui vi parolas kun. 💪\n\nKande vi komencas verifiko, vi e la altra usaturo vidos pop-up en vi apliki. Ibe vi vidos multa emojis o nombri ke debe kongruesar.\n\nLa maxim bona ivo facar ca esas esar proxim inter vi o facar video-voco. 👭",
+    "verifyOtherDevice": "🔐 Verifekar la altra aparato",
+    "verifyOtherDeviceDescription": "Kande vi verifikas altra aparato, ca aparati povas chanjar klavi, lo qua augmentas vi sekureso. 💪 Kande vi komencas verifiko, pop-up apareos en la apliki di ambe aparati. Ibe vi vidos multa emojis o nombri ke debe kongruesar. Eas bona ivo asurar ke la aparati esas proxim kande la verifiko komencas. 🤳",
+    "acceptedKeyVerification": "{sender} acceptis klavo-verifiko",
+    "canceledKeyVerification": "{sender} anulis klavo-verifiko",
+    "completedKeyVerification": "{sender} kompletis klavo-verifiko",
+    "isReadyForKeyVerification": "{sender} esas presta por klavo-verifiko",
+    "requestedKeyVerification": "{sender} petis klavo-verifiko",
+    "startedKeyVerification": "{sender} komencis klavo-verifiko",
+    "incomingMessages": "Enanta mesaji",
+    "stickers": "Stickers",
+    "discover": "Discoveryar",
+    "commandHint_ignore": "Ignorar la Matrix-ID donita",
+    "commandHint_unignore": "Ne plu ignorar la Matrix-ID donita",
+    "unreadChatsInApp": "{appname}- {unread} ne-legita chati",
+    "noDatabaseEncryption": "La databazo-cifrado ne esas suportata en ca platformo",
+    "thereAreCountUsersBlocked": "Ili esas {count} blokata nun.",
+    "goToSpace": "Iretar a la espaco: {space}",
+    "markAsUnread": "Markar kom ne-legita",
+    "userLevel": "{level} - Usaturo",
+    "moderatorLevel": "{level} - Moderator",
+    "adminLevel": "{level} - Admin",
+    "changeGeneralChatSettings": "Chanjar la generala chat-regulari",
+    "inviteOtherUsers": "Invitar altra usaturbi a ca chat",
+    "changeTheChatPermissions": "Chanjar la chat-permisioni",
+    "changeTheVisibilityOfChatHistory": "Chanjar la vidiveso di la chat-historio",
+    "changeTheCanonicalRoomAlias": "Chanjar la kanonika alias di la chat",
+    "sendRoomNotifications": "Sendar @chamo notifikadi",
+    "changeTheDescriptionOfTheGroup": "Chanjar la deskribo di la grupo",
+    "chatPermissionsDescription": "Elektar la forto-nivelo bezonata por specifi actioni en ca chat. La forto-niveli 0, 50, 100 eses tipike uzata por usaturbi, moderatori e admini respective, ma qualka nivelo povas esar iko.",
+    "updateInstalled": "🎉 Updagigo {version} instalata!",
+    "changelog": "Chanjo-jornalo",
+    "sendCanceled": "La sendado esis anulata",
+    "loginWithMatrixId": "Identigar per BitJarvis-ID",
+    "doesNotSeemToBeAValidHomeserver": "Ico ne semblas valida domo-servilo. Esas la URL korrekte?",
+    "calculatingFileSize": "Kalkulante la dosiero-grande...",
+    "oneOfYourDevicesIsNotVerified": "Un ek vi aparati ne esas verifikata",
+    "noticeChatBackupDeviceVerification": "Notar: Kande vi konektis omna vi aparati kun la chat-bakopii, oli verifikesas automatic.",
+    "continueText": "Continuar",
+    "blur": "Fluaro-",
+    "opacity": "Opakeso-",
+    "setWallpaper": "Definir la fondulo",
+    "manageAccount": "Administrar la konto",
+    "noContactInformationProvided": "La servilo ne provisis valida kontakto-informaci",
+    "contactServerAdmin": "Kontactar la servilo-admin",
+    "contactServerSecurity": "Kontactar la servilo-sekureso",
+    "supportPage": "Supporto-pajo",
+    "serverInformation": "Servilo-informaco-",
+    "name": "Nomo",
+    "version": "Versiono",
+    "website": "Reto-pajo",
+    "compress": "Kompressar",
+    "boldText": "Grasa texto",
+    "italicText": "Itala texto",
+    "strikeThrough": "Traskribita texto",
+    "pleaseFillOut": "Kompletar",
+    "invalidUrl": "Ne-valida Url",
+    "addLink": "Adukar ligo",
+    "unableToJoinChat": "Ne povas entrar a la chat. La invito povis expire.",
+    "previous": "Precedante",
+    "otherPartyNotLoggedIn": "La altra parto ne esas nun identigita e pro to ne ricevas mesaji!",
+    "appWantsToUseForLogin": "Identigar per '{server}'",
+    "appWantsToUseForLoginDescription": "Vi donas a la aplikado e la reto-pajo la permiso por shari vi dati.",
+    "open": "Aprenar",
+    "waitingForServer": "Atendente la servilo...",
+    "newChatRequest": "📩 Nova chat-petaro",
+    "contentNotificationSettings": "Kontento-notifiko regulari",
+    "generalNotificationSettings": "Gerala notifiko regulari",
+    "roomNotificationSettings": "Chamo-notifiko regulari",
+    "userSpecificNotificationSettings": "Usaturo-speca notifiko regulari",
+    "otherNotificationSettings": "Altra notifiko regulari",
+    "notificationRuleContainsUserName": "Kontenas la usaturo-nomo",
+    "notificationRuleContainsUserNameDescription": "Sendar notifiko al la usaturo kande mesajo kontenas la usaturo-nomo.",
+    "notificationRuleMaster": "Des-aktivigar omna notifikadi",
+    "notificationRuleMasterDescription": "Ico supersede la altra reguli e des-aktivigas omna notifikadi.",
+    "notificationRuleSuppressNotices": "Skundar la auto-notici",
+    "notificationRuleSuppressNoticesDescription": "Skundar la notifikadi de auto-klienti kam boti.",
+    "notificationRuleInviteForMe": "Invito por me",
+    "notificationRuleInviteForMeDescription": "Sendar notifiko kande la usaturo esas invitata a chamo.",
+    "notificationRuleMemberEvent": "Membro-evento",
+    "notificationRuleMemberEventDescription": "Skundar la notifikadi di membro-eventi.",
+    "notificationRuleIsUserMention": "Usaturo-mencon",
+    "notificationRuleIsUserMentionDescription": "Sendar notifiko kande la usaturo esas direkteme menconata en mesajo.",
+    "notificationRuleContainsDisplayName": "Kontenas la montrata nomo",
+    "notificationRuleContainsDisplayNameDescription": "Sendar notifiko kande mesajo kontenas la montrata nomo di la usaturo.",
+    "notificationRuleIsRoomMention": "Chamo-mencon",
+    "notificationRuleIsRoomMentionDescription": "Sendar notifiko kande chamo-mencon en mesajo.",
+    "notificationRuleRoomnotif": "Chamo-notifiko",
+    "notificationRuleRoomnotifDescription": "Sendar notifiko kande mesajo kontenas '@chamo'.",
+    "notificationRuleTombstone": "Tombo-stono",
+    "notificationRuleTombstoneDescription": "Sendar notifiko por la chamo-fino-mesajo.",
+    "notificationRuleReaction": "Reago",
+    "notificationRuleReactionDescription": "Skundar la notifikadi di reagi.",
+    "notificationRuleRoomServerAcl": "Chamo-servilo ACL",
+    "notificationRuleRoomServerAclDescription": "Skundar la notifikadi di chamo-servilo akceso-regulo (ACL) eventi.",
+    "notificationRuleSuppressEdits": "Skundar la modifiki",
+    "notificationRuleSuppressEditsDescription": "Skundar la notifikadi di modifikita mesaji.",
+    "notificationRuleCall": "Voco",
+    "notificationRuleCallDescription": "Sendar notifiko por voci.",
+    "notificationRuleEncryptedRoomOneToOne": "Un-ad-un cifrita chamo",
+    "notificationRuleEncryptedRoomOneToOneDescription": "Sendar notifiko por mesaji en un-ad-un cifrita chami.",
+    "notificationRuleRoomOneToOne": "Un-ad-un chamo",
+    "notificationRuleRoomOneToOneDescription": "Sendar notifiko por mesaji en un-ad-un chami.",
+    "notificationRuleMessage": "Mesajo",
+    "notificationRuleMessageDescription": "Sendar notifiko por qualka mesajo.",
+    "notificationRuleEncrypted": "Cifrita",
+    "notificationRuleEncryptedDescription": "Sendar notifiko por mesaji en cifrita chami.",
+    "notificationRuleJitsi": "Jitsi",
+    "notificationRuleJitsiDescription": "Sendar notifiko por la Jitsi widget evento.",
+    "notificationRuleServerAcl": "Skundar la servilo-ACL eventi",
+    "notificationRuleServerAclDescription": "Skundar la notifikadi di servilo-ACL eventi.",
+    "unknownPushRule": "Ne-kanata push-regulo '{rule}'",
+    "sentVoiceMessage": "🎙️ {duration} - voc-mesajo da {sender}",
+    "deletePushRuleCanNotBeUndone": "La delezado di ca notifiko-regulo ne povas revokesar.",
+    "more": "Pluse",
+    "shareKeysWith": "Shari la klavi kun...",
+    "shareKeysWithDescription": "Qua aparati vi volas ke ili fidesas ke ili povas lektar vi cifrita mesaji en la cifrita chati?",
+    "allDevices": "Omna aparati",
+    "crossVerifiedDevicesIfEnabled": "Cross-verifikata aparati (se aktivigita)",
+    "crossVerifiedDevices": "Cross-verifikata aparati",
+    "verifiedDevicesOnly": "Nur verifikata aparati",
+    "takeAPhoto": "Prendar foto",
+    "recordAVideo": "Registrar video",
+    "optionalMessage": "(Elektala) mesajo...",
+    "notSupportedOnThisDevice": "Ne suportata en ca aparato",
+    "enterNewChat": "Iretar a nova chat",
+    "approve": "Approbar",
+    "youHaveKnocked": "Vu batis al la pordo",
+    "pleaseWaitUntilInvited": "Atenda til ke ula persono en la chamo invitas vu.",
+    "commandHint_logout": "Elizar de vi nuna aparato",
+    "commandHint_logoutall": "Elizar de omna aktiva aparati",
+    "displayNavigationRail": "Monstrar la navigado-railo en la mobilo",
+    "customReaction": "Kustom reago",
+    "moreEvents": "Pluse eventi",
+    "showMore": "Monstrar pluse",
+    "showLess": "Monstrar minus",
+    "declineInvitation": "Rejektar la invito",
+    "noMessagesYet": "Nul mesaji yam",
+    "longPressToRecordVoiceMessage": "Preserar e tener por registrar voc-mesajo.",
+    "pause": "Pauzar",
+    "resume": "Rekomencar",
+    "removeFromSpaceDescription": "La chat esos removita de la espaco, ma ol restas videbla en vi chat-listo.",
+    "countChats": "{chats} chati",
+    "spaceMemberOf": "Membro de {spaces} spacoi",
+    "spaceMemberOfCanKnock": "Membri di {spaces} spacoi povas bater al la pordo",
+    "startPoll": "Komencar sondajo",
+    "endPoll": "Finar la sondajo",
+    "answersVisible": "La responsi esas videbla",
+    "pollQuestion": "Sondajo-kuestiono",
+    "answerOption": "Respondo-optiono",
+    "addAnswerOption": "Adukar respondo-optiono",
+    "allowMultipleAnswers": "Permitar multa responsi",
+    "pollHasBeenEnded": "La sondajo finis",
+    "countVotes": "{count, plural, one{1 voto} other{{count} voti}}",
+    "answersWillBeVisibleWhenPollHasEnded": "La responsi esos videbla kande la sondajo finis",
+    "replyInThread": "Respondar en la filo",
+    "countReplies": "{count, plural, one{1 respondo} other{{count} responsi}}",
+    "thread": "Filo",
+    "backToMainChat": "Returnar a la chefa chat",
+    "saveChanges": "Savar la chanji",
+    "createSticker": "Krear sticker o emoji",
+    "useAsSticker": "Uzar kom sticker",
+    "useAsEmoji": "Uzar kom emoji",
+    "stickerPackNameAlreadyExists": "La sticker-paketo-nomo jam existas",
+    "newStickerPack": "Nova sticker-paketo",
+    "stickerPackName": "Sticker-paketo-nomo",
+    "attribution": "Atrobuti",
+    "skipChatBackup": "Salar la chat-bakopii",
+    "skipChatBackupWarning": "Esas vu certa? Sen chat-bakopii, vi povas perder la acceso a vi mesaji kande vi chanjas aparato.",
+    "noMoreResultsFound": "Nul altra resultati trovati",
+    "chatSearchedUntil": "La chat esis serchatata til {time}",
+    "federationBaseUrl": "Federation Base URL",
+    "clientWellKnownInformation": "Client-Well-Known Information:",
+    "baseUrl": "Base URL",
+    "identityServer": "Identity Server:",
+    "versionWithNumber": "Versiono: {version}",
+    "logs": "Jornali",
+    "advancedConfigs": "Avansata konfiguri",
+    "advancedConfigurations": "Avansata konfiguracioni",
+    "signIn": "Inskriptar",
+    "createNewAccount": "Krear nova konto",
+    "signUpGreeting": "Bit Jarvis esas dezcentralizita! Elektar la servilo ube vi volas krear vi konto e komencar!",
+    "signInGreeting": "Vi jam havas kont en Matrix? Benvenonta! Elektar vi domo-servilo e identigar.",
+    "theProcessWasCanceled": "La proceso esis anulata.",
+    "join": "Entrar",
+    "searchOrEnterHomeserverAddress": "Sercar o skribar la adres di la domo-servilo",
+    "setPowerLevel": "Definir la forto-nivelo",
+    "makeModerator": "Facar moderator",
+    "makeAdmin": "Facar admin",
+    "removeModeratorRights": "Removar la moderator-privileji",
+    "removeAdminRights": "Removar la admin-privileji",
+    "powerLevel": "Forto-nivelo",
+    "setPowerLevelDescription": "La forto-nivelo determinas quo membro povas facar en ca chamo, tipike inter 0 e 100.",
+    "owner": "Proprietato",
+    "mute": "Mutigar",
+    "createNewChat": "Krear nova chat",
+    "reset": "Resetar",
+    "supportFluffyChat": "Supportar Bit Jarvis",
+    "support": "Supporto",
+    "setLowPriority": "Definir basa priorityo",
+    "unsetLowPriority": "Removar basa priorityo",
+    "playSoundOnNotification": "Reproduktar sono en notifiko",
+    "addTag": "Adukar etikedo",
+    "removeTag": "Removar la etikedo",
+    "tagName": "Etikedo-nomo",
+    "createNewTag": "Krear nova etikedo",
+    "hideRoomsInSpaces": "Skundar la chami en la spacoi",
+    "possibleByYou": "Ca versiono esas posible nur grazie a vi supportado. Bit Jarvis restas gratise, kun aperta kodo, e total komunitato-gidita.",
+    "showThumbnailsInTimeline": "Monstrar la miniaturei di imaji e videoi en la temporalio",
+    "appSubtitle": "Cifrita kape-fine, dezcentralizita",
+    "appDescription": "Vi conversi povas esar legata nur da vi, sen altra okuli.",
+    "interactiveVerification": "Interakta verifiko",
+    "interactiveVerificationDescription": "Se vi esas proxim inter vi o komunikas per sekura kanalo, vi povas verificar omna aparati en un colpo per komparar sekureso-nombri o emojis.",
+    "countUnverifiedDevices": "Ili havas {count} ne-verifikata aparati en la chat.",
+    "encryptedMessage": "Cifrita mesajo",
+    "unencryptedMessage": "Ne-cifrita mesajo",
+    "messageCanOnlyBeReadByUser": "Vi mesajo esas cifrita kape-fine e povas esar legata nur da ca usaturo:",
+    "messageCanOnlyBeReadByUsers": "Vi mesajo esas cifrita kape-fine e povas esar legata nur da ca usaturbi:",
+    "publicKey": "Publika klavo: {key}",
+    "deviceIdentityKey": "Aparato-identito-klavo",
+    "restoreBootstrapEmptyDevicesDescription": "Skribata vi fraze-klavo o rikuper-klavo por ke la aparato verifikesas e havas akses a vi cifrita mesajo-bakopii.",
+    "restoreBootstrapDevicesDescription": "Elektar un ek vi altra aparati por ke ca seso verifikesas:",
+    "resetAccount": "Resetar la konto",
+    "restoreCryptoIdentity": "Rikuperar la kript-identito",
+    "resetCryptoIdentity": "Resetar la kript-identito",
+    "setUpCryptoIdentity": "Konfigurar la kript-identito",
+    "waitingForKeys": "Atendente la klavi... Asurata ke la altra aparato esas aktiva.",
+    "noKeysTransmitted": "Nul klavi transmitita. Provar denove.",
+    "unlock": "Deblokar",
+    "openFile": "Aprenar la dosiero",
+    "resetAccountWarning": "Kande vi resetas vi konto, vi permanentemente perdos la akses a vi olda mesaji. Omna vi nuna aparati debe esar verifikata denove. Exekutar ca action nur se vi ne havas altra aparato ke povas verificar vi seso e vi perdis vi rikuper-klavo e fraze-klavo!",
+    "newPassphraseDescription": "Bit Jarvis uzas kape-fin kape cifrado. Elektar forta fraze-klavo por protektar vi kript-identito e vi cifrita mesajo-bakopii de furtado.",
+    "newPassphrase": "Nova fraze-klavo",
+    "repeatPassphrase": "Repetar la fraze-klavo",
+    "passphrasesMatch": "La fraze-klavi kongruesas",
+    "passphraseLengthRequirement": "Maxime 12 litero longa.",
+    "passphraseUpperAndLowerCaseRequirement": "Kontenas majora e minora literi.",
+    "passphraseSpecialCharactersRequirement": "Kontenas specifa literi.",
+    "passphraseNumberRequirement": "Kontenas un numero.",
+    "storeRecoveryKeyDescription": "Notar vi rikuper-klavo por ke vi povas rikuperar vi cifrita mesaji e vi kript-identito.",
+    "saveAsFile": "Savar kom dosiero",
+    "youAreReadyToStart": "Vu esas presta komencar!",
+    "noUserKeyFound": "Nul usaturo-klavo trovata",
+    "knownSince": "konata de: {date}",
+    "unsignedDevice": "Ne-signita aparato",
+    "signedDevice": "Signita aparato",
+    "noCurve25519KeyFound": "Nul curve25519 klavo trovata",
+    "messageNotDecryptable": "La mesajo ne povas esar dekifrita",
+    "today": "Hodie",
+    "sending": "Sendante",
+    "generatingThumbnail": "Generante la miniatura",
+    "encrypting": "Cifrinte",
+    "uploading": "Uploadante",
+    "edited": "(modifikata)",
+    "couldNotBeSent": "Ne povis esar sendita",
+    "yesterday": "Hier",
+    "resetRecoveryKey": "Resetar la rikuper-klavo",
+    "pleaseEnter6Digits": "Skribar 6 cifri por aktivigar la aplikado-blokado.",
+    "disableAppLock": "Des-aktivigar la aplikado-blokado",
+    "disableAppLockAreYouSure": "Esas vu certa ke vi volas des-aktivigar la aplikado-blokado?",
+    "enableBiometrics": "Aktivigar biometrika verifiko",
+    "disableBiometrics": "Des-aktivigar biometrika verifiko",
+    "biometricsDescription": "Kun biometrika verifiko, vi povas deblokar la aplikado kun vi faco o vi fingo-traco. La kapabilesi dependas de vi aparato.",
+    "useAppLock": "Uzar la aplikado-blokado",
+    "unlockWithBiometrics": "Deblokar per biometrio",
+    "resetPin": "Resetar la PIN",
+    "forwardCountMessages": "Transferar {count, plural, one{1 mesajo} other{{count} mesaji}}?",
+    "loadingMessages": "Charjante la mesaji...",
+    "buildDoesNotSupportFirebase": "Ca build ne suportas firebase cloud messaging.",
+    "unableToRegisterDeviceForFirebase": "Ne povas registrar la aparato por firebase cloud messaging.",
+    "unifiedPushDistributors": "Unified Push distribuiti-",
+    "doubleTapToReact": "Duble-klikar por reagar",
+    "doubleTapToReactDescription": "Duble-klikar sur mesajo por reagar an loko de elektar texto",
+    "doubleTapReaction": "Duble-kliko reago",
+    "jarvis": "Jarvis",
+    "translateMessage": "Traduktar",
+    "translating": "Tradukante...",
+    "translationError": "Traduk-eraro",
+    "translationNotConfigured": "Nul traduko konfigurita. Iretar a Regulari > Chats por konfigurar traduko-providinto.",
+    "translationSettings": "Traduko",
+    "translationProvider": "Traduko-providinto",
+    "translationApiKey": "API Key",
+    "translationTargetLanguage": "Traduktar a",
+    "translatedFrom": "Tradukita de {language}",
+    "hideTranslation": "Skundar la traduko",
+    "translationProviderOff": "Ex",
+    "translationNotConfiguredShort": "Ne configurita",
+    "translationApiKeyHint": "Skribar vi API klavo",
+    "translationSettingsDescription": "Traduktar la mesaji a vi lingua kande necese.",
+    "translationLanguageAuto": "Sequar la sistem-lingua ({language})",
+    "authErrorInvalidCredentials": "La usaturo-nomo o pasavorto ne esas korrekte. Provar denove.",
+    "authErrorUsernameTaken": "Ca usaturo-nomo jam esas prenita. Provar altra.",
+    "authErrorInvalidUsername": "Usaturo-nomi povas kontenar nur minora literi, nombri e _ - . =",
+    "authErrorWeakPassword": "La pasavorto esas tro debole. Atentar la suba requisici.",
+    "authErrorRateLimited": "Tro multe provi. Provar denove pos {seconds}s.",
+    "authErrorNetwork": "Ne povas konektar a la servilo. Atentar vi konekto e provar denove.",
+    "authErrorTls": "La sekura konekto malsucesis. Atentar la sistem-tempo e provar denove.",
+    "authErrorServerUnavailable": "La servilo ne disponebla nun. Provar denove plu tarde.",
+    "authErrorRegistrationDisabled": "La inskripto esas des-aktivigita en ca servilo. Kontaktar vi admin.",
+    "authErrorCaptchaRequired": "La servilo bezonas CAPTCHA, qua ne suportas nun.",
+    "authErrorUnknown": "Iko malsucesis. Provar denove.",
+    "authErrorRetry": "Provar denove",
+    "authErrorDetails": "Detali",
+    "authErrorCopyDetails": "Kopiar la eraro-detali",
+    "authErrorCopied": "Kopiita",
+    "authErrorGoToLogin": "Iretar a la identigo",
+    "authRegisterSuccess": "La konto esis kreate. Identigante…",
+    "authUsernameRuleHint": "Minora literi, nombri e _ - . =",
+    "authPasswordRuleLength": "Maxime 8 literi",
+    "authPasswordRuleMixed": "Kontenas literi e nombri"
 }
