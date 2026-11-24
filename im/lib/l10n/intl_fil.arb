@@ -1,13 +1,13 @@
 {
-    "remove": "Tanggalin",
+    "remove": "Alisin",
     "@remove": {
         "type": "String",
         "placeholders": {}
     },
     "importNow": "I-import ngayon",
-    "importEmojis": "I-import ang mga Emoji",
-    "importFromZipFile": "Mag-import mula sa .zip file",
-    "exportEmotePack": "I-export ang Emote pack bilang .zip",
+    "importEmojis": "I-import ang mga emoji",
+    "importFromZipFile": "I-import mula sa .zip file",
+    "exportEmotePack": "I-export ang emote pack bilang .zip",
     "accept": "Tanggapin",
     "@accept": {
         "type": "String",
@@ -23,13 +23,13 @@
         "type": "String",
         "placeholders": {}
     },
-    "confirmMatrixId": "Paki-kumpirma ang iyong Matrix ID para burahin ang iyong account.",
+    "confirmMatrixId": "Kumpirmahan ang iyong Matrix ID upang burahin ang iyong account.",
     "admin": "Admin",
     "@admin": {
         "type": "String",
         "placeholders": {}
     },
-    "alias": "alyas",
+    "alias": "alias",
     "@alias": {
         "type": "String",
         "placeholders": {}
@@ -39,9 +39,9 @@
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_googly": "Magpadala ng mga googly eye",
-    "commandHint_cuddle": "Magpadala ng yakap",
-    "cuddleContent": "Niyakap ka ni {senderName}",
+    "commandHint_googly": "Gawing bulong ang mga mata",
+    "commandHint_cuddle": "Lapitan",
+    "cuddleContent": "Lapitan ni {senderName} ka",
     "@cuddleContent": {
         "type": "String",
         "placeholders": {
@@ -50,7 +50,7 @@
             }
         }
     },
-    "hugContent": "Niyakap ka ni {senderName}",
+    "hugContent": "Yakapin ni {senderName} ka",
     "@hugContent": {
         "type": "String",
         "placeholders": {
@@ -59,12 +59,12 @@
             }
         }
     },
-    "anyoneCanJoin": "Pwede sumali ang anumang tao",
+    "anyoneCanJoin": "Sinumang makakapag-join",
     "@anyoneCanJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "appLock": "Lock ng app",
+    "appLock": "App lock",
     "@appLock": {
         "type": "String",
         "placeholders": {}
@@ -74,17 +74,17 @@
         "type": "String",
         "placeholders": {}
     },
-    "areGuestsAllowedToJoin": "Pwede ba sumali ang mga bisita",
+    "areGuestsAllowedToJoin": "Payagan ba ang mga bisita na sumali?",
     "@areGuestsAllowedToJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "areYouSure": "Sigurado ka?",
+    "areYouSure": "Sigurado ka ba?",
     "@areYouSure": {
         "type": "String",
         "placeholders": {}
     },
-    "askVerificationRequest": "Tanggapin ang hiling ng verification mula sa {username}?",
+    "askVerificationRequest": "Gusto mo bang tanggapin ang kahilingan para sa pagsusuri mula kay {username}?",
     "@askVerificationRequest": {
         "type": "String",
         "placeholders": {
@@ -93,28 +93,28 @@
             }
         }
     },
-    "autoplayImages": "Awtomatikong i-play ang mga gumagalaw na sticker at emote",
+    "autoplayImages": "I-autoplay ang mga GIF at emote",
     "@autoplayImages": {
         "type": "String",
         "placeholder": {}
     },
-    "sendTypingNotifications": "Ipadala ang mga typing notification",
-    "blockDevice": "I-block ang Device",
+    "sendTypingNotifications": "Ipadala ang mga notification ng pag-type",
+    "blockDevice": "I-block ang device",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "blocked": "Na-block",
+    "blocked": "Nablock",
     "@blocked": {
         "type": "String",
         "placeholders": {}
     },
-    "changeDeviceName": "Palitan ang pangalan ng device",
+    "changeDeviceName": "Baguhin ang pangalan ng device",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatAvatar": "Pinalitan ni {username} ang avatar ng chat",
+    "changedTheChatAvatar": "Binago ni {username} ang avatar ng chat",
     "@changedTheChatAvatar": {
         "type": "String",
         "placeholders": {
@@ -123,7 +123,7 @@
             }
         }
     },
-    "changedTheGuestAccessRules": "Pinalitan ni {username} ang mga tuntunin sa pag-access ng bisita",
+    "changedTheGuestAccessRules": "Binago ni {username} ang mga tuntunin ng pag-access ng bisita",
     "@changedTheGuestAccessRules": {
         "type": "String",
         "placeholders": {
@@ -132,7 +132,7 @@
             }
         }
     },
-    "changedTheHistoryVisibility": "Pinalitan ni {username} ang kakayahan ng pagkikita ng history",
+    "changedTheHistoryVisibility": "Binago ni {username} ang visibility ng history",
     "@changedTheHistoryVisibility": {
         "type": "String",
         "placeholders": {
@@ -141,7 +141,7 @@
             }
         }
     },
-    "changedTheHistoryVisibilityTo": "Pinalitan ni {username} ang kakayahan ng pagkikita ng history sa: {rules}",
+    "changedTheHistoryVisibilityTo": "Binago ni {username} ang visibility ng history sa {rules}",
     "@changedTheHistoryVisibilityTo": {
         "type": "String",
         "placeholders": {
@@ -153,7 +153,7 @@
             }
         }
     },
-    "changedTheRoomAliases": "Pinalitan ni {username} ang mga alias ng room",
+    "changedTheRoomAliases": "Binago ni {username} ang mga alias ng silid",
     "@changedTheRoomAliases": {
         "type": "String",
         "placeholders": {
@@ -172,7 +172,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "channelCorruptedDecryptError": "Nasira ang encryption",
+    "channelCorruptedDecryptError": "Sira ang encryption",
     "@channelCorruptedDecryptError": {
         "type": "String",
         "placeholders": {}
@@ -182,7 +182,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "chatBackup": "Pag-backup ng chat",
+    "chatBackup": "Chat backup",
     "@chatBackup": {
         "type": "String",
         "placeholders": {}
@@ -192,7 +192,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "chats": "Mga Chat",
+    "chats": "Mga chat",
     "@chats": {
         "type": "String",
         "placeholders": {}
@@ -208,21 +208,21 @@
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_markasgroup": "Markahan bilang grupo",
-    "commandHint_ban": "Pagbawalan ang ibinigay na user sa room na ito",
+    "commandHint_markasgroup": "Markahin bilang grupo",
+    "commandHint_ban": "Banihin ang ibinigay na user mula sa silid na ito",
     "@commandHint_ban": {
         "type": "String",
         "description": "Usage hint for the command /ban"
     },
     "repeatPassword": "Ulitin ang password",
-    "notAnImage": "Hindi isang file na larawan.",
+    "notAnImage": "Hindi ito isang file ng larawan.",
     "replace": "Palitan",
-    "about": "Tungkol sa",
+    "about": "Tungkol dito",
     "@about": {
         "type": "String",
         "placeholders": {}
     },
-    "acceptedTheInvitation": "👍 Tinanggap ni {username} ang imbitasyon",
+    "acceptedTheInvitation": "👍 Tinatangap ni {username} ang imbitasyon",
     "@acceptedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -231,7 +231,7 @@
             }
         }
     },
-    "activatedEndToEndEncryption": "🔐 Na-activate ni {username} ang end to end encryption",
+    "activatedEndToEndEncryption": "🔐 Inaaktibo ni {username} ang end-to-end encryption",
     "@activatedEndToEndEncryption": {
         "type": "String",
         "placeholders": {
@@ -240,7 +240,7 @@
             }
         }
     },
-    "supposedMxid": "Dapat ito ay {mxid}",
+    "supposedMxid": "Dapat itong maging {mxid}",
     "@supposedMxid": {
         "type": "String",
         "placeholders": {
@@ -250,8 +250,8 @@
         }
     },
     "addToSpace": "Idagdag sa space",
-    "commandHint_hug": "Magpadala ng yakap",
-    "googlyEyesContent": "Nagpadala si {senderName} ng googly eyes",
+    "commandHint_hug": "Yakapin",
+    "googlyEyesContent": "Binubulong ni {senderName} ang iyong mga mata",
     "@googlyEyesContent": {
         "type": "String",
         "placeholders": {
@@ -260,7 +260,7 @@
             }
         }
     },
-    "answeredTheCall": "Sinagot ni {senderName} ang tawag",
+    "answeredTheCall": "Nasagot ni {senderName} ang tawag",
     "@answeredTheCall": {
         "type": "String",
         "placeholders": {
@@ -269,17 +269,17 @@
             }
         }
     },
-    "areYouSureYouWantToLogout": "Sigurado kang gusto mong mag-log out?",
+    "areYouSureYouWantToLogout": "Sigurado ka bang gusto mong mag-logout?",
     "@areYouSureYouWantToLogout": {
         "type": "String",
         "placeholders": {}
     },
-    "askSSSSSign": "Para i-sign ang isa pang tao, pakilagay ang iyong secure store passphrase o recovery key.",
+    "askSSSSSign": "Para kumpirmahin, mag-type ng iyong password o recovery key.",
     "@askSSSSSign": {
         "type": "String",
         "placeholders": {}
     },
-    "badServerLoginTypesException": "Ang homeserver ay sinusuportahan ang sumusunod na uri ng login:\n{serverVersions}\nNgunit sinusuportahan lang ng app ang:\n{supportedVersions}",
+    "badServerLoginTypesException": "Sinusuportahan ng homeserver ang mga sumusunod na uri ng login:\n{serverVersions}\nngunit ang app na ito ay sumusuporta sa:\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -291,13 +291,13 @@
             }
         }
     },
-    "sendOnEnter": "Ipadala sa pagpindot ng enter",
-    "banFromChat": "Pagbawalan sa chat",
+    "sendOnEnter": "Ipadala gamit ang Enter",
+    "banFromChat": "I-ban mula sa chat",
     "@banFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "banned": "Pinagbawalan",
+    "banned": "Banned",
     "@banned": {
         "type": "String",
         "placeholders": {}
@@ -307,7 +307,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "bannedUser": "Pinagbawalan ni {username} si {targetName}",
+    "bannedUser": "Binani ni {username} si {targetName}",
     "@bannedUser": {
         "type": "String",
         "placeholders": {
@@ -319,7 +319,7 @@
             }
         }
     },
-    "cantOpenUri": "Hindi mabuksan ang URI na {uri}",
+    "cantOpenUri": "Hindi ko mabubuksan ang URI {uri}",
     "@cantOpenUri": {
         "type": "String",
         "placeholders": {
@@ -328,7 +328,7 @@
             }
         }
     },
-    "changedTheJoinRules": "Pinalitan ni {username} ang mga tuntunin sa pagsali",
+    "changedTheJoinRules": "Binago ni {username} ang mga tuntunin ng pag-join",
     "@changedTheJoinRules": {
         "type": "String",
         "placeholders": {
@@ -337,7 +337,7 @@
             }
         }
     },
-    "changedTheJoinRulesTo": "Pinalitan ni {username} ang mga tuntunin sa pagsali sa: {joinRules}",
+    "changedTheJoinRulesTo": "Binago ni {username} ang mga tuntunin ng pag-join sa {joinRules}",
     "@changedTheJoinRulesTo": {
         "type": "String",
         "placeholders": {
@@ -349,7 +349,7 @@
             }
         }
     },
-    "changedTheProfileAvatar": "Pinalitan ni {username} ang kanilang avatar",
+    "changedTheProfileAvatar": "Binago ni {username} ang avatar ng profile",
     "@changedTheProfileAvatar": {
         "type": "String",
         "placeholders": {
@@ -358,7 +358,7 @@
             }
         }
     },
-    "changedTheRoomInvitationLink": "Pinalitan ni {username} ang link ng imbitasyon",
+    "changedTheRoomInvitationLink": "Binago ni {username} ang link ng imbitasyon ng silid",
     "@changedTheRoomInvitationLink": {
         "type": "String",
         "placeholders": {
@@ -372,12 +372,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "changeTheme": "Palitan ang iyong istilio",
+    "changeTheme": "Palitan ang iyong tema",
     "@changeTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatPermissions": "Pinalitan ni {username} ang mga pahintulot ng chat",
+    "changedTheChatPermissions": "Binago ni {username} ang mga permission ng chat",
     "@changedTheChatPermissions": {
         "type": "String",
         "placeholders": {
@@ -386,12 +386,12 @@
             }
         }
     },
-    "changeTheNameOfTheGroup": "Palitan ng pangalan ng grupo",
+    "changeTheNameOfTheGroup": "Palitan ang pangalan ng grupo",
     "@changeTheNameOfTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheDisplaynameTo": "Pinalitan ni {username} ang kanilang displayname sa: '{displayname}'",
+    "changedTheDisplaynameTo": "Binago ni {username} ang display name sa '{displayname}'",
     "@changedTheDisplaynameTo": {
         "type": "String",
         "placeholders": {
@@ -403,8 +403,8 @@
             }
         }
     },
-    "commandHint_markasdm": "Markahan bilang direktang mensahe na room para sa ibinigay na Matrix ID",
-    "changedTheGuestAccessRulesTo": "Pinalitan ni {username} ang mga tuntunin sa pag-access ng bisita sa: {rules}",
+    "commandHint_markasdm": "Markahin ang ibinigay na Matrix ID bilang direct message room",
+    "changedTheGuestAccessRulesTo": "Binago ni {username} ang mga tuntunin ng pag-access ng bisita sa {rules}",
     "@changedTheGuestAccessRulesTo": {
         "type": "String",
         "placeholders": {
@@ -421,12 +421,12 @@
         "type": "String",
         "description": "Usage hint for the command /clearcache"
     },
-    "commandHint_discardsession": "Iwaksi ang sesyon",
+    "commandHint_discardsession": "Lahatin ang session",
     "@commandHint_discardsession": {
         "type": "String",
         "description": "Usage hint for the command /discardsession"
     },
-    "commandHint_create": "Gumawa ng walang lamang group chat\nGumamit ng --no-encryption para i-disable ang encryption",
+    "commandHint_create": "Lumikha ng group chat room\nGumamit ng --no-encryption upang patayin ang encryption",
     "@commandHint_create": {
         "type": "String",
         "description": "Usage hint for the command /create"
@@ -436,12 +436,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "compareNumbersMatch": "Paki-kumpara ang mga numero",
+    "compareNumbersMatch": "Ihambing ang mga numero",
     "@compareNumbersMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "copiedToClipboard": "Kinopya sa clipboard",
+    "copiedToClipboard": "Nakopya sa clipboard",
     "@copiedToClipboard": {
         "type": "String",
         "placeholders": {}
@@ -456,7 +456,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "countParticipants": "{count} mga kasali",
+    "countParticipants": "{count, plural, one{1 participant} other{{count} participants}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -465,7 +465,7 @@
             }
         }
     },
-    "createdTheChat": "💬 Ginawa ni {username} ang chat",
+    "createdTheChat": "💬 Nailikha ni {username} ang chat",
     "@createdTheChat": {
         "type": "String",
         "placeholders": {
@@ -474,7 +474,7 @@
             }
         }
     },
-    "createGroup": "Gumawa ng grupo",
+    "createGroup": "Lumikha ng grupo",
     "createNewSpace": "Bagong space",
     "@createNewSpace": {
         "type": "String",
@@ -490,12 +490,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "displaynameHasBeenChanged": "Pinalitan na ang display name",
+    "displaynameHasBeenChanged": "Binago ang display name",
     "@displaynameHasBeenChanged": {
         "type": "String",
         "placeholders": {}
     },
-    "directChats": "Mga Direktang Chat",
+    "directChats": "Mga direct chat",
     "@directChats": {
         "type": "String",
         "placeholders": {}
@@ -505,18 +505,18 @@
         "type": "String",
         "placeholders": {}
     },
-    "editBlockedServers": "I-edit ang mga naka-block na server",
+    "editBlockedServers": "I-edit ang mga na-block na server",
     "@editBlockedServers": {
         "type": "String",
         "placeholders": {}
     },
-    "chatPermissions": "Mga pahintulot ng chat",
+    "chatPermissions": "Mga permission ng chat",
     "editDisplayname": "I-edit ang display name",
     "@editDisplayname": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAliases": "I-edit ang mga alyas ng room",
+    "editRoomAliases": "I-edit ang mga alias ng silid",
     "@editRoomAliases": {
         "type": "String",
         "placeholders": {}
@@ -526,17 +526,17 @@
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAvatar": "I-edit ang avatar ng room",
+    "editRoomAvatar": "I-edit ang avatar ng silid",
     "@editRoomAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteExists": "Umiiral na ang emote!",
+    "emoteExists": "Nakikita na ang emote na ito!",
     "@emoteExists": {
         "type": "String",
         "placeholders": {}
     },
-    "emptyChat": "Walang lamang chat",
+    "emptyChat": "Walang laman ang chat",
     "@emptyChat": {
         "type": "String",
         "placeholders": {}
@@ -546,7 +546,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "encryption": "Pag-encrypt",
+    "encryption": "Encryption",
     "@encryption": {
         "type": "String",
         "placeholders": {}
@@ -556,73 +556,73 @@
         "type": "String",
         "placeholders": {}
     },
-    "encryptionNotEnabled": "Hindi naka-enable ang encryption",
+    "encryptionNotEnabled": "Wala ring aktibong encryption",
     "@encryptionNotEnabled": {
         "type": "String",
         "placeholders": {}
     },
-    "appLockDescription": "I-lock ang app kapag hindi ginagamit sa pamamagitan ng pin code",
-    "commandHint_dm": "Magsimula ng direktong chat\nGumamit ng --no-encryptiom para i-disable ang encryption",
+    "appLockDescription": "I-lock ang app gamit ang PIN kapag hindi ginagamit",
+    "commandHint_dm": "Mag-start ng direct chat\nGumamit ng --no-encryption upang patayin ang encryption",
     "@commandHint_dm": {
         "type": "String",
         "description": "Usage hint for the command /dm"
     },
-    "commandHint_html": "Magpadala ng HTML-formatted na text",
+    "commandHint_html": "Ipadala ang HTML-format na text",
     "@commandHint_html": {
         "type": "String",
         "description": "Usage hint for the command /html"
     },
-    "commandHint_invite": "Imbitahan ang ibinigay na user sa room na ito",
+    "commandHint_invite": "Imbitahan ang ibinigay na user sa silid na ito",
     "@commandHint_invite": {
         "type": "String",
         "description": "Usage hint for the command /invite"
     },
-    "commandHint_join": "Sumali sa ibinigay na room",
+    "commandHint_join": "Sumali sa ibinigay na silid",
     "@commandHint_join": {
         "type": "String",
         "description": "Usage hint for the command /join"
     },
-    "commandHint_kick": "Tanggalin ang ibinigay na user sa room na ito",
+    "commandHint_kick": "Luhutin ang ibinigay na user mula sa silid na ito",
     "@commandHint_kick": {
         "type": "String",
         "description": "Usage hint for the command /kick"
     },
-    "commandHint_leave": "Umalis sa room na ito",
+    "commandHint_leave": "Umalis sa silid na ito",
     "@commandHint_leave": {
         "type": "String",
         "description": "Usage hint for the command /leave"
     },
-    "commandHint_me": "Ilarawan ang iyong sarili",
+    "commandHint_me": "Sabihin na may ginagawa ka",
     "@commandHint_me": {
         "type": "String",
         "description": "Usage hint for the command /me"
     },
-    "commandHint_myroomavatar": "Ilapat ang iyong larawan para sa room na ito (bilang mxc-uri)",
+    "commandHint_myroomavatar": "I-set ang iyong avatar para sa silid na ito (cas mxc-uri)",
     "@commandHint_myroomavatar": {
         "type": "String",
         "description": "Usage hint for the command /myroomavatar"
     },
-    "commandHint_myroomnick": "Ilapat ang iyong display name para sa room na ito",
+    "commandHint_myroomnick": "I-set ang iyong nickname para sa silid na ito",
     "@commandHint_myroomnick": {
         "type": "String",
         "description": "Usage hint for the command /myroomnick"
     },
-    "commandHint_op": "Ilapat ang level ng lakas sa ibinigay na user (default: 50)",
+    "commandHint_op": "I-set ang power level ng ibinigay na user (default- 50)",
     "@commandHint_op": {
         "type": "String",
         "description": "Usage hint for the command /op"
     },
-    "commandHint_react": "Magpadala ng reply bilang reaksyon",
+    "commandHint_react": "Ipadala ang reaction bilang sagot",
     "@commandHint_react": {
         "type": "String",
         "description": "Usage hint for the command /react"
     },
-    "commandHint_send": "Magpadala ng text",
+    "commandHint_send": "Ipadala ang text",
     "@commandHint_send": {
         "type": "String",
         "description": "Usage hint for the command /send"
     },
-    "commandHint_unban": "I-unban ang ibinigay na user sa room na ito",
+    "commandHint_unban": "Luwahanin ang ban ng ibinigay na user",
     "@commandHint_unban": {
         "type": "String",
         "description": "Usage hint for the command /unban"
@@ -631,12 +631,12 @@
     "@commandInvalid": {
         "type": "String"
     },
-    "compareEmojiMatch": "Paki-kumpara ang mga emoji",
+    "compareEmojiMatch": "Ihambing ang mga emoji",
     "@compareEmojiMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "create": "Gumawa",
+    "create": "Lumikha",
     "@create": {
         "type": "String",
         "placeholders": {}
@@ -653,7 +653,7 @@
             }
         }
     },
-    "deactivateAccountWarning": "Ide-deactivate nito ang iyong user account. Hindi na ito maaaring bawiin! Sigurado ka?",
+    "deactivateAccountWarning": "Buburahin nito ang iyong account. Hindi ito maibabalik! Sigurado ka ba?",
     "@deactivateAccountWarning": {
         "type": "String",
         "placeholders": {}
@@ -668,35 +668,35 @@
         "type": "String",
         "placeholders": {}
     },
-    "devices": "Mga Device",
+    "devices": "Mga device",
     "@devices": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteInvalid": "Hindi wastong shortcode ng emote!",
+    "emoteInvalid": "Hindi wastong emote shortcode!",
     "@emoteInvalid": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteKeyboardNoRecents": "Ang mga kamakailang ginamit na emote ay lalabas dito...",
+    "emoteKeyboardNoRecents": "Nandito ang mga kamakailang ginamit na emote...",
     "@emoteKeyboardNoRecents": {
         "type": "String",
         "placeholders": {}
     },
-    "calls": "Mga Tawag",
+    "calls": "Mga tawag",
     "customEmojisAndStickers": "Mga custom emoji at sticker",
-    "customEmojisAndStickersBody": "Magdagdag o magbahagi ng mga custom emoji o sticker na maaring gamitin sa anumang chat.",
-    "emoteShortcode": "Shortcode ng emoji",
+    "customEmojisAndStickersBody": "Magdagdag o ibahagi ng mga custom emoji at sticker na maaari mong gamitin sa anumang chat.",
+    "emoteShortcode": "Emote shortcode",
     "@emoteShortcode": {
         "type": "String",
         "placeholders": {}
     },
-    "enableEmotesGlobally": "I-enable ang emote pack globally",
+    "enableEmotesGlobally": "I-enable ang emote pack sa buong app",
     "@enableEmotesGlobally": {
         "type": "String",
         "placeholders": {}
     },
-    "endedTheCall": "Tinapos ni {senderName} ang tawag",
+    "endedTheCall": "Natapos ni {senderName} ang tawag",
     "@endedTheCall": {
         "type": "String",
         "placeholders": {
@@ -705,17 +705,17 @@
             }
         }
     },
-    "enterAnEmailAddress": "Maglagay ng email address",
+    "enterAnEmailAddress": "Mag-type ng email address",
     "@enterAnEmailAddress": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_plain": "Magpadala ng hindi na-format na text",
+    "commandHint_plain": "Ipadala ang plain text",
     "@commandHint_plain": {
         "type": "String",
         "description": "Usage hint for the command /plain"
     },
-    "commandMissing": "Hindi isang command ang {command}.",
+    "commandMissing": "Hindi command ang {command}.",
     "@commandMissing": {
         "type": "String",
         "placeholders": {
@@ -725,12 +725,12 @@
         },
         "description": "State that {command} is not a valid /command."
     },
-    "contactHasBeenInvitedToTheGroup": "Inimbita ang contact sa group",
+    "contactHasBeenInvitedToTheGroup": "Inimbita na ang contact sa grupo",
     "@contactHasBeenInvitedToTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "contentHasBeenReported": "Inulat ang nilalaman sa mga pangangasiwa ng server",
+    "contentHasBeenReported": "Ipinagreport na ang content sa server admin",
     "@contentHasBeenReported": {
         "type": "String",
         "placeholders": {}
@@ -744,7 +744,7 @@
             }
         }
     },
-    "defaultPermissionLevel": "Default na antas ng pahintulot para sa mga bagong user",
+    "defaultPermissionLevel": "Default na permission level para sa mga bagong user",
     "@defaultPermissionLevel": {
         "type": "String",
         "placeholders": {}
@@ -754,15 +754,15 @@
         "type": "String",
         "placeholders": {}
     },
-    "globalChatId": "Global chat ID",
-    "accessAndVisibility": "Pag-access at visibility",
-    "accessAndVisibilityDescription": "Sino ang pinapayagang sumali sa chat at paano matutuklas ang chat.",
-    "enableEncryptionWarning": "Hindi mo madi-disable ang encryption. Sigurado ka ba?",
+    "globalChatId": "Pangunahing chat ID",
+    "accessAndVisibility": "Access at visibility",
+    "accessAndVisibilityDescription": "Sino ang makakapag-join sa chat na ito, at paano mahanap ang chat.",
+    "enableEncryptionWarning": "Hindi mo ma-disable ang encryption. Sigurado ka ba?",
     "@enableEncryptionWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "errorObtainingLocation": "Hindi makuha ang lokasyon: {error}",
+    "errorObtainingLocation": "May problema sa pagkuha ng location: {error}",
     "@errorObtainingLocation": {
         "type": "String",
         "placeholders": {
@@ -776,7 +776,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "noChatsFoundHere": "Walang pang mga chat na nahanap dito. Magsimula ng bagong chat kasama ang isang tao sa pamamagitan ng paggamit ng button sa ibaba. ⤵️",
+    "noChatsFoundHere": "Wala ring chat dito. Mag-start ng bagong chat mula sa mga button sa ibaba. ⤵️",
     "aboutHomeserver": "Tungkol sa {homeserver}",
     "@aboutHomeserver": {
         "type": "String",
@@ -786,13 +786,13 @@
             }
         }
     },
-    "space": "Espasyo",
-    "guestsAreForbidden": "Pinagbabawal ang mga bisita",
+    "space": "Space",
+    "guestsAreForbidden": "Hindi payag ang mga bisita",
     "@guestsAreForbidden": {
         "type": "String",
         "placeholders": {}
     },
-    "guestsCanJoin": "Maaring sumali ang mga bisita",
+    "guestsCanJoin": "Makakapag-join ang mga bisita",
     "@guestsCanJoin": {
         "type": "String",
         "placeholders": {}
@@ -802,7 +802,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "fromJoining": "Mula sa pagsali",
+    "fromJoining": "Mula sa pag-join",
     "@fromJoining": {
         "type": "String",
         "placeholders": {}
@@ -817,10 +817,10 @@
         "type": "String",
         "placeholders": {}
     },
-    "swipeRightToLeftToReply": "Mag-swipe pakaliwa o kanan para tumugon",
-    "noMoreChatsFound": "Wala nang mga chat na nahanap…",
-    "unread": "Hindi nabasa",
-    "groupIsPublic": "Pampubliko ang grupo",
+    "swipeRightToLeftToReply": "Mag-swipe mula kanan pakanan upang sagutin",
+    "noMoreChatsFound": "Wala nang maramdang chat...",
+    "unread": "Hindi nababasa",
+    "groupIsPublic": "Pampubliko ang grupo na ito",
     "@groupIsPublic": {
         "type": "String",
         "placeholders": {}
@@ -830,9 +830,9 @@
         "type": "String",
         "placeholders": {}
     },
-    "chatDescription": "Paglalarawan ng chat",
-    "chatDescriptionHasBeenChanged": "Nabago ang paglalarawan ng chat",
-    "groupWith": "Grupo kasama kay/sa {displayname}",
+    "chatDescription": "Deskripsyon ng chat",
+    "chatDescriptionHasBeenChanged": "Binago ang deskripsyon ng chat",
+    "groupWith": "Grupo kasama si {displayname}",
     "@groupWith": {
         "type": "String",
         "placeholders": {
@@ -1994,9 +1994,639 @@
         "type": "String",
         "placeholders": {}
     },
-    "matrixId": "Pangalan ng gumagamit",
-    "changeAccountProvider": "Palitan ang tagapagbigay ng account",
+    "matrixId": "Username",
+    "changeAccountProvider": "Palitan ang provider ng account",
     "@changeAccountProvider": {
         "description": "Label for the button to change the account provider (homeserver)."
-    }
+    },
+    "editImage": "I-edit ang larawan",
+    "rotateLeft": "I-rotate pakaliwa",
+    "rotateRight": "I-rotate pakadila",
+    "mirror": "I-mirror",
+    "save": "I-save",
+    "draw": "Gumuhit",
+    "undo": "I-undo",
+    "clear": "I-clear",
+    "eraser": "Pambura",
+    "crop": "I-crop",
+    "commandHint_roomupgrade": "I-upgrade ang silid na ito sa bersyon ng bagong silid",
+    "discardEdits": "Mayroon kang mga hindi na-save na pag-edit. Gusto mo bang tanggalin ang iyong mga pag-edit?",
+    "changedTheChatDescription": "Binago ni {username} ang deskripsyon ng chat",
+    "changedTheChatName": "Binago ni {username} ang pangalan ng chat",
+    "checkList": "Talaan ng pag-check",
+    "countInvited": "{count} inibit",
+    "hasWithdrawnTheInvitationFor": "Inawit ni {username} ang imbitasyon ni {targetName}",
+    "help": "Tulong",
+    "hideRedactedMessages": "Itago ang mga nabura na mensahe",
+    "hideRedactedMessagesBody": "Kung may nagbura ng mensahe, hindi ito lalabas sa chat.",
+    "hideInvalidOrUnknownMessageFormats": "Itago ang mga hindi wasto o hindi kilalang format ng mensahe",
+    "block": "I-block",
+    "blockedUsers": "Mga na-block na user",
+    "blockListDescription": "Maaari kang mag-block ng mga user na parang nakakalito. Hindi mo na matatanggap ang mga mensahe o imbitasyon mula sa mga user sa iyong block list.",
+    "blockUsername": "I-block ang user",
+    "iHaveClickedOnLink": "Naklik na ako sa link",
+    "incorrectPassphraseOrKey": "Mali ang passphrase o recovery key",
+    "inviteContact": "Imbitahan ang contact",
+    "inviteContactToGroup": "Imbitahan ang contact sa {groupName}",
+    "noChatDescriptionYet": "Hindi pa may nakasulat na deskripsyon ng chat.",
+    "tryAgain": "Subukang muli",
+    "invalidServerName": "Hindi wastong pangalan ng server",
+    "invited": "Inimbita",
+    "redactMessageDescription": "Buburahin ang mensahe para sa lahat ng participant sa chat. Hindi ito maibabalik.",
+    "optionalRedactReason": "(Opsyonal) Dahilan para burahin ang mensahe na ito...",
+    "invitedUser": "📩 Inimbita ni {username} si {targetName}",
+    "invitedUsersOnly": "Mga inibit na user lang",
+    "inviteText": "Inimbita ka ni {username} sa Bit Jarvis.\n1. Pumunta sa bitjarvis.chat at i-download ang app\n2. Lumikha ng account o mag-login\n3. Buksan ang imbitasyon link: \n {link}",
+    "isTyping": "nagta-type",
+    "joinedTheChat": "👋 Sumali si {username} sa chat",
+    "joinRoom": "Sumali sa silid",
+    "kicked": "👞 Iniluhod ni {username} si {targetName}",
+    "kickedAndBanned": "🙅 Iniluhod at binani ni {username} si {targetName}",
+    "kickFromChat": "I-luhod mula sa chat",
+    "lastActiveAgo": "Huling aktibo: {localizedTimeShort}",
+    "leave": "Umalis",
+    "leftTheChat": "umalis sa chat",
+    "lightTheme": "Maliwanag",
+    "loadCountMoreParticipants": "Mag-load pa ng {count} participants",
+    "dehydrate": "Mag-logout at burahin ang device",
+    "dehydrateWarning": "Hindi ito maibabalik. Siguraduhin na nasa ligtas na lugar ang backup file.",
+    "hydrate": "I-restore mula sa backup file",
+    "loadingPleaseWait": "Naglo-load... Maghintay po.",
+    "loadMore": "Mag-load pa...",
+    "locationDisabledNotice": "Naka-disable ang location service. I-enable ito para ibahagi ang iyong location.",
+    "locationPermissionDeniedNotice": "Tinanggihan ang permission ng location. Bigyan ng permission para ibahagi ang iyong location.",
+    "login": "Mag-login",
+    "logInTo": "Mag-login sa {homeserver}",
+    "logout": "Mag-logout",
+    "mention": "I-mention",
+    "messages": "Mga mensahe",
+    "messagesStyle": "Estilo ng mga mensahe",
+    "moderator": "Moderator",
+    "muteChat": "I-mute ang chat",
+    "newChat": "Bagong chat",
+    "newMessageInFluffyChat": "💬 Bagong mensahe sa Bit Jarvis",
+    "newVerificationRequest": "Bagong kahilingan para sa pagsusuri!",
+    "next": "Susunod",
+    "no": "Hindi",
+    "noConnectionToTheServer": "Walang koneksyon sa server",
+    "noEmotesFound": "Wala ring mahanap na emote. 😕",
+    "noEncryptionForPublicRooms": "Hindi mo ma-add ang encryption bago maging pampubliko ang silid.",
+    "noGoogleServicesWarning": "Hindi naka-configure ang Firebase Cloud Messaging sa iyong device. Para manatili sa push notifications, gamitin ang ntfy. Pwedeng mag-receive ng push notification gamit ang privacy gamit ang ntfy o kahit anong ibang Unified Push distributor. I-download ang ntf mula sa PlayStore o F-Droid.",
+    "noMatrixServer": "Hindi Matrix server ang {server1}, gusto mo bang gamitin ang {server2}?",
+    "shareInviteLink": "Ibahagi ang imbitasyon link",
+    "scanQrCode": "I-scan ang QR code",
+    "noPasswordRecoveryDescription": "Wala ring paraan para i-recover ang iyong password.",
+    "noPermission": "Wala ring permission",
+    "noRoomsFound": "Wala ring mahanap na silid...",
+    "notifications": "Mga notification",
+    "numUsersTyping": "{count} ang nagta-type...",
+    "obtainingLocation": "Kinukuha ang location...",
+    "ok": "OK",
+    "onlineKeyBackupEnabled": "Aktibo ang online key backup",
+    "oopsPushError": "Oops! May problema sa pag-configure ng push notifications.",
+    "oopsSomethingWentWrong": "Oops, may nangyaring mali...",
+    "openAppToReadMessages": "Buksan ang app para mabasa ang mga mensahe",
+    "openCamera": "Buksan ang camera",
+    "oneClientLoggedOut": "Isa sa iyong client ay nag-logout",
+    "addAccount": "Magdagdag ng account",
+    "editBundlesForAccount": "I-edit ang mga bundle para sa account na ito",
+    "addToBundle": "Idagdag sa bundle",
+    "removeFromBundle": "Alisin mula sa bundle na ito",
+    "bundleName": "Pangalan ng bundle",
+    "openInMaps": "Buksan sa Maps",
+    "link": "Link",
+    "or": "o",
+    "participant": "Participant",
+    "passphraseOrKey": "Passphrase o recovery key",
+    "password": "Password",
+    "passwordForgotten": "Nakalimutan ang password",
+    "passwordHasBeenChanged": "Binago ang password",
+    "passwordRecoverySettings": "Mga setting ng password recovery",
+    "passwordRecovery": "Password recovery",
+    "pin": "I-pin",
+    "pleaseChooseAPasscode": "Pumili po ng passcode",
+    "pleaseClickOnLink": "Pindutin po ang link sa email at magpatuloy.",
+    "pleaseEnterYourPassword": "I-type po ang iyong password",
+    "pleaseEnterYourPin": "I-type po ang iyong PIN",
+    "pleaseEnterYourUsername": "I-type po ang iyong username",
+    "pleaseFollowInstructionsOnWeb": "Sundan po ang mga tagubilin sa web at pindutin ang Susunod.",
+    "privacy": "Privacy",
+    "publicRooms": "Mga pampublikong silid",
+    "reason": "Dahilan",
+    "redactedBy": "binura ni {username}",
+    "redactedByBecause": "binura ni {username} - dahilan: \"{reason}\"",
+    "redactedAnEvent": "Binura ni {username} ang isang event",
+    "redactMessage": "Burahin ang mensahe",
+    "reject": "Tanggihan",
+    "rejectedTheInvitation": "Tinanggihan ni {username} ang imbitasyon",
+    "removeAllOtherDevices": "Alisin ang lahat ng ibang device",
+    "unbanFromChat": "I-unban mula sa chat",
+    "removeYourAvatar": "Alisin ang iyong avatar",
+    "replaceRoomWithNewerVersion": "Palitan ang silid sa mas bagong bersyon",
+    "reply": "Sagutin",
+    "reportMessage": "I-report ang mensahe",
+    "roomHasBeenUpgraded": "In-upgrade ang silid",
+    "sendingFilesDoNotExit": "Nagpapadala ng {count} files... Huwag umalis!",
+    "roomVersion": "Bersyon ng silid",
+    "compressingVideo": "Nagco-compress ng video...",
+    "saveFile": "I-save ang file",
+    "search": "Maghanap",
+    "security": "Seguridad",
+    "send": "Ipadala",
+    "sendAMessage": "Magpadala ng mensahe",
+    "sendAsText": "Ipadala bilang text",
+    "sendAudio": "Ipadala ang audio",
+    "sendFile": "Ipadala ang file",
+    "sendImage": "Ipadala ang larawan",
+    "sendImages": "Ipadala ang {count} larawan",
+    "sendMessages": "Magpadala ng mga mensahe",
+    "sendVideo": "Ipadala ang video",
+    "sentAFile": "📁 Ipinadala ni {username} ang file",
+    "sentAnAudio": "🎤 Ipinadala ni {username} ang audio",
+    "sentAPicture": "🖼️ Ipinadala ni {username} ang larawan",
+    "sentASticker": "😊 Ipinadala ni {username} ang sticker",
+    "sentAVideo": "🎥 Ipinadala ni {username} ang video",
+    "sentCallInformations": "Ipinadala ni {senderName} ang impormasyon ng tawag",
+    "setAsCanonicalAlias": "I-set bilang canonical alias",
+    "setChatDescription": "I-set ang deskripsyon ng chat",
+    "setStatus": "I-set ang status",
+    "settings": "Mga setting",
+    "share": "Ibahagi",
+    "sharedTheLocation": "Ibinahagi ni {username} ang kanyang location",
+    "shareLocation": "Ibahagi ang location",
+    "skip": "Laktawan",
+    "sourceCode": "Source code",
+    "spaceIsPublic": "Pampubliko ang space na ito",
+    "spaceName": "Pangalan ng space",
+    "startedACall": "Nagsimula si {senderName} ng tawag",
+    "status": "Status",
+    "statusExampleMessage": "Paano ka ngayon",
+    "submit": "Isumite",
+    "synchronizingPleaseWait": "Nag-synchronize... Maghintay po.",
+    "synchronizingPleaseWaitCounter": "Nag-synchronize... ({percentage}%)",
+    "systemTheme": "Sistema",
+    "theyDontMatch": "Hindi tugma",
+    "theyMatch": "Tugma",
+    "tooManyRequestsWarning": "Maraming request. Pakisubukan muli sa ibang panahon!",
+    "tryToSendAgain": "Subukang ipadala muli",
+    "unbannedUser": "In-unban ni {username} si {targetName}",
+    "unblockDevice": "I-unblock ang device",
+    "unknownDevice": "Hindi kilalang device",
+    "unknownEncryptionAlgorithm": "Hindi kilalang encryption algorithm",
+    "unknownEvent": "Hindi kilalang event '{type}'",
+    "unmuteChat": "I-unmute ang chat",
+    "unpin": "I-unpin",
+    "userAndOthersAreTyping": "Si {username} at {count} pang iba ang nagta-type...",
+    "userAndUserAreTyping": "Si {username} at {username2} ang nagta-type...",
+    "userIsTyping": "Si {username} ang nagta-type...",
+    "userLeftTheChat": "🚪 Umalis si {username} sa chat",
+    "userSentUnknownEvent": "Ipinadala ni {username} ang isang {type} event",
+    "unverified": "Hindi nasuri",
+    "verified": "Nasuri",
+    "verifyStart": "Mag-start ng pagsusuri",
+    "verifySuccess": "Nasuri na ako!",
+    "verifyTitle": "I-verify ang account ng ibang user",
+    "videoCall": "Video call",
+    "visibilityOfTheChatHistory": "Visibility ng history ng chat",
+    "visibleForAllParticipants": "Nakikita ng lahat ng participant",
+    "visibleForEveryone": "Nakikita ng lahat",
+    "voiceMessage": "Voice message",
+    "waitingPartnerAcceptRequest": "Naghihintay: tanggapin ng partner ang request...",
+    "waitingPartnerEmoji": "Naghihintay: tanggapin ng partner ang emoji...",
+    "waitingPartnerNumbers": "Naghihintay: tanggapin ng partner ang mga numero...",
+    "warning": "Babala!",
+    "weSentYouAnEmail": "Pinadala kami ng email sa iyo",
+    "whoCanPerformWhichAction": "Sino ang maaaring gawin ang aling aksyon",
+    "whoIsAllowedToJoinThisGroup": "Sino ang payagan na sumali sa grupo na ito",
+    "whyDoYouWantToReportThis": "Bakit mo gusto i-report ito",
+    "withTheseAddressesRecoveryDescription": "Gamit ang mga address na ito, maaari mong i-recover ang iyong password.",
+    "writeAMessage": "Sumulat ng mensahe...",
+    "yes": "Oo",
+    "you": "Iyo",
+    "youAreNoLongerParticipatingInThisChat": "Hindi ka na sumasali sa chat na ito",
+    "youHaveBeenBannedFromThisChat": "Banned ka sa chat na ito",
+    "yourPublicKey": "Ang iyong public key",
+    "messageInfo": "Impormasyon ng mensahe",
+    "time": "Oras",
+    "sender": "Tagapadala",
+    "openGallery": "Buksan ang gallery",
+    "removeFromSpace": "Alisin mula sa space",
+    "markAsRead": "Markahin bilang nabasa",
+    "reportUser": "I-report ang user",
+    "reactedWith": "Sumagot si {sender} gamit ang {reaction}",
+    "pinMessage": "I-pin ang mensahe sa silid",
+    "confirmEventUnpin": "Sigurado ka bang gusto mong i-unpin ang event na ito?",
+    "emojis": "Mga emoji",
+    "placeCall": "Mag-tawag",
+    "voiceCall": "Voice call",
+    "unsupportedAndroidVersion": "Hindi sinusuportahang bersyon ng Android",
+    "unsupportedAndroidVersionLong": "Ang feature na ito ay nangangailangan ng mas bagong bersyon ng Android. Paki-check ng updates o Lineage OS support.",
+    "videoCallsBetaWarning": " Tandaan na ang mga video call ay beta ngayon. Maaaring magana nang mas mahina kaysa inaasahan o hindi magana sa ibang platform.",
+    "experimentalVideoCalls": "Video call",
+    "youRejectedTheInvitation": "Tinanggihan mo ang imbitasyon",
+    "youJoinedTheChat": "Sumali ka sa chat",
+    "youAcceptedTheInvitation": "👍 Tinanggap mo ang imbitasyon",
+    "youBannedUser": "Banned mo si {user}",
+    "youHaveWithdrawnTheInvitationFor": "Inawit mo ang imbitasyon ni {user}",
+    "youInvitedBy": "📩 Inimbita ka ni {user}",
+    "youInvitedUser": "📩 Inimbita mo si {user}",
+    "youKicked": "👞 Iniluhod mo si {user}",
+    "youKickedAndBanned": "🙅 Iniluhod at banned mo si {user}",
+    "youUnbannedUser": "In-unban mo si {user}",
+    "hasKnocked": "🚪 Kumukunot si {user}",
+    "usersMustKnock": "Dapat kumunot ang mga user",
+    "noOneCanJoin": "Hindi makakapasok",
+    "knock": "Kunutin",
+    "users": "Mga user",
+    "storeInAndroidKeystore": "I-save sa Android KeyStore",
+    "storeInAppleKeyChain": "I-save sa Apple KeyChain",
+    "storeSecurlyOnThisDevice": "Ligtas na i-save sa device na ito",
+    "countFiles": "{count} files",
+    "user": "User",
+    "custom": "Custom",
+    "whyIsThisMessageEncrypted": "Bakit naka-encrypt ang mensahe na ito",
+    "noKeyForThisMessage": "Pwedeng mangyari ito kung hindi ka logged in sa iyong account sa device na ito kapag ipinadala ang mensahe.\n\nPwedeng mangyari ito kung in-block ni tagapadala ang iyong device o may problema sa network.\n\nMaaari mo bang basahin ang mensahe sa ibang session? Kung oo, maaari kang gumana mula doon! Pumunta sa Settings > Devices at siguraduhing naka-verify ang iyong mga device. Kung magbubukas ng bagong silid at may dalawang aktibong session, mag-a-automate ang mga key.\n\nHindi mo gusto mawala ang mga key mo kapag mag-logout o magpapalit ng device? Siguraduhing naka-on ang chat backup sa iyong mga setting.",
+    "newSpace": "Bagong space",
+    "doNotShowAgain": "Wag ipakita muli",
+    "wasDirectChatDisplayName": "Direct chat ( dati- {oldDisplayName} )",
+    "newSpaceDescription": "Ang mga space ay nagbibigay-daan sa iyo na ayusin ang mga chat at mag-isa o magbahagi ng personal o community na grupo.",
+    "encryptThisChat": "I-encrypt ang chat na ito",
+    "disableEncryptionWarning": "Para sa seguridad, hindi mo ma-disable ang encryption sa isang chat na naka-on ang encryption.",
+    "sorryThatsNotPossible": "Pasensya na... hindi ito posible",
+    "reopenChat": "Buksan muli ang chat",
+    "noBackupWarning": "Babala! Walang chat backup, maaari mong mawala ang access sa iyong mga naka-encrypt na mensahe. Inirerekomenda ang pag-on ng chat backup bago mag-logout.",
+    "noOtherDevicesFound": "Wala ring mahanap na ibang device",
+    "fileIsTooBigForServer": "Hindi maaaring ipadala! Sinusuportahan lang ng server ang attachment hanggang {max}.",
+    "fileHasBeenSavedAt": "In-save ang file sa {path}",
+    "jumpToLastReadMessage": "Lumaktaw sa huling nabasahang mensahe",
+    "readUpToHere": "Nabasa hanggang dito",
+    "jump": "Lumaktaw",
+    "openLinkInBrowser": "Buksan ang link sa browser",
+    "reportErrorDescription": "😭 Pasensya na. May nangyaring mali. Kung kailangan, maaari mong i-report ang error na ito sa mga developer.",
+    "report": "I-report",
+    "setColorTheme": "I-set ang kulay ng tema:",
+    "invite": "Imbitahan",
+    "inviteGroupChat": "📨 Imbitasyon ng group chat",
+    "invalidInput": "Hindi wastong input!",
+    "wrongPinEntered": "Maling PIN ang na-type! Subukan muli sa {seconds}...",
+    "pleaseEnterANumber": "I-type po ang numero na mas malaki kaysa 0",
+    "archiveRoomDescription": "Ma-archive ang chat. Makikita ng ibang user na umalis ka na sa chat.",
+    "roomUpgradeDescription": "Muling lilikha ang chat sa isang bagong bersyon ng silid. Makikita ng lahat ng participant na dapat sumali sa bagong chat. Maaari mong basahin ang dagdag tungkol sa mga bersyon ng silid sa https://spec.matrix.org/latest/rooms/.",
+    "removeDevicesDescription": "Mag-logout ka mula sa device na ito at hindi mo na matatanggap ang mga mensahe.",
+    "banUserDescription": "Ma-ban ang user mula sa chat at hindi makakapag-join hanggang ma-unban.",
+    "unbanUserDescription": "Makakapag-join muli ang user sa chat kung susubukin.",
+    "kickUserDescription": "Ma-luhod ang user mula sa chat ngunit hindi ma-ban. Sa isang pampublikong chat, maaaring mag-join muli ang user anumang oras.",
+    "makeAdminDescription": "Kung gagawin mo siyang admin, hindi mo na siya ma-a-remove dahil ang kanyang karapatan ay kapwa sa iyong.",
+    "pushNotificationsNotAvailable": "Hindi available ang push notifications",
+    "learnMore": "Matuto pa",
+    "yourGlobalUserIdIs": "Ang iyong pangunahing user ID ay: ",
+    "noUsersFoundWithQuery": "Pasensya na, wala ring mahanap na user para sa '{query}'. Paki-check na walang mali sa pag-type.",
+    "knocking": "Kumukunot",
+    "chatCanBeDiscoveredViaSearchOnServer": "Maaaring mahanap ang chat gamit ang search sa {server}- server",
+    "searchChatsRooms": "Maghanap ng #chats, @users...",
+    "nothingFound": "Wala ring mahanap...",
+    "groupName": "Pangalan ng grupo",
+    "createGroupAndInviteUsers": "Lumikha ng grupo at imbitahan ang mga user",
+    "groupCanBeFoundViaSearch": "Maaaring mahanap ang grupo gamit ang search",
+    "wrongRecoveryKey": "Pasensya na... hindi ito ang tamang recovery key.",
+    "commandHint_sendraw": "Ipadala ang raw json",
+    "databaseMigrationTitle": "Na-migrate na ang database",
+    "databaseMigrationBody": "Maghintay po. Maaari itong kumain ng konting oras.",
+    "leaveEmptyToClearStatus": "Iwanang blangko para burahin ang iyong status.",
+    "select": "Pumili",
+    "searchForUsers": "Maghanap ng @users...",
+    "pleaseEnterYourCurrentPassword": "I-type po ang kasalukuyang password mo",
+    "newPassword": "Bagong password",
+    "pleaseChooseAStrongPassword": "Pumili po ng malakas na password",
+    "passwordsDoNotMatch": "Hindi tugma ang mga password",
+    "passwordIsWrong": "Hindi tama ang na-type na password",
+    "publicChatAddresses": "Mga pampublikong address ng chat",
+    "createNewAddress": "Lumikha ng bagong address",
+    "joinSpace": "Sumali sa space",
+    "publicSpaces": "Mga pampublikong space",
+    "addChatOrSubSpace": "Magdagdag ng chat o sub-space",
+    "thisDevice": "Ang device na ito-",
+    "initAppError": "May problema sa pag-init ng app",
+    "searchIn": "Maghanap sa chat \"{chat}\"...",
+    "searchMore": "Maghanap pa...",
+    "gallery": "Gallery",
+    "files": "Mga file",
+    "sessionLostBody": "Nawala na ang iyong session. Paki-report ang error na ito sa mga developer sa {url}. Mensahe ng error: {error}",
+    "restoreSessionBody": "Sinusubukan ng app na i-restore ang iyong session mula sa backup. Paki-report ang error na ito sa mga developer sa {url}. Mensahe ng error: {error}",
+    "sendReadReceipts": "Ipadala ang mga read receipt",
+    "sendTypingNotificationsDescription": "Kapag nagta-type ng bagong mensahe, makikita ng ibang participant sa chat.",
+    "sendReadReceiptsDescription": "Kapag nagbabasa ng mensahe, makikita ng ibang participant sa chat.",
+    "formattedMessages": "Mga naka-format na mensahe",
+    "formattedMessagesDescription": "Pagpakita ng dagdag na content sa mga mensahe, hal. bold text gamit ang markdown.",
+    "verifyOtherUser": "🔐 I-verify ang ibang user",
+    "verifyOtherUserDescription": "Kapag nag-verify ka ng isang user, sigurado ka kung sino ang nakikipag-usap. 💪\n\nKapag nag-start ka ng pagsusuri, ikaw at ang ibang user ay makikita ang isang popup sa inyong mga app. Doon makikita ang ilang emoji o numero na dapat tugma.\n\nAng pinakamahusay na paraan ay malapit kayo sa isa't isa o mag-video call. 👭",
+    "verifyOtherDevice": "🔐 I-verify ang ibang device",
+    "verifyOtherDeviceDescription": "Kapag nag-verify ka ng ibang device, maaaring magpalitan ng mga key ang mga device na ito, na nagdadagdag ng seguridad. 💪 Kapag nag-start ka ng pagsusuri, may magpop-up sa mga app ng dalawang device. Doon makikita ang ilang emoji o numero na dapat tugma. Magandang ideya na siguraduhing malapit ang mga device kapag nag-start ng pagsusuri. 🤳",
+    "acceptedKeyVerification": "Tinanggap ni {sender} ang key verification",
+    "canceledKeyVerification": "Inkansela ni {sender} ang key verification",
+    "completedKeyVerification": "Natapos ni {sender} ang key verification",
+    "isReadyForKeyVerification": "Handa na si {sender} para sa key verification",
+    "requestedKeyVerification": "Hiniling ni {sender} ang key verification",
+    "startedKeyVerification": "Nagsimula si {sender} ng key verification",
+    "incomingMessages": "Mga pumasok na mensahe",
+    "stickers": "Mga sticker",
+    "discover": "Mahanap",
+    "commandHint_ignore": "Hayaan ang ibinigay na Matrix ID",
+    "commandHint_unignore": "Huwag na hayaan ang ibinigay na Matrix ID",
+    "unreadChatsInApp": "{appname}- {unread} hindi nabasang chat",
+    "noDatabaseEncryption": "Hindi sinusuportahan ang database encryption sa platform na ito",
+    "thereAreCountUsersBlocked": "May {count} na na-block ngayon.",
+    "goToSpace": "Pumunta sa space: {space}",
+    "markAsUnread": "Markahin bilang hindi nabasa",
+    "userLevel": "{level} - User",
+    "moderatorLevel": "{level} - Moderator",
+    "adminLevel": "{level} - Admin",
+    "changeGeneralChatSettings": "Baguhin ang pangkalahatang setting ng chat",
+    "inviteOtherUsers": "Imbitahan ang ibang user sa chat na ito",
+    "changeTheChatPermissions": "Baguhin ang mga permission ng chat",
+    "changeTheVisibilityOfChatHistory": "Baguhin ang visibility ng history ng chat",
+    "changeTheCanonicalRoomAlias": "Palitan ang canonical alias ng chat",
+    "sendRoomNotifications": "Ipadala ang mga @room notification",
+    "changeTheDescriptionOfTheGroup": "Palitan ang deskripsyon ng grupo",
+    "chatPermissionsDescription": "Piliin ang power level na kinakailangan para sa partikular na aksyon sa chat na ito. Ang power level 0, 50, 100 ay karaniwang ginagamit para sa mga user, moderator, at admin, ngunit maaaring maging kahit anong level.",
+    "updateInstalled": "🎩 Na-install na ang update {version}!",
+    "changelog": "Changelog",
+    "sendCanceled": "Inkansela ang pagpapadala",
+    "loginWithMatrixId": "Mag-login gamit ang BitJarvis-ID",
+    "doesNotSeemToBeAValidHomeserver": "Hindi ito mukhang wastong homeserver. Tama ba ang URL?",
+    "calculatingFileSize": "Inuukit ang laki ng file...",
+    "oneOfYourDevicesIsNotVerified": "Isa sa iyong mga device ay hindi na-verify",
+    "noticeChatBackupDeviceVerification": "Paalala: Kapag na-connect ang lahat ng iyong device gamit ang chat backup, automatic na ma-verify.",
+    "continueText": "Magpatuloy",
+    "blur": "Blur-",
+    "opacity": "Opacity-",
+    "setWallpaper": "I-set ang wallpaper",
+    "manageAccount": "Pamahalaan ang account",
+    "noContactInformationProvided": "Hindi ibinigay ng server ang wastong contact information",
+    "contactServerAdmin": "Makipag-ugnayan sa server admin",
+    "contactServerSecurity": "Makipag-ugnayan sa seguridad ng server",
+    "supportPage": "Support page",
+    "serverInformation": "Impormasyon ng server-",
+    "name": "Pangalan",
+    "version": "Bersyon",
+    "website": "Website",
+    "compress": "I-compress",
+    "boldText": "Bold text",
+    "italicText": "Italic text",
+    "strikeThrough": "Strike-through text",
+    "pleaseFillOut": "Pakipunan",
+    "invalidUrl": "Hindi wastong Url",
+    "addLink": "Magdagdag ng link",
+    "unableToJoinChat": "Hindi makapag-join sa chat. Maaaring na-expire ang imbitasyon.",
+    "previous": "Nauna",
+    "otherPartyNotLoggedIn": "Hindi ngayon naka-log in ang kabilang parte at kung gayon ay hindi natatanggap ang mga mensahe!",
+    "appWantsToUseForLogin": "Mag-login gamit ang '{server}'",
+    "appWantsToUseForLoginDescription": "Binibigyan mo ang app at website ng pahintulot na ibahagi ang iyong datos.",
+    "open": "Buksan",
+    "waitingForServer": "Naghihintay sa server...",
+    "newChatRequest": "📩 Bagong kahilingan ng chat",
+    "contentNotificationSettings": "Mga setting ng notification ng content",
+    "generalNotificationSettings": "Pangkalahatang setting ng notification",
+    "roomNotificationSettings": "Mga setting ng notification ng silid",
+    "userSpecificNotificationSettings": "Mga setting ng notification ng partikular na user",
+    "otherNotificationSettings": "Ibang mga setting ng notification",
+    "notificationRuleContainsUserName": "Naglalaman ng username",
+    "notificationRuleContainsUserNameDescription": "Ipadala ang notification sa user kapag may mensahe na naglalaman ng username.",
+    "notificationRuleMaster": "Patayin ang lahat ng notification",
+    "notificationRuleMasterDescription": "Nagpapatali ito sa ibang mga rule at patayin ang lahat ng notification.",
+    "notificationRuleSuppressNotices": "Itago ang mga automatic na notice",
+    "notificationRuleSuppressNoticesDescription": "Itago ang mga notification mula sa mga automated na client tulad ng bot.",
+    "notificationRuleInviteForMe": "Imbitasyon para sa akin",
+    "notificationRuleInviteForMeDescription": "Ipadala ang notification kapag inibit ang user sa isang silid.",
+    "notificationRuleMemberEvent": "Event ng miyembro",
+    "notificationRuleMemberEventDescription": "Itago ang mga notification mula sa mga event ng miyembro.",
+    "notificationRuleIsUserMention": "Mention ng user",
+    "notificationRuleIsUserMentionDescription": "Ipadala ang notification kapag na-mention ang user sa mensahe.",
+    "notificationRuleContainsDisplayName": "Naglalaman ng display name",
+    "notificationRuleContainsDisplayNameDescription": "Ipadala ang notification kapag may mensahe na naglalaman ng display name ng user.",
+    "notificationRuleIsRoomMention": "Mention ng silid",
+    "notificationRuleIsRoomMentionDescription": "Ipadala ang notification kapag may mention ng silid sa mensahe.",
+    "notificationRuleRoomnotif": "Notification ng silid",
+    "notificationRuleRoomnotifDescription": "Ipadala ang notification kapag may '@room' sa mensahe.",
+    "notificationRuleTombstone": "Tombstone",
+    "notificationRuleTombstoneDescription": "Ipadala ang notification para sa mensahe ng pagtatapos ng silid.",
+    "notificationRuleReaction": "Reaction",
+    "notificationRuleReactionDescription": "Itago ang mga notification mula sa mga reaction.",
+    "notificationRuleRoomServerAcl": "ACL ng server ng silid",
+    "notificationRuleRoomServerAclDescription": "Itago ang mga notification mula sa mga ACL event ng server ng silid.",
+    "notificationRuleSuppressEdits": "Itago ang mga pag-edit",
+    "notificationRuleSuppressEditsDescription": "Itago ang mga notification mula sa mga naka-edit na mensahe.",
+    "notificationRuleCall": "Tawag",
+    "notificationRuleCallDescription": "Ipadala ang notification para sa mga tawag.",
+    "notificationRuleEncryptedRoomOneToOne": "Naka-encrypt na silid isa-kabisa-isa",
+    "notificationRuleEncryptedRoomOneToOneDescription": "Ipadala ang notification para sa mga mensahe sa naka-encrypt na isa-kabisa-isa na silid.",
+    "notificationRuleRoomOneToOne": "Silid isa-kabisa-isa",
+    "notificationRuleRoomOneToOneDescription": "Ipadala ang notification para sa mga mensahe sa isa-kabisa-isa na silid.",
+    "notificationRuleMessage": "Mensahe",
+    "notificationRuleMessageDescription": "Ipadala ang notification para sa anumang mensahe.",
+    "notificationRuleEncrypted": "Naka-encrypt",
+    "notificationRuleEncryptedDescription": "Ipadala ang notification para sa mga mensahe sa naka-encrypt na silid.",
+    "notificationRuleJitsi": "Jitsi",
+    "notificationRuleJitsiDescription": "Ipadala ang notification para sa Jitsi widget event.",
+    "notificationRuleServerAcl": "Itago ang mga server ACL event",
+    "notificationRuleServerAclDescription": "Itago ang mga notification mula sa mga server ACL event.",
+    "unknownPushRule": "Hindi kilalang push rule '{rule}'",
+    "sentVoiceMessage": "🎙️ {duration} - voice message mula kay {sender}",
+    "deletePushRuleCanNotBeUndone": "Hindi maibabalik ang pagtanggal ng setting ng notification na ito.",
+    "more": "Higit pa",
+    "shareKeysWith": "Magbahagi ng mga key sa...",
+    "shareKeysWithDescription": "Anong device ang tinitiyak mo na makabasa ng iyong mga naka-encrypt na mensahe sa naka-encrypt na chat?",
+    "allDevices": "Lahat ng device",
+    "crossVerifiedDevicesIfEnabled": "Mga cross-verified na device (kung naka-on)",
+    "crossVerifiedDevices": "Mga cross-verified na device",
+    "verifiedDevicesOnly": "Mga verified na device lang",
+    "takeAPhoto": "Kumita ng litrato",
+    "recordAVideo": "Mag-take ng video",
+    "optionalMessage": "(Opsyonal) mensahe...",
+    "notSupportedOnThisDevice": "Hindi sinusuportahan sa device na ito",
+    "enterNewChat": "Pumunta sa bagong chat",
+    "approve": "Aprubahan",
+    "youHaveKnocked": "Kumunot ka na",
+    "pleaseWaitUntilInvited": "Maghintay po hanggang may inibit ka sa loob ng silid.",
+    "commandHint_logout": "Mag-logout sa kasalukuyang device mo",
+    "commandHint_logoutall": "Mag-logout sa lahat ng aktibong device",
+    "displayNavigationRail": "Ipakita ang navigation rail sa mobile",
+    "customReaction": "Custom reaction",
+    "moreEvents": "Mga karagdagang event",
+    "showMore": "Ipakita pa",
+    "showLess": "Ipakita ng menos",
+    "declineInvitation": "Tanggihan ang imbitasyon",
+    "noMessagesYet": "Wala pang mensahe",
+    "longPressToRecordVoiceMessage": "Pindutin at hawakan para mag-take ng voice message.",
+    "pause": "I-pause",
+    "resume": "Ituloy",
+    "removeFromSpaceDescription": "Ma-tanggal ang chat mula sa space, ngunit mananatili pa rin ito sa iyong listahan ng chat.",
+    "countChats": "{chats} chat",
+    "spaceMemberOf": "Miyembro ng {spaces} space",
+    "spaceMemberOfCanKnock": "Mga miyembro ng {spaces} space ay maaaring kumunot",
+    "startPoll": "Mag-start ng survey",
+    "endPoll": "Tapusin ang survey",
+    "answersVisible": "Nakikita ang mga sagot",
+    "pollQuestion": "Tanong ng survey",
+    "answerOption": "Pilihan ng sagot",
+    "addAnswerOption": "Magdagdag ng pilihan ng sagot",
+    "allowMultipleAnswers": "Payagan ang maraming sagot",
+    "pollHasBeenEnded": "Tapos na ang survey",
+    "countVotes": "{count, plural, one{1 vote} other{{count} votes}}",
+    "answersWillBeVisibleWhenPollHasEnded": "Magiging nakikita ang mga sagot kapag tapos ang survey",
+    "replyInThread": "Sagutin sa thread",
+    "countReplies": "{count, plural, one{1 reply} other{{count} replies}}",
+    "thread": "Thread",
+    "backToMainChat": "Bumalik sa pangunahing chat",
+    "saveChanges": "I-save ang mga pagbabago",
+    "createSticker": "Lumikha ng sticker o emoji",
+    "useAsSticker": "Gumamit bilang sticker",
+    "useAsEmoji": "Gumamit bilang emoji",
+    "stickerPackNameAlreadyExists": "Nakikita na ang pangalan ng sticker pack",
+    "newStickerPack": "Bagong sticker pack",
+    "stickerPackName": "Pangalan ng sticker pack",
+    "attribution": "Attribution",
+    "skipChatBackup": "Laktawan ang chat backup",
+    "skipChatBackupWarning": "Sigurado ka ba? Walang chat backup, maaari mong mawala ang access sa mga mensahe mo kapag magpapalit ka ng device.",
+    "noMoreResultsFound": "Wala nang maramdang resulta",
+    "chatSearchedUntil": "Na-search ang chat hanggang {time}",
+    "federationBaseUrl": "Federation Base URL",
+    "clientWellKnownInformation": "Client-Well-Known Information:",
+    "baseUrl": "Base URL",
+    "identityServer": "Identity Server:",
+    "versionWithNumber": "Bersyon: {version}",
+    "logs": "Mga log",
+    "advancedConfigs": "Advanced na setting",
+    "advancedConfigurations": "Advanced na configuration",
+    "signIn": "Mag-sign in",
+    "createNewAccount": "Lumikha ng bagong account",
+    "signUpGreeting": "Ang Bit Jarvis ay decentralized! Pumili ng server kung saan mo gusto lumikha ng account mo at mag-start!",
+    "signInGreeting": "Mayroon ka nang account sa Matrix? Maligayang pagdating! Pumili ng homeserver mo at mag-login.",
+    "theProcessWasCanceled": "Inkansela ang proseso.",
+    "join": "Sumali",
+    "searchOrEnterHomeserverAddress": "Maghanap o i-type ang homeserver address",
+    "setPowerLevel": "I-set ang power level",
+    "makeModerator": "Gawing moderator",
+    "makeAdmin": "Gawing admin",
+    "removeModeratorRights": "Tanggalin ang mga karapatan ng moderator",
+    "removeAdminRights": "Tanggalin ang mga karapatan ng admin",
+    "powerLevel": "Power level",
+    "setPowerLevelDescription": "Ang power level ay nagdedesisyon kung ano ang maaari gawin ng isang miyembro sa silid na ito, at karaniwang nasa pagitan ng 0 at 100.",
+    "owner": "May-ari",
+    "mute": "I-mute",
+    "createNewChat": "Lumikha ng bagong chat",
+    "reset": "I-reset",
+    "supportFluffyChat": "Suportahan ang Bit Jarvis",
+    "support": "Support",
+    "setLowPriority": "I-set ang mababang priyoridad",
+    "unsetLowPriority": "Tanggalin ang mababang priyoridad",
+    "playSoundOnNotification": "I-play ang tunog sa notification",
+    "addTag": "Magdagdag ng tag",
+    "removeTag": "Tanggalin ang tag",
+    "tagName": "Pangalan ng tag",
+    "createNewTag": "Lumikha ng bagong tag",
+    "hideRoomsInSpaces": "Itago ang mga silid sa mga space",
+    "possibleByYou": "Posible lamang ang release na ito dahil sa iyong suporta. Ang Bit Jarvis ay mananatiling libre, open source, at buong community-driven.",
+    "showThumbnailsInTimeline": "Ipakita ang mga thumbnail ng mga larawan at video sa timeline",
+    "appSubtitle": "End-to-end encrypted, decentralized",
+    "appDescription": "Ang mga usapan mo ay maaari lang basahin mo, walang ibang mga mata.",
+    "interactiveVerification": "Interactive na pagsusuri",
+    "interactiveVerificationDescription": "Kung malapit kayo sa isa't isa o nakikipag-usap sa isang ligtas na channel, maaaring i-verify ang lahat ng device sa isang beses gamit ang paghahambing ng mga numero ng seguridad o emoji.",
+    "countUnverifiedDevices": "May {count} hindi na-verify na device sa chat.",
+    "encryptedMessage": "Naka-encrypt na mensahe",
+    "unencryptedMessage": "Hindi naka-encrypt na mensahe",
+    "messageCanOnlyBeReadByUser": "Ang mensahe mo ay end-to-end encrypted at maaari lang basahin ng user na ito:",
+    "messageCanOnlyBeReadByUsers": "Ang mensahe mo ay end-to-end encrypted at maaari lang basahin ng mga user na ito:",
+    "publicKey": "Public key: {key}",
+    "deviceIdentityKey": "Device identity key",
+    "restoreBootstrapEmptyDevicesDescription": "I-type po ang passphrase o recovery key para ma-verify ang device at makakuha ng access sa iyong naka-encrypt na backup ng mensahe.",
+    "restoreBootstrapDevicesDescription": "Pumili po ng isa sa iyong ibang device para ma-verify ang session na ito:",
+    "resetAccount": "I-reset ang account",
+    "restoreCryptoIdentity": "I-restore ang crypto identity",
+    "resetCryptoIdentity": "I-reset ang crypto identity",
+    "setUpCryptoIdentity": "Itakda ang crypto identity",
+    "waitingForKeys": "Naghihintay sa mga key... Siguraduhing aktibo ang ibang device.",
+    "noKeysTransmitted": "Walang naipadalang key. Subukan po muli.",
+    "unlock": "Buksan",
+    "openFile": "Buksan ang file",
+    "resetAccountWarning": "Kapag na-reset ang account mo, permanenteng mawala ang access mo sa mga lumang mensahe mo. Ang lahat ng kasalukuyang device mo ay dapat na-verify muli. Gawin lamang ito kung walang ibang device na maaaring i-verify ang session mo at nawala na ang recovery key at passphrase mo!",
+    "newPassphraseDescription": "Ginagamit ng Bit Jarvis ang end-to-end encryption. Pumili ng matibay na passphrase para protektahan ang crypto identity mo at ang naka-encrypt na backup ng mensahe mo laban sa pagnanakaw.",
+    "newPassphrase": "Bagong passphrase",
+    "repeatPassphrase": "Ulitin ang passphrase",
+    "passphrasesMatch": "Tugma ang mga passphrase",
+    "passphraseLengthRequirement": "Hindi bababa sa 12 na character.",
+    "passphraseUpperAndLowerCaseRequirement": "Naglalaman ng uppercase at lowercase.",
+    "passphraseSpecialCharactersRequirement": "Naglalaman ng special characters.",
+    "passphraseNumberRequirement": "Naglalaman ng isang numero.",
+    "storeRecoveryKeyDescription": "Isulat po ang recovery key para maaari mong i-restore ang mga naka-encrypt na mensahe mo at ang crypto identity mo.",
+    "saveAsFile": "I-save bilang file",
+    "youAreReadyToStart": "Handa ka na mag-start!",
+    "noUserKeyFound": "Wala ring mahanap na user key",
+    "knownSince": "Kilala mula: {date}",
+    "unsignedDevice": "Hindi naka-sign na device",
+    "signedDevice": "Naka-sign na device",
+    "noCurve25519KeyFound": "Wala ring mahanap na curve25519 key",
+    "messageNotDecryptable": "Hindi ma-decrypt ang mensahe",
+    "today": "Ngayon",
+    "sending": "Nagpapadala",
+    "generatingThumbnail": "Naggenerates ng thumbnail",
+    "encrypting": "Nag-e-encrypt",
+    "uploading": "Nag-a-upload",
+    "edited": "(na-edit)",
+    "couldNotBeSent": "Hindi maaaring ipadala",
+    "yesterday": "Kahapon",
+    "resetRecoveryKey": "I-reset ang recovery key",
+    "pleaseEnter6Digits": "I-type po ang 6 digit para i-enable ang app lock.",
+    "disableAppLock": "Patayin ang app lock",
+    "disableAppLockAreYouSure": "Sigurado ka bang gusto mong patayin ang app lock?",
+    "enableBiometrics": "I-enable ang biometric verification",
+    "disableBiometrics": "Patayin ang biometric verification",
+    "biometricsDescription": "Gamit ang biometric verification, maaari mong buksan ang app gamit ang mukha o fingerprint mo. Ang mga feature ay nakadepende sa device mo.",
+    "useAppLock": "Gumamit ng app lock",
+    "unlockWithBiometrics": "Buksan gamit ang biometric",
+    "resetPin": "I-reset ang PIN",
+    "forwardCountMessages": "I-forward ang {count, plural, one{1 mensahe} other{{count} mensahe}}?",
+    "loadingMessages": "Naglo-load ng mga mensahe...",
+    "buildDoesNotSupportFirebase": "Ang build na ito ay hindi sumusuporta sa firebase cloud messaging.",
+    "unableToRegisterDeviceForFirebase": "Hindi ma-rehistro ang device para sa firebase cloud messaging.",
+    "unifiedPushDistributors": "Unified Push distributors-",
+    "doubleTapToReact": "Doble-click para mag-react",
+    "doubleTapToReactDescription": "Doble-click sa isang mensahe para mag-react sa halip na piliin ang text",
+    "doubleTapReaction": "Doble-click na reaction",
+    "jarvis": "Jarvis",
+    "translateMessage": "I-translate",
+    "translating": "Nagta-translate...",
+    "translationError": "May problema sa pagsasalin",
+    "translationNotConfigured": "Wala ring naka-configure na translation. Pumunta sa Settings > Chat para i-configure ang translation provider.",
+    "translationSettings": "Pagsasalin",
+    "translationProvider": "Translation provider",
+    "translationApiKey": "API Key",
+    "translationTargetLanguage": "I-translate sa",
+    "translatedFrom": "Galing sa {language}",
+    "hideTranslation": "Itago ang pagsasalin",
+    "translationProviderOff": "Naka-off",
+    "translationNotConfiguredShort": "Wala ring naka-configure",
+    "translationApiKeyHint": "I-type ang API key mo",
+    "translationSettingsDescription": "Isalin ang mga mensahe sa piling wika mo depende sa pangangailangan.",
+    "translationLanguageAuto": "Sundan ang wika ng system ({language})",
+    "authErrorInvalidCredentials": "Hindi tama ang username o password. Pakisubukan muli.",
+    "authErrorUsernameTaken": "Nakuha na ang username na ito. Subukan ang iba.",
+    "authErrorInvalidUsername": "Ang mga username ay maaari lang maging lowercase, numero at _ - . =",
+    "authErrorWeakPassword": "Mababa ang lakas ng password. Pakisundan ang mga requirement sa ibaba.",
+    "authErrorRateLimited": "Maraming subok. Subukan muli sa {seconds}s.",
+    "authErrorNetwork": "Hindi makakonekta sa server. Pagi-check ng koneksyon mo at subukan muli.",
+    "authErrorTls": "Hindi matagumpay ang ligtas na koneksyon. Pagi-check ng oras ng system mo at subukan muli.",
+    "authErrorServerUnavailable": "Hindi available ang server ngayon. Subukan muli sa ibang panahon.",
+    "authErrorRegistrationDisabled": "Naka-disable ang pagrehistro sa server na ito. Makipag-ugnayan sa admin mo.",
+    "authErrorCaptchaRequired": "Kinakailangan ng server ang CAPTCHA, na kasalukuyang hindi sinusuportahan.",
+    "authErrorUnknown": "May nangyaring mali. Pakisubukan muli.",
+    "authErrorRetry": "Subukan muli",
+    "authErrorDetails": "Mga detalye",
+    "authErrorCopyDetails": "Kopyahin ang mga detalye ng error",
+    "authErrorCopied": "Nakopya",
+    "authErrorGoToLogin": "Pumunta sa login",
+    "authRegisterSuccess": "Nailikha ang account. Naglola-login…",
+    "authUsernameRuleHint": "Lowercase, numero at _ - . =",
+    "authPasswordRuleLength": "Hindi bababa sa 8 character",
+    "authPasswordRuleMixed": "Naglalaman ng letra at numero"
 }
