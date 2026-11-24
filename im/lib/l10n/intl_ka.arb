@@ -1,22 +1,22 @@
 {
-    "alias": "მეტსახელი",
+    "alias": "ალია",
     "@alias": {
         "type": "String",
         "placeholders": {}
     },
-    "appLockDescription": "პინკოდის გამოყენების გარეშე აპლიკაციის ბლოკირება",
-    "commandHint_hug": "მეგობრული ჩახუტვის გაგზავნა",
+    "appLockDescription": "აპის ბლოკი PIN-ით, როდესაც ვიყენებს",
+    "commandHint_hug": "ჩახტება",
     "areYouSure": "დარწმუნებული ხართ?",
     "@areYouSure": {
         "type": "String",
         "placeholders": {}
     },
-    "areYouSureYouWantToLogout": "დარწმუნებული ხართ, რომ გამოსვლა გსურთ?",
+    "areYouSureYouWantToLogout": "რთვით ხართ დარწმუნებული, რომ გსურთ გასვლა?",
     "@areYouSureYouWantToLogout": {
         "type": "String",
         "placeholders": {}
     },
-    "hugContent": "{senderName} მეგობრულად გეხუტება",
+    "hugContent": "{senderName} თქვენს ჩახტებაშია",
     "@hugContent": {
         "type": "String",
         "placeholders": {
@@ -25,27 +25,27 @@
             }
         }
     },
-    "askSSSSSign": "სხვა მომხმარებლის დადასტურებლად, გთხოვთ, ჩაწეროთ თქვენი ან საიდუმლო ფრაზა, ან აღდგენის გასაღები.",
+    "askSSSSSign": "დასრულებისთვის, შეიყვანეთ თქვენი პაროლი ან აღდგენის მთავარი.",
     "@askSSSSSign": {
         "type": "String",
         "placeholders": {}
     },
-    "autoplayImages": "ანიმირებული სტიკერებისა და ემოჯების ავტომატური ჩართვა",
+    "autoplayImages": "GIF და ემოთის ავტოგამოყვანა",
     "@autoplayImages": {
         "type": "String",
         "placeholder": {}
     },
-    "banFromChat": "ჩატიდან გაგდება და ბლოკირება",
+    "banFromChat": "ჩატის აკრძალვა",
     "@banFromChat": {
         "type": "String",
         "placeholders": {}
     },
-    "banned": "დაბლოკილია",
+    "banned": "აკრძალული",
     "@banned": {
         "type": "String",
         "placeholders": {}
     },
-    "badServerLoginTypesException": "ამ სერვერს აქვს შესვლის მეთოდების მხარდაჭერა:\n{serverVersions}\nმაგრამ ამ აპლიკაციას აქვს მხარდაჭერა მხოლოდ:\n{supportedVersions}",
+    "badServerLoginTypesException": "ძირითადი სერვერი მხარს უჭერს ამ საბრუნდო ტიპებს:\n{serverVersions}\nმაგრამ ეს აპლიკაცია მხარს უჭერს:\n{supportedVersions}",
     "@badServerLoginTypesException": {
         "type": "String",
         "placeholders": {
@@ -57,8 +57,8 @@
             }
         }
     },
-    "sendOnEnter": "გაგზავნა enter-ის დაჭერისას",
-    "bannedUser": "{username} დაბლოკა {targetName}",
+    "sendOnEnter": "გაგზავნა Enter-ით",
+    "bannedUser": "{username} აკრძალა {targetName}",
     "@bannedUser": {
         "type": "String",
         "placeholders": {
@@ -70,12 +70,12 @@
             }
         }
     },
-    "blockDevice": "მოწყობილების ბლოკირება",
+    "blockDevice": "მოწყობილობის ბლოკირება",
     "@blockDevice": {
         "type": "String",
         "placeholders": {}
     },
-    "blocked": "დაბლოკილია",
+    "blocked": "დაბლოკილი",
     "@blocked": {
         "type": "String",
         "placeholders": {}
@@ -85,7 +85,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "changedTheHistoryVisibilityTo": "{username} შეცვალა ისტორიის ხილვადობა: {rules}",
+    "changedTheHistoryVisibilityTo": "{username} შეცვალა ისტორიის ხილვა {rules}-ად",
     "@changedTheHistoryVisibilityTo": {
         "type": "String",
         "placeholders": {
@@ -97,7 +97,7 @@
             }
         }
     },
-    "changedTheJoinRules": "{username} გაწევრიანების წესები შეცვალა",
+    "changedTheJoinRules": "{username} შეცვალა შესვლის წესები",
     "@changedTheJoinRules": {
         "type": "String",
         "placeholders": {
@@ -106,7 +106,7 @@
             }
         }
     },
-    "changedTheProfileAvatar": "{username} შეცვალა პროფილის ფოტო",
+    "changedTheProfileAvatar": "{username} შეცვალა პროფილის ავატარი",
     "@changedTheProfileAvatar": {
         "type": "String",
         "placeholders": {
@@ -120,12 +120,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "changeYourAvatar": "პროფილის ფოტოს შეცვლა",
+    "changeYourAvatar": "თქვენი ავატარის ცვლილება",
     "@changeYourAvatar": {
         "type": "String",
         "placeholders": {}
     },
-    "channelCorruptedDecryptError": "დაშიფვრა დაზიანდა",
+    "channelCorruptedDecryptError": "დაშიფვრა დაზიანებულია",
     "@channelCorruptedDecryptError": {
         "type": "String",
         "placeholders": {}
@@ -135,12 +135,12 @@
         "type": "String",
         "description": "Usage hint for the command /discardsession"
     },
-    "commandHint_invite": "მოცემული მომხმარებლის მოწვევა ამ ოთახში",
+    "commandHint_invite": "მოცემული მომხმარებლის მოწვევა ამ ოთხში",
     "@commandHint_invite": {
         "type": "String",
         "description": "Usage hint for the command /invite"
     },
-    "commandHint_plain": "არაფორმატირებული ტექსტის გაგზავნა",
+    "commandHint_plain": "სტანდარტული ტექსტის გაგზავნა",
     "@commandHint_plain": {
         "type": "String",
         "description": "Usage hint for the command /plain"
@@ -150,7 +150,7 @@
         "type": "String",
         "description": "Usage hint for the command /send"
     },
-    "commandMissing": "{command} არაა ბრძანება.",
+    "commandMissing": "{command} არ არის კომაბნდო.",
     "@commandMissing": {
         "type": "String",
         "placeholders": {
@@ -160,7 +160,7 @@
         },
         "description": "State that {command} is not a valid /command."
     },
-    "countParticipants": "{count} მონაწილე",
+    "countParticipants": "{count, plural, one{1 მონაწილე} other{{count} მონაწილე}}",
     "@countParticipants": {
         "type": "String",
         "placeholders": {
@@ -170,17 +170,17 @@
         }
     },
     "createGroup": "ჯგუფის შექმნა",
-    "deactivateAccountWarning": "ეს გააუქმებს თქვენს ანგარიშს. ამის გაუქმება შეუძლებელია. დარწმუნებული ხართ?",
+    "deactivateAccountWarning": "ეს წაშლის თქვენს ანგარს. ამას არ ექნება უკან დაბრუნება! დარწმუნებული ხართ?",
     "@deactivateAccountWarning": {
         "type": "String",
         "placeholders": {}
     },
-    "devices": "მოწყობილებები",
+    "devices": "მოწყობილობები",
     "@devices": {
         "type": "String",
         "placeholders": {}
     },
-    "darkTheme": "ბნელი",
+    "darkTheme": "სიბნელე",
     "@darkTheme": {
         "type": "String",
         "placeholders": {}
@@ -198,32 +198,32 @@
             }
         }
     },
-    "editRoomAliases": "ოთახის მეტსახელების შეცვლა",
+    "editRoomAliases": "ოთხის ალიასების რედაქტირება",
     "@editRoomAliases": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteExists": "ეს ემოცია უკვე არსებობს!",
+    "emoteExists": "ეს ემოთი უკვე არსებობს!",
     "@emoteExists": {
         "type": "String",
         "placeholders": {}
     },
-    "emoteInvalid": "ემოციის არასწორი მოკლე კოდი!",
+    "emoteInvalid": "არასწორი ემოთი ქვეკოდი!",
     "@emoteInvalid": {
         "type": "String",
         "placeholders": {}
     },
-    "importNow": "დაიმპორტება",
-    "importEmojis": "ემოჯის დაიმპორტება",
-    "importFromZipFile": "იმპორტი .zip ფაილიდან",
-    "exportEmotePack": "ემოციების .zip ფაილში ექსპორტი",
+    "importNow": "შემოტანა ახლავე",
+    "importEmojis": "ემოჯიების შემოტანა",
+    "importFromZipFile": ".zip ფაილიდან შემოტანა",
+    "exportEmotePack": "ემოტი პაკეტის ექსპორტი .zip-ად",
     "replace": "ჩანაცვლება",
-    "accept": "თანხმობა",
+    "accept": "მიღება",
     "@accept": {
         "type": "String",
         "placeholders": {}
     },
-    "acceptedTheInvitation": "👍 {username}-მ(ა) მიიღო მოწვევა",
+    "acceptedTheInvitation": "👍 {username} მოიწვინა",
     "@acceptedTheInvitation": {
         "type": "String",
         "placeholders": {
@@ -237,14 +237,14 @@
         "type": "String",
         "placeholders": {}
     },
-    "addEmail": "ელ.ფოსტის დამატება",
+    "addEmail": "ელფოსტის დამატება",
     "@addEmail": {
         "type": "String",
         "placeholders": {}
     },
-    "confirmMatrixId": "გთხოვთ, დაადასტუროთ თქვენი Matrix ID ანგარიშის წაშლისათვის.",
-    "addToSpace": "სივრცეში დამატება",
-    "admin": "ადმინი",
+    "confirmMatrixId": "შეიყვანეთ თქვენი Matrix ID ანგარის წაშლისთვის.",
+    "addToSpace": "განაცხადის დამატება",
+    "admin": "ადმინისტრატორი",
     "@admin": {
         "type": "String",
         "placeholders": {}
@@ -254,8 +254,8 @@
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_cuddle": "ჩახუტების გაგზავნა",
-    "answeredTheCall": "{senderName} უპასუხა ზარს",
+    "commandHint_cuddle": "ჩახტება",
+    "answeredTheCall": "{senderName} გამოძახებას ჰქონდა",
     "@answeredTheCall": {
         "type": "String",
         "placeholders": {
@@ -264,12 +264,12 @@
             }
         }
     },
-    "anyoneCanJoin": "ყველას შეუძლია გაწევრიანება",
+    "anyoneCanJoin": "ვინც სურს შეიძლება",
     "@anyoneCanJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "appLock": "აპლიკაციის ბლოკირება",
+    "appLock": "აპის ბლოკი",
     "@appLock": {
         "type": "String",
         "placeholders": {}
@@ -279,8 +279,8 @@
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_googly": "გამოშტერილი თვალების გაგზავნა",
-    "googlyEyesContent": "{senderName} გამოშტერილ თვალებს გიგზავნის",
+    "commandHint_googly": "თვალის დაბრუნება",
+    "googlyEyesContent": "{senderName} თქვენს თვალს აბრუნებს",
     "@googlyEyesContent": {
         "type": "String",
         "placeholders": {
@@ -289,7 +289,7 @@
             }
         }
     },
-    "cuddleContent": "{senderName} გეხუტება",
+    "cuddleContent": "{senderName} თქვენს ჩახტებაშია",
     "@cuddleContent": {
         "type": "String",
         "placeholders": {
@@ -298,12 +298,12 @@
             }
         }
     },
-    "areGuestsAllowedToJoin": "შეუძლიათ სტუმარ მომხმარებლებს გაწევრება?",
+    "areGuestsAllowedToJoin": "გადასვლა შეუძლია გადასვლას?",
     "@areGuestsAllowedToJoin": {
         "type": "String",
         "placeholders": {}
     },
-    "askVerificationRequest": "მიიღებთ {username} დადასტურების მოთხოვნას?",
+    "askVerificationRequest": "გსურთ მიიღოთ {username}-ის ვალიდაციის თხოვნა?",
     "@askVerificationRequest": {
         "type": "String",
         "placeholders": {
@@ -312,8 +312,8 @@
             }
         }
     },
-    "sendTypingNotifications": "წერის შეტყობინების გაგზავნა",
-    "cantOpenUri": "ვერ იხსნება ბმული {uri}",
+    "sendTypingNotifications": "მეხარშვის შეტყობინებების გაგზავნა",
+    "cantOpenUri": "URI {uri} ვერ იხსნება",
     "@cantOpenUri": {
         "type": "String",
         "placeholders": {
@@ -322,12 +322,12 @@
             }
         }
     },
-    "changeDeviceName": "მოწყობილების გადარქმევა",
+    "changeDeviceName": "მოწყობილობის სახელის ცვლილება",
     "@changeDeviceName": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheChatAvatar": "{username} ჩატის ფოტო შეცვალა",
+    "changedTheChatAvatar": "{username} შეცვალა ჩატის ავატარი",
     "@changedTheChatAvatar": {
         "type": "String",
         "placeholders": {
@@ -336,7 +336,7 @@
             }
         }
     },
-    "changedTheChatPermissions": "{username} ჩატის უფლებები შეცვალა",
+    "changedTheChatPermissions": "{username} შეცვალა ჩატის უფლებები",
     "@changedTheChatPermissions": {
         "type": "String",
         "placeholders": {
@@ -345,7 +345,7 @@
             }
         }
     },
-    "changedTheGuestAccessRules": "{username} შეცვალა სტუმრების წვდომის წესები",
+    "changedTheGuestAccessRules": "{username} შეცვალა გადასვლის წვდომის წესები",
     "@changedTheGuestAccessRules": {
         "type": "String",
         "placeholders": {
@@ -354,7 +354,7 @@
             }
         }
     },
-    "changedTheGuestAccessRulesTo": "{username} შეცვალა სტუმრების წვდომის წესები: {rules}",
+    "changedTheGuestAccessRulesTo": "{username} შეცვალა გადასვლის წვდომის წესები {rules}-ად",
     "@changedTheGuestAccessRulesTo": {
         "type": "String",
         "placeholders": {
@@ -366,7 +366,7 @@
             }
         }
     },
-    "changedTheHistoryVisibility": "{username} შეცვალა ისტორიის ხილვადობა",
+    "changedTheHistoryVisibility": "{username} შეცვალა ისტორიის ხილვა",
     "@changedTheHistoryVisibility": {
         "type": "String",
         "placeholders": {
@@ -375,7 +375,7 @@
             }
         }
     },
-    "changedTheJoinRulesTo": "{username} გაწევრიანების წესები შეცვალა: {joinRules}",
+    "changedTheJoinRulesTo": "{username} შეცვალა შესვლის წესები {joinRules}-ად",
     "@changedTheJoinRulesTo": {
         "type": "String",
         "placeholders": {
@@ -387,7 +387,7 @@
             }
         }
     },
-    "changedTheRoomAliases": "{username} ოთახის მეტსახელები შეცვალა",
+    "changedTheRoomAliases": "{username} შეცვალა ოთხის ალიასები",
     "@changedTheRoomAliases": {
         "type": "String",
         "placeholders": {
@@ -396,7 +396,7 @@
             }
         }
     },
-    "changedTheRoomInvitationLink": "{username} მოწვევის ბმული შეცვალა",
+    "changedTheRoomInvitationLink": "{username} შეცვალა ოთხის მოწვევის ლინკი",
     "@changedTheRoomInvitationLink": {
         "type": "String",
         "placeholders": {
@@ -405,27 +405,27 @@
             }
         }
     },
-    "changePassword": "პაროლის შეცვლა",
+    "changePassword": "პაროლის ცვლილება",
     "@changePassword": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheHomeserver": "სახლის სერვერის შეცვლა",
+    "changeTheHomeserver": "ძირითადი სერვერის ცვლილება",
     "@changeTheHomeserver": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheme": "სტილის შეცვლა",
+    "changeTheme": "თქვენი თემის ცვლილება",
     "@changeTheme": {
         "type": "String",
         "placeholders": {}
     },
-    "changeTheNameOfTheGroup": "ჯგუფის გადარქმევა",
+    "changeTheNameOfTheGroup": "ჯგუფის სახელის ცვლილება",
     "@changeTheNameOfTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "chatBackup": "ჩატის სარეზერვო საშუალება",
+    "chatBackup": "ჩატის ბექაპი",
     "@chatBackup": {
         "type": "String",
         "placeholders": {}
@@ -440,63 +440,63 @@
         "type": "String",
         "placeholders": {}
     },
-    "chooseAStrongPassword": "ძლიერი პაროლი აარჩიეთ",
+    "chooseAStrongPassword": "აირჩიეთ ძლიერი პაროლი",
     "@chooseAStrongPassword": {
         "type": "String",
         "placeholders": {}
     },
-    "clearArchive": "არქივის გაწმენდა",
+    "clearArchive": "არქივის გასუფთავება",
     "close": "დახურვა",
     "@close": {
         "type": "String",
         "placeholders": {}
     },
-    "commandHint_markasgroup": "აღნიშვნა, როგორც ჯგუფის",
-    "commandHint_ban": "მოცემული მომხმარებლის ბლოკირება ამ ოთახში",
+    "commandHint_markasgroup": "მონიშნეთ, როგორც ჯგუფი",
+    "commandHint_ban": "მოცემული მომხმარებლის აკრძალვა ამ ოთხში",
     "@commandHint_ban": {
         "type": "String",
         "description": "Usage hint for the command /ban"
     },
-    "commandHint_clearcache": "­ქეშის გაწმენდა",
+    "commandHint_clearcache": "კეშის გასუფთავება",
     "@commandHint_clearcache": {
         "type": "String",
         "description": "Usage hint for the command /clearcache"
     },
-    "commandHint_join": "მოცემულ ოთახში გაწევრიანება",
+    "commandHint_join": "მოცემული ოთხში შესვლა",
     "@commandHint_join": {
         "type": "String",
         "description": "Usage hint for the command /join"
     },
-    "commandHint_kick": "მოცემული მომხმარებლის წაშლა ამ ოთახიდან",
+    "commandHint_kick": "მოცემული მომხმარებლის ამ ოთხის გაყოლა",
     "@commandHint_kick": {
         "type": "String",
         "description": "Usage hint for the command /kick"
     },
-    "commandHint_leave": "ამ ოთახიდან გასვლა",
+    "commandHint_leave": "ამ ოთხის დახტომა",
     "@commandHint_leave": {
         "type": "String",
         "description": "Usage hint for the command /leave"
     },
-    "commandHint_me": "აღწერეთ თქვენი თავი",
+    "commandHint_me": "აჩვენე, რომ რამეს აკეთებ",
     "@commandHint_me": {
         "type": "String",
         "description": "Usage hint for the command /me"
     },
-    "commandHint_unban": "ამ ოთახში მომხმარებლისგან ბლოკის მოხსნა",
+    "commandHint_unban": "მოცემული მომხმარებლის აკრძალვის მოხსნა",
     "@commandHint_unban": {
         "type": "String",
         "description": "Usage hint for the command /unban"
     },
-    "commandInvalid": "არასწორი ბრძანება",
+    "commandInvalid": "არასწორი კომაბნდო",
     "@commandInvalid": {
         "type": "String"
     },
-    "compareEmojiMatch": "გთხოვთ, შეადაროთ ეს ემოჯი",
+    "compareEmojiMatch": "ემოჯიების შედარება",
     "@compareEmojiMatch": {
         "type": "String",
         "placeholders": {}
     },
-    "compareNumbersMatch": "გთხოვთ, შეადაროთ ეს რიცხვები",
+    "compareNumbersMatch": "რიცხვების შედარება",
     "@compareNumbersMatch": {
         "type": "String",
         "placeholders": {}
@@ -506,12 +506,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "contactHasBeenInvitedToTheGroup": "კონტაქტი მოწვეული იქნა ჯგუფში",
+    "contactHasBeenInvitedToTheGroup": "კონტაქტი მოწვეულია ჯგუფში",
     "@contactHasBeenInvitedToTheGroup": {
         "type": "String",
         "placeholders": {}
     },
-    "copiedToClipboard": "კოპირებულია ბუფერში",
+    "copiedToClipboard": "კოპირებულია ბაფერში",
     "@copiedToClipboard": {
         "type": "String",
         "placeholders": {}
@@ -521,12 +521,12 @@
         "type": "String",
         "placeholders": {}
     },
-    "copyToClipboard": "კოპირება ბუფერში",
+    "copyToClipboard": "ბაფერში კოპირება",
     "@copyToClipboard": {
         "type": "String",
         "placeholders": {}
     },
-    "couldNotDecryptMessage": "შეტყობინების გაშიფვრის შეცდომა: {error}",
+    "couldNotDecryptMessage": "შეტყობინება ვერ დაშიფრულია: {error}",
     "@couldNotDecryptMessage": {
         "type": "String",
         "placeholders": {
@@ -549,7 +549,7 @@
             }
         }
     },
-    "createNewSpace": "ახალი სივრცე",
+    "createNewSpace": "ახალი განაცხადი",
     "@createNewSpace": {
         "type": "String",
         "placeholders": {}
@@ -564,7 +564,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "deleteAccount": "ანგარიშის წაშლა",
+    "deleteAccount": "ანგარის წაშლა",
     "@deleteAccount": {
         "type": "String",
         "placeholders": {}
@@ -579,7 +579,7 @@
         "type": "String",
         "placeholders": {}
     },
-    "downloadFile": "ფაილის ჩატვირთვა",
+    "downloadFile": "ფაილის ჩამოტვირთვა",
     "@downloadFile": {
         "type": "String",
         "placeholders": {}
@@ -589,25 +589,25 @@
         "type": "String",
         "placeholders": {}
     },
-    "editBlockedServers": "ბლოკირებული სერვერების რედაქტირება",
+    "editBlockedServers": "დაბლოკილი სერვერების რედაქტირება",
     "@editBlockedServers": {
         "type": "String",
         "placeholders": {}
     },
-    "editRoomAvatar": "ოთახის ფოტოს შეცვლა",
+    "editRoomAvatar": "ოთხის ავატარის რედაქტირება",
     "@editRoomAvatar": {
         "type": "String",
         "placeholders": {}
     },
     "globalChatId": "გლობალური ჩატის ID",
-    "repeatPassword": "გაიმეორეთ პაროლი",
-    "notAnImage": "ფაილი არაა სურათი.",
+    "repeatPassword": "პაროლის მეორედ შეყვანა",
+    "notAnImage": "ეს არაა სურათის ფაილი.",
     "remove": "წაშლა",
     "@remove": {
         "type": "String",
         "placeholders": {}
     },
-    "activatedEndToEndEncryption": "🔐 {username}-მ(ა) გააქტიურა end to end დაშიფვრა",
+    "activatedEndToEndEncryption": "🔐 {username} გაააქტიურა დაშიფვრა კვრიპტოგრაფიული",
     "@activatedEndToEndEncryption": {
         "type": "String",
         "placeholders": {
@@ -616,7 +616,7 @@
             }
         }
     },
-    "supposedMxid": "ეს უნდა იყოს {mxid}",
+    "supposedMxid": "ეს უნდა ყოფილიყო {mxid}",
     "@supposedMxid": {
         "type": "String",
         "placeholders": {
@@ -625,12 +625,12 @@
             }
         }
     },
-    "about": "შესახებ",
+    "about": "ინფორმაცია",
     "@about": {
         "type": "String",
         "placeholders": {}
     },
-    "changedTheDisplaynameTo": "{username} შეცვალა ნაჩვენები სახელი: '{displayname}'",
+    "changedTheDisplaynameTo": "{username} შეცვალა სახელი '{displayname}'-ად",
     "@changedTheDisplaynameTo": {
         "type": "String",
         "placeholders": {
@@ -642,62 +642,62 @@
             }
         }
     },
-    "commandHint_create": "ცარიელი ჯგუფური ჩატის შექმნა\nგამოიყენეთ --no-encryption გაშიფვრის გასათიშად",
+    "commandHint_create": "ჯგუფური ჩატი ოთხის შექმნა\n--no-encryption გამოიყენეთ დაშიფრვის გასაქრობად",
     "@commandHint_create": {
         "type": "String",
         "description": "Usage hint for the command /create"
     },
-    "commandHint_dm": "პირდაპირი ჩატის დაწყება\nგამოიყენეთ --no-encryption გაშიფვრის გასათიშად",
+    "commandHint_dm": "პირდაპირი ჩატის დაწყება\n--no-encryption გამოიყენეთ დაშიფრვის გასაქრობად",
     "@commandHint_dm": {
         "type": "String",
         "description": "Usage hint for the command /dm"
     },
-    "commandHint_html": "HTML ფორმატირებული ტექსტის გაგზავნა",
+    "commandHint_html": "HTML ფორმატის ტექსტის გაგზავნა",
     "@commandHint_html": {
         "type": "String",
         "description": "Usage hint for the command /html"
     },
-    "commandHint_myroomavatar": "თქვენი ფოტოს დაყენება ამ ოთახისათვის(mxc-uri-ს დახმარებით)",
+    "commandHint_myroomavatar": "თქვენი ავატარის დაყენება ამ ოთხისთვის (mxc-URI-ით)",
     "@commandHint_myroomavatar": {
         "type": "String",
         "description": "Usage hint for the command /myroomavatar"
     },
-    "commandHint_myroomnick": "ამ ოთახისათვის ნაჩვენები სახელის დაყენება",
+    "commandHint_myroomnick": "თქვენი ნიქის დაყენება ამ ოთხისთვის",
     "@commandHint_myroomnick": {
         "type": "String",
         "description": "Usage hint for the command /myroomnick"
     },
-    "commandHint_op": "მოცემული მომხმარებლისათვის უფლებების დონის დაყენება (ჩვეულებრივ: 50)",
+    "commandHint_op": "მოცემული მომხმარებლის სიმძლავრის დონის დაყენება (ნაგულისხმევი- 50)",
     "@commandHint_op": {
         "type": "String",
         "description": "Usage hint for the command /op"
     },
-    "commandHint_react": "რეაქციის სახით პასუხის გაგზავნა",
+    "commandHint_react": "რეაქციის გაგზავნა, როგორც რეაქცია",
     "@commandHint_react": {
         "type": "String",
         "description": "Usage hint for the command /react"
     },
-    "contentHasBeenReported": "ეს კონტენტი გაგზავნილ იქნა სერვერის ადმინისტრატორებთან",
+    "contentHasBeenReported": "კონტენტი შეტყობინებულია სერვერის ადმინისტრატორს",
     "@contentHasBeenReported": {
         "type": "String",
         "placeholders": {}
     },
-    "defaultPermissionLevel": "ნაგულისხმევი უფლების დონე",
+    "defaultPermissionLevel": "ნაგულისხმევი უფლების დონე ახალი მომხმარებლებისთვის",
     "@defaultPermissionLevel": {
         "type": "String",
         "placeholders": {}
     },
-    "displaynameHasBeenChanged": "ნაჩვენები სახელი შეიცვალა",
+    "displaynameHasBeenChanged": "სახელი შეიცვალა",
     "@displaynameHasBeenChanged": {
         "type": "String",
         "placeholders": {}
     },
-    "editDisplayname": "ნაჩვენები სახელის შეცვლა",
+    "editDisplayname": "სახელის რედაქტირება",
     "@editDisplayname": {
         "type": "String",
         "placeholders": {}
     },
-    "aboutHomeserver": "{homeserver}-ის შესახებ",
+    "aboutHomeserver": "{homeserver} შესახებ",
     "@aboutHomeserver": {
         "type": "String",
         "placeholders": {
@@ -1960,8 +1960,673 @@
         "placeholders": {}
     },
     "matrixId": "მომხმარებლის სახელი",
-    "changeAccountProvider": "ანგარიშის პროვაიდერის შეცვლა",
+    "changeAccountProvider": "ანგარის პროვაიდერის შეცვლა",
     "@changeAccountProvider": {
         "description": "Label for the button to change the account provider (homeserver)."
-    }
+    },
+    "editImage": "სურათის რედაქტირება",
+    "rotateLeft": "აბრუნე მარცხნივ",
+    "rotateRight": "აბრუნე მარჯვნივ",
+    "mirror": "რეფლექსი",
+    "save": "შენახვა",
+    "draw": "გადახაზვა",
+    "undo": "უკან დაბრუნება",
+    "clear": "გაწმენდა",
+    "eraser": "საწაფი",
+    "crop": "დაჭერა",
+    "commandHint_roomupgrade": "ამ ოთხის განახლება ახალ ოთხის ვერსიაზე",
+    "discardEdits": "თქვენ გაქვთ დაუშვებელი ცვლილებები. გსურთ მათი გაუქმება?",
+    "swipeRightToLeftToReply": "მარჯვნიდან მარცხნივ გადაწოლეთ პასუხისთვის",
+    "noMoreChatsFound": "მეტი ჩატი ვერ ვიპოვეთ...",
+    "noChatsFoundHere": "აქ ჩატი არ არის. ახალი ჩატის დასაწყებად, გამოიყენეთ ქვემოთ მოცემული ღილაკი. ⤵️",
+    "unread": "არმოკითხული",
+    "space": "განაცხადი",
+    "changedTheChatDescription": "{username} შეცვალა ჩატის აღწერა",
+    "changedTheChatName": "{username} შეცვალა ჩატის სახელი",
+    "commandHint_markasdm": "მონიშნეთ მოცემული Matrix ID, როგორც პირდაპირი შეტყობინების ოთხი",
+    "checkList": "შეამოწმეთ",
+    "countInvited": "{count} მოწვეული",
+    "emoteKeyboardNoRecents": "ბოლო დროში გამოყენებული ემოთები აქ გამოჩნდება...",
+    "accessAndVisibility": "წვდომა და ხილვა",
+    "accessAndVisibilityDescription": "ვინ შეიძლება ამ ჩატში შეუვიდეს და როგორ იპოვება ჩატი.",
+    "calls": "გამოძახებები",
+    "customEmojisAndStickers": "კუსტომ ემოჯიები და სტიკერები",
+    "customEmojisAndStickersBody": "დაამატეთ ან გაზიარეთ კუსტომ ემოჯიები და სტიკერები, რომლებსაც ნებისმიერ ჩატში შეგიძლიათ გამოიყენოთ.",
+    "emoteShortcode": "ემოთი ქვეკოდი",
+    "emptyChat": " ცარიელი ჩატი",
+    "enableEmotesGlobally": "ემოთი პაკეტის გლობალურად გააქტიურება",
+    "enableEncryption": "დაშიფრვის გააქტიურება",
+    "enableEncryptionWarning": "თქვენ არ შეგიძლიათ დაშიფრვის გათიშვა. დარწმუნებული ხართ?",
+    "encrypted": "დაშიფრული",
+    "encryption": "დაშიფვრა",
+    "encryptionNotEnabled": "აქტიური დაშიფრვა არ არის",
+    "endedTheCall": "{senderName} დაასრულა გამოძახება",
+    "enterAnEmailAddress": "შეიყვანეთ ელფოსტის მისამართი",
+    "errorObtainingLocation": "მდებარეობის მიღების შეცდომა: {error}",
+    "fontSize": "შრიფტის ზომა",
+    "forward": "გაგზავნა",
+    "fromJoining": "შესვლიდან",
+    "fromTheInvitation": "მოწვევიდან",
+    "group": "ჯგუფი",
+    "chatDescription": "ჩატის აღწერა",
+    "chatDescriptionHasBeenChanged": "ჩატის აღწერა შეიცვალა",
+    "groupIsPublic": "ეს ჯგუფი საჯაროა",
+    "groups": "ჯგუფები",
+    "groupWith": "ჯგუფი {displayname}-თან",
+    "guestsAreForbidden": "გადასვლები აკრძალულია",
+    "guestsCanJoin": "გადასვლები შეიძლება",
+    "hasWithdrawnTheInvitationFor": "{username} გაუქმდა {targetName}-ის მოწვევა",
+    "help": "დახმარება",
+    "hideRedactedMessages": "შეზღუდული შეტყობინებების დამალვა",
+    "hideRedactedMessagesBody": "როდესაც ვინმე წლის შეტყობინებას, ის ჩატში არ გამოჩნდება.",
+    "hideInvalidOrUnknownMessageFormats": "არასწორი ან უცნობი შეტყობინების ფორმატების დამალვა",
+    "block": "ბლოკ",
+    "blockedUsers": "დაბლოკილი მომხმარებლები",
+    "blockListDescription": "შეგიძლიათ დაბლოკოთ მომხმარებლები, რომლებიც ხარვეშს აყენებთ. თქვენ ვერ მიიღებთ შეტყობინებებს ან მოწვევებს მომხმარებლებისგან, რომლებიც თქვენს ბლოკის სიაშია.",
+    "blockUsername": "მომხმარებლის დაბლოკვა",
+    "iHaveClickedOnLink": "დააჭირეთ ლინკს",
+    "incorrectPassphraseOrKey": "არასწორი ფრაზის კვალის ან აღდგენის მთავარი",
+    "inviteContact": "კონტაქტის მოწვევა",
+    "inviteContactToGroup": "კონტაქტის მოწვევა {groupName}-ში",
+    "noChatDescriptionYet": "ჩატის აღწერა ჯერ არ არის დაწერილი.",
+    "tryAgain": "ცადეთ თავიდან",
+    "invalidServerName": "არასწორი სერვერის სახელი",
+    "invited": "მოწვეული",
+    "redactMessageDescription": "შეტყობინება წაიშლება ჩატის ყველა მონაწილისთვის. ამას არ ექნება უკან დაბრუნება.",
+    "optionalRedactReason": "(არავალდამცხავი) ამ შეტყობინების წაშლის მიზეზი...",
+    "invitedUser": "📩 {username} მოიწვია {targetName}",
+    "invitedUsersOnly": "მხოლოდ მოწვეული მომხმარებლები",
+    "inviteText": "{username} გეწვევთ Bit Jarvis-ში.\n1. გადახვიე bitjarvis.chat-ზე და ჩამოტვირთე აპლიკაცია\n2. შექმენით ანგარიში ან შესვლა\n3. გახსენით მოწვევის ლინკი: \n {link}",
+    "isTyping": "წერს",
+    "joinedTheChat": "👋 {username} შევიდა ჩატში",
+    "joinRoom": "შესვლა ოთხში",
+    "kicked": "👞 {username} გასცა {targetName}",
+    "kickedAndBanned": "🙅 {username} გასცა და აკრძალა {targetName}",
+    "kickFromChat": "ჩატის გასწორება",
+    "lastActiveAgo": "ბოლო აქტიური: {localizedTimeShort}",
+    "leave": "გასვლა",
+    "leftTheChat": "ჩატი დახტომა",
+    "lightTheme": "სინათლე",
+    "loadCountMoreParticipants": "{count} დამატებითი მონაწილის ჩატვირთვა",
+    "dehydrate": "გასვლა და მოწყობილობის გაწმენდა",
+    "dehydrateWarning": "ეს არ შეიძლება. დარწმუნდით, რომ ბექაპის ფაილი უსაფრთხოდ შენახულია.",
+    "hydrate": " აღდგენა ბექაპის ფაილიდან",
+    "loadingPleaseWait": "იტვირთება... გთხოვთ, მოიცადოთ.",
+    "loadMore": "მეტი ჩატვირთვა...",
+    "locationDisabledNotice": "მდებარეობის სერვისი გამორთულია. გაააქტიურეთ მდებარეობის გაზიარებისთვის.",
+    "locationPermissionDeniedNotice": "მდებარეობის მოთხოვნა გაუქმებულია. დაუშვით მოთხოვნა მდებარეობის გაზიარებისთვის.",
+    "login": "შესვლა",
+    "logInTo": "შესვლა {homeserver}-ში",
+    "logout": "გასვლა",
+    "mention": "აღნიშვნა",
+    "messages": "შეტყობინებები",
+    "messagesStyle": "შეტყობინებების სტილი",
+    "moderator": "მოდერატორი",
+    "muteChat": "ჩატის ჩუმება",
+    "newChat": "ახალი ჩატი",
+    "newMessageInFluffyChat": "💬 ახალი შეტყობინება Bit Jarvis-ში",
+    "newVerificationRequest": "ახალი ვალიდაციის თხოვნა!",
+    "next": "შემდეგი",
+    "no": "არა",
+    "noConnectionToTheServer": "სერვერთან კავშირი არ არის",
+    "noEmotesFound": "ემოთები ვერ ვიპოვეთ. 😕",
+    "noEncryptionForPublicRooms": "თქვენ ვერ დაამატებთ დაშიფვრას, სანამ ოთხი საჯარო არ არის.",
+    "noGoogleServicesWarning": "Firebase Cloud Messaging მხარდაჭერილი არ არის თქვენს მოწყობილობაზე. push შეტყობინებების შენარჩუნებისთვის, გამოიყენეთ ntfy. ntfy-ს ან სხვა Unified Push დистриბუტორის გამოყენებით, შეგიძლიათ მიიღოთ push შეტყობინებები კონფიდენციალურობით. ჩამოტვირთეთ ntfy PlayStore-დან ან F-Droid-დან.",
+    "noMatrixServer": "{server1} არ არის Matrix სერვერი, გსურთ {server2}-ის გამოყენება?",
+    "shareInviteLink": "მოწვევის ლინკის გაზიარება",
+    "scanQrCode": "QR კოდის სკანირება",
+    "noPasswordRecoveryDescription": "პაროლის აღდგენის გზა არ არის.",
+    "noPermission": "მოთხოვნა არ არის",
+    "noRoomsFound": "ოთხები ვერ ვიპოვეთ...",
+    "notifications": "შეტყობინებები",
+    "numUsersTyping": "{count} წერს...",
+    "obtainingLocation": "მდებარეობის მიღება...",
+    "ok": "კარგი",
+    "onlineKeyBackupEnabled": "ონლაინ მთავრების ბექაპი გააქტიურებულია",
+    "oopsPushError": "ოჰ! push შეტყობინებების კონფიგურაციისას შეცდომა მოხდა.",
+    "oopsSomethingWentWrong": "ოჰ, რამე არ გაეწყო...",
+    "openAppToReadMessages": "აპლიკაციის გახსნა შეტყობინებების კითხვისთვის",
+    "openCamera": "კამერის გახსნა",
+    "oneClientLoggedOut": "თქვენი ერთ-ერთი კლიენტი გასცა",
+    "addAccount": "ანგარის დამატება",
+    "editBundlesForAccount": "პაკეტების რედაქტირება ამ ანგარისთვის",
+    "addToBundle": "პაკეტში დამატება",
+    "removeFromBundle": "ამ პაკეტიდან წაშლა",
+    "bundleName": "პაკეტის სახელი",
+    "openInMaps": "Maps-ში გახსნა",
+    "link": "ლინკი",
+    "or": "ან",
+    "participant": "მონაწილე",
+    "passphraseOrKey": "ფრაზის კვალის ან აღდგენის მთავარი",
+    "password": "პაროლი",
+    "passwordForgotten": "პაროლი დაივიწყეთ",
+    "passwordHasBeenChanged": "პაროლი შეიცვალა",
+    "passwordRecoverySettings": "პაროლის აღდგენის მორგება",
+    "passwordRecovery": "პაროლის აღდგენა",
+    "pin": "პინ",
+    "pleaseChooseAPasscode": "გთხოვთ, აირჩიოთ პასკოდი",
+    "pleaseClickOnLink": "დააჭირეთ ელფოსტაში მოცემულ ლინკს და გაგრძელეთ.",
+    "pleaseEnterYourPassword": "გთხოვთ, შეიყვანოთ თქვენი პაროლი",
+    "pleaseEnterYourPin": "გთხოვთ, შეიყვანოთ თქვენი PIN",
+    "pleaseEnterYourUsername": "გთხოვთ, შეიყვანოთ თქვენი მომხმარებლის სახელი",
+    "pleaseFollowInstructionsOnWeb": "გთხოვთ, დაიცვით ვებ-გვერდზე მოცემული ინსტრუქციები და დააჭირეთ შემდეგს.",
+    "privacy": "კონფიდენციალურობა",
+    "publicRooms": "საჯარო ოთხები",
+    "reason": "მიზეზი",
+    "redactedBy": "შეზღუდულია {username}-ის მიერ",
+    "redactedByBecause": "შეზღუდულია {username}-ის მიერ - მიზეზი: \"{reason}\"",
+    "redactedAnEvent": "{username} შეზღუდა ორგანიზაცია",
+    "redactMessage": "შეტყობინების შეზღუდება",
+    "reject": "უარყოფა",
+    "rejectedTheInvitation": "{username} უარი სთქვა მოწვევაზე",
+    "removeAllOtherDevices": "ყველა სხვა მოწყობილობის წაშლა",
+    "unbanFromChat": "ჩატის აკრძალვის მოხსნა",
+    "removeYourAvatar": "თქვენი ავატარის წაშლა",
+    "replaceRoomWithNewerVersion": "ოთხის ჩანაცვლება ახალი ვერსიით",
+    "reply": "პასუხი",
+    "reportMessage": "შეტყობინების შეტყობინება",
+    "roomHasBeenUpgraded": "ოთხი განახლდა",
+    "sendingFilesDoNotExit": "{count} ფაილის გაგზავნა... არ გასცათ!",
+    "roomVersion": "ოთხის ვერსია",
+    "compressingVideo": "ვიდეოს შეკუმშვა...",
+    "saveFile": "ფაილის შენახვა",
+    "search": "ძიება",
+    "security": "უსაფრთხოება",
+    "send": "გაგზავნა",
+    "sendAMessage": "შეტყობინების გაგზავნა",
+    "sendAsText": "ტექსტის გაგზავნა, როგორც ტექსტი",
+    "sendAudio": "აუდიოს გაგზავნა",
+    "sendFile": "ფაილის გაგზავნა",
+    "sendImage": "სურათის გაგზავნა",
+    "sendImages": "{count} სურათის გაგზავნა",
+    "sendMessages": "შეტყობინებების გაგზავნა",
+    "sendVideo": "ვიდეოს გაგზავნა",
+    "sentAFile": "📁 {username} გაგზავნა ფაილი",
+    "sentAnAudio": "🎤 {username} გაგზავნა აუდიო",
+    "sentAPicture": "🖼️ {username} გაგზავნა სურათი",
+    "sentASticker": "😊 {username} გაგზავნა სტიკერი",
+    "sentAVideo": "🎥 {username} გაგზავნა ვიდეო",
+    "sentCallInformations": "{senderName} გაგზავნა გამოძახების ინფორმაცია",
+    "setAsCanonicalAlias": "დაყენება, როგორც კანონიკური ალია",
+    "setChatDescription": "ჩატის აღწერის დაყენება",
+    "setStatus": "სტატუსის დაყენება",
+    "settings": "მორგება",
+    "share": "გაზიარება",
+    "sharedTheLocation": "{username} გაიზიარა მდებარეობა",
+    "shareLocation": "მდებარეობის გაზიარება",
+    "skip": "გამოტოვა",
+    "sourceCode": "წყაროს კოდი",
+    "spaceIsPublic": "ეს განაცხადი საჯაროა",
+    "spaceName": "განაცხადის სახელი",
+    "startedACall": "{senderName} დაიწყო გამოძახება",
+    "status": "სტატუსი",
+    "statusExampleMessage": "როგორ ხართ ახლა",
+    "submit": "გაგზავნა",
+    "synchronizingPleaseWait": "სინქრონიზაცია... გთხოვთ, მოიცადოთ.",
+    "synchronizingPleaseWaitCounter": "სინქრონიზაცია... ({percentage}%)",
+    "systemTheme": "სისტემის",
+    "theyDontMatch": "არ ემთხვევა",
+    "theyMatch": "ემთხვევა",
+    "tooManyRequestsWarning": "მეტწამდე მოთხოვნა. გთხოვთ, თავიდან სცადოთ!",
+    "tryToSendAgain": "ცადეთ თავიდან გაგზავნა",
+    "unbannedUser": "{username} მოხსნა {targetName}-ის აკრძალვა",
+    "unblockDevice": "მოწყობილობის დაბლოკვის მოხსნა",
+    "unknownDevice": "უცნობი მოწყობილობა",
+    "unknownEncryptionAlgorithm": "უცნობი დაშიფრვის ალგორითმი",
+    "unknownEvent": "უცნობი ორგანიზაცია '{type}'",
+    "unmuteChat": "ჩატის ჩუმების მოხსნა",
+    "unpin": "პინის მოხსნა",
+    "userAndOthersAreTyping": "{username} და {count} სხვა წერს...",
+    "userAndUserAreTyping": "{username} და {username2} წერს...",
+    "userIsTyping": "{username} წერს...",
+    "userLeftTheChat": "🚪 {username} დახტომა ჩატიდან",
+    "userSentUnknownEvent": "{username} გაგზავნა {type} ორგანიზაცია",
+    "unverified": "უვარგისი",
+    "verified": "ვარგისი",
+    "verifyStart": "ვარიდაციის დაწყება",
+    "verifySuccess": "თქვენ ახლა ვარგისი ხართ!",
+    "verifyTitle": "სხვა მომხმარებლის ანგარის ვარიდაცია",
+    "videoCall": "ვიდეო გამოძახება",
+    "visibilityOfTheChatHistory": "ჩატის ისტორიის ხილვა",
+    "visibleForAllParticipants": "ხილული ყველა მონაწილისთვის",
+    "visibleForEveryone": "ხილული ყველასთვის",
+    "voiceMessage": "ხმაურის შეტყობინება",
+    "waitingPartnerAcceptRequest": "მოველოდები: პარტნიორი მიიღებს მოთხოვნას...",
+    "waitingPartnerEmoji": "მოველოდები: პარტნიორი მიიღებს ემოჯის...",
+    "waitingPartnerNumbers": "მოველოდები: პარტნიორი მიიღებს რიცხვებს...",
+    "warning": "გაფრთხილება!",
+    "weSentYouAnEmail": "ჩვენ გაგგზავნეთ ელფოსტა",
+    "whoCanPerformWhichAction": "ვინ შეიძლება კეთებდეს რომელიც ქმნის",
+    "whoIsAllowedToJoinThisGroup": "ვინ შეიძლება ამ ჯგუფში შევიდეს",
+    "whyDoYouWantToReportThis": "რატომ გსურთ ამის შეტყობინება",
+    "withTheseAddressesRecoveryDescription": "ამ მისამართებით, თქვენ შეგიძლიათ აღადგინოთ პაროლი.",
+    "writeAMessage": "შეტყობინების დაწერა...",
+    "yes": "დიახ",
+    "you": "თქვენ",
+    "youAreNoLongerParticipatingInThisChat": "თქვენ აღარ მონაწილეობთ ამ ჩატში",
+    "youHaveBeenBannedFromThisChat": "თქვენ აკრძალული ხართ ამ ჩატში",
+    "yourPublicKey": "თქვენი სარჩევი კვალის",
+    "messageInfo": "შეტყობინების ინფორმაცია",
+    "time": "დრო",
+    "sender": "გამგზავნი",
+    "openGallery": "გალერეის გახსნა",
+    "removeFromSpace": "განაცხადიდან წაშლა",
+    "markAsRead": "მონიშვნა, როგორც წაკითხული",
+    "reportUser": "მომხმარებლის შეტყობინება",
+    "reactedWith": "{sender} რეაგირებს {reaction}-ით",
+    "pinMessage": "შეტყობინების დაბლოკვა ოთხში",
+    "confirmEventUnpin": "დარწმუნებული ხართ, რომ გსურთ ამ ორგანიზაციის დაბლოკვის მოხსნა?",
+    "emojis": "ემოჯიები",
+    "placeCall": "გამოძახება",
+    "voiceCall": "ხმაურის გამოძახება",
+    "unsupportedAndroidVersion": "Android-ის მხარდაჭერილი ვერსია",
+    "unsupportedAndroidVersionLong": "ამ ფუნქციისთვის საჭიროა Android-ის ახალი ვერსია. გთხოვთ, შეამოწმოთ განახლებები ან Lineage OS მხარდაჭერა.",
+    "videoCallsBetaWarning": "გათვალისწინეთ, რომ ვიდეო გამოძახებები ამჟამად ბეტაა. მათი შესრულება შეიძლება ზედახრებიდან განსხვავდებოდეს ან სხვა პლატფორმებზე არ იმუშაოს.",
+    "experimentalVideoCalls": "ვიდეო გამოძახებები",
+    "youRejectedTheInvitation": "თქვენ უარი სთქვით მოწვევაზე",
+    "youJoinedTheChat": "თქვენ შეუერთდით ჩატს",
+    "youAcceptedTheInvitation": "👍 თქვენ მიიღეთ მოწვევა",
+    "youBannedUser": "თქვენ აკრძალეთ {user}",
+    "youHaveWithdrawnTheInvitationFor": "თქვენ გაუქმეთ {user}-ის მოწვევა",
+    "youInvitedBy": "📩 {user} გეწვევთ",
+    "youInvitedUser": "📩 თქვენ მოიწვიეთ {user}",
+    "youKicked": "👞 თქვენ გასცით {user}",
+    "youKickedAndBanned": "🙅 თქვენ გასცით და აკრძალეთ {user}",
+    "youUnbannedUser": "თქვენ მოხსენით {user}-ის აკრძალვა",
+    "hasKnocked": "🚪 {user} კოჭებს აწკაპუნებს",
+    "usersMustKnock": "მომხმარებლებს კოჭები უნდა აწკაპუნონ",
+    "noOneCanJoin": "ვინმეც ვერ შეუერთდება",
+    "knock": "კოჭების აწკაპუნება",
+    "users": "მომხმარებლები",
+    "storeInAndroidKeystore": "შენახვა Android Keystore-ში",
+    "storeInAppleKeyChain": "შენახვა Apple KeyChain-ში",
+    "storeSecurlyOnThisDevice": "უსაფრთხოდ შენახვა ამ მოწყობილობაზე",
+    "countFiles": "{count} ფაილი",
+    "user": "მომხმარებელი",
+    "custom": "კუსტომ",
+    "whyIsThisMessageEncrypted": "რატომ არის ეს შეტყობინება დაშიფრული",
+    "noKeyForThisMessage": "ეს შეიძლება მოხდეს, თუ ამ მოწყობილობაზე თქვენს ანგარზე შესული არ ხართ, როცა შეტყობინება გაიგზავნა.\n\nეს ასევე შეიძლება მოხდეს, თუ გამგზავნი თქვენს მოწყობილობას დაბლოკავს ან ქსელში პრობლემა იყო.\n\nშეგიძლიათ შეტყობინების წაკითხვა სხვა სესიაში? თუ დიახ, შეგიძლიათ იქიდან მოქმედებდეთ! გადადით მორგება > მოწყობილობები და დარწმუნდით, რომ თქვენი მოწყობილობები ვარიდაციაებულია. თუ გახსნავთ ახალ ოთხს ორ აქტიურ სესიასთან, მთავრები ავტომატურად სინქრონიზდება.\n\nარ გინდათ მთავრების დაკარგვა გასვლის ან მოწყობილობის შეცვლისას? დარწმუნდით, რომ ჩატის ბექაპი გააქტიურებულია თქვენს მორგებაში.",
+    "newSpace": "ახალი განაცხადი",
+    "doNotShowAgain": "უფრო მეტად არ გამოჩნდეს",
+    "wasDirectChatDisplayName": "პირდაპირი ჩატი (დამატებით- {oldDisplayName})",
+    "newSpaceDescription": "განაცხადები თქვენს ჩატების ორგანიზებას და პერსონალურ ან საზოგადოებრივ ჯგუფებში ერთმანეთთან ურთიერთობას აძლევთ.",
+    "encryptThisChat": "ამ ჩატის დაშიფვრა",
+    "disableEncryptionWarning": "უსაფრთხოების მიზეზებით, თქვენ ვერ გამორთავთ დაშიფვრას აქტიური დაშიფვრის ჩატში.",
+    "sorryThatsNotPossible": "მადლობა... ეს შეუძლებელია",
+    "reopenChat": "ჩატის თავიდან გახსნა",
+    "noBackupWarning": "გაფრთხილება! ჩატის ბექაპის გარეშე, შეგიძლიათ დაკარგოთ წვდომა თქვენს დაშიფრულ შეტყობინებებზე. რეკომენდებულია ჩატის ბექაპის გააქტიურება გასვლამდე.",
+    "noOtherDevicesFound": "სხვა მოწყობილობები ვერ ვიპოვეთ",
+    "fileIsTooBigForServer": "გაგზავნა შეუძლებელია! სერვერი მხოლოდ {max}-მდე ფაილებს მხარს უჭერს.",
+    "fileHasBeenSavedAt": "ფაილი შენახულია {path}-ზე",
+    "jumpToLastReadMessage": "გადახტომა ბოლო წაკითხულ შეტყობინებაზე",
+    "readUpToHere": "წაკითხულია აქამდე",
+    "jump": "გადახტომა",
+    "openLinkInBrowser": "ლინკის გახსნა ბრაუზერში",
+    "reportErrorDescription": "😭 ვუნდოვს რამე არ გაეწყო. საჭიროების შემთხვევაში, შეგიძლიათ ეს შეცდომა დეველოპერებს შეაქტუროთ.",
+    "report": "შეტყობინება",
+    "setColorTheme": "ფერის თემის დაყენება:",
+    "invite": "მოწვევა",
+    "inviteGroupChat": "📨 ჯგუფური ჩატის მოწვევა",
+    "invalidInput": "არასწორი ინპუტი!",
+    "wrongPinEntered": "არასწორი PIN შეყვანილია! თავიდან სცადეთ {seconds}...",
+    "pleaseEnterANumber": "გთხოვთ, შეიყვანოთ რიცხვი 0-ზე მეტი",
+    "archiveRoomDescription": "ჩატი არქივში გადავიდნ. სხვა მომხმარებლები დაინახავენ, რომ ჩატი დახტომა.",
+    "roomUpgradeDescription": "ჩატი თავიდან შეიქმნება ახალ ოთხის ვერსიაში. ყველა მონაწილე დაინახავს, რომ ახალ ჩატში უნდა შეუერთდეს. ოთხის ვერსიის შესახებ მეტის გასაგებად, გადახედეთ https://spec.matrix.org/latest/rooms/-ს.",
+    "removeDevicesDescription": "თქვენ ამ მოწყობილობაზე გასვლას და აღარ მიიღებთ შეტყობინებებს.",
+    "banUserDescription": "მომხმარებელი ჩატში აკრძალული და მანამდე ვერ შეიძლება, სანამ აკრძალვა მოხსნილია.",
+    "unbanUserDescription": "მომხმარებელი თავიდან შეიძლება ჩატში, თუ სცდი.",
+    "kickUserDescription": "მომხმარებელი ჩატში გასვლას, მაგრამ არ არის აკრძალული. საჯარო ჩატში, მომხმარებელი ნებისმიერ დროს შეიძლება თავიდან შეუერთდეს.",
+    "makeAdminDescription": "თუ ამ მომხმარებელს ადმინისტრატორად აქცევთ, ვერ წაიშვით, რადგან მისი უფლებები თქვენს ტოლი გახდება.",
+    "pushNotificationsNotAvailable": "push შეტყობინებები ხელმისაწვდომი არ არის",
+    "learnMore": "მეტის გაგება",
+    "yourGlobalUserIdIs": "თქვენი გლობალური მომხმარებლის ID არის: ",
+    "noUsersFoundWithQuery": "ვუნდოვს, '{query}'-ისთვის მომხმარებლები ვერ ვიპოვეთ. გთხოვთ, დარწმუნდით, რომ არ არის ორფოლანური შეცდომა.",
+    "knocking": "კოჭებს აწკაპუნებს",
+    "chatCanBeDiscoveredViaSearchOnServer": "ჩატი შეიძლება {server}-სერვერზე ძიებით იპოვოს",
+    "searchChatsRooms": "ძებნა #ჩატები, @მომხმარებლები...",
+    "nothingFound": "რამეც ვერ ვიპოვე...",
+    "groupName": "ჯგუფის სახელი",
+    "createGroupAndInviteUsers": "ჯგუფის შექმნა და მომხმარებლების მოწვევა",
+    "groupCanBeFoundViaSearch": "ჯგუფი შეიძლება ძიებით იპოვოს",
+    "wrongRecoveryKey": "ვუნდოვს... ეს არ არის სწორი აღდგენის მთავარი.",
+    "commandHint_sendraw": "სხვა json-ის გაგზავნა",
+    "databaseMigrationTitle": "მონაცემთა ბაზა გადავიდნ",
+    "databaseMigrationBody": "გთხოვთ, მოიცადოთ. ეს შეიძლება ოდნავ დროს იღებდეს.",
+    "leaveEmptyToClearStatus": "გააქროთ ცარიელს, რათა სტატუსი გაასუფთაოთ.",
+    "select": "აირჩიეთ",
+    "searchForUsers": "ძებნა @მომხმარებლები...",
+    "pleaseEnterYourCurrentPassword": "გთხოვთ, შეიყვანოთ თქვენი მიმდინარე პაროლი",
+    "newPassword": "ახალი პაროლი",
+    "pleaseChooseAStrongPassword": "გთხოვთ, აირჩიოთ ძლიერი პაროლი",
+    "passwordsDoNotMatch": "პაროლები არ ემთხვევა",
+    "passwordIsWrong": "შეყვანილი პაროლი არ არის სწორი",
+    "publicChatAddresses": "საჯარო ჩატის მისამართები",
+    "createNewAddress": "ახალი მისამართის შექმნა",
+    "joinSpace": "განაცხადში შესვლა",
+    "publicSpaces": "საჯარო განაცხადები",
+    "addChatOrSubSpace": "ჩატის ან სუბგანაცხადის დამატება",
+    "thisDevice": "ეს მოწყობილობა-",
+    "initAppError": "აპლიკაციის ინიციალისაციისას შეცდომა მოხდა",
+    "searchIn": "ძებნა ჩატში \"{chat}\"...",
+    "searchMore": "მეტის ძებნა...",
+    "gallery": "გალერეი",
+    "files": "ფაილები",
+    "sessionLostBody": "თქვენი სესია დაკარგულია. გთხოვთ, ეს შეცდომა დეველოპერებს {url}-ზე აცნობოთ. შეცდომის შეტყობინება: {error}",
+    "restoreSessionBody": "აპლიკაცია ახლა სცდება თქვენი სესიის აღდგენას ბექაპიდან. გთხოვთ, ეს შეცდომა დეველოპერებს {url}-ზე აცნობოთ. შეცდომის შეტყობინება: {error}",
+    "sendReadReceipts": "წაკითხვის დარწმუნების გაგზავნა",
+    "sendTypingNotificationsDescription": "როდესაც ახალ შეტყობინებას წერთ, ჩატის სხვა მონაწილეები იცნობენ ამას.",
+    "sendReadReceiptsDescription": "როდესაც შეტყობინებას კითხულობთ, ჩატის სხვა მონაწილეები იცნობენ ამას.",
+    "formattedMessages": "ფორმატირებული შეტყობინებები",
+    "formattedMessagesDescription": "დამატებითი კონტენტის გამოჩენა შეტყობინებებში, მაგალითად, მკვეთრი ტექსტი markdown-ით.",
+    "verifyOtherUser": "🔐 სხვა მომხმარებლის ვარიდაცია",
+    "verifyOtherUserDescription": "როდესაც მომხმარებელს ვარიდაციას აკეთებთ, შეგიძლიათ დარწმუნებული იყოთ, ვისთან საუბრობთ. 💪\n\nროდესაც ვარიდაციას იწყებთ, თქვენ და სხვა მომხმარებელი pop-up-ის დამატებას თქვენს აპლიკაციებში. იქ რამდენიმე ემოჯის ან რიცხვის შეხედვა არის საჭირო, რომელიც უნდა შეთხმდეს.\n\nამის გაკეთების საუკეთესო გზა არის, რომ ერთმანეთთან ახლოს იყოთ ან ვიდეო გამოძახება ჩაატაროთ. 👭",
+    "verifyOtherDevice": "🔐 სხვა მოწყობილობის ვარიდაცია",
+    "verifyOtherDeviceDescription": "როდესაც სხვა მოწყობილობას ვარიდაციას აკეთებთ, ეს მოწყობილობა კვალის შეცვლას შეიძლება, რაც თქვენს უსაფრთხოებას ზრდის. 💪 როდესაც ვარიდაციას იწყებთ, pop-up-ის დამატებას ორივე მოწყობილობის აპლიკაციებში. იქ რამდენიმე ემოჯის ან რიცხვის შეხედვა არის საჭირო, რომელიც უნდა შეთხმდეს. კარგი იდეაა, რომ მოწყობილობები ახლოს იყოს, როცა ვარიდაცია იწყება. 🤳",
+    "acceptedKeyVerification": "{sender} მიიღო კვალის ვარიდაცია",
+    "canceledKeyVerification": "{sender} გაუქმდა კვალის ვარიდაცია",
+    "completedKeyVerification": "{sender} დაასრულა კვალის ვარიდაცია",
+    "isReadyForKeyVerification": "{sender} მზადაა კვალის ვარიდაციისთვის",
+    "requestedKeyVerification": "{sender} მოითხოვა კვალის ვარიდაცია",
+    "startedKeyVerification": "{sender} დაიწყო კვალის ვარიდაცია",
+    "incomingMessages": "შემომავალი შეტყობინებები",
+    "stickers": "სტიკერები",
+    "discover": "აღმოჩენა",
+    "commandHint_ignore": "მოცემული Matrix ID-ის игнორება",
+    "commandHint_unignore": "მოცემული Matrix ID-ის იგნორების წაშლა",
+    "unreadChatsInApp": "{appname}- {unread} წაკითხული ჩატები",
+    "noDatabaseEncryption": "მონაცემთა ბაზის დაშიფვრა ამ პლატფორმაზე არ არის მხარდაჭერილი",
+    "thereAreCountUsersBlocked": "ამჟამად {count} დაბლოკილია.",
+    "goToSpace": "განაცხადზე გადასვლა: {space}",
+    "markAsUnread": "მონიშვნა, როგორც წაკითხული",
+    "userLevel": "{level} - მომხმარებელი",
+    "moderatorLevel": "{level} - მოდერატორი",
+    "adminLevel": "{level} - ადმინისტრატორი",
+    "changeGeneralChatSettings": "ჩატის საერთო მორგების შეცვლა",
+    "inviteOtherUsers": "სხვა მომხმარებლების მოწვევა ამ ჩატში",
+    "changeTheChatPermissions": "ჩატის უფლებების შეცვლა",
+    "changeTheVisibilityOfChatHistory": "ჩატის ისტორიის ხილვადობის შეცვლა",
+    "changeTheCanonicalRoomAlias": "ჩატის კანონიკური ალიასის შეცვლა",
+    "sendRoomNotifications": "@room შეტყობინებების გაგზავნა",
+    "changeTheDescriptionOfTheGroup": "ჯგუფის აღწერის შეცვლა",
+    "chatPermissionsDescription": "აირჩიეთ მოცემული ჩატის კონკრეტული ქმედებებისთვის საჭირო სიმძლავრის დონე. სიმძლავრის დონეები 0, 50, 100 ტიპურად გამოიყენება, შესაბამისად, მომხმარებლების, მოდერატორების და ადმინისტრატორებისთვის, მაგრამ ნებისმიერი დონე შეიძლება იყოს.",
+    "updateInstalled": "🎉 განახლება {version} დაყენებულია!",
+    "changelog": "ცვლილებების დღიური",
+    "sendCanceled": "გაგზავნა გაუქმებულია",
+    "loginWithMatrixId": "შესვლა BitJarvis-ID-ით",
+    "doesNotSeemToBeAValidHomeserver": "ეს არ არის სწორი ძირითადი სერვერი. არის URL სწორი?",
+    "calculatingFileSize": "ფაილის ზომის გამოთვლა...",
+    "oneOfYourDevicesIsNotVerified": "თქვენი ერთ-ერთი მოწყობილობა ვარიდაცია არ გააქვს",
+    "noticeChatBackupDeviceVerification": "შეტყობინება: როდესაც ყველა თქვენი მოწყობილობა ჩატის ბექაპთან მიერთებულია, ისინი ავტომატურად ვარიდაციას იღებენ.",
+    "continueText": "გაგრძელება",
+    "blur": "ბლური-",
+    "opacity": "გამჭვირვალეობა-",
+    "setWallpaper": "საჭურველ დამატება",
+    "manageAccount": "ანგარის მართვა",
+    "noContactInformationProvided": "სერვერმა მართვი შეტყობინებები არ მიუწოდებელია",
+    "contactServerAdmin": "სერვერის ადმინისტრატორთან დაკავშირება",
+    "contactServerSecurity": "სერვერის უსაფრთხოებასთან დაკავშირება",
+    "supportPage": "მხარდაჭერის გვერდი",
+    "serverInformation": "სერვერის ინფორმაცია-",
+    "name": "სახელი",
+    "version": "ვერსია",
+    "website": "ვებსაიტი",
+    "compress": "შეკუმშვა",
+    "boldText": "მკვეთრი ტექსტი",
+    "italicText": "იტიალი ტექსტი",
+    "strikeThrough": "დაუსმენელი ტექსტი",
+    "pleaseFillOut": "გთხოვთ, შეავსოთ",
+    "invalidUrl": "არასწორი Url",
+    "addLink": "ლინკის დამატება",
+    "unableToJoinChat": "ჩატში შესვლა შეუძლებელია. მოწვევა შეიძლება ვადა გასული იყოს.",
+    "previous": "წინა",
+    "otherPartyNotLoggedIn": "სხვა მხარე ამჟამად შეუერთებული არ არის და შეტყობინებებს არ იღებს!",
+    "appWantsToUseForLogin": "'{server}'-ით შესვლა",
+    "appWantsToUseForLoginDescription": "თქვენ აპლიკაციასა და ვებსაიტს უფლებას აძლევთ, რომ თქვენს ინფორმაციას გაზიარებდეს.",
+    "open": "გახსნა",
+    "waitingForServer": "სერვერის მოლოდინში...",
+    "newChatRequest": "📩 ახალი ჩატის მოთხოვნა",
+    "contentNotificationSettings": "კონტენტის შეტყობინებების მორგება",
+    "generalNotificationSettings": "საერთო შეტყობინებების მორგება",
+    "roomNotificationSettings": "ოთხის შეტყობინებების მორგება",
+    "userSpecificNotificationSettings": "მომხმარებლის სპეციფიკური შეტყობინებების მორგება",
+    "otherNotificationSettings": "სხვა შეტყობინებების მორგება",
+    "notificationRuleContainsUserName": "კონტენტის სახელი მოიცავს",
+    "notificationRuleContainsUserNameDescription": "შეტყობინების გაგზავნა, როდესაც შეტყობინება მოიცავს მომხმარებლის სახელს.",
+    "notificationRuleMaster": "ყველა შეტყობინების გამორთვა",
+    "notificationRuleMasterDescription": "ეს სხვა წესებს გადაჭრის და ყველა შეტყობინებას გამორთავს.",
+    "notificationRuleSuppressNotices": "ავტო შეტყობინებების დამალვა",
+    "notificationRuleSuppressNoticesDescription": "ავტო კლიენტების, მაგალითად ბოტების, შეტყობინებების დამალვა.",
+    "notificationRuleInviteForMe": "მოწვევა ჩემთვის",
+    "notificationRuleInviteForMeDescription": "შეტყობინების გაგზავნა, როდესაც მომხმარებელს ოთხში მოიწვევენ.",
+    "notificationRuleMemberEvent": "მონაწილის ორგანიზაცია",
+    "notificationRuleMemberEventDescription": "მონაწილის ორგანიზაციების შეტყობინებების დამალვა.",
+    "notificationRuleIsUserMention": "მომხმარებლის აღნიშვნა",
+    "notificationRuleIsUserMentionDescription": "შეტყობინების გაგზავნა, როდესაც მომხმარებელი პირდაპირ აღნიშნულია შეტყობინებაში.",
+    "notificationRuleContainsDisplayName": "სახელი მოიცავს",
+    "notificationRuleContainsDisplayNameDescription": "შეტყობინების გაგზავნა, როდესაც შეტყობინება მოიცავს მომხმარებლის სახელს.",
+    "notificationRuleIsRoomMention": "ოთხის აღნიშვნა",
+    "notificationRuleIsRoomMentionDescription": "შეტყობინების გაგზავნა, როდესაც შეტყობინებაში ოთხის აღნიშვნა არის.",
+    "notificationRuleRoomnotif": "ოთხის შეტყობინება",
+    "notificationRuleRoomnotifDescription": "შეტყობინების გაგზავნა, როდესაც შეტყობინებაში '@room' არის.",
+    "notificationRuleTombstone": "სარმავლო ქვა",
+    "notificationRuleTombstoneDescription": "შეტყობინების გაგზავნა ოთხის დასრულების შეტყობინებისთვის.",
+    "notificationRuleReaction": "რეაქცია",
+    "notificationRuleReactionDescription": "რეაქციების შეტყობინებების დამალვა.",
+    "notificationRuleRoomServerAcl": "ოთხის სერვერის ACL",
+    "notificationRuleRoomServerAclDescription": "ოთხის სერვერის წვდომის წესების (ACL) ორგანიზაციების შეტყობინებების დამალვა.",
+    "notificationRuleSuppressEdits": "რედაქტირებების დამალვა",
+    "notificationRuleSuppressEditsDescription": "რედაქტირებული შეტყობინებების შეტყობინებების დამალვა.",
+    "notificationRuleCall": "გამოძახება",
+    "notificationRuleCallDescription": "შეტყობინების გაგზავნა გამოძახებებისთვის.",
+    "notificationRuleEncryptedRoomOneToOne": "დაშიფრული ერთ-ერთ ოთხი",
+    "notificationRuleEncryptedRoomOneToOneDescription": "შეტყობინების გაგზავნა დაშიფრულ ერთ-ერთ ოთხის შეტყობინებებისთვის.",
+    "notificationRuleRoomOneToOne": "ერთ-ერთ ოთხი",
+    "notificationRuleRoomOneToOneDescription": "შეტყობინების გაგზავნა ერთ-ერთ ოთხის შეტყობინებებისთვის.",
+    "notificationRuleMessage": "შეტყობინება",
+    "notificationRuleMessageDescription": "შეტყობინების გაგზავნა ნებისმიერი შეტყობინებისთვის.",
+    "notificationRuleEncrypted": "დაშიფრული",
+    "notificationRuleEncryptedDescription": "შეტყობინების გაგზავნა დაშიფრული ოთხის შეტყობინებებისთვის.",
+    "notificationRuleJitsi": "Jitsi",
+    "notificationRuleJitsiDescription": "Jitsi widget ორგანიზაციისთვის შეტყობინების გაგზავნა.",
+    "notificationRuleServerAcl": "სერვერის ACL ორგანიზაციების დამალვა",
+    "notificationRuleServerAclDescription": "სერვერის ACL ორგანიზაციების შეტყობინებების დამალვა.",
+    "unknownPushRule": "უცნობი წესი '{rule}'",
+    "sentVoiceMessage": "🎙️ {duration} - ხმაურის შეტყობინება {sender}-დან",
+    "deletePushRuleCanNotBeUndone": "ამ შეტყობინებების მორგების წაშლა უკან ვერ დაბრუნდება.",
+    "more": "მეტი",
+    "shareKeysWith": "კვალის გაზიარება...",
+    "shareKeysWithDescription": "რომელი მოწყობილობა გსურთ, რომ თქვენს დაშიფრულ ჩატებში თქვენი დაშიფრული შეტყობინებების წაკითხვას შეძლებდნენ?",
+    "allDevices": "ყველა მოწყობილობა",
+    "crossVerifiedDevicesIfEnabled": "Cross-ვარიდაცია მოწყობილობები (თუ გააქტიურებულია)",
+    "crossVerifiedDevices": "Cross-ვარიდაცია მოწყობილობები",
+    "verifiedDevicesOnly": "მხოლოდ ვარიდაცია მოწყობილობები",
+    "takeAPhoto": "სურათის გადაღება",
+    "recordAVideo": "ვიდეოს ჩაწერა",
+    "optionalMessage": "(არავალდამცხავი) შეტყობინება...",
+    "notSupportedOnThisDevice": "ამ მოწყობილობაზე არ არის მხარდაჭერილი",
+    "enterNewChat": "ახალ ჩატში გადასვლა",
+    "approve": "დამტკიცება",
+    "youHaveKnocked": "თქვენ კოჭებს აწკაპუნებთ",
+    "pleaseWaitUntilInvited": "გთხოვთ, მოიცადოთ, სანამ ოთხიდან ვინმე გიწვევთ.",
+    "commandHint_logout": "გასვლა თქვენი მიმდინარე მოწყობილობიდან",
+    "commandHint_logoutall": "გასვლა ყველა აქტიური მოწყობილობიდან",
+    "displayNavigationRail": "ნავიგაციის რელის ჩვენება მობილურზე",
+    "customReaction": "კუსტომ რეაქცია",
+    "moreEvents": "მეტი ორგანიზაცია",
+    "showMore": "მეტის ჩვენება",
+    "showLess": "ნაკლების ჩვენება",
+    "declineInvitation": "მოწვევის უარყოფა",
+    "noMessagesYet": "ჯერ შეტყობინებები არ არის",
+    "longPressToRecordVoiceMessage": "დააჭირეთ და დააკავეთ ხმაურის შეტყობინების ჩაწერისთვის.",
+    "pause": "პაუზა",
+    "resume": "გაგრძელება",
+    "removeFromSpaceDescription": "ჩატი განაცხადიდან წაიშლება, მაგრამ ის თქვენს ჩატების სიაში ისევ გამოჩნდება.",
+    "countChats": "{chats} ჩატები",
+    "spaceMemberOf": "{spaces} განაცხადის წევრი",
+    "spaceMemberOfCanKnock": "{spaces} განაცხადის წევრებს კოჭებს შეუძლიათ",
+    "startPoll": "შეკითხვის დაწყება",
+    "endPoll": "შეკითხვის დასრულება",
+    "answersVisible": "პასუხები ხილულია",
+    "pollQuestion": "შეკითხვის კითხვა",
+    "answerOption": "პასუხის ვარიანტი",
+    "addAnswerOption": "პასუხის ვარიანტის დამატება",
+    "allowMultipleAnswers": "რამდენიმე პასუხის დაშვება",
+    "pollHasBeenEnded": "შეკითხვა დასრულდა",
+    "countVotes": "{count, plural, one{1 ხმა} other{{count} ხმები}}",
+    "answersWillBeVisibleWhenPollHasEnded": "პასუხები დასრულების შემდეგ გამოჩნდება",
+    "replyInThread": "პასუხი ხაზში",
+    "countReplies": "{count, plural, one{1 პასუხი} other{{count} პასუხები}}",
+    "thread": "ხაზი",
+    "backToMainChat": "უკან მთავარ ჩატში",
+    "saveChanges": "ცვლილებების შენახვა",
+    "createSticker": "სტიკერის ან ემოჯის შექმნა",
+    "useAsSticker": "გამოყენება, როგორც სტიკერი",
+    "useAsEmoji": "გამოყენება, როგორც ემოჯი",
+    "stickerPackNameAlreadyExists": "სტიკერის პაკეტის სახელი უკვე არსებობს",
+    "newStickerPack": "ახალი სტიკერის პაკეტი",
+    "stickerPackName": "სტიკერის პაკეტის სახელი",
+    "attribution": "ავტორობა",
+    "skipChatBackup": "ჩატის ბექაპის გამოტოვება",
+    "skipChatBackupWarning": "დარწმუნებული ხართ? ჩატის ბექაპის გარეშე, შეგიძლიათ დაკარგოთ წვდომა თქვენს შეტყობინებებზე, როცა მოწყობილობას შეცვლით.",
+    "noMoreResultsFound": "მეტი შედეგი ვერ ვიპოვე",
+    "chatSearchedUntil": "ჩატი ძებნილი იყო {time}-მდე",
+    "federationBaseUrl": "Federation Base URL",
+    "clientWellKnownInformation": "Client-Well-Known Information:",
+    "baseUrl": "Base URL",
+    "identityServer": "Identity Server:",
+    "versionWithNumber": "ვერსია: {version}",
+    "logs": "ჟურნალები",
+    "advancedConfigs": "გაფართოებული კონფიგურაციები",
+    "advancedConfigurations": "გაფართოებული მორგება",
+    "signIn": "შესვლა",
+    "createNewAccount": "ახალი ანგარის შექმნა",
+    "signUpGreeting": "Bit Jarvis გადანაწილებულია! აირჩიეთ სერვერი, სადაც თქვენი ანგარიში შექმნით და დაიწყეთ!",
+    "signInGreeting": "კეთილი იყოს თქვენი შემოგება! თქვენს Matrix ანგარიშს გაქვთ? აირჩიეთ თქვენი ძირითადი სერვერი და შეუერთდით.",
+    "theProcessWasCanceled": "პროცესი გაუქმებულია.",
+    "join": "შესვლა",
+    "searchOrEnterHomeserverAddress": "ძირითადი სერვერის მისამართის ძებნა ან შეყვანა",
+    "setPowerLevel": "სიმძლავრის დონის დაყენება",
+    "makeModerator": "მოდერატორად გადაყვანა",
+    "makeAdmin": "ადმინისტრატორად გადაყვანა",
+    "removeModeratorRights": "მოდერატორის უფლებების წაშლა",
+    "removeAdminRights": "ადმინისტრატორის უფლებების წაშლა",
+    "powerLevel": "სიმძლავრის დონე",
+    "setPowerLevelDescription": "სიმძლავრის დონე განსაზღვრავს, რას შეუძლია წევრს ამ ოთხში კეთება, ტიპურად 0-დან 100-მდე.",
+    "owner": "ვფლობის",
+    "mute": "ჩუმება",
+    "createNewChat": "ახალი ჩატის შექმნა",
+    "reset": "გადატვირთვა",
+    "supportFluffyChat": "Bit Jarvis-ის მხარდაჭერა",
+    "support": "მხარდაჭერა",
+    "setLowPriority": "დაბალი წყნობის დაყენება",
+    "unsetLowPriority": "დაბალი წყნობის წაშლა",
+    "playSoundOnNotification": "ხმაურის ჩართვა შეტყობინებისას",
+    "addTag": "ტეგის დამატება",
+    "removeTag": "ტეგის წაშლა",
+    "tagName": "ტეგის სახელი",
+    "createNewTag": "ახალი ტეგის შექმნა",
+    "hideRoomsInSpaces": "ოთხების დამალვა განაცხადებში",
+    "possibleByYou": "ეს რელეიზი მხოლოდ თქვენი მხარდაჭერის გამო არის შესაძლებელი. Bit Jarvis თავისუფალი, ღია კოდი და სრულად საზოგადოების მხარდაჭერით მუშაობს.",
+    "showThumbnailsInTimeline": "სურათისა და ვიდეოს მინიატურების ჩვენება ქრონოლოგიაში",
+    "appSubtitle": "დაშიფრული ბოლო-ბოლომდე, გადანაწილებული",
+    "appDescription": "თქვენი საუბრები მხოლოდ თქვენ შეგიძლიათ წაკითხვა, სხვა თვალის გარეშე.",
+    "interactiveVerification": "ინტერაქტიული ვარიდაცია",
+    "interactiveVerificationDescription": "თუ ერთმანეთთან ახლოს ხართ ან უსაფრთხო არხზე კომუნიკაცია გრთავთ, შეგიძლიათ ყველა მოწყობილობა ერთად ვარიდაციას გააკეთოთ უსაფრთხოების რიცხვის ან ემოჯის შედარებით.",
+    "countUnverifiedDevices": "ჩატში {count} ვარიდაცია მოწყობილობა არ არის.",
+    "encryptedMessage": "დაშიფრული შეტყობინება",
+    "unencryptedMessage": "დაშიფრული შეტყობინება",
+    "messageCanOnlyBeReadByUser": "თქვენი შეტყობინება დაშიფრულია ბოლო-ბოლომდე და მხოლოდ ამ მომხმარებელს შეუძლია წაკითხვა:",
+    "messageCanOnlyBeReadByUsers": "თქვენი შეტყობინება დაშიფრულია ბოლო-ბოლომდე და მხოლოდ ამ მომხმარებლებს შეუძლიათ წაკითხვა:",
+    "publicKey": "სარჩევი კვალის: {key}",
+    "deviceIdentityKey": "მოწყობილობის იდენტობის კვალის",
+    "restoreBootstrapEmptyDevicesDescription": "გთხოვთ, შეიყვანოთ ფრაზის კვალის ან აღდგენის მთავარი, რომ მოწყობილობა ვარიდაციას იღებს და თქვენს დაშიფრულ შეტყობინებების ბექაპს მიუწვდებოდა.",
+    "restoreBootstrapDevicesDescription": "გთხოვთ, აირჩიოთ თქვენი სხვა მოწყობილობებიდან ერთ-ერთი, რომ ეს სესია ვარიდაციას იღებს:",
+    "resetAccount": "ანგარის გადატვირთვა",
+    "restoreCryptoIdentity": "კრიპტო იდენტობის აღდგენა",
+    "resetCryptoIdentity": "კრიპტო იდენტობის გადატვირთვა",
+    "setUpCryptoIdentity": "კრიპტო იდენტობის დაყენება",
+    "waitingForKeys": "მთავრების მოლოდინში... დარწმუნდით, რომ სხვა მოწყობილობა აქტიურია.",
+    "noKeysTransmitted": "მთავრები არ გაიგზავნა. გთხოვთ, თავიდან სცადოთ.",
+    "unlock": "გახსნა",
+    "openFile": "ფაილის გახსნა",
+    "resetAccountWarning": "როდესაც თქვენს ანგარს გადატვირთავთ, დროზე მეტდებით წვდომას თქვენს ძველ შეტყობინებებზე. თქვენი ყველა მიმდინარე მოწყობილობა უნდა თავიდან ვარიდაციას იღებდეს. ეს ქმედება მხოლოდ მაშინ შეასრულეთ, თუ სხვა მოწყობილობა, რომელიც თქვენს სესიას ვარიდაციას გააკეთებს, არ გაქვთ და თქვენს აღდგენის მთავარი და ფრაზის კვალის დაკარგავთ!",
+    "newPassphraseDescription": "Bit Jarvis იყენებს ბოლო-ბოლომდე დაშიფვრას. აირჩიეთ ძლიერი ფრაზის კვალის, რომ იდენტობისა და დაშიფრული შეტყობინებების ბექაპი დაცული იყოს.",
+    "newPassphrase": "ახალი ფრაზის კვალის",
+    "repeatPassphrase": "ფრაზის კვალის გაგრძელება",
+    "passphrasesMatch": "ფრაზის კვალის ემთხვევა",
+    "passphraseLengthRequirement": "მინიმუმ 12 სიმბოლო.",
+    "passphraseUpperAndLowerCaseRequirement": "მეგზავნის და მცირე ასოებს მოიცავს.",
+    "passphraseSpecialCharactersRequirement": "სპეციალურ სიმბოლოებს მოიცავს.",
+    "passphraseNumberRequirement": "ერთ რიცხვს მოიცავს.",
+    "storeRecoveryKeyDescription": "გთხოვთ, ჩაიწეროთ აღდგენის მთავარი, რომ თქვენი დაშიფრული შეტყობინებები და კრიპტო იდენტობა აღადგინოთ.",
+    "saveAsFile": "ფაილად შენახვა",
+    "youAreReadyToStart": "თქვენ მზად ხართ დასაწყებად!",
+    "noUserKeyFound": "მომხმარებლის კვალის ვერ ვიპოვე",
+    "knownSince": "ცნობილია: {date}",
+    "unsignedDevice": "აფიქსირებული მოწყობილობა",
+    "signedDevice": "აფიქსირებული მოწყობილობა",
+    "noCurve25519KeyFound": "curve25519 კვალის ვერ ვიპოვე",
+    "messageNotDecryptable": "შეტყობინების დაშიფრვა შეუძლებელია",
+    "today": "დღეს",
+    "sending": "გაგზავნა",
+    "generatingThumbnail": "მინიატურის გენერაცია",
+    "encrypting": "დაშიფვრა",
+    "uploading": "აღტვირთვა",
+    "edited": "(რედაქტირებული)",
+    "couldNotBeSent": "გაგზავნა შეუძლებელია",
+    "yesterday": "გუშინ",
+    "resetRecoveryKey": "აღდგენის კვალის გადატვირთვა",
+    "pleaseEnter6Digits": "გთხოვთ, შეიყვანოთ 6 ციფრი აპლიკაციის ბლოკის გააქტიურებისთვის.",
+    "disableAppLock": "აპლიკაციის ბლოკის გამორთვა",
+    "disableAppLockAreYouSure": "დარწმუნებული ხართ, რომ გსურთ აპლიკაციის ბლოკის გამორთვა?",
+    "enableBiometrics": "ბიომეტრიული ვარიდაციის გააქტიურება",
+    "disableBiometrics": "ბიომეტრიული ვარიდაციის გამორთვა",
+    "biometricsDescription": "ბიომეტრიული ვარიდაციის საშუალებით, თქვენ შეგიძლიათ აპლიკაცია თქვენს სახეს ან თითის შტრიხით გახსნათ. შესაძლებლობები თქვენი მოწყობილობისაგან დამოკიდებულია.",
+    "useAppLock": "აპლიკაციის ბლოკის გამოყენება",
+    "unlockWithBiometrics": "ბიომეტრიით გახსნა",
+    "resetPin": "PIN-ის გადატვირთვა",
+    "forwardCountMessages": "{count, plural, one{1 შეტყობინების} other{{count} შეტყობინების}} გაგზავნა?",
+    "loadingMessages": "შეტყობინებები იტვირთება...",
+    "buildDoesNotSupportFirebase": "ეს build firebase cloud messaging-ს არ მხარდაჭერს.",
+    "unableToRegisterDeviceForFirebase": "firebase cloud messaging-ისთვის მოწყობილობის რეგისტრაცია შეუძლებელია.",
+    "unifiedPushDistributors": "Unified Push დისტრიბუტორები-",
+    "doubleTapToReact": "ორჯერ დააჭირეთ რეაქციისთვის",
+    "doubleTapToReactDescription": "ორჯერ დააჭირეთ შეტყობინებაზე ტექსტის არჩევით რეაქციისთვის",
+    "doubleTapReaction": "ორმაგი დაჭერის რეაქცია",
+    "jarvis": "Jarvis",
+    "translateMessage": "თარგმანა",
+    "translating": "თარგმნა...",
+    "translationError": "თარგმანის შეცდომა",
+    "translationNotConfigured": "თარგმანი მორგებული არ არის. თარგმნის პროვაიდერის მორგებისთვის გადადიხარ მორგება > ჩატებები.",
+    "translationSettings": "თარგმანი",
+    "translationProvider": "თარგმნის პროვაიდერი",
+    "translationApiKey": "API Key",
+    "translationTargetLanguage": "თარგმნა",
+    "translatedFrom": "{language} -დან თარგმნილი",
+    "hideTranslation": "თარგმნის დამალვა",
+    "translationProviderOff": "გამორთული",
+    "translationNotConfiguredShort": "მორგებული არ არის",
+    "translationApiKeyHint": "შეიყვანეთ თქვენი API კვალის",
+    "translationSettingsDescription": "შეტყობინებების თარგმნა თქვენს ენაზე საჭიროებისას.",
+    "translationLanguageAuto": "სისტემის ენის მიყოლა ({language})",
+    "authErrorInvalidCredentials": "მომხმარებლის სახელი ან პაროლი არასწორია. გთხოვთ, თავიდან სცადოთ.",
+    "authErrorUsernameTaken": "ეს მომხმარებლის სახელი უკვე დაიკავა. სცადეთ სხვა.",
+    "authErrorInvalidUsername": "მომხმარებლის სახელები მხოლოდ მცირე ასოებს, ციფრებს და _ - . = შეუძლიათ",
+    "authErrorWeakPassword": "პაროლი ძალიან სუსტია. გთხოვთ, დაიცვოთ ქვემოთ მოცემული მოთხოვნები.",
+    "authErrorRateLimited": "მეტწამდე ცდა. {seconds}s -ში თავიდან სცადეთ.",
+    "authErrorNetwork": "სერვერთან კავშირი ვერ შეიძლებოდა. გთხოვთ, შეამოწმოთ თქვენი კავშირი და თავიდან სცადეთ.",
+    "authErrorTls": "უსაფრთხო კავშირი ვერ შესრულდა. გთხოვთ, შეამოწმოთ თქვენი სისტემის დრო და თავიდან სცადეთ.",
+    "authErrorServerUnavailable": "სერვერი ამჟამად მიუწვდომელია. სცადეთ უფრო გვიან.",
+    "authErrorRegistrationDisabled": "რეგისტრაცია ამ სერვერზე გამორთულია. გთხოვთ, დაუკავშირდეთ თქვენს ადმინისტრატორს.",
+    "authErrorCaptchaRequired": "სერვერს CAPTCHA სჭირდება, რომელიც ამჟამად არ არის მხარდაჭერილი.",
+    "authErrorUnknown": "რამე არ გაეწყო. გთხოვთ, თავიდან სცადოთ.",
+    "authErrorRetry": "თავიდან ცდა",
+    "authErrorDetails": "დეტალები",
+    "authErrorCopyDetails": "შეცდომის დეტალების კოპირება",
+    "authErrorCopied": "კოპირებულია",
+    "authErrorGoToLogin": "გადასვლა შესვლაზე",
+    "authRegisterSuccess": "ანგარიში შექმნილია. შესვლა ხდება…",
+    "authUsernameRuleHint": "მცირე ასოები, ციფრები და _ - . =",
+    "authPasswordRuleLength": "მინიმუმ 8 სიმბოლო",
+    "authPasswordRuleMixed": "ასოებს და ციფრებს მოიცავს"
 }
