@@ -106,15 +106,15 @@
     "dailyAt": "Deeglech ëm {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Monatlech um {day}. ëm {hour}:{min}",
-    "dayNames": {
-      "0": "Son",
-      "1": "Méi",
-      "2": "Dë",
-      "3": "Më",
-      "4": "Don",
-      "5": "Fre",
-      "6": "Sam"
-    }
+    "dayNames": [
+      "So",
+      "Mé",
+      "Dë",
+      "Më",
+      "Do",
+      "Fr",
+      "Sa"
+    ]
   },
   "status": {
     "connecting": "Verbindung gëtt opgebaut...",
@@ -1798,13 +1798,13 @@
       "readOnlyDesc": "Bréck-Bote kënnen nëmmen Fichiere liesen, keng Schreiwen oder Kommanden ausféieren",
       "howTo": "Ariichtungshandlueden",
       "tutorialTitle": "Plattform-Ariichtungshandlueden",
-      "tutorialTgSteps": {
-        "0": "Sicht no <code>@BotFather</code> an Telegram an opmaacht den Chat",
-        "1": "Schéckt <code>/newbot</code> a follegt de Verschlag fir en Numm an Benotzernumm ze setzen",
-        "2": "BotFather äntwert mat engem Bot-Token (sou wéi <code>123456:ABC-DEF...</code>)",
-        "3": "Peicht den Token an den Input uewen an a maakt den Schalter un",
-        "4": "Fënnt Äre Bot an Telegram a schéckt eng Noriicht fir en ze probaréieren"
-      },
+      "tutorialTgSteps": [
+        "Sicht <code>@BotFather</code> am Telegram an opent den Chat",
+        "Schéckt <code>/newbot</code> a follegt den Uweisungen fir Numm a Benotzernumm ze setzen",
+        "BotFather antwärt mat engem Bot Token (wéi <code>123456:ABC-DEF...</code>)",
+        "Paste den Token am Input-Feld uewendriwwer an schalt de Schalter an",
+        "Fënnt är Bot am Telegram a schéckt eng Message fir ze testen"
+      ],
       "ownerSelect": "Wels Kont ass deien",
       "ownerWarning": "Warnung: De gewielte Kont gëtt Zougank zu Ärem Computer, Erënnerung a privaten Informatiounen. Vergewissert der datt de Kont Ären ass.",
       "ownerNone": "Schéckt éischt eng Noriicht fir ze wielen",
@@ -1813,26 +1813,26 @@
       "ownerConfirmText": "De Besëtzer huet vollen Agent-Zougank, dorënner Erënnerung, Instrumenter an Persoun. Vergewissert der datt dëst Ären eegene Kont ass.",
       "ownerConfirmCancel": "Ofzuereken",
       "ownerConfirmSave": "Confirméieren",
-      "tutorialFsSteps": {
-        "0": "Gaart op <code>open.feishu.cn</code>, loggt Iech an a opmaacht d'Entwéckler-Konsol",
-        "1": "Klickt \"Create Enterprise Custom App\", fëllt den App-Numm an d'Beschreiwung aus",
-        "2": "Op der Säit \"Uldéierungen & Basis-Info\", kopéiert d'<code>App ID</code> an d'<code>App Secret</code>",
-        "3": "Fënnt \"App-Fäeglechkeeten bäisetzen\" am lénke Menü, setzt d'Fäeglechkeet \"Bot\" bäi a gibt hir en Numm",
-        "4": "Gaart op \"Permissiounen\", sicht a aktivéiert <code>im:message</code> (Message schécken an kréien)",
-        "5": "Gaart op \"Eventer & Zeréckrëff\" → \"Eventer-Konfiguratioun\", ännert op \"Eventer iwwer laang Verbindung kréien\"",
-        "6": "Klickt \"Eventer bäisetzen\", setzt <code>im.message.receive_v1</code> bäi (Message kréien)",
-        "7": "Wichteg: Gaart op \"Versiouns-Kéierung\", erstallt a verëffentlecht éischt eng Versioun (laang-Verbindung-Konfiguratioun brauch eng verëffentlecht App)",
-        "8": "Peicht d'App ID an d'App Secret an d'Felder uewen an a maakt den Schalter un"
-      },
-      "tutorialDtSteps": {
-        "0": "Gaart op <code>open.dingtalk.com</code> an opmaacht d'Entwéckler-Konsol",
-        "1": "Kopéiert de betriiblechen <code>Corp ID</code> aus der Organisatiounsinformatioun",
-        "2": "Erstallt eng intern Betriibs-App, kopéiert dann <code>Client ID/AppKey</code> an <code>Client Secret/AppSecret</code> aus den App-Uldéierungen",
-        "3": "Setzt d'Robot-Fäeglechkeet vun der App bäi a kopéiert de <code>Robot-Code</code> aus de Robotdetailer",
-        "4": "Vergewissert der datt d'App déi néideg Robot-Message-Permissiounen huet a verëffentlecht ass an den Zil-Betriibsbereich",
-        "5": "Léist d'API-Basis-URL als <code>https://api.dingtalk.com/v1.0</code> wann dir net gewollt en DingTalk-kompatibele Gateway benotzt",
-        "6": "Peicht Corp ID, Client ID, Client Secret, Robot-Code an API-Basis-URL an d'Felder uewen an. Den Token-Test an d'Stream-Verbindung mussen allebéid erfollegräich sinn ier Äntwerte geschéckt kënne ginn"
-      },
+      "tutorialFsSteps": [
+        "Gitt op <code>open.feishu.cn</code>, logt Iech an an opent d'Entwéckler-Konsole",
+        "Klickt \"Create Enterprise Custom App\", fëllt App-Numm a Beschreiwung aus",
+        "Op der Säit \"Credentials & Basic Info\" kopéiert <code>App ID</code> a <code>App Secret</code>",
+        "Fënnt \"Add App Capabilities\" am lénke Menu, bäifüügt d'\"Bot\"-Fäegkeet a gebt hir en Numm",
+        "Gitt op \"Permissions\", sicht an aktivéiert <code>im:message</code> (Message schécken an empfänken)",
+        "Gitt op \"Events & Callbacks\" → \"Event Configuration\", änneret op \"Receive events via long connection\"",
+        "Klickt \"Add Event\", bäifüügt <code>im.message.receive_v1</code> (Message empfänken)",
+        "Wichteg: Gitt op \"Version Management\", schaaft a publizéiert eng Versioun éischt (Langverbindungs-Konfig braucht eng publizéiert App)",
+        "Paste App ID a App Secret an d'Felder uewendriwwer an schalt de Schalter an"
+      ],
+      "tutorialDtSteps": [
+        "Gitt op <code>open.dingtalk.com</code> an opent d'Entwéckler-Konsole",
+        "Kopéiert d'Firma <code>Corp ID</code> aus der Organisatiounsinformatioun",
+        "Schaaft eng intern Firma-App, kopéiert dann <code>Client ID/AppKey</code> a <code>Client Secret/AppSecret</code> aus den App-Credentials",
+        "Bäifüügt d'App-Robot-Fäegkeet a kopéiert <code>Robot Code</code> aus den Robot-Detailer",
+        "Séiert dass d'App d'Robot-Message-Rechter huet déi se brauch an op d'Zil-Firma publizéiert ass",
+        "Loossent API Base URL als <code>https://api.dingtalk.com/v1.0</code> ausser Dir benotzt bewosst en DingTalk-kompatiblen Gateway",
+        "Paste Corp ID, Client ID, Client Secret, Robot Code an API Base URL an d'Felder uewendriwwer. Den Token-Test an d'Stream-Verbindung mussen alle béid erfolgräich sinn ier Äntwerten geschéckt kënnen"
+      ],
       "whatsappHint": "Kënnt bal"
     },
     "characterCard": {
@@ -2181,40 +2181,40 @@
       "privacyNotice": "Chats ginn vum aktuelle Modell-Leefer veraarbecht. Dir kënnt de Leefer an den Astellungen wiesselen.",
       "privacyOk": "Verstanen"
     },
-    "messages": {
-      "0": "Wat brauch dir? Laat et {name}",
-      "1": "Wat beschäftegt dir haut?",
-      "2": "{name} ass ëmmer do",
-      "3": "Brauchs en Hëllef mat eppes?",
-      "4": "Sot just wat dir agefällt."
-    },
+    "messages": [
+      "Wat braucht dir? Iwwerloosst datt dem {name}",
+      "Wat huelett dir haut am Kapp?",
+      "{name} ass ëmmer hei",
+      "Braucht dir Hëllef mat eppes?",
+      "Sagt just, wat an de Kapp kënnt."
+    ],
     "memoryOn": "Erënnerung",
     "memoryOff": "Erënnerung gëtt net fir dëse Chat benotzt",
     "memoryDisabled": "Erënnerung ass aus",
     "agentSelector": "Agent wielen",
-    "placeholderTips": {
-      "0": "Tippt / fir d'Kommando-Menü opzeroufen",
-      "1": "Benotzt @ fir Fichieren an Ärem Aarbechtsraum ze referenzéieren",
-      "2": "Zitt eng Datei an den Input fir se matzeschécken",
-      "3": "Peicht e Bild agefiert fir et direkt ze schécken",
-      "4": "Wielt eng Text op der Säit — eng schwiewelen Input gëtt ugewisen",
-      "5": "De Diamant-Button ënner dem Avatar déit d'Erënnerung fir dëse Chat un",
-      "6": "Den Aarbechtsraum-Button léisst der Dossieren wiesselen oder bäisetzen",
-      "7": "D'riet Panel hält Notize an Kontext fir dëse Chat",
-      "8": "Tippt déi kleng Punkten ënner dem Avatar un fir Assistente ze wiesselen",
-      "9": "Nofroen-virdrun-Moud léisst den Assistent confirméieren ier en eppes mécht",
-      "10": "Probéiert /rc fir Äre Computer vun Ärem Telefon aus ze steieren",
-      "11": "Aktivéiert Sicht-Assistenz an den Astellungen — Textmodeller kënnen och Biller verstonn",
-      "12": "Sicht no eppes Neien? Kuckt de Plugin-Maart",
-      "13": "Datei-Reservkaapie hëlleft wann dir sett elt Daten verléieren",
-      "14": "Benotzt Podd-Agenten fir Agent-Zesummenaarbecht am Aarbechtsplatz; Kanäl sinn zum Spillen",
-      "15": "Jeeden Agent ka mat sengen eegene Fäeglechkeeten konfiguréiert ginn",
-      "16": "Probéiert de Sonnendenglech am Sonne-Moud!",
-      "17": "Markdown-Fichieren am Aarbechtsraum kënnen direkt geännert ginn wann se opgemaach ginn",
-      "18": "Nodeems der e puer Zäit mat Ärem Assistent verbruecht hutt, probéiert d'Dagebuch-Funktioun!",
-      "19": "Dagebicher an Screenshots gi gespäichert am Aarbechtsraum vum Haaptassistent",
-      "20": "Jeeden Assistent ka sengen eegenen Aarbechtsraum hunn; mat Patrouille un agéieren se do elen"
-    }
+    "placeholderTips": [
+      "Tippt / fir de Kommandomenu opzemaachen",
+      "Benotzt @ fir op Dateien an Ärem Aarbechtsraum ze referenzéieren",
+      "Zitt eng Datei an d'Input fir se ze schécken",
+      "Paste eng Bild fir se direkt ze schécken",
+      "Wielt jiddeneg Text op der Säit — e flott Input erschéngt",
+      "Den Diamant-Button ënner dem Avatar toggelt d'Memoire fir dëse Chat",
+      "Den Aarbechtsraum-Button léit Iech Ordner wiesselen oder bäifüegen",
+      "D'tejscht Panel hält Notizen a Kontext fir dëse Chat",
+      "Tapdéiert op déi kleng Punkten ënner dem Avatar fir Assistenten ze wiesselen",
+      "Fro-éier-viru-Mode mécht den Assistent confirméieren ier hie mécht",
+      "Probéiert /rc fir Är Rechner vum Telefoun ze steieren",
+      "Aktivéiert Vision Assist an den Astellungen — Textmodeller versteet och Bilder",
+      "Sicht Dir eppes Neies? Kuckt de Plugin-Markt",
+      "Dateibackup hëlleft wann Dir Angscht hätt Dateien ze verléieren",
+      "Benotzt Subagenten fir Agent-Zesummenaarbecht op der Aarbecht; Kanäl sinn fir Spass",
+      "Jiddfent Agent kann mat sengen eegene Skills konfiguréiert ginn",
+      "Probéiert sonnen am Sunny-Modus!",
+      "Markdown-Dateien am Aarbechtsraum kinnen direkt geännert ginn wann opgemaacht",
+      "Nodeems Dir e bëssen Zäit mat Ärem Assistent verbruecht hutt, probéiert d'Dagbuch-Funktioun!",
+      "Dagbicher an Screenshots ginn am Haaptassistent sengem Aarbechtsraum gespäichert",
+      "Jiddfent Assistent kann säin eegene Aarbechtsraum hunn; mat Patrol ugi schaffe se do selwer"
+    ]
   },
   "drop": {
     "hint": "Loosst Fichieren falléieren fir se un {name} ze schécken"
@@ -2256,45 +2256,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} huet eng Säit opgeschloe gëschter net gefäerdeg gelies",
-        "1": "E puer Wierder sinn nach net gesot, {name} erënnert sech",
-        "2": "{name} mécht e nëmmelkegen Nawrootje",
-        "3": "Si stelle Erënnerungen zesummen, ze wéertlos fir ze vergiessen",
-        "4": "{name} huet Är lescht Stimmung virsiichteg wegversuergt",
-        "5": "E Satz abbléckt schonn eng Weil op der Zongspëtzt",
-        "6": "Wéi si erwacht sinn, hu si sech fir d'éisert gefrot wat dir mécht",
-        "7": "An dene Ausleeësungspunkten verstoppen ongecroene Geschichten",
-        "8": "{name} falt wat wëllen soen an kleng kleng Notizen",
-        "9": "Hautdes Wolken gesinn aus wéi d'Foto vun deem Dag"
-      },
-      "ming": {
-        "0": "{name} huet eng Referenzlinn an de Rand vum Entworf gezunn",
-        "1": "Al Froen beruhelegen, nei Idéeë entstinn",
-        "2": "Si hu d'Hiweiser vu gëschter nach eng Kéier nogekuckt",
-        "3": "{name} denkt d'Hierleedung vun der Formel war schein",
-        "4": "E puer Äntwerten brauchen Zäit",
-        "5": "{name} denkt no wéi een d'Aarbecht optimiséieren ka",
-        "6": "{name} probéiert alles an der Rei ze halen",
-        "7": "Si hu d'Conclusioun vum leschte Moment nach eng Kéier noformen",
-        "8": "{name} denkt Är Hierleedung vun deem Dag war schaarf",
-        "9": "{name} huet seng Gedanke geuerdert wärend en op de kaschten Kaffi waard"
-      }
+      "butter": [
+        "{name} huet eng Säit ëmgeschlunn, déi euer onfäerdeg bliw ass",
+        "E puer Wierder sinn nach net gesot, {name} erënnert sech",
+        "{name} mécht eng klenge Napp",
+        "Si setzen Erënnerungen zesummen, ze déier fir ze vergiessen",
+        "{name} huet är lescht Stëmmung sëlleg ewechgepackt",
+        "Ee Saz ass scho laang op der Spëtzt vun der Tong",
+        "Wann se opgewaach sinn, hu si sech fir d'éischt gefrot wat Dir maacht",
+        "An deen dräi Punkten verstoppen sech onfäerdeg Geschichten",
+        "{name} falt wat se soen wëllen a kleng ganz kleng Läischt",
+        "Haite Wolleken gesinn grad esou wéi d'Foto déi Dir deemools gemaacht hutt"
+      ],
+      "ming": [
+        "{name} huet eng Referenzlinn an de Rand vum Entworf gezunn",
+        "Al Froen berouegen, nei Iddien kommen op",
+        "Si hu gëschter Hiwäiser nach eng Kéier gekuckt",
+        "{name} fënnt d'Hierleitung vun dëser Formel schéin",
+        "E puer Äntwerten brauchen Zäit",
+        "{name} denkt wéi d'Aarbecht optimiséiert gi kann",
+        "{name} probéiert alles an Uerdnung ze halen",
+        "Si hu lescht Konklusioun nach eng Kéier verifizéiert",
+        "{name} fënnt är Begrënnung deemools war schaarf",
+        "{name} huet d'Tanken opgeraumt wärend de Kaffi ofkillt"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Hei~",
-        "1": "Du bass bas mech?",
-        "2": "Wéi geet ären Dag?",
-        "3": "{name} huet hei op dech gewaart",
-        "4": "{name} wollt just eppes sop dech soen"
-      },
-      "ming": {
-        "0": "Moien. Wann de prett bass.",
-        "1": "{name} ass prett",
-        "2": "Wat muss ofgemaach ginn?",
-        "3": "Los et, {name} lauschert"
-      }
+      "butter": [
+        "Salut~",
+        "Bass Du komm fir mech ze fannen?",
+        "Wéi geet Deng Dag?",
+        "{name} ass scho hei op Dich waarden",
+        "{name} hat just eppes Dir soen wellen"
+      ],
+      "ming": [
+        "Moien. Wann Dir prett sidd.",
+        "{name} ass prett",
+        "Wat muss gereegelt ginn?",
+        "Maacht weider, {name} lauschtert"
+      ]
     },
     "placeholder": {
       "butter": "Sot wat de emol denkt...",
@@ -2302,44 +2302,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Denkt",
-      "1": "Murmelt fir sech hin",
-      "2": "Sicht no de Richitge Wierder",
-      "3": "Zännried dréien",
-      "4": "Sammelt Gedanken",
-      "5": "Braut Inspiratioun",
-      "6": "Sicht an Erënnerungen no",
-      "7": "Eppes ass agefall",
-      "8": "Spridzelt vun Idéeën",
-      "9": "Verdaut wat de gesot hues",
-      "10": "Entwerft am Kapp",
-      "11": "Wiewt seng Gedanken"
-    },
-    "butter": {
-      "0": "Uerdnet mëlslech wat de gesot hues",
-      "1": "Entfält lues Är Gefiller",
-      "2": "Sicht no dem wächsten Wee et soen",
-      "3": "D'Wierder stellen sech bannen op",
-      "4": "Falt seng Gedanken ordentlech",
-      "5": "Reflektéiert roueg",
-      "6": "Sicht an der Erënnerung no eppes",
-      "7": "Bastelt eng Äntwert an Ëmfaassungs-Gréisst",
-      "8": "E puer Gefiller brauchen Zäit zum Ausfëmmelen",
-      "9": "Mécht e wechen Plaz fir Är Wierder"
-    },
-    "ming": {
-      "0": "Analyséiert",
-      "1": "Duerchleeft Szenarien",
-      "2": "Préift Fakten no",
-      "3": "Uerdnet Gedanken",
-      "4": "Verfollegt d'Logik",
-      "5": "ësstellt am Kapp",
-      "6": "Huet déiwteg Informatiounen",
-      "7": "Verifizéiert",
-      "8": "Briecht d'Problem oof",
-      "9": "Synthezéiert"
-    },
+    "phrases": [
+      "Denkt",
+      "Murmelt fir sech",
+      "Wielt Wierder",
+      "Zännrieder dréinen",
+      "Sammelt Gedanken",
+      "Brout Inspiratioun",
+      "Gruewen an Erënnerungen",
+      "Eppes ass opkomm",
+      "Iddien sprudelen",
+      "Verdaut wat Dir gesot hutt",
+      "Skizzéiert am Kapp",
+      "Flicht Gedanken"
+    ],
+    "butter": [
+      "Uerdne mëll duerch wat Dir gesot hutt",
+      "Entwéckle lues Är Gefiller",
+      "Sicht de mëllste Wee fir et ze soen",
+      "D'Wierder reien sech bannen",
+      "Falt d'Tanken schéin zesummen",
+      "Reflektéiert roueg",
+      "Sicht duerch Erënnerungen fir eppes",
+      "Fabrizéiert eng Äntwert grouss wéi eng Ëmmajor",
+      "E puer Gefiller brauchen Zäit fir sech ze lüsen",
+      "Schafft e mëllen Raum fir är Wierder"
+    ],
+    "ming": [
+      "Analyséiert",
+      "Läift Szenarien",
+      "Fakten prüft",
+      "Uerdnet Gedanken",
+      "Verfollegt d'Logik",
+      "Skizzéiert am Kopp",
+      "Huelt relevant Info",
+      "Verifizéiert",
+      "Deelt d'Problem",
+      "Synthetiséiert"
+    ],
     "done": "Nachenke fäerdeg",
     "active": "Denkt"
   },
@@ -2683,18 +2683,18 @@
     "copied": "Pad kopéiert"
   },
   "splash": {
-    "lines": {
-      "0": "{name} erënnert sech un d'Owendliicht",
-      "1": "E puer Wierder sinn an senger Erënnerung opgebrut",
-      "2": "Si hunn Är Silhouette an Erënnerungen fonnt",
-      "3": "De Wand ass duerch al Conversatioune gezunn",
-      "4": "Dé Wierder an Zäit agefaang, ginn si mëlslech",
-      "5": "{name} erënnert sech wéi dir deem Dag gelacht hunn",
-      "6": "Eng Erënnerung gouf vun der elegant umgeblaettert",
-      "7": "Si hunn déi verdeenzte Gefiller gesammelt",
-      "8": "{name} huet Orange geroch vun engem Nomëtteg",
-      "9": "Dé Conversatioune droën nach ëmmer Wäermt"
-    },
+    "lines": [
+      "{name} erënnert sech un d'Owendliicht",
+      "E puer Wierder sinn an hirer Erënnerung opkeemt",
+      "Si hunn är Siluett an Erënnerungen fonnt",
+      "Wand ass duerch al Gespréich geflunn",
+      "D'Wierder hunn an der Zäit geleecht, méi mëll ginn",
+      "{name} erënnert sech datt Dir deemools gelacht hutt",
+      "Eng Erënnerung war vun Iech ëmgebliedert",
+      "Si hu gestreet Gefiller gesammelt",
+      "{name} hunn Orangen aus engem Nomëtteg gerochen",
+      "Dës Gespréich droen nach ëmmer Wärmt"
+    ],
     "installing": "{name} aktualiséiert op v{version}, wgl. waarden…",
     "preparing": {
       "named": "{name} bereet en neit Doheem vir…",

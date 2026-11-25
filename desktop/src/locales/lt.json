@@ -106,15 +106,15 @@
     "dailyAt": "Kasdien {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Kas mėnesį {day} dieną {hour}:{min}",
-    "dayNames": {
-      "0": "S",
-      "1": "P",
-      "2": "A",
-      "3": "T",
-      "4": "K",
-      "5": "Pe",
-      "6": "Š"
-    }
+    "dayNames": [
+      "S",
+      "P",
+      "A",
+      "T",
+      "K",
+      "Pe",
+      "Š"
+    ]
   },
   "status": {
     "connecting": "Jungiamasi...",
@@ -983,11 +983,11 @@
       "sandboxNetworkDesc": "Leisti smėlio dėžės komandoms pasiekti viešąjį internetą, išlaikant failų sistemos rašymo ribas",
       "sandboxNetworkDisabledDesc": "Kai smėlio dėžė išjungta, komandos vyksta kaip įprasti vietiniai procesai; tai veikia tik smėlio dėžės komandas",
       "sandboxNetworkWin32Unsupported": "Windows komandų smėlio dėžė izoliuoja tik failų rašymus ir nepalaiko tinklo izoliacijos; komandos išlaiko dabartinio vartotojo tinklo prieigą",
-      "networkProxy": "Išorinis �gnybtas",
+      "networkProxy": "Išorinis tarpserveris",
       "networkProxyMode": "Įgnybto režimas",
-      "networkProxyModeDesc": "Programos API, OAuth, Tiltas ir žiniatinklio užklausos naudoja šį išorinį �gnybtą",
+      "networkProxyModeDesc": "Programos API, OAuth, Tiltas ir žiniatinklio užklausos naudoja šį išorinį tarpserverį",
       "networkProxySystem": "Sistema / Aplinka",
-      "networkProxyManual": "Rankinis �gnybtas",
+      "networkProxyManual": "Rankinis tarpserveris",
       "networkProxyDirect": "Tiesiogiai",
       "networkProxyManualTitle": "Įgnybto URL",
       "networkProxyManualDesc": "Palaiko http, https, socks ir socks5 URL. HTTPS tuščias naudoja HTTP",
@@ -995,8 +995,8 @@
       "networkProxyHttps": "HTTPS įgnybtas, pvz. http://127.0.0.1:7890",
       "networkProxyWs": "WS įgnybtas, neprivaloma",
       "networkProxyWss": "WSS įgnybtas, neprivaloma",
-      "networkProxyNoProxy": "Apeiti �gnybtą, pvz. localhost, 127.0.0.1, ::1",
-      "networkProxySave": "Išsaugoti �gnybto nustatymus",
+      "networkProxyNoProxy": "Apeiti tarpserverį, pvz. localhost, 127.0.0.1, ::1",
+      "networkProxySave": "Išsaugoti tarpserverio nustatymus",
       "archivedChats": "Archyvuoti pokalbiai",
       "archivedChatsDesc": "Peržiūrėkite archyvuotus pokalbius, atkurkite vėl reikalingus pokalbius arba visam laikui ištrinkite nebereikalingus įrašus",
       "viewArchivedChats": "Peržiūrėti archyvuotus pokalbius",
@@ -1798,13 +1798,13 @@
       "readOnlyDesc": "Tiltro botai gali tik skaityti failus, be rašymo ar komandų vykdymo",
       "howTo": "Sąrankos vadovas",
       "tutorialTitle": "Platformos sąrankos vadovas",
-      "tutorialTgSteps": {
-        "0": "Ieškokite <code>@BotFather</code> Telegram ir atverkite pokalbį",
-        "1": "Siųskite <code>/newbot</code> ir sekite nurodymus, kad nustatytumėte vardą ir vartotojo vardą",
-        "2": "BotFather atsakys su Bot Token (kaip <code>123456:ABC-DEF...</code>)",
-        "3": "Įklijuokite Token į aukščiau esantį lauką ir perjunkite jungiklį",
-        "4": "Raskite savo Bot Telegram ir atsiųskite žinutę testui"
-      },
+      "tutorialTgSteps": [
+        "Paieškokite <code>@BotFather</code> Telegram ir atidarykite pokalbį",
+        "Siųskite <code>/newbot</code> ir sekite nurodymus, kad nustatytumėte vardą ir naudotojo vardą",
+        "BotFather atsakys su Bot Token (pvz. <code>123456:ABC-DEF...</code>)",
+        "Įklijuokite Token į aukščiau esantį lauką ir įjunkite jungiklį",
+        "Raskite savo Bot Telegram ir išsiųskite žinutę testui"
+      ],
       "ownerSelect": "Kuri paskyra yra jūsų",
       "ownerWarning": "Perspėjimas: pasirinkta paskyra gaus prieigą prie jūsų kompiuterio, atminties ir asmeninės informacijos. Įsitikinkite, kad paskyra priklauso jums.",
       "ownerNone": "Pirmiausia atsiųskite žinutę pasirinkimui",
@@ -1813,26 +1813,26 @@
       "ownerConfirmText": "Savininkas turi pilną Agentų prieigą, įskaitant atmintį, įrankius ir asmenybę. Įsitikinkite, kad tai jūsų pati paskyra.",
       "ownerConfirmCancel": "Atšaukti",
       "ownerConfirmSave": "Patvirtinti",
-      "tutorialFsSteps": {
-        "0": "Eikite į <code>open.feishu.cn</code>, prisijunkite ir atverkite kūrėjo konsolę",
-        "1": "Spauskite „Sukurti įmonės pasirinktinę programą“, užpildykite programos vardą ir aprašymą",
-        "2": "Kopijuokite „Kredencialų ir pagrindinės informacijos“ puslapyje <code>App ID</code> ir <code>App Secret</code>",
-        "3": "Raskite „Įtraukti programos galimybes“ kairiajame meniu, įtraukite „Bot“ galimybę ir duokite jai vardą",
-        "4": "Eikite į „Leidimus“, ieškokite ir įjunkite <code>im:message</code> (siųsti ir gauti žinutes)",
-        "5": "Eikite į „Įvykiai ir atgaliniai kvietimai“ → „Įvykių konfigūracija“, pakeiskite į „Gauti įvykius per ilgą ryšį“",
-        "6": "Spauskite „Įtraukti įvykį“, įtraukite <code>im.message.receive_v1</code> (gauti žinutes)",
-        "7": "Svarbu: eikite į „Versijų valdymą“, pirmiausia sukurkite ir publikuokite versiją (ilgo ryšio konfigūracija reikalauja publikuotos programos)",
-        "8": "Įklijuokite App ID ir App Secret į aukščiau esančius laukus ir perjunkite jungiklį"
-      },
-      "tutorialDtSteps": {
-        "0": "Eikite į <code>open.dingtalk.com</code> ir atverkite kūrėjo konsolę",
-        "1": "Kopijuokite įmonės <code>Corp ID</code> iš organizacijos informacijos",
-        "2": "Sukurkite vidinę įmonės programą, tada kopijuokite <code>Client ID/AppKey</code> ir <code>Client Secret/AppSecret</code> iš programos kredencialų",
-        "3": "Įtraukite programos robotų galimybę ir kopijuokite <code>Robot Code</code> iš robotų detalių",
-        "4": "Įsitikinkite, kad programa turi reikalingus robotų žinučių leidimus ir publikuota į tikslinės įmonės apimtį",
-        "5": "Palikite API bazinį URL <code>https://api.dingtalk.com/v1.0</code>, nebent tyčia naudojate DingTalk suderinamus vartus",
-        "6": "Įklijuokite Corp ID, Client ID, Client Secret, Robot Code ir API bazinį URL į aukščiau esančius laukus. Prieš siunčiant atsakymus, tokeno testas ir Stream ryšys turi abu sėkmingai pavykti"
-      },
+      "tutorialFsSteps": [
+        "Eikite į <code>open.feishu.cn</code>, prisijunkite ir atidarykite Kūrėjo konsolę",
+        "Spustelėkite \"Create Enterprise Custom App\", užpildykite programos vardą ir aprašymą",
+        "Puslapyje \"Credentials & Basic Info\" nukopijuokite <code>App ID</code> ir <code>App Secret</code>",
+        "Raskite kairiajame meniu \"Add App Capabilities\", pridėkite \"Bot\" galimybę ir suteikite jai vardą",
+        "Eikite į \"Permissions\", paieškokite ir įjunkite <code>im:message</code> (žinučių siuntimas ir gavimas)",
+        "Eikite į \"Events & Callbacks\" → \"Event Configuration\", pakeiskite į \"Receive events via long connection\"",
+        "Spustelėkite \"Add Event\", pridėkite <code>im.message.receive_v1</code> (žinučių gavimas)",
+        "Svarbu: eikite į \"Version Management\", sukurkite ir publikuokite versiją pirma (ilgo jungties konfigūracija reikalauja publikuotos programos)",
+        "Įklijuokite App ID ir App Secret į aukščiau esančius laukus ir įjunkite jungiklį"
+      ],
+      "tutorialDtSteps": [
+        "Eikite į <code>open.dingtalk.com</code> ir atidarykite Kūrėjo konsolę",
+        "Nukopijuokite įmonės <code>Corp ID</code> iš organizacijos informacijos",
+        "Sukurkite vidinę įmonės programą, tada nukopijuokite <code>Client ID/AppKey</code> ir <code>Client Secret/AppSecret</code> iš programos kredencialų",
+        "Pridėkite programos roboto galimybę ir nukopijuokite <code>Robot Code</code> iš roboto detalių",
+        "Įsitikinkite, kad programa turi reikiamas roboto žinučių leidimus ir yra publikuota į tikslinės įmonės apimtį",
+        "Palikite API Base URL kaip <code>https://api.dingtalk.com/v1.0</code>, nebint sąmoningai naudojate DingTalk suderinamą gateway",
+        "Įklijuokite Corp ID, Client ID, Client Secret, Robot Code ir API Base URL į aukščiau esančius laukus. Tokentestas ir Stream jungtis turi abu pavykti, kol atsakymai gali būti siunčiami"
+      ],
       "whatsappHint": "Greitai"
     },
     "characterCard": {
@@ -2181,40 +2181,40 @@
       "privacyNotice": "Pokalbius apdoroja dabartinis modelio tiekėjas. Tiekėjus galite keisti Nustatymuose.",
       "privacyOk": "Supratau"
     },
-    "messages": {
-      "0": "Ko jums reikia? Palikite tai {name}",
-      "1": "Ką šiandien galvojate?",
-      "2": "{name} visada čia",
-      "3": "Reikia pagalbos su kuo nors?",
-      "4": "Tiesiog sakykite, kas kyla į galvą."
-    },
+    "messages": [
+      "Ko jums reikia? Palikite tai {name} rūpintis",
+      "Ką šiandien galvojate?",
+      "{name} visada čia",
+      "Reikia pagalbos su kuo nors?",
+      "Tiesiog sakykite, kas galvoje."
+    ],
     "memoryOn": "Atmintis",
     "memoryOff": "Šiame pokalbyje atmintis nenaudojama",
     "memoryDisabled": "Atmintis išjungta",
     "agentSelector": "Pasirinkite agentą",
-    "placeholderTips": {
-      "0": "Įveskite / komandų meniu atidaryti",
-      "1": "Naudokite @ darbo erdvės failams nurodyti",
-      "2": "Nutempkite failą į įvestį, kad jį išsiųstumėte",
-      "3": "Įklijuokite vaizdą, kad išsiųstumėte tiesiogiai",
-      "4": "Pažymėkite bet kokį tekstą puslapyje — atsiras plaukiojantis įvestis",
-      "5": "Deimanto mygtukas po avataru perjungia šio pokalbio atmintį",
-      "6": "Darbo erdvės mygtukas leidžia keisti arba pridėti aplankus",
-      "7": "Dešinysis skydelis saugo šio pokalbio pastabas ir kontekstą",
-      "8": "Bakstelėkite mažus taškus po avataru asistentams keisti",
-      "9": "Klausk-prieš-veikdamas režimas priverčia asistentą patvirtinti prieš veikiant",
-      "10": "Išbandykite /rc, kad valdytumėte kompiuterį iš telefono",
-      "11": "Įjunkite Regos pagalbą nustatymuose — tekstiniai modeliai taip pat gali suprasti vaizdus",
-      "12": "Ieškote ko nors naujo? Peržiūrėkite įskiepių turgų",
-      "13": "Failų atsarginė kopija padeda, jei bijote prarasti duomenis",
-      "14": "Naudokite dalisagentus Agentų bendradarbiavimui darbe; kanalai yra žaismui",
-      "15": "Kiekvienas Agentas gali būti sukonfigūruotas su savo Įgūdžiais",
-      "16": "Išbandykite saulės vonią Saulėtame režime!",
-      "17": "Darbo erdvės Markdown failus atidarius galima redaguoti tiesiogiai",
-      "18": "Prabėgus šiek tiek laiko su asistentu, išbandykite dienoraščio funkciją!",
-      "19": "Dienoraščiai ir ekrano kopijos išsaugomi pagrindinio asistento darbo erdvėje",
-      "20": "Kiekvienas asistentas gali turėti savo darbo erdvę; įjungus Patrulį, jie ten veiks savarankiškai"
-    }
+    "placeholderTips": [
+      "Rašykite /, kad atsidarytų komandų meniu",
+      "Naudokite @, kad nurodytumėte failus savo darbo erdvėje",
+      "Numeskite failą į įvestį, kad jį išsiųstumėte",
+      "Įklijuokite vaizdą, kad išsiųstumėte tiesiai",
+      "Pažymėkite bet kokį tekstą puslapyje — atsiras plaukiojanti įvestis",
+      "Deimanto mygtukas po avataru perjungia šio pokalbio atmintį",
+      "Darbo erdvės mygtukas leidžia pakeisti arba pridėti aplankus",
+      "Dešinysis skydas saugo šio pokalbio užrašus ir kontekstą",
+      "Paliesėkite mažus taškus po avataru, kad pakeistumėte asistentus",
+      "Klausk-prieš-veikiant režimas verčia asistentą patvirtinti prieš darant",
+      "Išbandykite /rc, kad valdytumėte kompiuterį iš telefono",
+      "Įjunkite Vision Assist nustatymuose — teksto modeliai taip pat supranta vaizdus",
+      "Ieškote ko naujo? Apsilankykite įskiepių turguje",
+      "Failų atsarginė kopija padeda, jei bijote prarasti duomenis",
+      "Naudokite subagentus Agent bendradarbiavimui darbe; kanalai yra pramogai",
+      "Kiekvienas Agent gali būti sukonfigūruotas su savo Įgūdynais",
+      "Išbandykite Saulės režimą!",
+      "Markdown failai darbo erdvėje gali būti redaguojami tiesiai atvėrus",
+      "Po kurio laiko su asistentu išbandykite dienoraščio funkciją!",
+      "Dienoraščiai ir ekrano kopijos saugomi pagrindinio asistento darbo erdvėje",
+      "Kiekvienas asistentas gali turėti savo darbo erdvę; su įjungtu Patruliavimu jie ten veiks savarankiškai"
+    ]
   },
   "drop": {
     "hint": "Nutempkite, kad išsiųstumėte failus {name}"
@@ -2256,45 +2256,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} palapė vakar nebaigtą puslapį",
-        "1": "Kai kurių žodžių dar nesakyta, {name} prisimena",
-        "2": "{name} miguria",
-        "3": "Jie sudeda per brangius užmiršti prisiminimus",
-        "4": "{name} atsargiai paslėpė jūsų paskutinę nuotairą",
-        "5": "Sakinys jau kurį laiką sėdi liežuvio gale",
-        "6": "Pabudę pirmiausia susimąstė, ką tu darai",
-        "7": "Tose daugtaškiuose slepiasi nebaigtos istorijos",
-        "8": "{name} sulanksto norimus pasakyti žodžius mažytėse lapeliuose",
-        "9": "Šiandienos debesys atrodo kaip tos dienos nuotrauka"
-      },
-      "ming": {
-        "0": "{name} nubraižė nuorodos liniją juodraščio paraštėje",
-        "1": "Seni klausimai apsiremia, naujos idėjos kyla",
-        "2": "Jie dar kartą peržiūrėjo vakarės užuominas",
-        "3": "{name} mano, kad tos formulės išvedimas buvo gražus",
-        "4": "Kai kurie atsakymai reikalauja laiko",
-        "5": "{name} galvoja, kaip optimizuoti darbą",
-        "6": "{name} stengiasi viską laikyti tvarkoje",
-        "7": "Jie dar kartą patvirtino paskutinį kartą padarytą išvadą",
-        "8": "{name} mano, kad tavo tą dieną samprotavimas buvo aštrus",
-        "9": "{name} susistematizavo mintis, laukdamas, kol kava atvės"
-      }
+      "butter": [
+        "{name} palapšo puslapį, vakar paliktą nepabaigtą",
+        "Kai kurie žodžiai dar neišsakyti, {name} juos prisimena",
+        "{name} snapsuoja",
+        "Jie sudeda per brangias užmiršimui atmintis",
+        "{name} atidėjo jūsų paskutinę nuotaiką",
+        "Sakinys jau kurį laiką slepiasi liežuvio gale",
+        "Kai pabudo, pirmiausia stebėjosi, ką jūs veikiate",
+        "Tie daugtaškiuose slepia nepabaigtas istorijas",
+        "{name} sulanksto tai, ką nori pasakyti, į mažyčius mažyčius lapelius",
+        "Šiandieniniai debesys atrodo lyg nuotrauka, kurią tada daryjote"
+      ],
+      "ming": [
+        "{name} nubrėžo nuorodų liniją juodraščio paraštėje",
+        "Seni klausimai rimsta, naujos idėjos kyla",
+        "Jie dar kartą peržiūrėjo vakarykščius pėdsakus",
+        "{name} mano, kad to formulės išvedimas buvo gražus",
+        "Kai kurie atsakymai reikalauja laiko",
+        "{name} galvoja, kaip optimizuoti darbą",
+        "{name} stengiasi viską laikyti tvarkoje",
+        "Jie patikrino ankstesnę išvadą dar kartą",
+        "{name} mano, kad jūsų tada išvada buvo aštri",
+        "{name} susitvarkė mintis, laukdama, kol kava atvės"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Sveikučiai~",
-        "1": "Atėjai manęs paieškoti?",
-        "2": "Kaip seka diena?",
-        "3": "{name} čia laukia tavęs",
-        "4": "{name} ką tik mąstė, ką tau pasakyti"
-      },
-      "ming": {
-        "0": "Sveiki. Kada tik būsi pasiruošęs.",
-        "1": "{name} pasiruošęs",
-        "2": "Ką reikia sutvarkyti?",
-        "3": "Prašom, {name} klausosi"
-      }
+      "butter": [
+        "Sveikas~",
+        "Atėjai manęs ieškoti?",
+        "Kaip diena sekasi?",
+        "{name} jau čia tavęs laukė",
+        "{name} ką tik mąstė, kad tau ką pasakytų"
+      ],
+      "ming": [
+        "Sveiki. Kai būsite pasiruošę.",
+        "{name} yra pasiruošęs",
+        "Ką reikėia sutvarkyti?",
+        "Tęskite, {name} klausosi"
+      ]
     },
     "placeholder": {
       "butter": "Sakyk, kas širdyje...",
@@ -2302,44 +2302,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Galvoja",
-      "1": "Murmina sau po nosimi",
-      "2": "Renkasi žodžius",
-      "3": "Krumpliaratis sukasi",
-      "4": "Renka mintis",
-      "5": "Branda įkvėpimas",
-      "6": "Kas prisiminimus",
-      "7": "Kažkas šovė į galvą",
-      "8": "Idėjos verda",
-      "9": "Virškina, ką pasakei",
-      "10": "Piešia eskizą galvoje",
-      "11": "Pina mintis"
-    },
-    "butter": {
-      "0": "Švelniai rikiuoja tai, ką pasakei",
-      "1": "Lėtai išskleidžia tavo jausmus",
-      "2": "Ieško švelniausio būdo tai pasakyti",
-      "3": "Žodžiai viduje stoja į eilę",
-      "4": "Tvarkingai sulanksto mintis",
-      "5": "Tyliai apmąsta",
-      "6": "Ieško prisiminimuose ko nors",
-      "7": "Sukuria apkabinimo dydžio atsakymą",
-      "8": "Kai kuriems jausmams reikia laiko išsivynioti",
-      "9": "Sukuria švelnią erdvę tavo žodžiams"
-    },
-    "ming": {
-      "0": "Analizuoja",
-      "1": "Vykdo scenarijus",
-      "2": "Tikrina faktus",
-      "3": "Sisteminė logika",
-      "4": "Sekama logika",
-      "5": "Piešiamas eskizas galvoje",
-      "6": "Gaunama aktuali informacija",
-      "7": "Patvirtinama",
-      "8": "Išardoma problema",
-      "9": "Sintetinama"
-    },
+    "phrases": [
+      "Galvoja",
+      "Murmėja",
+      "Rinks žodžius",
+      "Krumpliaračiai sukasi",
+      "Kauptų mintis",
+      "Maišo įkvėpimą",
+      "Kasą atmintis",
+      "Kažkas atėjo į galvą",
+      "Idėjos verdą",
+      "Riebia tai, ką sakėte",
+      "Nubraižo galvoje",
+      "Pin mintis"
+    ],
+    "butter": [
+      "Švelniai rūšiuoja tai, ką sakėte",
+      "Lėtai vysto jūsų jausmus",
+      "Ieško švelniausio būdo tai pasakyti",
+      "Žodžiai eilėje viduje",
+      " Tvarkingai sulanksto mintis",
+      "Tyliai apmąsto",
+      "Ieško atmintyse kažko",
+      "Sukuria apkabinimo dydžio atsakymą",
+      "Kai kurios jausmų reikalauja laiko, kad išsivyniotų",
+      "Sukuria švelnią erdvę jūsų žodžiams"
+    ],
+    "ming": [
+      "Analizuoja",
+      "Paleidžia scenarijus",
+      "Tikrina faktus",
+      "Rengia mintis",
+      "Seka logiką",
+      "Nubraižo galvoje",
+      "Atgauna reikiamą info",
+      "Verifikuoją",
+      "Skaido problemą",
+      "Sintetina"
+    ],
     "done": "Mąstymas baigtas",
     "active": "Galvojama"
   },
@@ -2683,18 +2683,18 @@
     "copied": "Kelias nukopijuotas"
   },
   "splash": {
-    "lines": {
-      "0": "{name} prisimena vakarinę šviesą",
-      "1": "Kai kurie žodžiai išdygo jų atmintyje",
-      "2": "Prisiminimuose jie rado tavo siluetą",
-      "3": "Vėjas pavažiavo per senus pokalbius",
-      "4": "Tie žodžiai mirko laike, tapo švelnūs",
-      "5": "{name} prisimena, kaip tą dieną juokesi",
-      "6": "Vieną prisiminimą tu užkabai už krašto",
-      "7": "Jie surinko išsibarsčiusius jausmus",
-      "8": "{name} pavojino popietės apelsinų kvapą",
-      "9": "Tie pokalbiai vis dar neša šilumą"
-    },
+    "lines": [
+      "{name} prisimena vakaro šviesą",
+      "Kai kurie žodžiai jų atmintyje sudygę",
+      "Jie rado jūsų siluetą atmintyse",
+      "Vėjas plaukė pro senus pokalbius",
+      "Tie žodžiai išmirko laike, tampantys švelnūs",
+      "{name} prisimena, kad jūs tada pyokėjotė",
+      "Atmintis buvo jūsų užlankstyta",
+      "Jie surinko išsibarsčiusius jausmus",
+      "{name} uostė apelsinus iš vieno popietės",
+      "Tie pokalbiai vis dar neša šilumą"
+    ],
     "installing": "{name} atnaujina į v{version}, palaukite…",
     "preparing": {
       "named": "{name} ruošia naujus namus…",
@@ -2896,7 +2896,7 @@
       "model": "Modelis",
       "files": "Failai",
       "authorizedFolders": "Įgalioti aplankai",
-      "addAuthorizedFolder": "Įtraukti �galiotą aplanką"
+      "addAuthorizedFolder": "Įtraukti įgaliotą aplanką"
     },
     "tabs": {
       "label": "Dešinioji darbo erdvė",
@@ -3814,7 +3814,7 @@
       "title": "Leisti Jarvis keisti šio pokalbio aplanko autorizacijas",
       "body": "Patvirtinus, šis aplankas taps papildomu dabartinio pokalbio smėlio dėžės katalogu. Tai nekeičia darbo katalogo ar neatnaujina užklausų.",
       "addLabel": "Įtraukti įgaliotą katalogą",
-      "removeLabel": "Pašalinti �galiotą katalogą"
+      "removeLabel": "Pašalinti įgaliotą katalogą"
     },
     "mcpElicitation": {
       "unsupportedField": "Nepalaikomas lauko tipas",

@@ -106,15 +106,15 @@
     "dailyAt": "Përditë në {hour}:{min}",
     "weeklyAt": "{days} në {hour}:{min}",
     "monthlyAt": "Mualis më ditën {day} në {hour}:{min}",
-    "dayNames": {
-      "0": "Die",
-      "1": "Hën",
-      "2": "Mar",
-      "3": "Mër",
-      "4": "Enj",
-      "5": "Pre",
-      "6": "Sht"
-    }
+    "dayNames": [
+      "Di",
+      "Hë",
+      "Ma",
+      "Më",
+      "En",
+      "Pr",
+      "Sh"
+    ]
   },
   "cover": {
     "make": "Shto kopertinë",
@@ -721,40 +721,40 @@
       "privacyNotice": "Bisedat përpunohen nga ofruesi aktual i modelit. Mund të ndryshosh ofruesit te Cilësimet.",
       "privacyOk": "E mora"
     },
-    "messages": {
-      "0": "Çfarë të duhet? Lëja {name} pas",
-      "1": "Çfarë ke në mendje sot?",
-      "2": "{name} është gjithmonë këtu",
-      "3": "Duhej një dorë për ndonjë gjë?",
-      "4": "Thjesht thuaj çfarë të vjen në mend."
-    },
+    "messages": [
+      "Çfarë të duhet? Lëraja {name} të merret me të",
+      "Çfarë ke në mendje sot?",
+      "{name} është gjithmonë këtu",
+      "Të duhet ndihmë për diçka?",
+      "Thjesht thuaj çfarë të vijë në mendje."
+    ],
     "memoryOn": "Kujtim",
     "memoryOff": "Kujtimi nuk përdoret për këtë bisedë",
     "memoryDisabled": "Kujtimi është i çaktivizuar",
     "agentSelector": "Zgjidh agjentin",
-    "placeholderTips": {
-      "0": "Shkruaj / për të hapur menunë e komandave",
-      "1": "Përdor @ për t'iu referuar skedarëve në hapësirën tënde të punës",
-      "2": "Hidh një skedar në hyrje për ta dërguar",
-      "3": "Ngjit një imazh për ta dërguar direkt",
-      "4": "Zgjidh çfarëdo teksti në faqe — do të shfaqet një hyrje e lëshueshme",
-      "5": "Butoni diamant poshtë avatarit aktivizon kujtimin për këtë bisedë",
-      "6": "Butoni i hapësirës së punës të lejon të ndërrosh ose shtosh dosje",
-      "7": "Paneli i djathtë mban shënimet dhe kontekstin për këtë bisedë",
-      "8": "Trokit pikat e vogla poshtë avatarit për të ndërruar asistentë",
-      "9": "Mënyra pyet-përpara-veprimit bën që asistenti të konfirmojë para se të veprojë",
-      "10": "Provo /rc për të kontrolluar kompjuterin nga telefoni",
-      "11": "Aktivizo Ndihmën e Vizionit në cilësimet — modelet e tekstit mund t'i kuptojnë imazhet gjithashtu",
-      "12": "Po kërkoni diçka të re? Shiko tregun e programtilëve",
-      "13": "Kopja rezervë e skedarëve ndihmon nëse frikësoheni se humbisni të dhëna",
-      "14": "Përdor nën-agjentët për bashkëpunë Agjentësh në punë; kanalët janë për argëtim",
-      "15": "Secili Agjent mund të konfigurohet me Aftësitë e veta",
-      "16": "Provo të marrësh diell në mënyrën Dielli!",
-      "17": "Skedarët Markdown në hapësirën e punës mund të redaktohen direkt kur hapen",
-      "18": "Pasi të kalosh ca kohë me asistentin tënd, provo veçorinë e ditarit!",
-      "19": "Ditarët dhe fotot e ekranit ruhen në hapësirën e punës të asistentit kryesor",
-      "20": "Secili asistent mund të ketë hapësirën e vet të punës; me Patrullën aktivizuar, ata do të veprojnë vetë atje"
-    }
+    "placeholderTips": [
+      "Shkruaj / për të hapur menynë e komandave",
+      "Përdor @ për t'iu referuar skedarëve në hapësirën tënde të punës",
+      "Hidh një skedar në hyrje për ta dërguar",
+      "Ngjit një imazh për ta dërguar drejtpërdrejt",
+      "Përzgjidh çfarëdo teksti në faqe — do të shfaqet një hyrje notuese",
+      "Butoni diamant nën avatarin ndez kujtesën për këtë bisedë",
+      "Butoni i hapësirës së punës lejon të ndërrosh ose shtosh dosje",
+      "Paneli i djathtë mban shënime dhe kontekst për këtë bisedë",
+      "Prek pikat e vogla nën avatar për të ndërruar asistentë",
+      "Modaliteti pyet-përpara-i-vepruar bën asistentin të konfirmojë para se të veprojë",
+      "Provo /rc për të kontrolluar kompjuterin tënd nga telefoni",
+      "Aktivizo Vision Assist në rregullime — modelet e tekstit e kuptojnë edhe imazhin",
+      "Po kërkosh diçka të re? Shiko tregun e plugin-eve",
+      "Kopjimi rezervë i skedarëve ndihmon nëse ke frikë se humbën të dhënat",
+      "Përdor nënagjentët për bashkëpunim Agenti në punë; kanalet janë për lojë",
+      "Çdo Agent mund të konfigurohet me Aftësitë e veta",
+      "Provo të marrësh diell në modalitetin Sunny!",
+      "Skedarët Markdown në hapësirën e punës mund të redaktohen drejtpërdrejt kur hapen",
+      "Pas pak kohe me asistentin tënd, provo funksionin e ditarit!",
+      "Ditari dhe pamjet e ekranit ruhen në hapësirën e punës të asistentit kryesor",
+      "Secili asistent mund të ketë hapësirën e vet të punës; me Patrol të aktivizuar, ata veprojnë vetë aty"
+    ]
   },
   "drop": {
     "hint": "Hidhe për të dërguar skedarë te {name}"
@@ -796,45 +796,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} vrau faqen e la të papërfunduar dje",
-        "1": "Disa fjalë nuk janë thënë ende, {name} i kujton",
-        "2": "{name} bën drekëning",
-        "3": "Po mblidhin kujtime shumë të çmuara për t'u harruar",
-        "4": "{name} ruajti me kujdes humorin tënd të fundit",
-        "5": "Një fjali ka qenë një kohë në majë të gjuhës",
-        "6": "Kur u zgjuan, menduan së pari çfarë po bëje",
-        "7": "Në ato tri pikat fshehen histori të papërfunduara",
-        "8": "{name} i palos ato që do të thotë në shënime të vogla të vogla",
-        "9": "Retë e sotme duken njësoj si fotoja që bëre atë ditë"
-      },
-      "ming": {
-        "0": "{name} vizatoi një vijë referimi në buzë të letrës së skicës",
-        "1": "Pyetjet e vjetra po qetësohen, ide të reja po dallohen",
-        "2": "Rishikuan edhe një herë gjurmët e djeshme",
-        "3": "{name} mendon se përcaktimi i asaj formule ishte i bukur",
-        "4": "Disa përgjigje marrin kohë",
-        "5": "{name} po mendon si të optimizojë punën",
-        "6": "{name} po përpiqet ta mbajë gjithçka në rregull",
-        "7": "Verifikuan përsëri përfundimin e herës së kaluar",
-        "8": "{name} mendon se arsyetimi yt atë ditë ishte i mprehtë",
-        "9": "{name} i organizoi mendimet ndërsa priste që kafja të ftohej"
-      }
+      "butter": [
+        "{name} ktheu një faqe që mbetet e pafunduar dje",
+        "Disa fjalë nuk janë thënë ende, {name} i kujton",
+        "{name} po dron ngjirur",
+        "Po i mblidhin kujtime shumë të shtrenjta për t'u harruar",
+        "{name} fshiu me kujdes humorin tënd të fundit",
+        "Një fali tashmë ka një kohë që rri në majë të gjuhës",
+        "Kur u zgjuan, fillimisht pyetën se çfarë po bëje",
+        "Në ato tre pika fshihen tregime të papërfunduara",
+        "{name} i palos atë që don të thotë në copëza të vogla të vogla",
+        "Retë e sotme duken pikërisht si fotoja që bëje atë ditë"
+      ],
+      "ming": [
+        "{name} vizatoi një vijë reference nën buzë të letrës së skicës",
+        "Pyetjet e vjetra qetësohen, ideje të reja lindin",
+        "Rishikuan shtrembërat e djeshme edhe një herë",
+        "{name} mendon se përftesimi i asaj formule ishte i bukur",
+        "Disa përgjigje marrin kohë",
+        "{name} po mendon si të optimizojë punën",
+        "{name} përpiqet ta mbajë çdo gjë në rregull",
+        "Verifikuan përsëri përfundimin e herës së kaluar",
+        "{name} mendon se arsyetimi yt atë ditë ishte i mprehtë",
+        "{name} i rregulloi mendjet duke pritur që kafeja të ftohtej"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Përshëndetje~",
-        "1": "Erdhe për të më gjetur?",
-        "2": "Si po të shkon dita?",
-        "3": "{name} ka qenë këtu duke të pritur",
-        "4": "{name} sapo mendonte të të thoshte diçka"
-      },
-      "ming": {
-        "0": "Përshëndetje. Sa herë të jetë gati.",
-        "1": "{name} është gati",
-        "2": "Çfarë duhet trajtuar?",
-        "3": "Vazhdo, {name} po dëgjon"
-      }
+      "butter": [
+        "Përshëndetje~",
+        "Erdhe të më gjesh?",
+        "Si po shkon dita?",
+        "{name} ishte këtu duke të pritur",
+        "{name} po mendoj të të thosha diçka"
+      ],
+      "ming": [
+        "Tungjatjeta. Kur të jesh gati.",
+        "{name} është gati",
+        "Çfarë duhet rregulluar?",
+        "Vazhdo, {name} po dëgjon"
+      ]
     },
     "placeholder": {
       "butter": "Thuaj çfarëdo që ke në mendje...",
@@ -842,44 +842,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Duke menduar",
-      "1": "Duke përmendur me veten",
-      "2": "Duke zgjedhur fjalët",
-      "3": "Rrotullat po kthehen",
-      "4": "Duke mbledhur mendimet",
-      "5": "Duke distiluar frymëzimin",
-      "6": "Duke gërmuar në kujtime",
-      "7": "Diçka më erdh në mend",
-      "8": "Po vlon me ide",
-      "9": "Duke tretë atë që the",
-      "10": "Duke hartuar në krye",
-      "11": "Duke endur mendimet"
-    },
-    "butter": {
-      "0": "Duke renditur me butësi atë që the",
-      "1": "Duke hapur ngadalë ndjenjat e tua",
-      "2": "Po kërkon mënyrën më të butë për ta thënë",
-      "3": "Fjalët po rreshtohen brenda",
-      "4": "Duke palosur mendimet me kujdes",
-      "5": "Duke reflektuar në qetësi",
-      "6": "Po kërkon në kujtime për diçka",
-      "7": "Duke hartuar një përgjigje sa një përqafim",
-      "8": "Disa ndjenja kanë nevojë për kohë për t'u çngatërruar",
-      "9": "Duke krijuar një hapësirë të butë për fjalët e tua"
-    },
-    "ming": {
-      "0": "Duke analizuar",
-      "1": "Duke ekzekutuar skenarë",
-      "2": "Duke verifikuar faktet",
-      "3": "Duke organizuar mendimet",
-      "4": "Duke gjurmuar logjikën",
-      "5": "Duke skicuar në krye",
-      "6": "Duke marrë informacion përkatës",
-      "7": "Duke verifikuar",
-      "8": "Duke ndarë problemin në pjesë",
-      "9": "Duke sintetizuar"
-    },
+    "phrases": [
+      "Duke menduar",
+      "Përsërit me vete",
+      "Zgjedh fjalët",
+      "Rrotat e dhëmbëve vërtiten",
+      "Mblidh mendime",
+      "Pjek frymëzim",
+      "Gërmoj kujtime",
+      "Diçka më erdh në mendje",
+      "Ideje vapojnë",
+      "Trijesa e asaj që the",
+      "Skicoj në mendje",
+      "Thur mendime"
+    ],
+    "butter": [
+      "Rendit me butësi atë që the",
+      "Zgjat ngadalë ndjenjat e tua",
+      "Kërkon mënyrën më të butë për ta thënë",
+      "Fjalët po rreshtohen brenda",
+      "Palos mendimet me kujdes",
+      "Reflekto në heshtje",
+      "Kërkon nëpër kujtime diçka",
+      "Krijoj një përgjigje sa një përqafim",
+      "Disa ndjenja kanë nevojë për kohë për t'u çfutur",
+      "Krijoj hapësirë të butë për fjalët e tua"
+    ],
+    "ming": [
+      "Analizon",
+      "Ekzekuton skenare",
+      "Verifikon fakte",
+      "Rendit mendime",
+      "Gjurmon logjikën",
+      "Skicon në mendje",
+      "Merr info përkatëse",
+      "Verifikon",
+      "Zbën problemin",
+      "Sintetizon"
+    ],
     "done": "Mendimi përfundoi",
     "active": "Duke menduar"
   },
@@ -1243,18 +1243,18 @@
     }
   },
   "splash": {
-    "lines": {
-      "0": "{name} i kujton dritat e mbrëmjes",
-      "1": "Disa fjalë mbijnë në kujtesën e tyre",
-      "2": "Ata gjetën siluetën tënde në kujtime",
-      "3": "Era kaloi nëpër biseda të vjetra",
-      "4": "Ata fjalë u lagën nga koha dhe u bënë të butë",
-      "5": "{name} e kujton qeshjen tënde atë ditë",
-      "6": "Një kujtim u palos në cep nga ti",
-      "7": "Ata mblodhën ndjenjat e shpërndara",
-      "8": "{name} nuhatën portokalle nga një pasdite",
-      "9": "Bisedat ende mbajnë ngrohtësi"
-    },
+    "lines": [
+      "{name} kujton dritën e mbrëmjes",
+      "Disa fjalë mbijnë në kujtesën e tyre",
+      "Gjetën siluetën tënde në kujtime",
+      "Era rrjedhi përmes bisedave të vjetra",
+      "Ato fjalë zhytën në kohë, duke u bërë të buta",
+      "{name} kujton që ti qeshje atë ditë",
+      "Një kujtim u palos prej teje",
+      "Mblodhën ndjenjat e shpërndara",
+      "{name} nuhsi portokalle nga një pasdite",
+      "Ato biseda mbajnë ende ngrohtësi"
+    ],
     "installing": "{name} po përditësohet në v{version}, prit…",
     "preparing": {
       "named": "{name} po përgatit një shtëpi të re…",
@@ -2624,13 +2624,13 @@
       "readOnlyDesc": "Botët e Urës mund të lexojnë vetëm skedarë, pa shkrim ose ekzekutim komandash",
       "howTo": "Udhëzuesi i konfigurimit",
       "tutorialTitle": "Udhëzuesi i konfigurimit të platformës",
-      "tutorialTgSteps": {
-        "0": "Kërko <code>@BotFather</code> në Telegram dhe hap bisedën",
-        "1": "Dërgo <code>/newbot</code> dhe ndiq udhëzimet për të caktuar emër dhe emër përdoruesi",
-        "2": "BotFather do të përgjigjet me një Token borti (si <code>123456:ABC-DEF...</code>)",
-        "3": "Ngjit Token-in në fushën e hyrjes më lart dhe fike ndërruesin",
-        "4": "Gjej Bot-in tënd në Telegram dhe dërgo një mesazh për ta testuar"
-      },
+      "tutorialTgSteps": [
+        "Kërko <code>@BotFather</code> në Telegram dhe hap bisedën",
+        "Dërgo <code>/newbot</code> dhe ndiq udhëzimet për të vendosur emrin dhe emrin e përdoruesit",
+        "BotFather do të përgjigjet me një Bot Token (si <code>123456:ABC-DEF...</code>)",
+        "Ngjit Token-in në fushën e hyrjes më lart dhe ndez çelësin",
+        "Gjej Bot-in tënd në Telegram dhe dërgo një mesazh për ta testuar"
+      ],
       "ownerSelect": "Cila llogari je ti",
       "ownerWarning": "Kujdes: Llogaria e zgjedhur do të ketë qasje në kompjuterin tënd, kujtimin dhe informacion privat. Sigurohu që llogaria i përket ty.",
       "ownerNone": "Dërgo së pari një mesazh për të zgjedhur",
@@ -2639,26 +2639,26 @@
       "ownerConfirmText": "Pronari ka qasje të plotë si Agjent, përfshirë kujtimin, mjetet dhe personalitetin. Sigurohu që kjo është llogaria jote.",
       "ownerConfirmCancel": "Anulo",
       "ownerConfirmSave": "Konfirmo",
-      "tutorialFsSteps": {
-        "0": "Shko te <code>open.feishu.cn</code>, identifikohu dhe hap Konsolen e Zhvilluesit",
-        "1": "Kliko \"Krijo Aplikacion të Përshtatur Ndërmarrjeje\", plotëso emrin dhe përshkrimin e aplikacionit",
-        "2": "Në faqen \"Kredencialet & Info Bazë\", kopjo <code>App ID</code> dhe <code>App Secret</code>",
-        "3": "Gjej \"Shto Aftësi Aplikacioni\" në menunë majtas, shto aftësinë \"Bot\" dhe jepji një emër",
-        "4": "Shko te \"Lejet\", kërko dhe aktivizo <code>im:message</code> (dërgo dhe merr mesazhe)",
-        "5": "Shko te \"Ngjarje & Callbacks\" → \"Konfigurimi i Ngjarjeve\", ndryshoje në \"Merr ngjarje përmes lidhjes së gjatë\"",
-        "6": "Kliko \"Shto Ngjarje\", shto <code>im.message.receive_v1</code> (merr mesazhe)",
-        "7": "E rëndësishme: shko te \"Menaxhimi i Versioneve\", krijo dhe publiko së pari një version (konfigurimi i lidhjes së gjatë kërkon një aplikacion të publikuar)",
-        "8": "Ngjit App ID dhe App Secret në fushat e hyrjes më lart dhe fike ndërruesin"
-      },
-      "tutorialDtSteps": {
-        "0": "Shko te <code>open.dingtalk.com</code> dhe hap Konsolen e Zhvilluesit",
-        "1": "Kopjo <code>Corp ID</code> të ndërmarrjes nga informacioni i organizatës",
-        "2": "Krijo një aplikacion të brendshëm ndërmarrjeje, pastaj kopjo <code>Client ID/AppKey</code> dhe <code>Client Secret/AppSecret</code> nga kredencialet e aplikacionit",
-        "3": "Shto aftësinë e robotit të aplikacionit dhe kopjo <code>Robot Code</code> nga detajet e robotit",
-        "4": "Sigurohu që aplikacioni ka lejet e mesazheve të robotit që i duhen dhe është publikuar në shtrirjen e synuar të ndërmarrjes",
-        "5": "Mbaje URL-në bazë API si <code>https://api.dingtalk.com/v1.0</code> nëse nuk përdorësh me qëllim një portë të përputhshme DingTalk",
-        "6": "Ngjit Corp ID, Client ID, Client Secret, Robot Code dhe URL-në bazë API në fushat më lart. Testi i token-it dhe lidhja Stream duhet të suksesshëm të dyja përpara se përgjigjet të dërgohen"
-      },
+      "tutorialFsSteps": [
+        "Shko te <code>open.feishu.cn</code>, hyr dhe hap Konsolen e Zhvilluesit",
+        "Kliko \"Create Enterprise Custom App\", plotëso emrin dhe përshkrimin e aplikacionit",
+        "Në faqen \"Credentials & Basic Info\", kopjo <code>App ID</code> dhe <code>App Secret</code>",
+        "Gjej \"Add App Capabilities\" në menunë e majtë, shto aftësinë \"Bot\" dhe jepini një emër",
+        "Shko te \"Permissions\", kërko dhe aktivizo <code>im:message</code> (dërgo dhe merr mesazhe)",
+        "Shko te \"Events & Callbacks\" → \"Event Configuration\", ndrysho në \"Receive events via long connection\"",
+        "Kliko \"Add Event\", shto <code>im.message.receive_v1</code> (marrje mesazhesh)",
+        "E rëndësishme: shko te \"Version Management\", krijo dhe publiko një version fillimisht (konfigurimi i lidhjes së gjatë kërkon aplikacion të publikuar)",
+        "Ngjit App ID dhe App Secret në fushat më lart dhe ndez çelësin"
+      ],
+      "tutorialDtSteps": [
+        "Shko te <code>open.dingtalk.com</code> dhe hap Konsolen e Zhvilluesit",
+        "Kopjo <code>Corp ID</code> të ndërmarrjes nga informacioni i organizatës",
+        "Krijo një aplikacion të brendshëm ndërmarrjeje, pastaj kopjo <code>Client ID/AppKey</code> dhe <code>Client Secret/AppSecret</code> nga kredencialet e aplikacionit",
+        "Shto aftësinë e robotit të aplikacionit dhe kopjo <code>Robot Code</code> nga detajet e robotit",
+        "Sigurohu që aplikacioni ka lejet e mesazheve të robotit që i duhen dhe është publikuar në shtrirjen e ndërmarrjes synuar",
+        "Mbaje API Base URL si <code>https://api.dingtalk.com/v1.0</code>, veç nëse përdor me dashje një gateway të përputhshëm me DingTalk",
+        "Ngjit Corp ID, Client ID, Client Secret, Robot Code dhe API Base URL në fushat më lart. Testi i token-it dhe lidhja Stream duhet të dyja të suksesshme përpara se përgjigjet të dërgohen"
+      ],
       "whatsappHint": "Po vjen së shpejti"
     },
     "characterCard": {

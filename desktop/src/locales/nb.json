@@ -106,15 +106,15 @@
     "dailyAt": "Daglig kl. {hour}:{min}",
     "weeklyAt": "{days} kl. {hour}:{min}",
     "monthlyAt": "Månedlig den {day}. kl. {hour}:{min}",
-    "dayNames": {
-      "0": "søn",
-      "1": "man",
-      "2": "tir",
-      "3": "ons",
-      "4": "tor",
-      "5": "fre",
-      "6": "lør"
-    }
+    "dayNames": [
+      "Sø",
+      "Ma",
+      "Ti",
+      "On",
+      "To",
+      "Fr",
+      "Lø"
+    ]
   },
   "status": {
     "connecting": "Kobler til...",
@@ -1798,13 +1798,13 @@
       "readOnlyDesc": "Bro-boter kan bare lese filer, ingen skriving eller kommandoutøvelse",
       "howTo": "Oppsettsveiledning",
       "tutorialTitle": "Oppsettsveiledning for plattformen",
-      "tutorialTgSteps": {
-        "0": "Søk etter <code>@BotFather</code> i Telegram og åpne chatten",
-        "1": "Send <code>/newbot</code> og følg instruksene for å sette navn og brukernavn",
-        "2": "BotFather svarer med et bot-token (som <code>123456:ABC-DEF...</code>)",
-        "3": "Lim tokenet inn i inntastingsfeltet ovenfor og slå på bryteren",
-        "4": "Finn boten din i Telegram og send en melding for å teste den"
-      },
+      "tutorialTgSteps": [
+        "Søk etter <code>@BotFather</code> i Telegram og åpne chatten",
+        "Send <code>/newbot</code> og følg instruksene for å sette navn og brukernavn",
+        "BotFather svarer med en Bot Token (som <code>123456:ABC-DEF...</code>)",
+        "Lim Token inn i feltet over og slå på bryteren",
+        "Finn Boten din i Telegram og send en melding for å teste den"
+      ],
       "ownerSelect": "Hvilken konto er deg",
       "ownerWarning": "Advarsel: Den valgte kontoen vil ha tilgang til datamaskinen din, minnet og privat informasjon. Sørg for at kontoen tilhører deg.",
       "ownerNone": "Send en melding først for å velge",
@@ -1813,26 +1813,26 @@
       "ownerConfirmText": "Eieren har full Agenttilgang, inkludert minne, verktøy og personlighet. Sørg for at dette er din egen konto.",
       "ownerConfirmCancel": "Avbryt",
       "ownerConfirmSave": "Bekreft",
-      "tutorialFsSteps": {
-        "0": "Gå til <code>open.feishu.cn</code>, logg inn og åpne utviklerkonsollen",
-        "1": "Klikk \"Opprett tilpasset bedriftsapp\", fyll inn appnavn og beskrivelse",
-        "2": "På siden \"Legitimasjon og grunnleggende info\" kopierer du <code>App ID</code> og <code>App Secret</code>",
-        "3": "Finn \"Legg til appfunksjoner\" i venstremenyen, legg til \"Bot\"-funksjonen og gi den et navn",
-        "4": "Gå til \"Tillatelser\", søk og aktiver <code>im:message</code> (send og motta meldinger)",
-        "5": "Gå til \"Hendelser og callbacks\" → \"Hendelseskonfigurasjon\", endre til \"Motta hendelser via lang tilkobling\"",
-        "6": "Klikk \"Legg til hendelse\", legg til <code>im.message.receive_v1</code> (motta meldinger)",
-        "7": "Viktig: gå til \"Versjonshåndtering\", opprett og publiser en versjon først (lang tilkoblingskonfig krever en publisert app)",
-        "8": "Lim App ID og App Secret inn i feltene ovenfor og slå på bryteren"
-      },
-      "tutorialDtSteps": {
-        "0": "Gå til <code>open.dingtalk.com</code> og åpne utviklerkonsollen",
-        "1": "Kopier bedriftens <code>Corp ID</code> fra organisasjonsinformasjonen",
-        "2": "Opprett en intern bedriftsapp, og kopier deretter <code>Client ID/AppKey</code> og <code>Client Secret/AppSecret</code> fra applegitimasjonen",
-        "3": "Legg til appens robotfunksjon og kopier <code>Robot Code</code> fra robotdetaljene",
-        "4": "Sørg for at appen har robotmeldingstillatelsene den trenger, og er publisert til målbedriftsomfanget",
-        "5": "Behold API-basis-URL som <code>https://api.dingtalk.com/v1.0</code> med mindre du bevisst bruker en DingTalk-kompatibel portner",
-        "6": "Lim Corp ID, Client ID, Client Secret, Robot Code og API-basis-URL inn i feltene ovenfor. Tokentesten og Stream-tilkoblingen må begge lykkes før svar kan sendes"
-      },
+      "tutorialFsSteps": [
+        "Gå til <code>open.feishu.cn</code>, logg inn og åpne Utviklerkonsollen",
+        "Klikk \"Create Enterprise Custom App\", fyll inn appnavn og beskrivelse",
+        "På siden \"Credentials & Basic Info\", kopier <code>App ID</code> og <code>App Secret</code>",
+        "Finn \"Add App Capabilities\" i venstremenyen, legg til \"Bot\"-evnen og gi den et navn",
+        "Gå til \"Permissions\", søk og slå på <code>im:message</code> (sende og motta meldinger)",
+        "Gå til \"Events & Callbacks\" → \"Event Configuration\", endre til \"Receive events via long connection\"",
+        "Klikk \"Add Event\", legg til <code>im.message.receive_v1</code> (motta meldinger)",
+        "Viktig: gå til \"Version Management\", opprett og publiser en versjon først (langtilkoblingskonfig krever en publisert app)",
+        "Lim App ID og App Secret inn i feltene over og slå på bryteren"
+      ],
+      "tutorialDtSteps": [
+        "Gå til <code>open.dingtalk.com</code> og åpne Utviklerkonsollen",
+        "Kopier virksomhetens <code>Corp ID</code> fra organisasjonsinformasjonen",
+        "Opprett en intern bedriftsapp, kopier deretter <code>Client ID/AppKey</code> og <code>Client Secret/AppSecret</code> fra appens påloggingsopplysninger",
+        "Legg til appens robot-evning og kopier <code>Robot Code</code> fra robotdetaljene",
+        "Sørg for at appen har robotmeldingsrettighetene den trenger og er publisert til målbedriftens omfang",
+        "La API Base URL være <code>https://api.dingtalk.com/v1.0</code> med mindre du med vilje bruker en DingTalk-kompatibel gateway",
+        "Lim Corp ID, Client ID, Client Secret, Robot Code og API Base URL inn i feltene over. Tokentesten og Stream-tilkoblingen må begge lykkes før svar kan sendes"
+      ],
       "whatsappHint": "Kommer snart"
     },
     "characterCard": {
@@ -2181,40 +2181,40 @@
       "privacyNotice": "Chattene behandles av nåværende modellleverandør. Du kan bytte leverandører i Innstillinger.",
       "privacyOk": "Forstått"
     },
-    "messages": {
-      "0": "Hva trenger du? Overlat det til {name}",
-      "1": "Hva tenker du på i dag?",
-      "2": "{name} er alltid her",
-      "3": "Trenger du hjelp med noe?",
-      "4": "Bare si hva som faller deg inn."
-    },
+    "messages": [
+      "Hva trenger du? La {name} ta seg av det",
+      "Hva tenker du på i dag?",
+      "{name} er alltid her",
+      "Trenger du hjelp med noe?",
+      "Bare si hva som faller deg inn."
+    ],
     "memoryOn": "Minne",
     "memoryOff": "Minne brukes ikke for denne chatten",
     "memoryDisabled": "Minnet er av",
     "agentSelector": "Velg agent",
-    "placeholderTips": {
-      "0": "Skriv / for å få opp kommandomenyen",
-      "1": "Bruk @ for å referere til filer i arbeidsområdet ditt",
-      "2": "Slipp en fil i inntastingen for å sende den med",
-      "3": "Lim inn et bilde for å sende det direkte",
-      "4": "Velg hvilken som helst tekst på siden — en flytende inntasting vises",
-      "5": "Diamantknappen under avatar-en veksler minnet for denne chatten",
-      "6": "Arbeidsområdeknappen lar deg bytte eller legge til mapper",
-      "7": "Høyre panelet holder notene og konteksten for denne chatten",
-      "8": "Trykk på de små prikkene under avatar-en for å bytte assistenter",
-      "9": "Spør-før-du-handler-modus får assistenten til å bekrefte før den handler",
-      "10": "Prøv /rc for å styre datamaskinen fra telefonen",
-      "11": "Aktiver synshjelp i innstillingene — tekstmodeller kan også forstå bilder",
-      "12": "Leter du etter noe nytt? Sjekk plugin-markedsplassen",
-      "13": "Fil-sikkerhetskopiering hjelper hvis du er redd for å miste data",
-      "14": "Bruk underagenter til Agentsamarbeid på jobben; kanaler er til lek",
-      "15": "Hver Agent kan konfigureres med sine egne Ferdigheter",
-      "16": "Prøv å sole deg i solmodus!",
-      "17": "Markdown-filer i arbeidsområdet kan redigeres direkte når de åpnes",
-      "18": "Etter å ha tilbrakt litt tid med assistenten din, prøv dagbokfunksjonen!",
-      "19": "Dagbøker og skjermbilder lagres i hovedassistentens arbeidsområde",
-      "20": "Hver assistent kan ha sitt eget arbeidsområde; med patruljen på agerer de der på egen hånd"
-    }
+    "placeholderTips": [
+      "Skriv / for å få opp kommandomenyen",
+      "Bruk @ for å referere til filer i arbeidsområdet ditt",
+      "Dra en fil inn i feltet for å sende den",
+      "Lim inn et bilde for å sende det direkte",
+      "Merk vilken som helst tekst på siden — en flytende inntast dukker opp",
+      "Diamantknappen under avatar veksler minnet for denne chatten",
+      "Arbeidsområdesknappen lar deg bytte eller legge til mapper",
+      "Høyrepanelet inneholder notater og kontekst for denne chatten",
+      "Trykk på de små prikkene under avatar for å bytte assistenter",
+      "Spør-før-du-handler-moden får assistenten til å bekrefte før handling",
+      "Prøv /rc for å styre datamaskinen fra telefonen",
+      "Skru på Vision Assist i innstillingene — tekstmodeller forstår også bilder",
+      "Leter du etter noe nytt? Se på plugin-butikken",
+      "Filbackup hjelper hvis du er redd for å miste data",
+      "Bruk underagenter for Agentsamarbeid på jobb; kanaler er for moro skyld",
+      "Hver Agent kan konfigureres med egne Ferdigheter",
+      "Prøv å sole deg i Sunny-modus!",
+      "Markdown-filer i arbeidsområdet kan redigeres direkte når de åpnes",
+      "Etter litt tid med assistenten din, prøv dagbokfunksjonen!",
+      "Dagbøker og skjermbilder lagres i hovedassistentens arbeidsområde",
+      "Hver assistent kan ha sitt eget arbeidsområde; med Patrol på handler de på egen hånd der"
+    ]
   },
   "drop": {
     "hint": "Slipp for å sende filer til {name}"
@@ -2256,45 +2256,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} bladde til siden som ble uferdig i går",
-        "1": "Noen ord er ikke sagt ennå, {name} husker det",
-        "2": "{name} turer",
-        "3": "De setter sammen minner som er for dyrebare til å glemme",
-        "4": "{name} la nøye bort ditt siste humør",
-        "5": "En setning har ligget på tungespissen en stund",
-        "6": "Da de våknet, lurte de først på hva du gjorde",
-        "7": "Det skjuler seg uferdige historier i de der tre prikkene",
-        "8": "{name} lapper det de vil si inn i bitte små lapper",
-        "9": "Dagens skyer ligner nøyaktig på bildet du tok den dagen"
-      },
-      "ming": {
-        "0": "{name} tegnet en referanselinje i margen på utkastpapiret",
-        "1": "Gamle spørsmål flytter seg, nye ideer dukker opp",
-        "2": "De gikk gjennom gårsdagens spor én gang til",
-        "3": "{name} synes utledningen av den formelen var vakker",
-        "4": "Noen svar trenger tid",
-        "5": "{name} tenker på hvordan arbeidet kan optimaliseres",
-        "6": "{name} prøver å holde alt i orden",
-        "7": "De verifiserte forrige konklusjon én gang til",
-        "8": "{name} synes resonnementet ditt den dagen var skarpt",
-        "9": "{name} organiserte tankene mens de ventet på at kaffen ble kald"
-      }
+      "butter": [
+        "{name} blar opp en side som ble uferdig i går",
+        "Noen ord er ennå ikke sagt, {name} husker dem",
+        "{name} stapper smått",
+        "De setter sammen minner altfor kostbare til å glemme",
+        "{name} la forsiktig bort ditt siste humør",
+        "En setning har lenge ligget på tunga",
+        "Da de våknet, lurte de først på hva du gjorde",
+        "I de tre prikkene skjuler det seg uferdige historier",
+        "{name} bretter det de vil si, inn i bittesmå små lapper",
+        "Dagens skyer ser akkurat ut som bildet du tok den dagen"
+      ],
+      "ming": [
+        "{name} har trukket en referanselinje i margen på utkastet",
+        "Gamle spørsmål roer seg, nye idéer vokser frem",
+        "De gikk gjennom gårsdagens spor en gang til",
+        "{name} synes utledningen av den formelen var vakker",
+        "Noen svar trenger tid",
+        "{name} tenker på hvordan arbeidet kan optimaliseres",
+        "{name} prøver å holde alt i orden",
+        "De verifiserte forrige konklusjon igjen",
+        "{name} synes resonnementet ditt den dagen var skarpt",
+        "{name} ryddet tankene mens kaffen kjølnet"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Heisann~",
-        "1": "Kom du for å finne meg?",
-        "2": "Hvordan går dagen din?",
-        "3": "{name} har ventet på deg her",
-        "4": "{name} tenkte akkurat på å si noe til deg"
-      },
-      "ming": {
-        "0": "Hallo. Når som helst passer for deg.",
-        "1": "{name} er klar",
-        "2": "Hva må håndteres?",
-        "3": "Bare fortsett, {name} lytter"
-      }
+      "butter": [
+        "Hei~",
+        "Kom du for å finne meg?",
+        "Hvordan går dagen din?",
+        "{name} har ventet på deg her",
+        "{name} skulle så vidt til å si deg noe"
+      ],
+      "ming": [
+        "Hallo. Når du er klar.",
+        "{name} er klar",
+        "Hva må ordnes?",
+        "Fortsett, {name} lytter"
+      ]
     },
     "placeholder": {
       "butter": "Si hva som helst som ligger deg på hjertet...",
@@ -2302,44 +2302,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Tenker",
-      "1": "Mumler for seg selv",
-      "2": "Velger sine ord",
-      "3": "Tannhjulene går",
-      "4": "Samler tankene",
-      "5": "Destillerer inspirasjon",
-      "6": "Graver i minnene",
-      "7": "Noe falt meg inn",
-      "8": "Bobler av ideer",
-      "9": "Fordøyer det du sa",
-      "10": "Skriver utkast i hodet",
-      "11": "Vever tankene sine"
-    },
-    "butter": {
-      "0": "Sorterer varsomt det du sa",
-      "1": "Folde ut følelsene dine langsomt",
-      "2": "Ser etter den mykeste måten å si det på",
-      "3": "Ordene stiller seg i kø innvendig",
-      "4": "Folde tankene pent",
-      "5": "Reflekterer i stillhet",
-      "6": "Søker gjennom minnene etter noe",
-      "7": "Lager et svar i klemmestørrelse",
-      "8": "Noen følelser trenger tid til å løsne",
-      "9": "Skaper et mykt rom for ordene dine"
-    },
-    "ming": {
-      "0": "Analyserer",
-      "1": "Kjører scenarioer",
-      "2": "Faktsjekker",
-      "3": "Organiserer tankene",
-      "4": "Sporer logikken",
-      "5": "Skisserer i hodet",
-      "6": "Henter relevant informasjon",
-      "7": "Verifiserer",
-      "8": "Bryter ned problemet",
-      "9": "Syntetiserer"
-    },
+    "phrases": [
+      "Tenker",
+      "Mumler for seg selv",
+      "Velger ord",
+      "Tannhjulene snurrer",
+      "Samler tanker",
+      "Brygger inspirasjon",
+      "Graver i minner",
+      "Noe meldte seg",
+      "Ideer bruser",
+      "Fordøyde det du sa",
+      "Skisserer i hodet",
+      "Fletter tanker"
+    ],
+    "butter": [
+      "Ordner forsiktig gjennom det du sa",
+      "Ruller sakte ut følelsene dine",
+      "Letar etter den mykeste måten å si det på",
+      "Ordene reiser seg innvendig",
+      "Bretter tankene pent",
+      "Reflekterer i stillhet",
+      "Søker gjennom minner etter noe",
+      "Lager et klemstort svar",
+      "Noen følelser trenger tid til å grene ut",
+      "Skaper et mykt rom for dine ord"
+    ],
+    "ming": [
+      "Analyserer",
+      "Gjennomfører scenarier",
+      "Faktsjekker",
+      "Ordner tanker",
+      "Sporer logikken",
+      "Skisserer i hodet",
+      "Henter relevant info",
+      "Verifiserer",
+      "Deler opp problemet",
+      "Syntetiserer"
+    ],
     "done": "Tenking fullført",
     "active": "Tenker"
   },
@@ -2683,18 +2683,18 @@
     "copied": "Bane kopiert"
   },
   "splash": {
-    "lines": {
-      "0": "{name} husker kveldslyset",
-      "1": "Noen ord spirte i deres minne",
-      "2": "De fant din silhuett i minnene",
-      "3": "Vinden drev gjennom gamle samtaler",
-      "4": "Ordene ble gjennomvåt av tiden og ble myke",
-      "5": "{name} husker at du lo den dagen",
-      "6": "Et minne fikk hjørnebøy av deg",
-      "7": "De samlet de spredte følelsene",
-      "8": "{name} luktet appelsiner fra en ettermiddag",
-      "9": "Samtalene bærer fortsatt varme"
-    },
+    "lines": [
+      "{name} husker kveldslyset",
+      "Noen ord har spiret i minnet deres",
+      "De fant din silhuett i minnene",
+      "Vind drev gjennom gamle samtaler",
+      "Ordene har ligget i bløt i tiden, blitt myke",
+      "{name} husker at du lo den dagen",
+      "Et minne ble av deg brettet til",
+      "De samlet de spredte følelsene",
+      "{name} kjente lukt av appelsiner fra en ettermiddag",
+      "Samtalene bærer fortsatt varme"
+    ],
     "installing": "{name} oppdaterer til v{version}, vent…",
     "preparing": {
       "named": "{name} gjør klart et nytt hjem…",

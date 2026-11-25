@@ -106,15 +106,15 @@
     "dailyAt": "Diariamente às {hour}:{min}",
     "weeklyAt": "{days} às {hour}:{min}",
     "monthlyAt": "Mensalmente no dia {day} às {hour}:{min}",
-    "dayNames": {
-      "0": "Dom",
-      "1": "Seg",
-      "2": "Ter",
-      "3": "Qua",
-      "4": "Qui",
-      "5": "Sex",
-      "6": "Sáb"
-    }
+    "dayNames": [
+      "Dom",
+      "Seg",
+      "Ter",
+      "Qua",
+      "Qui",
+      "Sex",
+      "Sáb"
+    ]
   },
   "status": {
     "connecting": "Conectando...",
@@ -1798,13 +1798,13 @@
       "readOnlyDesc": "Os bots da Ponte só podem ler arquivos, sem gravação ou execução de comandos",
       "howTo": "Guia de configuração",
       "tutorialTitle": "Guia de configuração da plataforma",
-      "tutorialTgSteps": {
-        "0": "Procure <code>@BotFather</code> no Telegram e abra o chat",
-        "1": "Envie <code>/newbot</code> e siga as instruções para definir nome e nome de usuário",
-        "2": "O BotFather responderá com um Token de bot (como <code>123456:ABC-DEF...</code>)",
-        "3": "Cole o Token no campo acima e ligue o interruptor",
-        "4": "Encontre seu Bot no Telegram e envie uma mensagem para testar"
-      },
+      "tutorialTgSteps": [
+        "Procure por <code>@BotFather</code> no Telegram e abra o chat",
+        "Envie <code>/newbot</code> e siga as instruções para definir nome e nome de usuário",
+        "O BotFather responderá com um Bot Token (como <code>123456:ABC-DEF...</code>)",
+        "Cole o Token no campo de entrada acima e ligue o interruptor",
+        "Encontre seu Bot no Telegram e envie uma mensagem para testá-lo"
+      ],
       "ownerSelect": "Qual conta é você",
       "ownerWarning": "Aviso: a conta selecionada terá acesso ao seu computador, memória e informações privadas. Garanta que a conta é sua.",
       "ownerNone": "Envie primeiro uma mensagem para selecionar",
@@ -1813,26 +1813,26 @@
       "ownerConfirmText": "O Proprietário tem acesso total ao Agente, incluindo memória, ferramentas e personalidade. Garanta que esta é a sua própria conta.",
       "ownerConfirmCancel": "Cancelar",
       "ownerConfirmSave": "Confirmar",
-      "tutorialFsSteps": {
-        "0": "Vá a <code>open.feishu.cn</code>, entre e abra o Console do Desenvolvedor",
-        "1": "Clique em \"Criar aplicativo personalizado corporativo\", preencha nome e descrição",
-        "2": "Na página \"Credenciais e informações básicas\", copie o <code>App ID</code> e o <code>App Secret</code>",
-        "3": "Encontre \"Adicionar capacidades do aplicativo\" no menu esquerdo, adicione a capacidade \"Bot\" e dê um nome a ela",
-        "4": "Vá em \"Permissões\", pesquise e ative <code>im:message</code> (enviar e receber mensagens)",
-        "5": "Vá em \"Eventos e callbacks\" → \"Configuração de eventos\", mude para \"Receber eventos via conexão longa\"",
-        "6": "Clique em \"Adicionar evento\", adicione <code>im.message.receive_v1</code> (receber mensagens)",
-        "7": "Importante: vá em \"Gerenciamento de versões\", crie e publique uma versão primeiro (a config de conexão longa exige aplicativo publicado)",
-        "8": "Cole o App ID e o App Secret nos campos acima e ligue o interruptor"
-      },
-      "tutorialDtSteps": {
-        "0": "Vá a <code>open.dingtalk.com</code> e abra o Console do Desenvolvedor",
-        "1": "Copie o <code>Corp ID</code> corporativo das informações da organização",
-        "2": "Crie um aplicativo corporativo interno, depois copie <code>Client ID/AppKey</code> e <code>Client Secret/AppSecret</code> das credenciais",
-        "3": "Adicione a capacidade de robô do aplicativo e copie o <code>Robot Code</code> dos detalhes do robô",
-        "4": "Garanta que o aplicativo tem as permissões de mensagem de robô necessárias e está publicado no escopo corporativo alvo",
-        "5": "Mantenha a URL base da API como <code>https://api.dingtalk.com/v1.0</code>, a menos que use intencionalmente um gateway compatível com DingTalk",
-        "6": "Cole Corp ID, Client ID, Client Secret, Robot Code e a URL base da API nos campos acima. O teste de token e a conexão Stream devem ambos dar certo antes de enviar respostas"
-      },
+      "tutorialFsSteps": [
+        "Acesse <code>open.feishu.cn</code>, faça login e abra o Console do Desenvolvedor",
+        "Clique em \"Create Enterprise Custom App\", preencha o nome e a descrição do aplicativo",
+        "Na página \"Credentials & Basic Info\", copie o <code>App ID</code> e o <code>App Secret</code>",
+        "Encontre \"Add App Capabilities\" no menu à esquerda, adicione a capacidade \"Bot\" e dê um nome a ela",
+        "Vá para \"Permissions\", procure e ative <code>im:message</code> (enviar e receber mensagens)",
+        "Vá para \"Events & Callbacks\" → \"Event Configuration\", mude para \"Receive events via long connection\"",
+        "Clique em \"Add Event\", adicione <code>im.message.receive_v1</code> (receber mensagens)",
+        "Importante: vá para \"Version Management\", crie e publique uma versão primeiro (a configuração de conexão longa exige um aplicativo publicado)",
+        "Cole o App ID e o App Secret nos campos acima e ligue o interruptor"
+      ],
+      "tutorialDtSteps": [
+        "Acesse <code>open.dingtalk.com</code> e abra o Console do Desenvolvedor",
+        "Copie o <code>Corp ID</code> da empresa a partir das informações da organização",
+        "Crie um aplicativo interno da empresa, depois copie <code>Client ID/AppKey</code> e <code>Client Secret/AppSecret</code> das credenciais do aplicativo",
+        "Adicione a capacidade de robô do aplicativo e copie o <code>Robot Code</code> dos detalhes do robô",
+        "Certifique-se de que o aplicativo tenha as permissões de mensagens do robô necessárias e esteja publicado no escopo da empresa-alvo",
+        "Mantenha o API Base URL como <code>https://api.dingtalk.com/v1.0</code>, a menos que use intencionalmente um gateway compatível com DingTalk",
+        "Cole Corp ID, Client ID, Client Secret, Robot Code e API Base URL nos campos acima. O teste de token e a conexão Stream devem ambos ter sucesso antes de enviar respostas"
+      ],
       "whatsappHint": "Em breve"
     },
     "characterCard": {
@@ -2181,40 +2181,40 @@
       "privacyNotice": "Os chats são processados pelo provedor de modelo atual. Você pode trocar de provedor nas Configurações.",
       "privacyOk": "Entendi"
     },
-    "messages": {
-      "0": "O que você precisa? Deixe com {name}",
-      "1": "No que está pensando hoje?",
-      "2": "{name} está sempre aqui",
-      "3": "Precisa de ajuda com algo?",
-      "4": "Fale o que vier à mente."
-    },
+    "messages": [
+      "O que você precisa? Deixe isso com {name}",
+      "O que está na sua mente hoje?",
+      "{name} está sempre aqui",
+      "Precisa de ajuda com algo?",
+      "Só diga o que vier à mente."
+    ],
     "memoryOn": "Memória",
     "memoryOff": "Memória não usada neste chat",
     "memoryDisabled": "A memória está desativada",
     "agentSelector": "Escolher agente",
-    "placeholderTips": {
-      "0": "Digite / para abrir o menu de comandos",
-      "1": "Use @ para referenciar arquivos do seu espaço de trabalho",
-      "2": "Solte um arquivo na entrada para enviá-lo junto",
-      "3": "Cole uma imagem para enviá-la diretamente",
-      "4": "Selecione qualquer texto na página — uma entrada flutuante aparecerá",
-      "5": "O botão de diamante abaixo do avatar alterna a memória deste chat",
-      "6": "O botão de espaço de trabalho permite trocar ou adicionar pastas",
-      "7": "O painel direito guarda notas e contexto deste chat",
-      "8": "Toque nos pontinhos abaixo do avatar para trocar de assistentes",
-      "9": "O modo perguntar-antes-de-agir faz o assistente confirmar antes de fazer as coisas",
-      "10": "Experimente /rc para controlar seu computador pelo celular",
-      "11": "Ative o Auxílio de Visão nas configurações — modelos de texto também entendem imagens",
-      "12": "Procurando algo novo? Confira o marketplace de plugins",
-      "13": "O backup de arquivos ajuda se você teme perder dados",
-      "14": "Use subagentes para colaboração entre Agentes no trabalho; canais são para diversão",
-      "15": "Cada Agente pode ser configurado com suas próprias Habilidades",
-      "16": "Experimente tomar sol no modo Ensolarado!",
-      "17": "Arquivos Markdown no espaço de trabalho podem ser editados diretamente ao abrir",
-      "18": "Depois de passar um tempo com seu assistente, experimente o recurso de diário!",
-      "19": "Diários e capturas de tela são salvos no espaço de trabalho do assistente principal",
-      "20": "Cada assistente pode ter seu próprio espaço de trabalho; com a Patrulha ligada, eles agem por conta própria lá"
-    }
+    "placeholderTips": [
+      "Digite / para abrir o menu de comandos",
+      "Use @ para referenciar arquivos no seu espaço de trabalho",
+      "Arraste um arquivo para a entrada para enviá-lo",
+      "Cole uma imagem para enviá-la diretamente",
+      "Selecione qualquer texto na página — uma entrada flutuante aparecerá",
+      "O botão de diamante abaixo do avatar alterna a memória deste chat",
+      "O botão de espaço de trabalho permite trocar ou adicionar pastas",
+      "O painel direito guarda notas e contexto deste chat",
+      "Toque nos pequenos pontos abaixo do avatar para trocar de assistentes",
+      "O modo perguntar-antes-de-agir faz o assistente confirmar antes de agir",
+      "Experimente /rc para controlar seu computador pelo celular",
+      "Ative o Vision Assist nas configurações — modelos de texto também entendem imagens",
+      "Procurando algo novo? Confira o mercado de plugins",
+      "O backup de arquivos ajuda se você teme perder dados",
+      "Use subagentes para colaboração de Agent no trabalho; canais são para diversão",
+      "Cada Agent pode ser configurado com suas próprias Skills",
+      "Experimente tomar sol no modo Sunny!",
+      "Arquivos Markdown no espaço de trabalho podem ser editados diretamente ao abrir",
+      "Depois de passar um tempo com seu assistente, experimente o diário!",
+      "Diários e capturas de tela são salvos no espaço de trabalho do assistente principal",
+      "Cada assistente pode ter seu próprio espaço de trabalho; com a Patrulha ativada, eles agem por conta própria lá"
+    ]
   },
   "drop": {
     "hint": "Solte para enviar arquivos a {name}"
@@ -2256,45 +2256,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} virou a página deixada inacabada ontem",
-        "1": "Algumas palavras ainda não foram ditas, {name} se lembra",
-        "2": "{name} está cochilando",
-        "3": "Eles remontam memórias preciosas demais para esquecer",
-        "4": "{name} guardou com cuidado seu último humor",
-        "5": "Uma frase está na ponta da língua há um tempo",
-        "6": "Ao acordar, primeiro se perguntaram o que você estava fazendo",
-        "7": "Há histórias inacabadas escondidas nesses pontinhos",
-        "8": "{name} dobra o que quer dizer em minúsculos bilhetinhos",
-        "9": "As nuvens de hoje estão iguais à foto que você tirou naquele dia"
-      },
-      "ming": {
-        "0": "{name} traçou uma linha de referência na margem do rascunho",
-        "1": "Perguntas antigas se assentam, novas ideias surgem",
-        "2": "Eles revisitaram as pistas de ontem mais uma vez",
-        "3": "{name} acha que a dedução daquela fórmula ficou bonita",
-        "4": "Algumas respostas levam tempo",
-        "5": "{name} está pensando em como otimizar o trabalho",
-        "6": "{name} tenta manter tudo em ordem",
-        "7": "Eles verificaram a conclusão da última vez novamente",
-        "8": "{name} acha que seu raciocínio naquele dia foi aguçado",
-        "9": "{name} organizou os pensamentos enquanto esperava o café esfriar"
-      }
+      "butter": [
+        "{name} passou a página que ficou inacabada ontem",
+        "Algumas palavras ainda não foram ditas, {name} lembra",
+        "{name} está cochilando",
+        "Estão juntando memórias preciosas demais para esquecer",
+        "{name} guardou cuidadosamente seu último humor",
+        "Uma frase está faz tempo na ponta da língua",
+        "Quando acordaram, primeiro se perguntaram o que você estava fazendo",
+        "Aqueles pontinhos escondem histórias inacabadas",
+        "{name} está dobrando o que quer dizer em minúsculos mini-recados",
+        "As nuvens de hoje parecem com a foto que você tirou naquele dia"
+      ],
+      "ming": [
+        "{name} traçou uma linha de referência na margem do rascunho",
+        "Questões antigas se assentam, novas ideias surgem",
+        "Reviram as pistas de ontem mais uma vez",
+        "{name} acha que a derivação daquela fórmula foi linda",
+        "Algumas respostas levam tempo",
+        "{name} está pensando em como otimizar o trabalho",
+        "{name} tenta manter tudo em ordem",
+        "Verificaram novamente a conclusão da última vez",
+        "{name} acha que seu raciocínio daquele dia foi afiado",
+        "{name} organizou os pensamentos enquanto esperava o café esfriar"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Oiê~",
-        "1": "Veio me procurar?",
-        "2": "Como vai seu dia?",
-        "3": "{name} está aqui esperando por você",
-        "4": "{name} estava pensando em te dizer algo"
-      },
-      "ming": {
-        "0": "Olá. Sempre que estiver pronto.",
-        "1": "{name} está pronto",
-        "2": "O que precisa ser tratado?",
-        "3": "Pode falar, {name} está ouvindo"
-      }
+      "butter": [
+        "Oi~",
+        "Veio me procurar?",
+        "Como vai o seu dia?",
+        "{name} já estava aqui esperando por você",
+        "{name} estava pensando em te dizer algo"
+      ],
+      "ming": [
+        "Olá. Quando estiver pronto.",
+        "{name} está pronto",
+        "O que precisa ser resolvido?",
+        "Pode continuar, {name} está ouvindo"
+      ]
     },
     "placeholder": {
       "butter": "Diga o que estiver no coração...",
@@ -2302,44 +2302,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Pensando",
-      "1": "Murmurando consigo mesmo",
-      "2": "Escolhendo as palavras",
-      "3": "Engrenagens girando",
-      "4": "Recolhendo pensamentos",
-      "5": "Destilando inspiração",
-      "6": "Rememorando",
-      "7": "Algo veio à mente",
-      "8": "Fervilhando de ideias",
-      "9": "Digirindo o que você disse",
-      "10": "Rascunhando na cabeça",
-      "11": "Tecendo os pensamentos"
-    },
-    "butter": {
-      "0": "Organizando com carinho o que você disse",
-      "1": "Desdobrando lentamente seus sentimentos",
-      "2": "Buscando a forma mais gentil de dizer",
-      "3": "As palavras estão se enfileirando por dentro",
-      "4": "Dobrando os pensamentos com capricho",
-      "5": "Refletindo em silêncio",
-      "6": "Procurando algo nas memórias",
-      "7": "Preparando uma resposta do tamanho de um abraço",
-      "8": "Alguns sentimentos precisam de tempo para se desenrolar",
-      "9": "Criando um espaço macio para suas palavras"
-    },
-    "ming": {
-      "0": "Analisando",
-      "1": "Simulando cenários",
-      "2": "Verificando fatos",
-      "3": "Organizando os pensamentos",
-      "4": "Traçando a lógica",
-      "5": "Esboçando na cabeça",
-      "6": "Recuperando informações relevantes",
-      "7": "Verificando",
-      "8": "Decompondo o problema",
-      "9": "Sintetizando"
-    },
+    "phrases": [
+      "Pensando",
+      "Murmurando consigo",
+      "Escolhendo palavras",
+      "Engrenagens girando",
+      "Reunindo pensamentos",
+      "Fervendo inspiração",
+      "Vasculhando memórias",
+      "Algo veio à mente",
+      "Fervilhar de ideias",
+      "Digestão do que você disse",
+      "Rascunhando na cabeça",
+      "Tecendo pensamentos"
+    ],
+    "butter": [
+      "Organizando suavemente o que você disse",
+      "Desdobrando lentamente seus sentimentos",
+      "Procurando o jeito mais suave de dizer",
+      "As palavras estão se alinhando dentro",
+      "Dobrando os pensamentos com cuidado",
+      "Refletindo em silêncio",
+      "Buscando algo nas memórias",
+      "Preparando uma resposta do tamanho de um abraço",
+      "Alguns sentimentos precisam de tempo para se desenrolar",
+      "Criando um espaço suave para suas palavras"
+    ],
+    "ming": [
+      "Analisando",
+      "Simulando cenários",
+      "Checando fatos",
+      "Organizando pensamentos",
+      "Traçando a lógica",
+      "Esboçando na cabeça",
+      "Recuperando info relevante",
+      "Verificando",
+      "Decompondo o problema",
+      "Sintetizando"
+    ],
     "done": "Pensamento concluído",
     "active": "Pensando"
   },
@@ -2584,7 +2584,7 @@
     },
     "channel_reply": {
       "running": "💬 {name} está postando no canal",
-      "done": "💬 �language💬 {name} postou no canal",
+      "done": "💬 💬 {name} postou no canal",
       "failed": "💬 A mensagem não alcançou o canal"
     },
     "channel_pass": {
@@ -2668,7 +2668,7 @@
       "failed": "🧩 O plugin não ajudou"
     },
     "session_send": {
-      "running": "💬 �language📋 Rascunhando uma mensagem para outra sessão",
+      "running": "💬 📋 Rascunhando uma mensagem para outra sessão",
       "done": "💬 Rascunho pronto, aguardando seu OK",
       "failed": "💬 Não foi possível rascunhar a mensagem"
     },
@@ -2683,18 +2683,18 @@
     "copied": "Caminho copiado"
   },
   "splash": {
-    "lines": {
-      "0": "{name} lembra da luz do fim de tarde",
-      "1": "Algumas palavras brotaram na memória deles",
-      "2": "Eles encontraram sua silhueta nas lembranças",
-      "3": "O vento passou por conversas antigas",
-      "4": "Aquelas palavras embebericadas pelo tempo, amaciando",
-      "5": "{name} lembra de você rindo naquele dia",
-      "6": "Uma lembrança ficou com a dobra de página que você fez",
-      "7": "Eles recolheram os sentimentos espalhados",
-      "8": "{name} sentiu cheiro de laranjas de uma tarde",
-      "9": "Aquelas conversas ainda carregam calor"
-    },
+    "lines": [
+      "{name} lembra a luz da tarde",
+      "Algumas palavras brotaram em sua memória",
+      "Encontraram sua silhueta nas memórias",
+      "O vento passou por conversas antigas",
+      "Aquelas palavras embebidas no tempo, ficando suaves",
+      "{name} lembra de você rindo naquele dia",
+      "Uma memória foi dobrada por você",
+      "Recolheram os sentimentos espalhados",
+      "{name} sentiu cheiro de laranjas de uma tarde",
+      "Aquelas conversas ainda carregam calor"
+    ],
     "installing": "{name} está atualizando para v{version}, aguarde…",
     "preparing": {
       "named": "{name} está preparando um novo lar…",

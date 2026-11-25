@@ -236,15 +236,15 @@
     "dailyAt": "Go laethúil ag {hour}:{min}",
     "weeklyAt": "{days} ag {hour}:{min}",
     "monthlyAt": "Go míosúil ar an {day} ag {hour}:{min}",
-    "dayNames": {
-      "0": "Domh",
-      "1": "Luan",
-      "2": "Máirt",
-      "3": "Céad",
-      "4": "Déar",
-      "5": "Aoin",
-      "6": "Sath"
-    }
+    "dayNames": [
+      "Dó",
+      "Lá",
+      "Má",
+      "Cé",
+      "Dé",
+      "Ao",
+      "Sa"
+    ]
   },
   "status": {
     "connecting": "Ag ceangal...",
@@ -1928,13 +1928,13 @@
       "readOnlyDesc": "Ní féidir le botanna Droichead ach comhaid a léamh, gan scríobh ná forghníomhú orduithe",
       "howTo": "Treoir Socrúcháin",
       "tutorialTitle": "Treoir Socrúcháin Ardáin",
-      "tutorialTgSteps": {
-        "0": "Cuardaigh <code>@BotFather</code> i Telegram agus oscail an comhrá",
-        "1": "Seol <code>/newbot</code> agus lean na leidí chun ainm agus ainm úsáideora a shocrú",
-        "2": "Freagfaidh BotFather le Comhartha Bota (cosúil le <code>123456:ABC-DEF...</code>)",
-        "3": "Greamaigh an Comhartha isteach sa réimse ionchuir thuas agus cas ar an lasca",
-        "4": "Aimsigh do Bhot i Telegram agus seol teachtaireacht chun tástáil"
-      },
+      "tutorialTgSteps": [
+        "Cuardaigh <code>@BotFather</code> sa Telegram agus oscail an comhrá",
+        "Seol <code>/newbot</code> agus lean na tuispíonta chun ainm agus ainm úsáideora a shocrú",
+        "Freagróidh BotFather le Bot Token (cosúil le <code>123456:ABC-DEF...</code>)",
+        "Greamaigh an Token sa réimse ionchuir thuas agus múigh an lascair",
+        "Aimsigh do Bot sa Telegram agus seol teachtaireacht chun é a thástáil"
+      ],
       "ownerSelect": "Cén cuntas is tú é",
       "ownerWarning": "Rabhadh: Beidh rochtain iomlán ag an gcuntas roghnaithe ar do ríomhaire, cuimhne, agus eolas príobháideach. Cinntigh go bhfuil an cuntas agatsa.",
       "ownerNone": "Seol teachtaireacht ar dtús chun roghnú",
@@ -1943,26 +1943,26 @@
       "ownerConfirmText": "Tá rochtain iomlán Agente ag an Úinéir, lena n-áirítear cuimhne, uirlisí agus pearsantacht. Cinntigh gur cuntas é féin atá ann.",
       "ownerConfirmCancel": "Cealaigh",
       "ownerConfirmSave": "Deimhnigh",
-      "tutorialFsSteps": {
-        "0": "Téigh go <code>open.feishu.cn</code>, logáil isteach agus oscail an Chonsól Forbartha",
-        "1": "Cliceáil \"Cruthaigh Aip Saincheaptha Fiontraíochta\", líon isteach ainm agus cur síos na haip",
-        "2": "Ar an leathanach \"Dintíreacha & Bun-eolas\", cóipeáil an <code>App ID</code> agus <code>App Secret</code>",
-        "3": "Aimsigh \"Cuir Cumais Aip Leis\" sa roghchlár clé, cuir cumas \"Bota\" leis agus tabhair ainm dó",
-        "4": "Téigh go \"Ceadanna\", cuardaigh agus cumasaigh <code>im:message</code> (seol agus faigh teachtaireachtaí)",
-        "5": "Téigh go \"Imeachtaí & Aisghlaonna\" → \"Cumrú Imeachtaí\", athraigh go \"Faigh imeachtaí trí nasc fada\"",
-        "6": "Cliceáil \"Cuir Imeacht Leis\", cuir <code>im.message.receive_v1</code> leis (faigh teachtaireachtaí)",
-        "7": "Tábhachtach: Téigh go \"Bainistíocht Leagan\", cruthaigh agus foilsigh leagan ar dtús (éilíonn cumrú naisc fada aip foilsithe)",
-        "8": "Greamaigh an App ID agus App Secret sna réimsí ionchuir thuas agus cas ar an lasca"
-      },
-      "tutorialDtSteps": {
-        "0": "Téigh go <code>open.dingtalk.com</code> agus oscail an Chonsól Forbartha",
-        "1": "Cóipeáil <code>Corp ID</code> na fiontraíochta ón bhfaisnéis eagraíochta",
-        "2": "Cruthaigh aip fiontraíochta inmheánach, ansin cóipeáil <code>Client ID/AppKey</code> agus <code>Client Secret/AppSecret</code> ó dhintíreacha na haip",
-        "3": "Cuir cumas róbat na haip leis agus cóipeáil an <code>Cód Róbat</code> ó na sonraí róbat",
-        "4": "Cinntigh go bhfuil na ceadanna teachtaireachta róbat ag an aip agus go bhfuil sí foilsithe don fhoinse fiontraíochta",
-        "5": "Fág URL Bonn API mar <code>https://api.dingtalk.com/v1.0</code> mura n-úsáideann tú geoiteach geata comhoiriúnach DingTalk",
-        "6": "Greamaigh Corp ID, Client ID, Client Secret, Cód Róbat, agus URL Bonn API sna réimsí thuas. Ní mór tástáil an chomhartha agus nasc Srutha araon a éirí roimh fhreagraí"
-      },
+      "tutorialFsSteps": [
+        "Téigh go dtí <code>open.feishu.cn</code>, logáil isteach agus oscail Réimír an Fhorbróra",
+        "Cliceáil \"Create Enterprise Custom App\", líon isteach ainm agus cur síos an app",
+        "Ar an leathanach \"Credentials & Basic Info\", cóipeáil <code>App ID</code> agus <code>App Secret</code>",
+        "Aimsigh \"Add App Capabilities\" sa roghchlár ar chlé, cuir cumas \"Bot\" leis agus tabhair ainm dó",
+        "Téigh go \"Permissions\", cuardaigh agus cumasaigh <code>im:message</code> (teachtaireachtaí a sheoladh agus a fháil)",
+        "Téigh go \"Events & Callbacks\" → \"Event Configuration\", athraigh go \"Receive events via long connection\"",
+        "Cliceáil \"Add Event\", cuir <code>im.message.receive_v1</code> leis (teachtaireachtaí a fháil)",
+        "Tábhachtach: téigh go \"Version Management\", cruthaigh agus foilsigh leagan ar dtús (éilíonn cumraíocht an nasc fhada app foilsithe)",
+        "Greamaigh App ID agus App Secret sna réimsí thuas agus múigh an lascair"
+      ],
+      "tutorialDtSteps": [
+        "Téigh go dtí <code>open.dingtalk.com</code> agus oscail Réimír an Fhorbróra",
+        "Cóipeáil <code>Corp ID</code> na fiontraíochta ó fhaisnéis na heagraíochta",
+        "Cruthaigh app inmheánach fiontraithe, ansin cóipeáil <code>Client ID/AppKey</code> agus <code>Client Secret/AppSecret</code> ó fháilte creidiúnaithe an app",
+        "Cuir cumas róbó an app leis agus cóipeáil <code>Robot Code</code> ó mhionsonraí an róbó",
+        "Cinntigh go bhfuil na ceadanna teachtaireachta róbó is gá ag an app agus go bhfuil sé foilsithe sa raon fiontraithe ceannrita",
+        "Fág API Base URL mar <code>https://api.dingtalk.com/v1.0</code> mura mbain tú úsáid go sainráith as gateway comhoiriúnach le DingTalk",
+        "Greamaigh Corp ID, Client ID, Client Secret, Robot Code agus API Base URL sna réimsí thuas. Ní mór don tástáil tóicín agus don nasc Stream araon a bheith rathúil sula féidir freagraí a sheoladh"
+      ],
       "whatsappHint": "Ag teacht go luath"
     },
     "characterCard": {
@@ -2181,40 +2181,40 @@
       "privacyNotice": "Déantar na comhráite a phróiseáil ag an soláthraí múnla reatha. Is féidir leat na soláthraithe a athrú sna Ciláirimh.",
       "privacyOk": "Tuigim"
     },
-    "messages": {
-      "0": "Cad a theastaíonn uait? Fág ag {name} é",
-      "1": "Cad atá i do cheann inniu?",
-      "2": "Tá {name} i gcónaí anseo",
-      "3": "An bhfuil cúnta ar bith ag teastáil?",
-      "4": "Ná habair ach aon rud a thiocfaidh i d'aigne."
-    },
+    "messages": [
+      "Cad is gá duit? Fág é sin le {name}",
+      "Cad atá i do chroí inniu?",
+      "Tá {name} i gcónaí anseo",
+      "An bhfuil cúnamh de dhíth ort le rud éigin?",
+      "Ná habair ach mar a thiocfaidh sé i do chloigeann."
+    ],
     "memoryOn": "Cuimhne",
     "memoryOff": "Ní úsáidte cuimhne don chomhrá seo",
     "memoryDisabled": "Tá cuimhne as",
     "agentSelector": "Roghnaigh gníomhaire",
-    "placeholderTips": {
-      "0": "Scríobh / chun an bhia orduithe a thógáil",
-      "1": "Úsáid @ chun comhaid i do spás oibre a thagair",
-      "2": "Leag comhad síos san ionchur chun é a sheoladh",
-      "3": "Greamaigh íomhá chun é a sheoladh go díreach",
-      "4": "Roghnaigh aon téacs ar an leathanach — taispeánfar ionchur snámhach",
-      "5": "Lascaíonn an cnaipe diamant faoin avatar an cuimhne don chomhrá seo",
-      "6": "Ligeann an cnaipe spáis oibre duit fillteáin a athrú nó a chur leis",
-      "7": "Coinníonn an painel deise nótaí agus comhthéacs don chomhrá seo",
-      "8": "Tapáil na poncanna beaga faoin avatar chun cúntóirí a athrú",
-      "9": "Déanann mód iarraidh-sula-ngníomhaíonn go gceadóidh an cúntóir sula ngníomhaíonn sé",
-      "10": "Bain triail as /rc chun do ríomhaire a rialú ó do fón",
-      "11": "Cumasaigh Cúntóir na Radhairc sna socruithe — is féidir le múnlaí téacs íomhánna a thuiscint freisin",
-      "12": "Ag lorg rud nua? Féach ar mhargadh na bprogramtilí",
-      "13": "Cuidíonn cúltaca comhad má tá imní ort faoi thacair a chailliúint",
-      "14": "Úsáid fo-ghníomhairí chun comhoibriú Gníomhaire sa obair; na canálacha atá do shúgar",
-      "15": "Is féidir gach Agente a chumrú lena Scileanna féin",
-      "16": "Bain triail as gréasú i mód Grianmhar!",
-      "17": "Is féidir comhaid Markdown sa spás oibre a bheith in eagar nuair a osclaítear iad",
-      "18": "Tar éis tamaill a chaitheamh le do chúntóir, bain triail as gné an dialainn!",
-      "19": "Sábháiltear dialanna agus seatanna scáileáin i spás oibre an phríomh-chúntóra",
-      "20": "Is féidir le gach cúntóir a spás oibre féin a bheith; le Patról ar, beidh siad ag gníomhú ina dtreo féin ann"
-    }
+    "placeholderTips": [
+      "Clóscríobh / chun an roghchlár orduithe a oscailt",
+      "Bain úsáid as @ chun tagairt a dhéanamh do chomhaid i do spás oibre",
+      "Tarraing comhad isteach san ionchur chun é a sheoladh",
+      "Greamaigh íomhá chun í a sheoladh go díreach",
+      "Roghnaigh aon téacs ar an leathanach — tionscnóidh ionchur ag snámh",
+      "Socraíonn an cnaipe diamant faoin avatar cuimhne an chomhrá seo",
+      "Ligeann cnaipe an spáis oibre duit fillteáin a athrú nó a chur leis",
+      "Coimeádann an painéal ar dheis nótaí agus comhthéacs don chomhrá seo",
+      "Tapáil na poncanna beaga faoin avatar chun cúntóirí a athrú",
+      "Déanann an mód fiafraigh-roimh-ghníomhú an cúntóir a dhaingniú sula ngníomhaíonn sé",
+      "Bain triail as /rc chun do ríomhaire a rialú ó do ghuthán",
+      "Cumasaigh Vision Assist socruithe — tuigeann samhlí téacs íomhánna freisin",
+      "Ag lorg rud nua? Féach ar margadh na n-ionsuiteoirí",
+      "Cuidíonn cúltaca na gcomhad má tá imní ort faoi chailliúint sonraí",
+      "Bain úsáid as fo-ghníomhairí chun comhoibriú Agent a dhéanamh ag an obair; is le súgradh na cainéil",
+      "Is féidir gach Agent a chumrú le a Scileanna féin",
+      "Bain triail as gloíne greine sa mód Sunny!",
+      "Is féidir comhaid Markdown sa spás oibre a chur in eagar go díreach nuair a osclaítear iad",
+      "Tar éis tamaill le do chúntóir, bain triail as an diúrmheabhair!",
+      "Sábháiltear diúrmheabhair agus scáileáin i spás oibre an phríomhchúntóra",
+      "Is féidir spás oibre ar leith a bheith ag gach cúntóir; le Patrol ar, feidhmíonn siad leo féin ansin"
+    ]
   },
   "drop": {
     "hint": "Leag síos chun comhaid a sheoladh chuig {name}"
@@ -2256,45 +2256,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "Chas {name} go leathanach a fhágadh neamhchríochnaithe inné",
-        "1": "Tá roinnt focal nár abhair fós, cuimhníonn {name} ar",
-        "2": "Tá {name} ag codladh",
-        "3": "Tá siad ag glaoch le chéile cuimhní ró-luachmhara le dearmad",
-        "4": "Chuir {name} do mhothúchán deireannach ar ais go cúramach",
-        "5": "Tá abairt ar an teanga ar feadh tamaill",
-        "6": "Nuair a dhúisigh siad, bhí siad ar dtús ag fiosrú cad a bhí tú ag déanamh",
-        "7": "Tá scéalta neamhchríochnaithe i bhfolach sna poncanna sin",
-        "8": "Tá {name} á fhilleadh ar na rudaí a bhí siad ag iarraidh a rá i nótaí beaga beaga",
-        "9": "Tá na scamaill inniu cosúil leis an ngrianghraf a thóg tú an lá sin"
-      },
-      "ming": {
-        "0": "Tharraing {name} líne tagartha i bhfairsing na páipéir dhréachtú",
-        "1": "Tá na ceisteanna ársa á socrú, tá smaointe nua ag teacht",
-        "2": "Rinne siad athbhreithniú ar na clocha rachmaise inné uair amháin eile",
-        "3": "Síleann {name} go bhfuil an t-athchóiriú den fhoirmle sin go hálainn",
-        "4": "Tá roinnt freagraí a thógann am",
-        "5": "Tá {name} ag smaoineamh ar conas oibre a bharrfheabhsú",
-        "6": "Tá {name} ag iarradh gach rud a choinneáil in ord",
-        "7": "Fhíorú siad arís an chonclúid ón uair dheireannach",
-        "8": "Síleann {name} go raibh do réasúnaíocht sin an lá gann",
-        "9": "Bhí {name} ag cur a cinn in ord ag fanacht leis an chaifé a fhuarú"
-      }
+      "butter": [
+        "Chuir {name} leathanach a d'fhan críochnaithe inné",
+        "Tá roinnt focal fós le rá, tá {name} i dtuilleamaí a smaoineamh orthu",
+        "Tá {name} ag tabhairt codlata",
+        "Tá siad ag comhlachú cuimhní ró-luachmhara le dearmad a dhéanamh orthu",
+        "Chuir {name} i gcíor do dhraoiacht is déanaí",
+        "Tá agallamh ar bharr do theanga le tamall",
+        "Nuair a mhús siad, chuir siad faoi deara ar dtús cad a bhí tú a dhéanamh",
+        "Tá scéalta neamhcríochnaithe i bhfolach sna poncanna seo",
+        "Tá {name} ag lúbadh na mar a theastóidh sé a rá isteach i nótaí beaga beaga",
+        "Tá na scamaill inniu dreach cosúil leis an ngrianghraf a thógais lá naofa"
+      ],
+      "ming": [
+        "Tá {name} tar éis líne tagartha a tharraingt sa imeall ar dhréachtpháipéar",
+        "Réitíonn seancheisteanna, tagann smaointe nua chun cinn",
+        "D'athbhreathnaigh siad leideanna an inné arís",
+        "Síleann {name} gurbh álainn an fhorainm sin den fhoirmle",
+        "Teastaíonn am ó roinnt freagraí",
+        "Tá {name} ag smaoineamh conas an obair a bharrfheabhsú",
+        "Tá {name} ag iarracht gach rud a choinneáil i gceart",
+        "D'fhíorú siad an tátal is déanaí arís",
+        "Síleann {name} gur géar an réasúnaíocht a rinne tú lá naofa",
+        "Chóirigh {name} na smaointe agus é ag fanacht leis an gcaife a fhuarú"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Há go mbeidh~",
-        "1": "An chuairt ag lorg mé?",
-        "2": "Conas atá do lá ag imeacht?",
-        "3": "Tá {name} anseo ag fanacht leat",
-        "4": "Bhí {name} díreach ag smaoineamh faoi rud a rá leat"
-      },
-      "ming": {
-        "0": "Dia duit. Nuair a bheidh tú réidh.",
-        "1": "Tá {name} réidh",
-        "2": "Cad atá le láimhseáil?",
-        "3": "Lean ort, tá {name} ag éisteacht"
-      }
+      "butter": [
+        "Hei~",
+        "A dtá tú chun mé a aimsiú?",
+        "Cá mar atá do lá?",
+        "Tá {name} anseo ag fanacht leat",
+        "Bhí {name} díreach ag smaoineamh rud a rá leat"
+      ],
+      "ming": [
+        "Dia duit. Nuair a bhíonn tú réidh.",
+        "Tá {name} réidh",
+        "Cad is gá a láimhseáil?",
+        "Lean ar aghaidh, tá {name} ag éisteacht"
+      ]
     },
     "placeholder": {
       "butter": "Abair rud ar bith a bhfuil i do aigne...",
@@ -2302,44 +2302,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Ag smaoineamh",
-      "1": "Ag mormaoil leo féin",
-      "2": "Ag roghna focal",
-      "3": "Tá na ghiartha ag casadh",
-      "4": "Ag baint smaointe le chéile",
-      "5": "Ag fúil na inspioráide",
-      "6": "Ag tochailt tríd cuimhní",
-      "7": "Tháinig rud chun cinn",
-      "8": "Ag boilgeagáil smaointe",
-      "9": "Á dhigeadh an méid a dúirt tú",
-      "10": "Dhréachtadh ina gcinn",
-      "11": "Ag fáinne smaointe"
-    },
-    "butter": {
-      "0": "Ag sórtáil go bog an méid a dúirt tú",
-      "1": "Ag foscadh do mothúcán go mall",
-      "2": "Ag lorg an bealach is boige chun é a rá",
-      "3": "Tá na focal ag eagrú taobh istigh",
-      "4": "Ag filleadh a smaointe go cúramach",
-      "5": "Ag machnamh i gcíúin",
-      "6": "Ag cuardach tríd cuimhní le rud",
-      "7": "Ag cruthú freagra méid póg",
-      "8": "Tá roinnt mothúcán le t-am le dí-bhealh",
-      "9": "Ag déanamh spás bog do fhocal"
-    },
-    "ming": {
-      "0": "Ag anailís",
-      "1": "Ag rith cásanna",
-      "2": "Ag fíorú fachtóirí",
-      "3": "Ag cur smaointe in ord",
-      "4": "Ag rianú na loighce",
-      "5": "Ag bunaithe ina gcinn",
-      "6": "Ag treoshíorú eolas ábhartha",
-      "7": "Ag fíorú",
-      "8": "Ag briseadh síos an fhadhb",
-      "9": "Ag comhtháthú"
-    },
+    "phrases": [
+      "Ag smaoineamh",
+      "Ag mumail aige féin",
+      "Ag roghnú focal",
+      "Snaing ag na giarlanna",
+      "Ag cruinniú smaointe",
+      "Ag bréitheamh inspioráide",
+      "Ag tochailt cuimhní",
+      "Tháinig rud éigin chun cinn",
+      "Buí bhfian na smaointe",
+      "Ag díleá an ar chuir tú",
+      "Ag dréachtú sa chloigeann",
+      "Ag fí smaointe"
+    ],
+    "butter": [
+      "Ag sórtáil go bog tríd an a chuir tú",
+      "Ag oscailt go mall d'fhulaing",
+      "Ag lorg an beag bog chun é a rá",
+      "Tá na focail ag líneáil istigh",
+      "Ag lúbadh na smaointe go cúramach",
+      "Ag machnaimh go ciúin",
+      "Ag cuardach trí chuimhní",
+      "Ag cruthú freagra ar mhéid uchta",
+      "Teastaíonn am ó roinnt mothuchán chun díleá",
+      "Ag cruthú spás bog do do chuid focal"
+    ],
+    "ming": [
+      "Ag anailísiú",
+      "Ag rith cásanna",
+      "Ag fíorú fírinne",
+      "Ag eagrú smaointe",
+      "Ag leanúint na loighce",
+      "Ag dréachtú sa chloigeann",
+      "Ag gnóthachain info ábhartha",
+      "Ag fíorú",
+      "Ag briseadh na fadhbh",
+      "Ag sintéis"
+    ],
     "done": "Smaointeoireacht críochnaithe",
     "active": "Ag smaoineamh"
   },
@@ -2683,18 +2683,18 @@
     "copied": "Cóipeáladh an cosán"
   },
   "splash": {
-    "lines": {
-      "0": "Cuimhníonn {name} ar sholas na tráthnóna",
-      "1": "Phéacgh roinnt focal ina gcuimhne",
-      "2": "Fuarthas do chomhluadrú i gcuimhní",
-      "3": "Shiúil an ghaoth trí chomhráite aosta",
-      "4": "Bhog na focail sin le ham, ag éirí bog",
-      "5": "Cuimhníonn {name} ort ag gáirí an lá sin",
-      "6": "Bhí cuimhne filleadh ina cúl agat",
-      "7": "Bhailigh siad na mothúcháin scaipthe",
-      "8": "Bholgh {name} oráistí ó tráthnóna",
-      "9": "Bíonn na comhráite sin fós te"
-    },
+    "lines": [
+      "Tá {name} i gcuimhne solas na tráthnóna",
+      "Chuirigh roinnt focal a gcuid cuimhní",
+      "Fuair siad do siluet sna cuimhní",
+      "Chuaigh ghaoth trí sheanchomhráite",
+      "Tá na focail sin tumartha san am, ag éirí bog",
+      "Tá {name} i gcuimhne gur gháir tú an lá sin",
+      "Bhí cuimhne lámh-leabharaithe agat",
+      "Bailigh siad na mothúcháin scaipthe",
+      "Bhraith {name} boladh oráistí ó thráthnóna",
+      "Coinnigh na comhráite sin te i gcónaí"
+    ],
     "installing": "Tá {name} á nuashonrú go v{version}, fan le do thoil…",
     "preparing": {
       "named": "Tá {name} ag ullmhú tí nua…",

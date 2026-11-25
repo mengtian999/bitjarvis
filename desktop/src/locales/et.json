@@ -236,15 +236,15 @@
     "dailyAt": "Iga päev {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Iga kuu {day}. päeval kell {hour}:{min}",
-    "dayNames": {
-      "0": "P",
-      "1": "E",
-      "2": "T",
-      "3": "K",
-      "4": "N",
-      "5": "R",
-      "6": "L"
-    }
+    "dayNames": [
+      "P",
+      "E",
+      "T",
+      "K",
+      "N",
+      "R",
+      "L"
+    ]
   },
   "status": {
     "connecting": "Ühendamine...",
@@ -1928,13 +1928,13 @@
       "readOnlyDesc": "Silla botid saavad ainult faile lugeda, ei kirjutada ega käske käivitada",
       "howTo": "Seadistusjuhend",
       "tutorialTitle": "Platvormi seadistusjuhend",
-      "tutorialTgSteps": {
-        "0": "Otsi Telegramis üles <code>@BotFather</code> ja ava vestlus",
-        "1": "Saada <code>/newbot</code> ja järgi juhiseid nime ja kasutajanime määramiseks",
-        "2": "BotFather vastab Boti Tokeniga (nagu <code>123456:ABC-DEF...</code>)",
-        "3": "Kleebi Token ülemisse sisestusvälja ja lülita lülitus sisse",
-        "4": "Leia oma Bot Telegramist ja saada sõnum selle testimiseks"
-      },
+      "tutorialTgSteps": [
+        "Otsi Telegramis üles <code>@BotFather</code> ja ava vestlus",
+        "Saada <code>/newbot</code> ja järgi juhiseid nime ja kasutajanime määramiseks",
+        "BotFather vastab Bot Tokeniga (nagu <code>123456:ABC-DEF...</code>)",
+        "Kleebi Token ülemises sisendvälja ja lülita lülitit sisse",
+        "Leia oma Bot Telegramis ja saada testimiseks sõnum"
+      ],
       "ownerSelect": "Milline konto on sinu oma",
       "ownerWarning": "Hoiatus: valitud konto saab juurdepääsu sinu arvutile, mälule ja isiklikule teabele. Veendu, et konto kuulub sulle.",
       "ownerNone": "Saata esmalt sõnum valimiseks",
@@ -1943,26 +1943,26 @@
       "ownerConfirmText": "Omanikul on täielik Agenti juurdepääs, sealhulgas mälu, tööriistad ja isiksus. Veendu, et see on sinu enda konto.",
       "ownerConfirmCancel": "Tühista",
       "ownerConfirmSave": "Kinnita",
-      "tutorialFsSteps": {
-        "0": "Mine <code>open.feishu.cn</code>, logi sisse ja ava arendajakonsool",
-        "1": "Klõpsa \"Loo ettevõtte kohandatud rakendus\", täida rakenduse nimi ja kirjeldus",
-        "2": "Kopeeri lehelt \"Mandaadid ja põhiteave\" <code>App ID</code> ja <code>App Secret</code>",
-        "3": "Leia vasakust menüüst \"Lisa rakenduse võimekus\", lisa \"Bot\" võimekus ja anna sellele nimi",
-        "4": "Mine \"Lubadesse\", otsi ja luba <code>im:message</code> (sõnumite saatmine ja vastuvõtmine)",
-        "5": "Mine \"Sündmused ja tagasikutsed\" → \"Sündmuste seadistus\", muuda \"Sündmuste vastuvõtmiseks pika ühenduse kaudu\"",
-        "6": "Klõpsa \"Lisa sündmus\", lisa <code>im.message.receive_v1</code> (sõnumite vastuvõtmine)",
-        "7": "Oluline: mine \"Versioonide haldamisse\", loo ja avalda esmalt versioon (pika ühenduse seadistus vajab avaldatud rakendust)",
-        "8": "Kleebi App ID ja App Secret ülemistesse väljadesse ja lülita lülitus sisse"
-      },
-      "tutorialDtSteps": {
-        "0": "Mine <code>open.dingtalk.com</code> ja ava arendajakonsool",
-        "1": "Kopeeri organisatsiooni teabest ettevõtte <code>Corp ID</code>",
-        "2": "Loo sisemine ettevõtterakendus, siis kopeeri rakenduse mandaatidest <code>Client ID/AppKey</code> ja <code>Client Secret/AppSecret</code>",
-        "3": "Lisa rakenduse roboti võimekus ja kopeeri roboti üksikasjadest <code>Roboti kood</code>",
-        "4": "Veendu, et rakendusel on vajalikud robotisõnumite load ja see on avaldatud sihtettevõtte ulatuses",
-        "5": "Jäta API baas-URL <code>https://api.dingtalk.com/v1.0</code>, välja arvatud juhul, kui kasutad teadlikult DingTalkiga ühilduvat väravat",
-        "6": "Kleebi Corp ID, Kliendi ID, Kliendi saladus, Roboti kood ja API baas-URL ülemistesse väljadesse. Enne vastuste saatmist peavad tokeni test ja Stream-ühendus mõlemad õnnestuma"
-      },
+      "tutorialFsSteps": [
+        "Mine aadressile <code>open.feishu.cn</code>, logi sisse ja ava Arendaja konsool",
+        "Klikki \"Loo ettevõtte kohandatud rakendus\", täida rakenduse nimi ja kirjeldus",
+        "Lehelt \"Credentials & Basic Info\" kopeeri <code>App ID</code> ja <code>App Secret</code>",
+        "Leia vasakust menüüst \"Add App Capabilities\", lisa \"Bot\" võimalus ja anna sellele nimi",
+        "Mine \"Permissions\", otsi ja luba <code>im:message</code> (sõnumite saatmine ja vastuvõtmine)",
+        "Mine \"Events & Callbacks\" → \"Event Configuration\", vaheta \"Receive events via long connection\"",
+        "Klikki \"Add Event\", lisa <code>im.message.receive_v1</code> (sõnumite vastuvõtmine)",
+        "Tähtis: mine \"Version Management\", loo ja avalda esiteks versioon (pika ühenduse konfiguratsioon vajab avaldatud rakendust)",
+        "Kleebi App ID ja App Secret ülemistesse sisendväljadeks ja lülita lülitit sisse"
+      ],
+      "tutorialDtSteps": [
+        "Mine aadressile <code>open.dingtalk.com</code> ja ava Arendaja konsool",
+        "Kopeeri ettevõtte <code>Corp ID</code> organisatsiooni infost",
+        "Loo sisemine ettevõtte rakendus, siis kopeeri rakenduse andmetest <code>Client ID/AppKey</code> ja <code>Client Secret/AppSecret</code>",
+        "Lisa rakenduse roboti võimalus ja kopeeri roboti üksikasjadest <code>Robot Code</code>",
+        "Veendu, et rakendusel on vajalikud roboti sõnumite õigused ja et see on avaldatud sihtettevõtte ulatuses",
+        "Jäta API Base URL-iks <code>https://api.dingtalk.com/v1.0</code>, kui sa ei kasuta teadlikult DingTalkiga ühilduvat gateway-i",
+        "Kleebi Corp ID, Client ID, Client Secret, Robot Code ja API Base URL ülemistesse väljadeks. Tokentest ja Stream ühendus peavad mõlemad õnnestuma enne vastuste saatmist"
+      ],
       "whatsappHint": "Tulemas varsti"
     },
     "characterCard": {
@@ -2181,40 +2181,40 @@
       "privacyNotice": "Vestlusi töötleb praegune mudelipakkuja. Pakkuja saab vahetada Seadetes.",
       "privacyOk": "Sain aru"
     },
-    "messages": {
-      "0": "Mida vajad? Jäta {name} hooleks",
-      "1": "Mis täna mõttes?",
-      "2": "{name} on alati siin",
-      "3": "Kas vajad abi millegi juures?",
-      "4": "Ütle lihtsalt, mis meelde tuleb."
-    },
+    "messages": [
+      "Mida sul vaja on? Jäta see {name} hooleks",
+      "Mis sul täna meeles?",
+      "{name} on alati siin",
+      "Kas abiks olla?",
+      "Ütle lihtsalt, mis pähe tuleb."
+    ],
     "memoryOn": "Mälu",
     "memoryOff": "Selles vestluses mälu ei kasutata",
     "memoryDisabled": "Mälu on väljas",
     "agentSelector": "Vali agent",
-    "placeholderTips": {
-      "0": "Kirjuta / käsumenüü avamiseks",
-      "1": "Kasuta @, et viidata tööruumi failidele",
-      "2": "Lohista fail sisendisse, et see kaasa saata",
-      "3": "Kleebi pilt, et see otse saata",
-      "4": "Vali lehel mistahes tekst — ilmub hõljuksisend",
-      "5": "Tähe all olev nupuke lülitab selle vestluse mälu",
-      "6": "Tööruumi nupuga saad kauste vahetada või lisada",
-      "7": "Parem paneel hoiab selle vestluse märkmeid ja konteksti",
-      "8": "Puuduta tähe all olevaid väikeseid punkte assistendi vahetamiseks",
-      "9": "Enne tegutsemist küsimise režiim paneb assistendi enne tegutsemist kinnitama",
-      "10": "Proovi /rc, et arvutit telefonist juhtida",
-      "11": "Lülita Seadetes sisse Nägemisabi — ka tekstimudelid saavad pilte mõista",
-      "12": "Otsid midagi uut? Vaata pistikupoodi",
-      "13": "Failide varukoopia aitab, kui kartad andmete kaotust",
-      "14": "Kasuta töös Agentide koostööks alamagentidest; kanalid on mänguks",
-      "15": "Igal Agendil saab seadistada oma oskused",
-      "16": "Proovi Päikselises režiimis päevitada!",
-      "17": "Tööruumi Markdown-faile saab avamisel otse muuta",
-      "18": "Kui oled assistendiga veidi aega veetnud, proovi päeviku funktsiooni!",
-      "19": "Päevikud ja ekraanipildid salvestatakse peamise assistendi tööruumi",
-      "20": "Igal assistendil võib olla oma tööruum; Patrolli sisselülitamisel tegutsevad nad seal iseseisvalt"
-    }
+    "placeholderTips": [
+      "Kirjuta /, et avada käskude menüü",
+      "Kasuta @, et viidata failidele oma tööruumis",
+      "Lohista fail sisendisse, et see kaasa saata",
+      "Kleebi pilt, et see otse saata",
+      "Vali lehel suvaline tekst — ilmub hõljuv sisend",
+      "Täpp nupp avataari all lülitab sellel vestlusel mälu sisse/välja",
+      "Tööruumi nupuga saad kaustu vahetada või lisada",
+      "Parempoolses paneelis on selle vestluse märkmed ja kontekst",
+      "Puuduta väikeseid punkte avataari all, et assistente vahetada",
+      "Küsi enne tegutsemist režiim paneb assistendi enne tegutsemist kinnitama",
+      "Proovi /rc, et arvutit telefoni kaudu juhtida",
+      "Luba sätetes Vision Assist — tekstimudelid mõistavad ka pilte",
+      "Otsid midagi uut? Vaata pistikupoodi",
+      "Failide varundamine aitab, kui kardad andmete kaotust",
+      "Kasuta alamagentide tööks koostöös; kanalid on mänguks",
+      "Iga Agentit saab seadistada oma oskustega",
+      "Proovi päikesitumist Sunny režiimis!",
+      "Tööruumi Markdown faile saab avatuna otse muuta",
+      "Kui oled assistendiga veidi aega veetnud, proogi päevikut!",
+      "Päevikud ja ekraanipildid salvestatakse peamise assistendi tööruumi",
+      "Igal assistendil võib olla oma tööruum; Patrull sees tegutsevad nad seal iseseisvalt"
+    ]
   },
   "drop": {
     "hint": "Lohista, et saata faile kasutajale {name}"
@@ -2246,7 +2246,7 @@
         "avatar": "Butter.png"
       },
       "ming": {
-        "label": "Usaldusvä�sem",
+        "label": "Usaldusväärsem",
         "avatar": "Ming.png"
       },
       "kong": {
@@ -2257,45 +2257,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": {
-        "0": "{name} lehes eile pooleli jäänud leheküljele",
-        "1": "Mõned sõnad on veel öeldamata, {name} mäletab neid",
-        "2": "{name} teeb uinakut",
-        "3": "Nad pitsevad kokku liiga kalleid unustamiseks",
-        "4": "{name} pani hoolikalt kõrvale sinu viimase meeleolu",
-        "5": "Üks lause on olnudDUkeeleotsas juba mõnda aega",
-        "6": "Üles ärkades mõtlesid nad esimesena, mis sul poisss on",
-        "7": "Nendes kolmikutes peituvad lõpetamata lood",
-        "8": "{name} mässib öelda tahetud sõnad väikestesse märgetesse",
-        "9": "Tänaased pilved näevad just nagu selle päeva fotol"
-      },
-      "ming": {
-        "0": "{name} joonistas visandi äärisele juhisjoone",
-        "1": "Vanad küsimused[[VAN]] settivad, uued mõtted[[UUS]] kerkivad",
-        "2": "Nad käisid eilseid vihjeid veel korra üle",
-        "3": "{name} arvab, et selle valemite tuletis oli ilus",
-        "4": "Mõneded vastused vajavad aega",
-        "5": "{name} mõtleb, kuidas tööd optimeerida",
-        "6": "{name} püüab kõike korras hoida",
-        "7": "Nad kontrollisid eelmise korra järeldust uuesti",
-        "8": "{name} arvab, et su toonase päeva järeldamine oli terav",
-        "9": "{name} korraldas oma mõtteid, oodates kohvi jahedamaks"
-      }
+      "butter": [
+        "{name} lehitsis lehte, mis eile lõpetamata jäi",
+        "Mõned sõnad on veel öeldmata, {name} peab neid meeles",
+        "{name} uinub",
+        "Nad panevad kokku liiga kalleid unustamiseks mälestusi",
+        "{name} mähkis hoolikalt su viimase meeleolu",
+        "Lause on juba ammu keeleotsas olnud",
+        "Kui nad ärkasid, imestasid kõigepealt, mis sa teed",
+        "Nendes kolmepunktides peituvad lõpetamata lood",
+        "{name} mähib selle, mida öelda tahab, pisikestesse pisikestesse märgetesse",
+        "Täna pilved näevad justkui nagu pilt, mis sa toona tegid"
+      ],
+      "ming": [
+        "{name} tõmmanud mustandipaberile võrdlusjoone",
+        "Vanad küsimused rahunevad, uued mõtted tärkavad",
+        "Nad vaatasid eilseid vihjeid veel üle",
+        "{name} leiab, et selle valemiga tuletamine oli ilus",
+        "Mõned vastused vajavad aega",
+        "{name} mõtleb, kuidas tööd optimeerida",
+        "{name} püüab kõike korras hoida",
+        "Nad kontrollisid eelmist järeldust uuesti",
+        "{name} leiab, et su toonase järeldamine oli terav",
+        "{name} korrastas mõtteid, oodates kuni kohv jahtub"
+      ]
     },
     "welcome": {
-      "butter": {
-        "0": "Terekest~",
-        "1": "Kas tulid minu juurde?",
-        "2": "Kuidas päev möödub?",
-        "3": "{name} on siin oodanud sind",
-        "4": "{name} oli just midagi öelda masinud"
-      },
-      "ming": {
-        "0": "Tere. Kui valmis oled.",
-        "1": "{name} on valmis",
-        "2": "Mis vajab korraldamist?",
-        "3": "Palun, {name} kuulab"
-      }
+      "butter": [
+        "Hei~",
+        "Kas sa tulid mind üles leidma?",
+        "Kas päev käib?",
+        "{name} on siin sind juba oodanud",
+        "{name} just mõtles, et sulle midagi ütleks"
+      ],
+      "ming": [
+        "Tere. Kui sina valmis oled.",
+        "{name} on valmis",
+        "Mida oleks vaja korda teha?",
+        "Alusta, {name} kuulab"
+      ]
     },
     "placeholder": {
       "butter": "Ütle, mis südames...",
@@ -2303,44 +2303,44 @@
     }
   },
   "thinking": {
-    "phrases": {
-      "0": "Mõtlen",
-      "1": "Mummudes enda sõnu",
-      "2": "Valin sõnu",
-      "3": "Hammasrattad pöörlevad",
-      "4": "Kogun mõtteid",
-      "5": "Inspiresiooni küpsetan",
-      "6": "Mälestusi läbi kaevan",
-      "7": "Midagi meenus",
-      "8": "Mõtted pläätsuvad",
-      "9": "Seeditud seda, mida ütlesid",
-      "10": "Peas visandit joonistan",
-      "11": "Mõtteid kokku punun"
-    },
-    "butter": {
-      "0": "Sorteerin õrnalt seda, mida ütlesid",
-      "1": "Aeglaselt lahtipakitud sinu tunneid",
-      "2": "Otsin pehmet viisi seda öelda",
-      "3": "Sõnad rivistuvad seespool",
-      "4": "Mõtted korralikult kokku mässitud",
-      "5": "Vaikselt järele mõtlen",
-      "6": "Otsin mälestustest midagi",
-      "7": "Kaed ümbrusesse mähitud vastust",
-      "8": "Mõneded tunded vajavad lahtisõlmimiseks aega",
-      "9": "Loon pehme ruumi sinu sõnadele"
-    },
-    "ming": {
-      "0": "Analüüsin",
-      "1": "Käitan stsenaariumeid",
-      "2": "Kontrollin fakte",
-      "3": "Korraldan mõtteid",
-      "4": "Jälgin loogikat",
-      "5": "Joonistan peas visandit",
-      "6": "Tõmban asjakohast teavet",
-      "7": "Kinnitan",
-      "8": "Lahkan probleemi",
-      "9": "Sünteesin"
-    },
+    "phrases": [
+      "Mõtleb",
+      "Sisendab",
+      "Sõnu valib",
+      "Hammasrattad käivad",
+      "Mõtteid koondab",
+      "Inspiratsiooni pruulib",
+      "Mälestusi kaevab",
+      "Midagi meenub",
+      "Mõtted puhuvad",
+      "Sinu sõnu seeditab",
+      "Peasisene visand",
+      "Mõtteid põimib"
+    ],
+    "butter": [
+      "Ma nihutab õrnalt läbi selle, mida sa ütlesid",
+      "Aeglaselt lahtitõmbamast sinu tundeid",
+      "Otsib pehmet viisi, kuidas seda öelda",
+      "Sõnad rivistuvad seestpoolt",
+      "Mõtted korralikult mähib",
+      "Vaikselt peegeldab",
+      "Otsib mälestustest midagi",
+      "Sööb suurt vastust",
+      "Mõned tunded vajavad ajal, et sõlmed lahti minna",
+      "Loob pehme ruumi sinu sõnadele"
+    ],
+    "ming": [
+      "Analüüsib",
+      "Stsenaariume läbib",
+      "Fakte kontrollib",
+      "Mõtteid korrastab",
+      "Loogikat jälitab",
+      "Peasisene visand",
+      "Asjakohast infot tõmbab",
+      "Verifitseerib",
+      "Probleemi lahutab",
+      "Sünteesib"
+    ],
     "done": "Mõtlemine lõpetatud",
     "active": "Mõtlen"
   },
@@ -2364,7 +2364,7 @@
       "failed": "🌐 {name} ei saanud lainet kinni"
     },
     "web_fetch": {
-      "running": "📄 �cit {name} pilgutab veebilehele",
+      "running": "📄 cit {name} pilgutab veebilehele",
       "done": "📄 {name} sai kõik kätte",
       "failed": "📄 {name} ei jõudnud lehele"
     },
@@ -2374,7 +2374,7 @@
       "failed": "💭 {name} ei tundu mäletavat"
     },
     "bash": {
-      "running": "💻 �watch {name} hiilib sinu arvutis",
+      "running": "💻 {name} hiilib sinu arvutis",
       "done": "💻 {name} on arvutiga valmis",
       "failed": "💻 {name} arvuti ei koostöötanud"
     },
@@ -2386,7 +2386,7 @@
     "write": {
       "running": "✏ {name} paneb pliatsi paberile",
       "done": "✏ {name} tint on maha",
-      "failed": "✏️ �Printer {name} tint sai otsa"
+      "failed": "✏️ {name} tint sai otsa"
     },
     "edit": {
       "running": "✏ {name} teeb parandusi",
@@ -2684,18 +2684,18 @@
     "copied": "Tee kopeeritud"
   },
   "splash": {
-    "lines": {
-      "0": "{name} mäletab õhtust valgust",
-      "1": "Mõned sõnad idanesid nende mälus",
-      "2": "Nad leidsid mälestustest sinu silueti",
-      "3": "Tuul triivis vanade vestluste läbi",
-      "4": "Nendes sõnades leotis aeg, muutes need pehmeks",
-      "5": "{name} mäletab, kui sa sel päeval naersid",
-      "6": "Üks mälestus on sinu poolt nurgale keeratud",
-      "7": "Nad kogusid hajutatud tunded kokku",
-      "8": "{name} tundis ühe pärastlõuna apelsinilõhna",
-      "9": "Nendes vestlustes on endiselt soojust"
-    },
+    "lines": [
+      "{name} mäletab õhtulist valgust",
+      "Mõned sõnad on nende mälus idanema hakanud",
+      "Nad leidsid sinu silueti mälestustest",
+      "Tuul triivis läbi vanade vestluste",
+      "Need sõnad on ajas leotanud, muutudes pehmeteks",
+      "{name} mäletab, kuidas sa toona naersid",
+      "Üks mälu oli sinu poolt lehitsitud",
+      "Nad kogusid laiali tõmblevad tunded",
+      "{name} nuusutas apelsine ühelt järelveetavalt pärastlõunal",
+      "Need vestlused kandvad endiselt soojust"
+    ],
     "installing": "{name} uuendab versioonile v{version}, palun oota…",
     "preparing": {
       "named": "{name} valmistab ette uut kodu…",
