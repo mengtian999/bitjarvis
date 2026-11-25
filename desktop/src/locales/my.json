@@ -1879,62 +1879,62 @@
     "playbackNotAllowed": "Autoplay was blocked; please click again"
   },
   "cover": {
-    "make": "Add cover",
+    "make": "ထည့်ရန်",
     "agentGenerate": {
-      "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
-      "defaultModelMissing": "Configure a default image model in settings first.",
-      "defaultModelInvalid": "The default image model is unavailable. Reconfigure it in settings.",
-      "imageGenUnavailable": "The image generation tool is disabled. Enable it in settings first.",
-      "agentUnavailable": "The main agent is temporarily unavailable, so Agent generation can't start.",
-      "disabled": "Agent generation is currently unavailable.",
-      "label": "Agent generate"
+      "beautifyDisabled": "ပင်မ Agent ၏ tool ဆက်တငများတွင် ဤလုပ်ဆောင်ချက်ကို ပိတ်ပင်ထားသည်။",
+      "defaultModelMissing": "ဆက်တငများတွင် ပုံ model ကို ပင်မအဖြစ် သတ်မှတ်ပါ။",
+      "defaultModelInvalid": "ပုံ model ကို လက်ရှိတွင် မရနိုင်ပါ။ ဆက်တငများတွင် ပြန်သတ်မှတ်ပါ။",
+      "imageGenUnavailable": "ပုံ tool ကို ပိတ်ပင်ထားသည်။ ဆက်တငများတွင် အားပေးပါ။",
+      "agentUnavailable": "ပင်မ Agent ကို လက်ရှိတွင် မရနိုင်သဖြင့် Agent Generation ကို စတင်လို့ မရပါ။",
+      "disabled": "Agent Generation သည် လက်ရှိတွင် မရနိုင်ပါ။",
+      "label": "Agent ဖန်တီးပါ"
     },
     "gallery": {
-      "title": "Jarvis Gallery",
-      "upload": "Upload your own",
-      "close": "Close Jarvis Gallery"
+      "title": "Jarvis ပုံပြခန်း",
+      "upload": "ကိုယ်ပိုင်ပုံကို တင်ပါ",
+      "close": "Jarvis ပုံပြခန်းကို ပိတ်ပါ"
     },
     "notice": {
-      "taskCreated": "Cover background task created.",
-      "generateFailed": "Cover generation failed: {error}",
-      "applySuccess": "Uploaded image applied as cover.",
-      "applySuccessGallery": "Applied \"{title}\" as cover.",
-      "applyFailed": "Failed to apply cover: {error}",
-      "selectImageFile": "Please choose an image file for the cover.",
-      "readImageFailed": "Failed to read the image."
+      "taskCreated": "အာကာမျက်နှာ အလုပ်ကို ဖန်တီးပြီးပါပြီ။",
+      "generateFailed": "အာကာမျက်နှာကို ဖန်တီးလို့မရပါ။ {error}",
+      "applySuccess": "တင်ထားသောပုံကို အာကာမျက်နှာအဖြစ် သုံးပြီးပါပြီ။",
+      "applySuccessGallery": "\"{title}\" ကို အာကာမျက်နှာအဖြစ် သုံးပြီးပါပြီ။",
+      "applyFailed": "အာကာမျက်နှာကို သုံးလို့မရပါ။ {error}",
+      "selectImageFile": "အာကာမျက်နှာအတွက် ပုံဖိုင်ကို ရွေးပါ။",
+      "readImageFailed": "ပုံကို ဖတ်လို့မရပါ။"
     }
   },
   "selection": {
     "quoteToChat": "Quote to chat"
   },
   "mermaid": {
-    "viewSource": "View source",
-    "hideSource": "Hide source",
-    "copySource": "Copy source"
+    "viewSource": "အကြော်အရာကို ကြည့်ရန်",
+    "hideSource": "အကြော်အရာကို ဖျော့ရန်",
+    "copySource": "အကြော်အရာကို ကူးယူရန်"
   },
   "quickChat": {
-    "title": "Quick Chat",
-    "close": "Close Quick Chat",
+    "title": "ချက်ချင်း ချာတ်",
+    "close": "ချက်ချင်း ချာတ်ကို ပိတ်ပါ",
     "openFullSession": "Open full chat",
-    "waitingReply": "Waiting for reply...",
-    "attachImage": "Add image",
-    "serviceUnavailable": "Could not connect to Jarvis service",
-    "createSessionFailed": "Failed to create chat",
-    "sendFailed": "Send failed"
+    "waitingReply": "အဖြေကို စောင့်နေပါသည်။",
+    "attachImage": "ပုံထည့်ရန်",
+    "serviceUnavailable": "Jarvis ဝန်ဆောင်မှုကို ချိတ်ဆက်လို့မရပါ",
+    "createSessionFailed": "ချာတ်ကို ဖန်တီးလို့မရပါ",
+    "sendFailed": "ပို့လို့မရပါ"
   },
   "channel": {
-    "tab": "Channels",
+    "tab": "ချန်နယ်များ",
     "chatTab": "Bit Jarvis",
-    "moreTabs": "More tabs",
-    "empty": "No channels yet ✿",
-    "dmLabel": "Messages",
-    "dmHint": "Primary Agent Only",
-    "groupLabel": "Channels",
-    "noMessages": "No messages yet",
+    "moreTabs": "နောက်ထပ် tab များ",
+    "empty": "ချန်နယ် မရှိသေးပါ ✿",
+    "dmLabel": "မက်ဆေ့ဂျ်များ",
+    "dmHint": "ပင်မ Agent သီးသန့်",
+    "groupLabel": "ချန်နယ်များ",
+    "noMessages": "မက်ဆေ့ဂျ် မရှိသေးပါ",
     "selectHint": "Select a channel or DM to start",
-    "nameExists": "This channel name already exists",
+    "nameExists": "ဤချန်နယ်အမည် ရှိပြီးသား ဖြစ်နေပါသည်",
     "membersCount": " members",
-    "info": "Channel info",
+    "info": "ချန်နယ် အချက်အလက်",
     "readOnly": "🔒 This is a private message between agents, view only",
     "inputPlaceholder": "Send a message...",
     "playMessage": "Play voice",
