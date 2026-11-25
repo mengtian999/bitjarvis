@@ -2138,13 +2138,10 @@
       "prompt": "عمل پرامپٹ"
     },
     "enableLabel": "चालू",
-    "enableDesc": "इस ऑटोमे�शन को चालू या बंद करें",
     "enabledLabel": "चालू",
     "disabledLabel": "बंद",
     "deleteTitle": "हटाने की पुष्टि करें",
-    "deleteConfirmText": "क्या आप इस ऑटोमे�शन को हटाना चाहते हैं?",
     "deleteConfirmBtn": "हटाएं",
-    "deleteCancelBtn": "रद्�द करें",
     "deleteFailed": "हटाना नाकाम",
     "updated": "ऑटोमे envisionedशन अपडेट हुआ",
     "createSuccess": "ऑटोमे nervesशन बन गया",
@@ -2231,7 +2228,7 @@
     "agentNameEmpty": "ایجینٹ کا نام خالی نہیں ہو سکتا",
     "agentIdInvalid": "ایجینٹ آئی ڈی میں غیر مجاز حروف ہیں",
     "agentAlreadyExists": "ایجینٹ \"{id}\" پہلے سے موجود ہے",
-    "agentSwitching": "ایجینٹ تبدیل �و رہا ہے، انتظار کریں",
+    "agentSwitching": "Agent switch in progress, please wait",
     "agentNotFound": "ایجینٹ \"{id}\" نہیں ملا یا شروع نہیں ہوا",
     "agentModelNotAvailable": "ایجینٹ \"{id}\" کے لیے سیٹ ماڈل \"{model}\" دستیاب نہیں",
     "agentDeleteActive": "موجودہ فعال ایجینٹ حذف نہیں ہو سکتا",
@@ -2304,7 +2301,7 @@
     "skillMissingSkillMdInZip": "آرکائیو میں SKILL.md نہیں ملا",
     "skillExtractFailed": "Extraction failed: {msg}",
     "skillMissingName": "SKILL.md میں name فیلڈ غائب",
-    "skillNameInvalid": "غلط سکل نام (\"{name}\")۔ صرف حروف، ہندسے، انڈر سکور اور �ائفن جائز",
+    "skillNameInvalid": "Invalid skill name (\"{name}\"). Only letters, numbers, underscores, and hyphens are allowed.",
     "skillPathMustBeAbsolute": "راستہ مطلق ہونا چاہیے: {path}",
     "skillCannotAddSelfDir": "Jarvis کا اپنا سکل فولڈر شامل نہیں ہو سکتا",
     "skillInvalidName": "غلط سکل نام",
@@ -2328,7 +2325,7 @@
     "noOtherAgents": "کوئی دوسرا ایجینٹ دستیاب نہیں۔",
     "cronNoJobs": "کوئی شیڈولڈ ٹاسک نہیں",
     "cronAddNeedParams": "خرابی: add کے لیے scheduleType، schedule اور prompt درکار",
-    "cronEveryMustBeNumber": "خرابی: every قسم کے schedule کا مثبت عدد �ونا چاہیے (ملی سیکنڈ)",
+    "cronEveryMustBeNumber": "Error: schedule for every type must be a positive integer (milliseconds)",
     "cronCreated": "شیڈولڈ ٹاسک بنا: {label} ({id})",
     "cronConfirmed": "صارف نے تصدیق کی، شیڈولڈ ٹاسک بنا: {label} ({id})",
     "cronRejected": "صارف نے شیڈولڈ ٹاسک \"{label}\" منسوخ کیا",
@@ -2474,7 +2471,7 @@
     "fallbackUserName": "صارف",
     "uploadFailed": "فائلوں کی امپورٹ ناکام",
     "uploadPartialFail": "کچھ فائلیں امپورٹ نہ ہو سکیں: {files}",
-    "stopTaskNotFound": "ٹاسک {taskId} نہیں ملا — شاید مکمل �و چکا",
+    "stopTaskNotFound": "Task {taskId} not found — it may have already completed",
     "stopTaskAlready": "ٹاسک {taskId} پہلے ہی رک ہے",
     "stopTaskNoHandler": "ٹاسک {taskId} اسٹاپ معاون نہیں",
     "stopTaskDone": "ٹاسک {taskId} رک دیا",
@@ -2625,7 +2622,7 @@
       "failed": "🖲 کمپیوٹر نہیں ملا"
     },
     "terminal": {
-      "running": "💠 {name} کمانڈز �ائپ کر رہا ہے",
+      "running": "💻 {name} is typing commands",
       "done": "💠 {name} ٹائپنگ مکمل",
       "failed": "💠 کمانڈ نہیں چلی"
     },
@@ -2677,7 +2674,7 @@
     "checkDeferred": {
       "storeNotInitialized": "ڈیفرڈ ٹاسک سٹور شروع نہیں ہوا۔",
       "noActiveSession": "کوئی فعال سیشن نہیں۔",
-      "noTasks": "اس گفتگو میں کوئی بیک گراؤنڈ �اسک نہیں{qualifier}۔",
+      "noTasks": "No background tasks in current conversation{qualifier}.",
       "noTasksQualifier": " (حالت: {status})"
     },
     "loopControl": {
@@ -2695,7 +2692,7 @@
       "dispatched": "ورک فلو \"{summary}\" بیک گراؤنڈ عمل کے لیے بھیج دیا گیا (ٹاسک {taskId})۔ نتائج مکمل ہونے پر خودکار طور پر گفتگو میں واپس آئیں گے۔",
       "syncComplete": "ورک فلو \"{name}\" مکمل، {count} ایجینٹس بھیجے گئے۔\n\nنتیجہ:\n{result}",
       "executionFailed": "ورک فلو کا عمل ناکام: {message}",
-      "resumeFromRunIdDesc": "پچھلے ورک فلو کا runId (taskId)، چیک پوائنٹ سے دوبارہ شروع کرنے کے لیے: مکمل ہو چکے ایجینٹ نوڈس جن کا prompt+opts نہ بدلا ہو فوراً کی دھ نتائج واپس کرتے ہیں، دوبارہ عمل پہلے تبدیل شدہ مقام سے شروع �وتا ہے۔",
+      "resumeFromRunIdDesc": "runId (taskId) of a previous workflow, used for checkpoint resume: completed agent nodes whose prompt+opts are unchanged return cached results instantly, re-execution starts from the first changed position.",
       "journalResuming": " {count} محفوظ شدہ انٹریز سے دوبارہ شروع",
       "failed": "🔄 The workflow didn't finish"
     },
@@ -2735,7 +2732,7 @@
     "channel_read_context": {
       "running": "🗺 چینل پڑھا جا رہا ہے",
       "done": "🗺 چینل اپ ڈیٹ ہو گیا",
-      "failed": "🗺 چینل کے پیغامات لوڈ نہیں �وئے"
+      "failed": "💬 The channel messages wouldn't load"
     },
     "channel_reply": {
       "running": "🗺 {name} چینل میں پوسٹ کر رہا ہے",
@@ -2879,10 +2876,10 @@
     "toggleLabel": "چینل سوئچ",
     "members": "ارکان",
     "addMember": "رکن شامل کریں",
-    "removeMember": "رکن �ٹائیں",
-    "removeMemberConfirm": "\"{name}\" کو اس چینل سے �ٹائیں؟",
+    "removeMember": "Remove member",
+    "removeMemberConfirm": "Remove \"{name}\" from this channel?",
     "addMemberFailed": "رکن شامل کرنا ناکام",
-    "removeMemberFailed": "رکن �ٹانا ناکام",
+    "removeMemberFailed": "Failed to remove member",
     "noAvailableMembers": "کوئی ایجینٹ دستیاب نہیں",
     "agentActivity": "ایجینٹ سرگرمی",
     "agentSettings": "چیٹ کی ترتیبات",
@@ -2964,7 +2961,7 @@
       "ratioDesc": "تناسب: 1:1، 16:9، 9:16، 4:3، 3:4، 3:2، 2:3، 21:9",
       "resolutionDesc": "معیاری رزولوشن لیول: 1k، 2k، 4k؛ اڈاپٹر فراہم کنندہ کے قریبی سائز پر منتقل کرتا ہے",
       "qualityDesc": "کوالٹی لیول: low، medium، high، auto (اڈاپٹر فراہم کنندہ کے پیرامیٹرز پر منتقل کرتا ہے)",
-      "modelDesc": "ماڈل آئی ڈی یا مختصر نام (مثلاً 5.0، dall-e-3)۔ عام جنریشن کے لیے چھوڑ دیں تاکہ سیٹ ڈیفالٹ ماڈل استعمال ہو؛ صرف تب سیٹ کریں جب صارف واضح طور پر ماڈل کا نام لے یا آپشن سکا�ٹنگ ضرورت کی تصدیق کرے",
+      "modelDesc": "Model ID or short name (e.g. 5.0, dall-e-3). Omit for ordinary generation so the configured default model is used; only set when the user explicitly names a model or after options discovery confirms it is needed",
       "modeDesc": "Advanced mode override (text2image / image2image). Omit by default; image/referenceImages automatically infer image2image. Do not put a mode value in model",
       "providerDesc": "Specify provider (optional). Omit for ordinary generation so the configured default provider is used; only set when the user explicitly names a provider or after options discovery confirms it is needed",
       "suggestedFilenameDesc": "بنائی گئی فائلوں کے لیے مختصر، پڑھنے قابل فائل نام کا مشورہ، بغیر توسیع۔ مکمل پرامپٹ نہیں، مختصر اسلَگ یا عنوان استعمال کریں۔",
@@ -3841,7 +3838,6 @@
     "loadFailed": "लोड नाकाम",
     "empty": "कोई संदेश नहीं",
     "sendFailed": "भेजना नाकाम",
-    "inputPlaceholder": "संदेश �लि�खें...",
     "title": "Messages",
     "notBound": "No IM account bound — log in on the Messages page",
     "binding": "Binding device...",

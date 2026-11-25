@@ -598,7 +598,7 @@
     "guide": {
       "title": "Flýtt upphaf",
       "itemChat": "Lýstu verkefninu þínu og agentinn mun nota módel og tól til að klára það.",
-      "itemModels": "Innbyggð módel virka beint úr kassanum. �ú getur líka tengt þitt eigið API eða staðvær mödel í Stillingum.",
+      "itemModels": "Innbyggð módel virka beint úr kassanum. Þú getur líka tengt þitt eigið API eða staðvær mödel í Stillingum.",
       "itemWorkspace": "Veldu möppu sem vinnuskrá agent.",
       "start": "Byrjaðu",
       "dismiss": "Ekki sýna aftur",
@@ -606,7 +606,7 @@
       "modelSetupBody": "Innbyggða módelið er ekki tilbúið enn (offline eða gateway óaðgengilegt). Reyndu aftur, tengdu þitt eigið API, eða notaðu staðvært módel.",
       "modelSetupAction": "Opna módelstillingar",
       "modelSetupDismiss": "Skilið",
-      "privacyNotice": "Spjöll eru unnin af núverandi módelveitanda. �ú getur skipt um veitendur í Stillingum.",
+      "privacyNotice": "Spjöll eru unnin af núverandi módelveitanda. Þú getur skipt um veitendur í Stillingum.",
       "privacyOk": "Skilið"
     },
     "messages": [
@@ -1241,15 +1241,15 @@
     },
     "experiments": {
       "title": "Tilraunir",
-      "compactionTitle": "Samhengis�jöppun",
+      "compactionTitle": "Samhengisþjöppun",
       "compactionSectionDescription": "Veldu hvort þjöppun vildi forgangsraða varðveitingu kvikeyðiminni eða víðtækri efnisamhæfni.",
       "modelPersonaTitle": "Módel & Persónuleiki",
       "modelPersonaDescription": "Fylgstu með hvernig veitendur lúta sér að persónu, geðshræringu og úttakssamningum Jarvis.",
       "memoryTitle": "Minnistilraunir",
-      "memorySectionDescription": "Tilraunakenndir eiginleikar minnistækisins. �egar þeir verða stöðugir flytja þeir inn í minnistillingarnar þar sem þeir eiga heima.",
+      "memorySectionDescription": "Tilraunakenndir eiginleikar minnistækisins. Þegar þeir verða stöðugir flytja þeir inn í minnistillingarnar þar sem þeir eiga heima.",
       "toolsTitle": "Agent Tól",
-      "toolsSectionDescription": "Stjórnaðu skráaraðgangaleiðinni sem agent tólin nota. �egar kveikt er á nota aðeins nýjar setur nýju leiðina.",
-      "description": "Framsýnir eiginleikar koma hingað fyrst. �egar þeir verða stöðugir flytja þeir á stillingasíðuna þar sem þeir eiga heima.",
+      "toolsSectionDescription": "Stjórnaðu skráaraðgangaleiðinni sem agent tólin nota. Þegar kveikt er á nota aðeins nýjar setur nýju leiðina.",
+      "description": "Framsýnir eiginleikar koma hingað fyrst. Þegar þeir verða stöðugir flytja þeir á stillingasíðuna þar sem þeir eiga heima.",
       "empty": "Engar sýnilegar tilraunir",
       "owner": {
         "memory": "Minni",
@@ -1288,7 +1288,7 @@
         "clearObservation": "Hreinsa fylgjun"
       },
       "compaction": {
-        "title": "�jöppunarhamur",
+        "title": "Þjöppunarhamur",
         "description": "Sjálfvirkt kýs kvikeyðiminnis-varðandi þjöppun. Venjuleg þjöppun lætur Pi SDK keyra eigin yfirlitsskrift, sem er betra fyrir óstöðug sagnaformat.",
         "auto": "Sjálfvirkt",
         "cachePreserving": "Kvikeyðiminnis-varðandi þjöppun",
@@ -1296,11 +1296,11 @@
       },
       "deepseekRoleplay": {
         "title": "DeepSeek persónusökkvi lítil þáttur",
-        "description": "�egar kveikt er á bæta ný DeepSeek V4 hugsunarsetur tímabundið persónusökkvi marki við fyrstu útleiðandi notandaskilaboð. Það er ekki birt, vistað, eða endurheimt í spjallferlinum. Að slökkva á því heldur gamla hegðuninni."
+        "description": "Þegar kveikt er á bæta ný DeepSeek V4 hugsunarsetur tímabundið persónusökkvi marki við fyrstu útleiðandi notandaskilaboð. Það er ekki birt, vistað, eða endurheimt í spjallferlinum. Að slökkva á því heldur gamla hegðuninni."
       },
       "proactiveSubagent": {
         "title": "Framsækin undir-agent úthlutun",
-        "description": "�egar kveikt er á, úthlutar agentinn á framsækninn hátt víðtækar rannsóknar- og könnunarverkefni til undir-agents, til að halda samhengis athygli aðal spjalls. Getur skilað betri árangri fyrir flókin verkefni."
+        "description": "Þegar kveikt er á, úthlutar agentinn á framsækninn hátt víðtækar rannsóknar- og könnunarverkefni til undir-agents, til að halda samhengis athygli aðal spjalls. Getur skilað betri árangri fyrir flókin verkefni."
       },
       "subagentTitle": "Undir-agent",
       "subagentSectionDescription": "Stjórnaðu hvernig agentinn ákveður hvenær á að úthluta verkum til undir-agents."
@@ -1365,10 +1365,10 @@
       "hardwareAccelerationHint": "Notaðu GPU til að myndgefa app glugga. Að slökkva á þessu tekur gildi við næstu ræsingu og notar hugbúnaðarmyndgerð fyrir Windows GPU-rekill endurheimt.",
       "sidebar": "Hliðarspjald",
       "sessionListSingleLine": "Einn lína setulistinn",
-      "sessionListSingleLineHint": "�egar kveikt er á, notar hver seta eina röð. Svift sýnir hægra aðgerðir á meðan titillinn styttist með þrípunktum.",
+      "sessionListSingleLineHint": "Þegar kveikt er á, notar hver seta eina röð. Svift sýnir hægra aðgerðir á meðan titillinn styttist með þrípunktum.",
       "shortcuts": "Flýtileiðir",
       "voiceRecordingShortcut": "Rödd upptaka/sending",
-      "voiceRecordingShortcutHint": "�egar aðalspjallsíðan er í brennipvíld, ýttu einu sinni til að byrja upptöku, og ýttu aftur til að ljúka og senda."
+      "voiceRecordingShortcutHint": "Þegar aðalspjallsíðan er í brennipvíld, ýttu einu sinni til að byrja upptöku, og ýttu aftur til að ljúka og senda."
     },
     "editor": {
       "title": "Ritill",
@@ -1393,7 +1393,7 @@
       "markdownHeading6FontSizeHint": "Notað fyrir ###### fyrirsagnir.",
       "markdownLineHeight": "Línuhæð",
       "markdownLineHeightHint": "Stjórnar lóðréttri takti í ritlinum.",
-      "markdownContentPadding": "Efni�vétting",
+      "markdownContentPadding": "Efnisþétting",
       "markdownContentPaddingHint": "Stjórnar vinstri og hægri þvéttingu fyrir efni ritilsins."
     },
     "locale": {
@@ -1413,9 +1413,9 @@
     "computerUse": {
       "title": "Tölvunotkun",
       "experimentalWarning": "Tölvunotkun er tilraunakennd og krefst sterka módelárangurs. Virkjaðu hana aðeins eftir að hafa skilið áhættuna. Sum app eru þekkt fyrir að hegða sér ekki eins og búist var við; líttu á það sem snemma forsýn.",
-      "description": "Almennt tól með mikla heimildir. �egar kveikt er á, getur aðeins aðalagentinn notað tölva-stýringu í Operate setum, og aðeins einn seta getur hana í einu.",
+      "description": "Almennt tól með mikla heimildir. Þegar kveikt er á, getur aðeins aðalagentinn notað tölva-stýringu í Operate setum, og aðeins einn seta getur hana í einu.",
       "enabled": "Virkja tölvunotkun",
-      "enabledHint": "Slökkt sem sjálfgefið. �egar slökkt er á, nýjar setur sýna ekki tölva-stýringartólið.",
+      "enabledHint": "Slökkt sem sjálfgefið. Þegar slökkt er á, nýjar setur sýna ekki tölva-stýringartólið.",
       "provider": "Þjónustuaðili",
       "availability": "Tiltæki",
       "available": "Tiltækt",
@@ -1556,8 +1556,8 @@
         "scheduledTaskCompletion": "Lokum áætlunarverkefnis",
         "patrolCompletion": "Lokum gæslu",
         "never": "Aldrei",
-        "whenUnfocused": "�egar Bit Jarvis er óbeint",
-        "whenSessionUnfocused": "�egar kláraða spjallið er óbeint",
+        "whenUnfocused": "Þegar Bit Jarvis er óbeint",
+        "whenSessionUnfocused": "Þegar kláraða spjallið er óbeint",
         "always": "Alltaf"
       }
     },
@@ -1624,7 +1624,7 @@
       "inviteErrorNetwork": "Náði ekki að ná í innleyingarkenustuna. Athugaðu tenginguna þína og reyndu aftur.",
       "inviteErrorActivate": "Rásin var ekki hægt að vista.",
       "inviteConfirmTitle": "Skipta yfir í prófunarrás?",
-      "inviteConfirmBody": "�egar þú skiptir, uppfærist appið í prófunarútgáfur. Eftir að prófunarútgáfa uppfærir gögnin þín, getur þú ekki farið aftur í núverandi stöðugu útgáfu. Staðfestu til að skipta.",
+      "inviteConfirmBody": "Þegar þú skiptir, uppfærist appið í prófunarútgáfur. Eftir að prófunarútgáfa uppfærir gögnin þín, getur þú ekki farið aftur í núverandi stöðugu útgáfu. Staðfestu til að skipta.",
       "inviteConfirmOk": "Skipta",
       "inviteConfirmCancel": "Haldast á stöðugu",
       "inviteChannelActive": "Núverandi rás: prófunarrás",
@@ -1722,7 +1722,7 @@
       "sandboxWarning": "Að gera sandkassann óvirkan leyfir AI að lesa, skrifa, eða eyða hverri skrá á kerfinu, sem getur haft óvæn afleiðingar",
       "sandboxNetwork": "Leyfa sandkassanet",
       "sandboxNetworkDesc": "Leyfðu sandkassa skipunum að ná til almenns nets á meðan skráakerfisskrifingarmörk eru virk",
-      "sandboxNetworkDisabledDesc": "�egar sandkassinn er slökkt, keyra skipanir þegar sem venjuleg staðvær ferli; þetta hefur aðeins áhrif á sandkassa skipanir",
+      "sandboxNetworkDisabledDesc": "Þegar sandkassinn er slökkt, keyra skipanir þegar sem venjuleg staðvær ferli; þetta hefur aðeins áhrif á sandkassa skipanir",
       "sandboxNetworkWin32Unsupported": "Windows skipunasandkassinn einangrar aðeins skráarskrifingar og styður ekki neteinangrun; skipanir halda netnotkun núverandi notanda",
       "networkProxy": "Útleiðis milliþjónn",
       "networkProxyMode": "Milliþjónshamur",
@@ -2139,7 +2139,7 @@
       "title": "Reynsla",
       "hint": "Lærdómar sem agentinn hefur lært, raðað eftir flokki. Agentinn athugar viðeigandi reynslu áður en hann byrjar að vinna",
       "toggleLabel": "Virkja reynslu",
-      "toggleHint": "Slökkt sem sjálfgefið. �egar kveikt er á, tekur aðstoðarmaðurinn sjálfkrafa saman vinnulærdóma og vex stöðugt, en þetta geta mengað samhengið.",
+      "toggleHint": "Slökkt sem sjálfgefið. Þegar kveikt er á, tekur aðstoðarmaðurinn sjálfkrafa saman vinnulærdóma og vex stöðugt, en þetta geta mengað samhengið.",
       "paused": "Reynsla er í bið. Núverandi færslur eru haldnar, en aðstoðarmaðurinn getur ekki lesið eða skráð þær.",
       "empty": "Engin reynsla enn",
       "edit": "Breyta",
@@ -2156,9 +2156,9 @@
     "work": {
       "title": "Gæsla",
       "heartbeatMaster": "Aðalsvíxa hjartsláttar",
-      "heartbeatMasterDesc": "�egar slökkt er á, eru öll agent hjartslættir í bið",
+      "heartbeatMasterDesc": "Þegar slökkt er á, eru öll agent hjartslættir í bið",
       "heartbeatEnabled": "Gæsluhamur",
-      "heartbeatOperationalNotice": "�egar kveikt er á, getur aðstoðarmaðurinn starfað í bakgrunni og kann að lesa eða breyta vinnusvæðisskrám, kalla á tól, og búa til óvæntar skrár eða hegðun. Notaðu það með sjálfvirkskoðunarhami svo hafnaðar aðgerðir séu blokkaðar.",
+      "heartbeatOperationalNotice": "Þegar kveikt er á, getur aðstoðarmaðurinn starfað í bakgrunni og kann að lesa eða breyta vinnusvæðisskrám, kalla á tól, og búa til óvæntar skrár eða hegðun. Notaðu það með sjálfvirkskoðunarhami svo hafnaðar aðgerðir séu blokkaðar.",
       "heartbeatOn": "Kveikt",
       "heartbeatOff": "Slökkt",
       "heartbeatInterval": "Gæslubil",
@@ -2174,9 +2174,9 @@
       "contextFilesTitle": "Innsetning leiðbeininga vinnusvæðis",
       "contextFilesDesc": "Settu AGENTS.md / CLAUDE.md frá núverandi vinnusvæðisverkefni inn í kerfisbeitingar nýrra setna áður en minni.",
       "injectAgentsMd": "Setja inn AGENTS.md",
-      "injectAgentsMdDesc": "�egar kveikt er á, lesa nýjar setur AGENTS.md frá núverandi vinnuskrá upp í Git rót.",
+      "injectAgentsMdDesc": "Þegar kveikt er á, lesa nýjar setur AGENTS.md frá núverandi vinnuskrá upp í Git rót.",
       "injectClaudeMd": "Setja inn CLAUDE.md",
-      "injectClaudeMdDesc": "�egar kveikt er á, lesa nýjar setur CLAUDE.md frá núverandi vinnuskrá upp í Git rót.",
+      "injectClaudeMdDesc": "Þegar kveikt er á, lesa nýjar setur CLAUDE.md frá núverandi vinnuskrá upp í Git rót.",
       "projectSkillsTitle": "Kunnáttuuppgötvun verkefnis",
       "projectSkillsDesc": "Veldu hvaða verkefnakunnáttumöppur þetta Agent hleður inn í nýjar setur.",
       "discoverProjectSkills": "Hlaða verkefnakunnáttu",
@@ -2190,7 +2190,7 @@
     },
     "skills": {
       "title": "Kunnátta",
-      "desc": "Virkjaðu eða gerðu kunnáttu óvirka fyrir þetta agent. �egar kveikt er á, mun agentinn sjálkrafa þekkja og nota samsvarandi kunnáttu í samtölum.",
+      "desc": "Virkjaðu eða gerðu kunnáttu óvirka fyrir þetta agent. Þegar kveikt er á, mun agentinn sjálkrafa þekkja og nota samsvarandi kunnáttu í samtölum.",
       "manageTitle": "Sett inn kunnátta",
       "agentConfigTitle": "Agent kunnáttustillingar",
       "configureFor": "Stilli:",
@@ -2227,12 +2227,12 @@
       "learnCreate": "Búa til / setja inn kunnáttu",
       "learnCreateDesc": "Leyfðu Agent að skrifa nýja kunnáttu eða setja hana inn frá GitHub, staðværum þjónslóðum, eða uppflotum pakka í sameiginlega kunnáttusafnið, virkt aðeins fyrir núverandi Agent sem sjálfgefið",
       "fetchRemote": "Sækja kunnáttu frá GitHub / ClawHub",
-      "fetchRemoteDesc": "�egar kveikt er á, mun Agentinn framsækið leita að og setja inn hentuga kunnáttu fyrir sérhæfð verkefni. Notaðu með varúð",
+      "fetchRemoteDesc": "Þegar kveikt er á, mun Agentinn framsækið leita að og setja inn hentuga kunnáttu fyrir sérhæfð verkefni. Notaðu með varúð",
       "safetyReview": "Öryggisendurskoðun fyrir innsetningu",
       "safetyReviewDesc": "Notaðu AI til að greina kvikeyðisinnsetningu og aðrar öryggisáhættur áður en kunnátta er sett inn",
       "fetchWarning": {
         "title": "Um sót af fjar-kunnáttu",
-        "body1": "�egar kveikt er á, mun Agentinn framsækið leita að, sækja og setja inn hentuga kunnáttu frá GitHub og ClawHub við sérhæfð verkefni.",
+        "body1": "Þegar kveikt er á, mun Agentinn framsækið leita að, sækja og setja inn hentuga kunnáttu frá GitHub og ClawHub við sérhæfð verkefni.",
         "body2": "Þó að sjálfvirk öryggisendurskoðun og stjörnutaljana athugun séu framkvæmdar fyrir uppsetningu, standa eftirfarandi áhættur:",
         "risk1": "Efni kunnáttunnar er ekki yfirt handvirkt og getur innihaldið skaðlegar leiðbeiningar",
         "risk2": "Agentinn kann að setja inn kunnáttu sem samsvarar ekki væntingum",
@@ -2293,9 +2293,9 @@
       "statusFailed": "mistókst",
       "statusDisabled": "óvirkt",
       "fullAccessToggle": "Leyfa full-aðgangs pluggin",
-      "fullAccessDesc": "�egar kveikt er á, geta pluggin sem lýsa yfir fullan aðgang notað kerfis-stigs API (leiðir, hök, þjónustuaðilar o.fl.)",
+      "fullAccessDesc": "Þegar kveikt er á, geta pluggin sem lýsa yfir fullan aðgang notað kerfis-stigs API (leiðir, hök, þjónustuaðilar o.fl.)",
       "devToolsToggle": "Leyfa Agent pluggin þróunartól",
-      "devToolsDesc": "�egar kveikt er á, getur Agentinn sett inn, endurhlæð, virkjað, gert óvirkt, og afsett þróunarpluggin. Þetta hefur aðeins áhrif á þróunarmöppuna, ekki venjulega sett inn pluggin.",
+      "devToolsDesc": "Þegar kveikt er á, getur Agentinn sett inn, endurhlæð, virkjað, gert óvirkt, og afsett þróunarpluggin. Þetta hefur aðeins áhrif á þróunarmöppuna, ekki venjulega sett inn pluggin.",
       "dropzone": "Dragðu pluggin möppu eða .zip hingað til að setja inn, eða smelltu til að velja",
       "statusRestricted": "þarfnast fulls aðgangs",
       "deleteConfirm": "Fjarlægja pluggin \"{name}\"? Pluggin gögn verða varðveitt.",
@@ -2348,7 +2348,7 @@
     "mcp": {
       "masterTitle": "Aðalsvíxa",
       "masterName": "Virkja tengingar",
-      "masterDesc": "�egar slökkt er á, fá nýjar setur engin MCP tengingartól. Frystar setur halda sínu skyndiminni, en köll skila greinilegri villu.",
+      "masterDesc": "Þegar slökkt er á, fá nýjar setur engin MCP tengingartól. Frystar setur halda sínu skyndiminni, en köll skila greinilegri villu.",
       "connectorsTitle": "Tengingar",
       "connectorName": "Nafn",
       "description": "Lýsing",
@@ -2457,7 +2457,7 @@
       "width": "Breidd",
       "font": "Letur",
       "fontLabel": "Skjámyndarletur",
-      "fontHint": "�egar ekkert skjámyndarletur er valið, fylgja skjámyndir útlits lestrarletri.",
+      "fontHint": "Þegar ekkert skjámyndarletur er valið, fylgja skjámyndir útlits lestrarletri.",
       "light": "Ljóst",
       "dark": "Dökkt",
       "sakura": "Sakura",
@@ -2469,7 +2469,7 @@
       "desktopDesc": "Breiðara, fyrir vistun og deilingu á desktop",
       "segmentTitle": "Sjálfvirk sundurliðun",
       "segmentLimitLabel": "Stafir á síðu",
-      "segmentLimitHint": "�egar sjónlegur texti fer yfir þetta mörk, byrjar næsta skjámynd á fullri samtalsumferðarmörkum. Sjálfgefið er 10000 stafir.",
+      "segmentLimitHint": "Þegar sjónlegur texti fer yfir þetta mörk, byrjar næsta skjámynd á fullri samtalsumferðarmörkum. Sjálfgefið er 10000 stafir.",
       "segmentLimitUnit": "stafir"
     },
     "bridge": {
@@ -2703,7 +2703,7 @@
       "agentLabel": "Hvað skal þessum Agent heita?",
       "agentPlaceholder": "Jarvis",
       "memoryTitle": "Minniskerfi",
-      "memoryHint": "�egar kveikt er á, endurskoðar kerfið spjöll eftir að þau ljúka og breytir þeim í minni. Vegna þess að minni uppfærist oft, geta innsláttarhlutfall módela orðið lægri. Að slökkva á minni er venjulega ódýrara.",
+      "memoryHint": "Þegar kveikt er á, endurskoðar kerfið spjöll eftir að þau ljúka og breytir þeim í minni. Vegna þess að minni uppfærist oft, geta innsláttarhlutfall módela orðið lægri. Að slökkva á minni er venjulega ódýrara.",
       "back": "Til baka",
       "next": "Áfram"
     },
@@ -2768,7 +2768,7 @@
     },
     "workspace": {
       "title": "Búa til vinnusvæði",
-      "subtitle": "Sjálfgegið vinnusvæði verður JARVIS-WorkSpace á skjáborðinu þínu.\n�ú getur valið aðra fyrirliggjandi möppu.",
+      "subtitle": "Sjálfgegið vinnusvæði verður JARVIS-WorkSpace á skjáborðinu þínu.\nÞú getur valið aðra fyrirliggjandi möppu.",
       "defaultLabel": "Sjálfgefið vinnusvæði",
       "customLabel": "Valið vinnusvæði",
       "defaultHint": "Ef þú velur ekki aðra möppu verður þetta directory búið til sjálfkrafa.\nGæsla er slökt sem sjálfgefið og má virkja seinna í stillingum.",
@@ -3125,7 +3125,7 @@
     "skillMissingSkillMd": "SKILL.md fannst ekki í möppunni",
     "skillUnsupportedFormat": "Aðeins .zip eða .skill skrár eru studdar",
     "skillMissingSkillMdInZip": "SKILL.md fannst ekki í safninu",
-    "skillExtractFailed": "Af�jótun mistókst: {msg}",
+    "skillExtractFailed": "Afþjótun mistókst: {msg}",
     "skillMissingName": "Nafnsvíð vantar í SKILL.md",
     "skillNameInvalid": "Ógilt kunnáttunafn (\"{name}\"). Aðeins stafir, tölur, undirstrik, og bindistrik eru leyfð.",
     "skillPathMustBeAbsolute": "Slóðin verður að vera algjör: {path}",
@@ -3136,7 +3136,7 @@
     "channelsDisabled": "Rásakerfi er óvirkt af notandanum",
     "channelReadNeedChannel": "Villa: read krefst channel breytu",
     "channelNotExists": "Rásin \"{channel}\" er ekki til",
-    "agentNotChannelMember": "�ú ert ekki meðlimur rásarinnar \"{channel}\" og getur ekki sent skilaboð",
+    "agentNotChannelMember": "Þú ert ekki meðlimur rásarinnar \"{channel}\" og getur ekki sent skilaboð",
     "channelNoMessages": "(Engin skilaboð í rásinni)",
     "channelPostNeedParams": "Villa: post krefst channel og content breytu",
     "channelPosted": "Sent til #{channel}",
@@ -3274,7 +3274,7 @@
     "unsupportedApiProtocol": "Óstuddar API samskiptareglur: {api}",
     "missingModelId": "Módelauðkenni vantar",
     "missingBaseUrl": "Grunnslóð vantar",
-    "llmInvalidJson": "LLM skilaði ó�áttanlegu JSON ({status})",
+    "llmInvalidJson": "LLM skilaði óþáttanlegu JSON ({status})",
     "llmEmptyResponse": "Módel skilaði tómum svari",
     "xlsxParseFailed": "Get ekki þáttað {ext} skrá: {msg}",
     "docxParseFailed": "Get ekki þáttað {ext} skrá: {msg}",
@@ -3452,7 +3452,7 @@
       "bridgeMediaPublicBaseUrl": "Bridge skráar opin slóð",
       "bridgeMediaPublicBaseUrlDesc": "Opin HTTP/HTTPS grunnslóð sem ytri vettvangar nota til að sækja staðværarundirbúnar skrár. Venjulega veitt af reverse proxy eða tunnel. Skildu eftir tómt til að falla aftur í JARVIS_BRIDGE_PUBLIC_BASE_URL.",
       "computerUse": "Tölvunotkun",
-      "computerUseDesc": "�egar kveikt er á, sýna ný samtöl tölvutólið fyrir aðal Agent. �egar slökkt er á, geta ný samtöl ekki séð það, og fryst göld samtöl eru höfnuð ef þau kalla á það.",
+      "computerUseDesc": "Þegar kveikt er á, sýna ný samtöl tölvutólið fyrir aðal Agent. Þegar slökkt er á, geta ný samtöl ekki séð það, og fryst göld samtöl eru höfnuð ef þau kalla á það.",
       "thinkingBudget": "Hugsunardýpt",
       "memory": "Minniskerfi",
       "memoryDesc": "Virkjaðu/slökktu á minni fyrir núverandi Agent",
@@ -3501,7 +3501,7 @@
       "submitted": "Myndbandagerð send; niðurstaða mun birtast í kortinu hér að neðan þegar lokið."
     },
     "getCoverStyleGuide": {
-      "description": "�egar notandinn vill búa til, skipta út, eða fínstillta umslag/hausmynd fyrir Markdown skjal, kallaðu fyrst á þetta tól til að lesa fagurfræðilegar leiðbeiningar umslag Jarvis; skrifaðu síðan myndaprompt eða veldu mynd á grundvelli greinarinnar.",
+      "description": "Þegar notandinn vill búa til, skipta út, eða fínstillta umslag/hausmynd fyrir Markdown skjal, kallaðu fyrst á þetta tól til að lesa fagurfræðilegar leiðbeiningar umslag Jarvis; skrifaðu síðan myndaprompt eða veldu mynd á grundvelli greinarinnar.",
       "themeToneDesc": "Birta núverandi UI þema; gefðu light þegar óvissa ríkir.",
       "userGuidanceDesc": "Viðbótastíl leiðbeining frá notandanum, valfrjálst.",
       "workflow": {
@@ -3716,7 +3716,7 @@
         "imagery": "Jarvis HTML aesthetics · imagery\n\n- **Icons**: pure inline SVG, stroke-based line style (feather-like), `stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"`. **No emoji**, no solid fill icons.\n- **Decoration**: no piles of floating symbols / stars / bubbles or other cheap AI garnish; a faint-glow motif (soft, never dazzling) may appear sparingly as punctuation.\n- **Image ratios**: hero 16:9, editorial illustration 4:3, grid thumbnails 3:2; `object-fit:cover` + a sensible `object-position`, never stretch.\n- **Corner radius**: images / cards take a small 4px radius (square-leaning); no large pill rounding.\n- **When no real image assets exist**: **never hotlink external image hosts** (unsplash / picsum, etc. — privacy exposure, broken images offline). For placeholders use solid blocks (`#FCFAF5` + hairline border) or self-drawn inline SVG (linear, low saturation, conforming to the color section); prefer whitespace over external links. User-provided local / existing assets are exempt.",
         "motion": "Jarvis HTML aesthetics · motion\n\n- **Quiet**: transitions are soft and brief. Use the three duration steps `0.1 / 0.15 / 0.25`; easing `cubic-bezier(.16,1,.3,1)` for entrances, `cubic-bezier(.7,0,.84,0)` for exits.\n- **Hover is a gentle breath** (slight color / opacity shift), no scaling, no bouncing.\n- **Forbidden**: `:active` scale bounces, flashing, spinning showmanship, auto-carousels grabbing attention.\n- **States are clear and predictable**: focus gets a visible but restrained indicator (see :focus-visible in the components section for the exact values); disabled states lower opacity.\n- Respect `prefers-reduced-motion: reduce` and turn off non-essential motion.",
         "antiPatterns": "Jarvis HTML aesthetics · anti-patterns\n\n| ❌ Avoid | ✅ Use instead |\n|---|---|\n| Material Design feel / ripples | the restraint of a paper journal |\n| glassmorphism frosted glass, blur showmanship | solid grounds + hairlines |\n| large pure-white `#fff` backgrounds | warm paper `#F8F4ED` |\n| pure-black `#000` text | warm ink `#3B3D3F` |\n| cold blue-gray neutrals | warm-toned grays |\n| a second primary / piled-up colors | the single accent `#537D96` |\n| neon, high saturation, gradient backdrops | low saturation, low contrast |\n| heavy drop shadows / glow | the faintest shadow, or hairlines only |\n| large pill rounding | square corners / small 4px radius |\n| emoji as icons / decoration | SVG stroke icons |\n| 600+ bold to pile up hierarchy | size + lightness + 400/500 |\n| bounce / scale / spin animations | soft fades, breathing |\n| piles of floating decorative symbols | whitespace + restrained faint glow |",
-        "mustReadFirst": "Lestu nauðsynlegu beisin áður en þú sækir {section}. �ú hefur ekki sótt: {missing}. Sæktu þau nauðsynlegu beis fyrst í gegnum beautify_get-html-style-guide (hver Jarvis síða þarf þau), kom síðan aftur fyrir {section}.",
+        "mustReadFirst": "Lestu nauðsynlegu beisin áður en þú sækir {section}. Þú hefur ekki sótt: {missing}. Sæktu þau nauðsynlegu beis fyrst í gegnum beautify_get-html-style-guide (hver Jarvis síða þarf þau), kom síðan aftur fyrir {section}.",
         "invalidSection": "Óþekkt beis {section}. Gild beis: {valid}. Kallaðu án section til að fá rútara."
       },
       "themeTone": {
@@ -3789,7 +3789,7 @@
     },
     "sessionFolders": {
       "title": "Leyfðu Jarvis að breyta möppuheimild fyrir þetta samtal",
-      "body": "�egar staðfest er, verður þessi mappa að viðbótar sandkassamöppu fyrir núverandi samtal. Hún mun ekki breyta vinnuskránni eða breyta beitingum.",
+      "body": "Þegar staðfest er, verður þessi mappa að viðbótar sandkassamöppu fyrir núverandi samtal. Hún mun ekki breyta vinnuskránni eða breyta beitingum.",
       "addLabel": "Bæta við heimilaðri möppu",
       "removeLabel": "Fjarlægja heimilaða möppu"
     },

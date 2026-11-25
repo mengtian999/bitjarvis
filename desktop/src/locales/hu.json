@@ -2635,7 +2635,7 @@
       "completed": "A hurok befejeződött és lezárult."
     },
     "workflow": {
-      "running": "� {name} munkafolyamatot irányít",
+      "running": "🔄 {name} is orchestrating a workflow",
       "done": " {name} befejezte a munkafolyamat irányítását",
       "failed": "ars A munkafolyamat nem fejeződött be",
       "scriptInvalid": "A munkafolyamat-szkript érvénytelen: {message}",
@@ -2670,7 +2670,7 @@
     },
     "loop_control": {
       "running": "⏱️ {name} a hurok ébresztőjét állítja",
-      "done": "⏱� A hurok ébresztője be van állítva",
+      "done": "⏱️ The loop's alarm is set",
       "failed": "ars⏱ A hurok ébresztője nem állt be"
     },
     "materialize": {

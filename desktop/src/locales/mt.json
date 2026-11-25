@@ -1484,7 +1484,7 @@
       "fetchWarning": {
         "title": "Dwar it-tbattija ta' ħiliet remoti",
         "body1": "Meta jkun iffatturat, l-Aġent se jfittex, jniżżel u jinstalla b'mod proattiv ħiliet tajbin minn GitHub u ClawHub waqt kompiti speċjalizzati.",
-        "body2": "Għalkemm reviżjoni awtomatika tas-sigurtà u �ċekkjar ta' għadd ta' stilel isiru qabel l-installazzjoni, ir-riskji segwenti jibqgħu:",
+        "body2": "Għalkemm reviżjoni awtomatika tas-sigurtà u ċekkjar ta' għadd ta' stilel isiru qabel l-installazzjoni, ir-riskji segwenti jibqgħu:",
         "risk1": "Il-kuntest tal-ħila mhux reviżjonat manwalment u jista' jkun fih struzzjonijiet ta' ħsara",
         "risk2": "L-Aġent jista' jinstalla ħiliet li ma jaqblux mat-tistennejn",
         "risk3": "Ħiliet ħżiena jistgħu jippruvaw jimm Manipulaw l-imġieba tal-Aġent",

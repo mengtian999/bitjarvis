@@ -2599,7 +2599,7 @@
     "automation": {
       "running": "🤖 {name} sta configurando un'automazione",
       "done": "🤖 {name} ha configurato l'automazione",
-      "failed": "�Ó L'automazione non è stata configurata"
+      "failed": "🤖 The automation didn't get set up"
     },
     "computer": {
       "running": "🖥️ {name} sta guidando il computer",
@@ -2671,9 +2671,9 @@
       "completed": "Loop completato e chiuso."
     },
     "workflow": {
-      "running": "�W {name} sta orchestrando un workflow",
-      "done": "�W {name} ha finito di orchestrare il workflow",
-      "failed": "�W Il workflow non è arrivato a fine",
+      "running": "🔄 {name} is orchestrating a workflow",
+      "done": "🔄 {name} finished orchestrating the workflow",
+      "failed": "🔄 The workflow didn't finish",
       "scriptInvalid": "Script workflow non valido: {message}",
       "dispatched": "Workflow \"{summary}\" inviato per esecuzione in background (task {taskId}). I risultati torneranno automaticamente nella conversazione al completamento.",
       "syncComplete": "Workflow \"{name}\" completato, inviati {count} agenti.\n\nRisultato:\n{result}",
@@ -2800,8 +2800,8 @@
       "failed": "📑 Impossibile trovare quali documenti si possono gestire"
     },
     "_plugin": {
-      "running": "�W {name} sta lavorando con un plugin",
-      "done": "�W {name} ha finito con il plugin",
+      "running": "🧩 {name} is working through a plugin",
+      "done": "🧩 {name} finished with the plugin",
       "failed": "🧩 Il plugin non è stato d'aiuto"
     },
     "session_send": {
