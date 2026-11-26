@@ -713,140 +713,140 @@
       "creating": "ဖန်တီးနေသည်…",
       "nameRequired": "အမည် ထည့်ပါ",
       "created": "{name} ကို ဖန်တီးပြီး ✿",
-      "createFailed": "ဖန်တီးခြင်း မအောင်မြင်ပါ",
-      "createTimeout": "တောင်းဆိုမှု ကုန်ဆုံးသွားသောကြောင့် Agent ကို နောက်ကွယ်တွင် ဖန်တီးပြီးဖြစ်နိုင်ပါသည်။ ထပ်မံမလုပ်မီ စာရင်ကို စစ်ဆေးပါ",
-      "switched": "{name} သို့ ကူးပြောင်းလိုက်ပြီးပြီ ✿",
-      "switchFailed": "ကူးပြောင်းခြင်း မအောင်မြင်ပါ",
+      "createFailed": "ဖန်တီးရန် မအောင်မြင်ပါ",
+      "createTimeout": "တောင်းဆိုမှု ကုန်ဆုံးသွားပါသော်လည်း Agent ကို နောက်ကွယ်တွင် ဖန်တီးပြီးဖြစ်နိုင်ပါသည်။ ထပ်မံမလုပ်မီ စာရင်းကို စစ်ဆေးပါ",
+      "switched": "{name} သို့ ကူးပြောင်းပြီးပါပြီ",
+      "switchFailed": "ကူးပြောင်းရန် မအောင်မြင်ပါ",
       "deleteBtn": "Agent ကို ဖျက်ပါ",
-      "deleteTitle1": "Delete {name}?",
-      "deleteDesc1": "This will permanently delete all config, memory and conversations. This cannot be undone.",
-      "deleteNext": "Continue",
-      "deleteTitle2": "Type \"{name}\" to confirm",
-      "deletePlaceholder": "Type agent name",
-      "deleteConfirm": "Delete permanently",
-      "deleteCancel": "Cancel",
-      "deleted": "{name} deleted",
-      "deleteFailed": "Delete failed",
-      "setPrimary": "Set as primary",
-      "setPrimaryFailed": "Set primary failed",
-      "lastAgent": "Must keep at least one agent",
-      "yuan": "Yuan",
-      "yuanHint": "\"Yuan\" is the agent's subconscious. Build your unique companion from this foundation.",
+      "deleteTitle1": "{name} ကို ဖျက်မလား။",
+      "deleteDesc1": "ဤသို့ လုပ်ပါက ဖွဲ့စည်းပုံ၊ မှတ်ဉာဏ်နှင့် စကားဝိုင်းများကို အပြီးအပိုင် ဖျက်ပါလိမ့်မည်။ ပြန်လည်ရယူ၍ မရနိုင်ပါ။",
+      "deleteNext": "ဆက်လက်လုပ်ဆောင်ပါ",
+      "deleteTitle2": "အတည်ပြုရန် \"{name}\" ကို ရိုက်ထည့်ပါ",
+      "deletePlaceholder": "Agent နာမည်ကို ရိုက်ထည့်ပါ",
+      "deleteConfirm": "အပြီးအပိုင် ဖျက်ပါ",
+      "deleteCancel": "ပယ်ဖျက်ပါ",
+      "deleted": "{name} ကို ဖျက်ပြီးပါပြီ",
+      "deleteFailed": "ဖျက်ရန် မအောင်မြင်ပါ",
+      "setPrimary": "အဓိကအဖြစ် သတ်မှတ်ပါ",
+      "setPrimaryFailed": "အဓိက သတ်မှတ်ရန် မအောင်မြင်ပါ",
+      "lastAgent": "Agent အနည်းဆုံး တစ်ခု ရှိနေရမည်",
+      "yuan": "ယွမ်",
+      "yuanHint": "\"ယွမ်\" သည် Agent ၏ ခံစားချက်အခြေခံဖြစ်သည်။ ဤအခြေခံပေါ်တွင် မိမိ၏ မိတ်ဆွေကို တည်ဆောက်ပါ။",
       "tools": {
-        "title": "Tools",
-        "description": "Tool switches take effect after restarting or starting a conversation. Active conversations keep using the tool set they started with.",
+        "title": "ကိရိယာများ",
+        "description": "ကိရိယာ ဖွင့်/ပိတ်ခြင်းများကို ပြန်လည်စတင်ခြင်း သို့မဟုတ် စကားဝိုင်း စတင်ပြီးမှ အသက်ဝင်သည်။ လက်ရှိ စကားဝိုင်းများသည် စတင်ချိန်က ရှိခဲ့သော ကိရိယာများကိုသာ ဆက်သုံးသည်။",
         "items": {
           "automation": {
-            "label": "Automation",
-            "summary": "Let the agent create scheduled notifications and plugin actions"
+            "label": "အလိုအလျောက်လုပ်ဆောင်ခြင်း",
+            "summary": "Agent အား အချိန်ပြချက် အကြောင်းကြားချက်များနှင့် ချိတ်ဆက် လုပ်ဆောင်ချက်များ ဖန်တီးခွင့်ပြုသည်"
           },
           "beautify": {
-            "label": "小花美术",
-            "summary": "Let the agent generate document covers and aesthetic enhancements"
+            "label": "အလှအပ အနုပညာ",
+            "summary": "Agent အား စာတမ်းအဖုံးများနှင့် အလှတန်းဆင်မှုများကို ဖန်တီးခွင့်ပြုသည်"
           },
           "browser": {
-            "label": "Browser",
-            "summary": "Control a headless browser to navigate web pages"
+            "label": "ဘရောင်ဇာ",
+            "summary": "မြင်ကွင်းမဲ့ ဘရောင်ဇာကို ထိန်းချုပ်ကာ ဝဘ်ဆိုဒ်များကို လှည့်ကြည့်ပါ"
           },
           "cron": {
-            "label": "Scheduled Tasks",
-            "summary": "Run tasks automatically at specified times"
+            "label": "အချိန်ပြချက်တာဝန်များ",
+            "summary": "သတ်မှတ်ချိန်တွင် တာဝန်များကို အလိုအလျောက် လုပ်ဆောင်ပါ"
           },
           "dm": {
-            "label": "Direct Message",
-            "summary": "Send a one-on-one message to another agent"
+            "label": "တိုက်ရိုက်စာပို့ခြင်း",
+            "summary": "အခြား Agent တစ်ခုကို တစ်ကိုယ်ရေ စာပို့ပါ"
           },
           "install_skill": {
-            "label": "Install Skill",
-            "summary": "Install new skills from GitHub or the skill library"
+            "label": "ကျွမ်းကျင်မှု ထည့်သွင်းရန်",
+            "summary": "GitHub သို့မဟုတ် ကျွမ်းကျင်မှု စုစည်းမှုမှ အသစ်များကို ထည့်သွင်းပါ"
           },
           "office": {
-            "label": "Office",
-            "summary": "Let the agent read documents and convert HTML to PDF"
+            "label": "အောဖိစ်",
+            "summary": "Agent အား စာတမ်းများ ဖတ်ခွင့်ပြုပြီး HTML ကို PDF သို့ ပြောင်းခွင့်ပြုသည်"
           },
           "session": {
-            "label": "Session collaboration",
-            "summary": "List and read other sessions; send messages or create sessions via confirmation cards"
+            "label": "ဆက်ရှင် ပူးပေါင်းလုပ်ဆောင်ခြင်း",
+            "summary": "အခြားဆက်ရှင်များကို စာရင်းပြပြီး ဖတ်နိုင်သည်၊ အတည်ပြုကဒ်များမှတစ်ဆင့် စာပို့ သို့မဟုတ် ဆက်ရှင် ဖန်တီးနိုင်သည်"
           },
           "update_settings": {
-            "label": "Update Settings",
-            "summary": "Allow the agent to modify application configuration"
+            "label": "ဆက်တင်များ တိုးချဲ့ပါ",
+            "summary": "Agent အား အက်ပလီကေးရှင်း ဆက်တင်များကို ပြင်ဆင်ခွင့်ပေးသည်"
           },
           "workflow": {
-            "label": "Workflow",
-            "summary": "Let the agent orchestrate multi-agent workflow scripts as background tasks"
+            "label": "လုပ်ငန်းစဉ်",
+            "summary": "Agent များစွာ၏ လုပ်ငန်းစဉ်ကို နောက်ကွယ်တွင် လုပ်ဆောင်ခွင့်ပြုသည်"
           }
         }
       },
-      "generatingPreview": "Generating preview",
-      "exportAgent": "Export Agent",
-      "generatingCardPreview": "Generating character card preview",
-      "exportedTo": "Exported to {path}"
+      "generatingPreview": "နမူနာ ဖန်တီးနေပါသည်",
+      "exportAgent": "Agent ကို ထုတ်ယူပါ",
+      "generatingCardPreview": "ဇာတ်ကောင်ကဒ်ကို ဖန်တီးနေပါသည်",
+      "exportedTo": "{path} သို့ ထုတ်ပြီးပါပြီ"
     },
     "general": {
-      "title": "General",
+      "title": "အထွေထွေ",
       "startup": {
-        "title": "Startup & Background"
+        "title": "စတင်ခြင်းနှင့် နောက်ကွယ်လုပ်ဆောင်ခြင်း"
       },
-      "launchAtLogin": "Launch at login",
-      "keepAwake": "Keep running while locked",
+      "launchAtLogin": "လော့ဂ်အင်လုပ်သည်နှင့် စတင်ပါ",
+      "keepAwake": "လော့ခ်ချိန်တွင်လည်း လည်ပတ်နေပါ",
       "quickChat": {
-        "title": "Quick Chat",
-        "shortcut": "Open shortcut",
-        "shortcutHint": "Click and press a new key combo. Esc cancels recording.",
-        "reuseTimeout": "Keep old input for",
-        "reuseTimeoutHint": "After the mini window stays hidden this long, the shortcut opens a fresh input.",
-        "minutes": "min",
-        "recording": "Press shortcut...",
-        "restoreDefault": "Restore default",
-        "registrationFailed": "Shortcut is already in use"
+        "title": "ချက်ချင် Chat စကားဝိုင်း",
+        "shortcut": "ဖွင့်ရန် အမြန်ခလုတ်",
+        "shortcutHint": "နှိပ်ပြီး ခလုတ်အသစ်ကို နှိပ်ပါ၊ Esc ဖြင့် ပယ်ဖျက်နိုင်သည်။",
+        "reuseTimeout": "အရင်စာသားကို သိမ်းထားချိန်",
+        "reuseTimeoutHint": "မစ်နီဝိန်ဒိုကို ဤအချိန်အတိုင်း ဖျောက်ထားပြီးပါက အမြန်ခလုတ်ကို အသစ်ဖွင့်ပါလိမ့်မည်။",
+        "minutes": "မိနစ်",
+        "recording": "ခလုတ်နှိပ်ပါ…",
+        "restoreDefault": "မူလအတိုင်း ပြန်ထားပါ",
+        "registrationFailed": "အမြန်ခလုတ်ကို အခြားပရောဂရမ်က အသုံးပြုနေပါသည်"
       },
       "notifications": {
-        "title": "Notifications",
-        "chatCompletion": "Chat reply completion",
-        "scheduledTaskCompletion": "Scheduled task completion",
-        "patrolCompletion": "Patrol completion",
-        "never": "Never",
-        "whenUnfocused": "When Bit Jarvis is unfocused",
-        "whenSessionUnfocused": "When the completed chat is unfocused",
-        "always": "Always"
+        "title": "အကြောင်းကြားချက်များ",
+        "chatCompletion": "Chat အဖြေပြန်ပြီးစီးခြင်း",
+        "scheduledTaskCompletion": "အချိန်ပြချက်တာဝန် ပြီးမြောက်ခြင်း",
+        "patrolCompletion": "လှည့်လည်စစ်ဆေးမှု ပြီးမြောက်ခြင်း",
+        "never": "ဘယ်တော့မှ မပြပါနဲ့",
+        "whenUnfocused": "Bit Jarvis ကို မကြည့်နေသောအခါ",
+        "whenSessionUnfocused": "ပြီးဆုံးခဲ့သော chat ကို မကြည့်နေသောအခါ",
+        "always": "အချိန်အားလုံးတွင်"
       }
     },
     "about": {
-      "title": "About Them",
-      "tagline": "An assistant that lives in your computer, with a good memory.",
-      "license": "License",
-      "copyright": "Copyright",
-      "licenseToggle": "License full text",
-      "updateAvailable": "New version available: v{version}",
-      "updateDownload": "Download",
-      "updateChecking": "Checking for updates…",
-      "updateDownloading": "{agentName} is preparing a new home",
-      "updateReadyInstall": "v{version} ready to install",
-      "updateInstalling": "Installing update. Bit Jarvis will restart automatically…",
-      "updateInstallManualHint": "Install after clicking Restart to update; quitting will not install automatically",
-      "updateInstall": "Restart to update",
-      "updateInstallNow": "Restart and update now",
-      "updateApply": "Update",
-      "updateApplyAutoHint": "It will still apply automatically at the next launch if you skip this",
-      "trainStickerTitle": "New version available",
-      "trainStickerDownloading": "Downloading {percent}%",
-      "trainStickerApplying": "Applying update…",
-      "shellStickerTitle": "Platform update available, restart needed",
-      "shellStickerTitleBlocking": "This update is required to keep receiving new versions",
-      "fallbackStickerTitle": "Version {fromVersion} failed to start repeatedly and was rolled back to {toVersion}. The problematic version has been quarantined and will not retry automatically.",
-      "fallbackStickerAckLabel": "Got it",
-      "updateHistoryTitle": "Update history",
-      "updateHistorySubtitle": "The 5 most recent published versions",
-      "updateHistoryLoading": "Loading update history…",
-      "updateHistoryOffline": "The release site is unavailable. Showing the version saved with this app.",
-      "updateHistoryPartial": "Only some published versions currently include update notes.",
-      "updateHistoryUnavailable": "Update history is temporarily unavailable. Please try again later.",
+      "title": "သူတို့အကြောင်း",
+      "tagline": "မှတ်ဉာဏ်ကောင်းဖြင့် ကွန်ပျူတာထဲတွင်နေသည့် အကူအညီပေးသူ တစ်ယောက်။",
+      "license": "လိုင်စင်",
+      "copyright": "မူပိုင်ခွင့်",
+      "licenseToggle": "လိုင်စင် အပြည့်အစုံ",
+      "updateAvailable": "ဗားရှင်းအသစ် ရှိပါသည်: v{version}",
+      "updateDownload": "ဒေါင်လိုဒ်လုပ်ပါ",
+      "updateChecking": "စစ်ဆေးနေပါသည်…",
+      "updateDownloading": "{agentName} သည် အိမ်သစ်ကို ပြင်ဆင်နေပါသည်",
+      "updateReadyInstall": "v{version} ကို ထည့်သွင်းရန် အသင့်ဖြစ်နေပါပြီ",
+      "updateInstalling": "ဗားရှင်း ထည့်သွင်းနေပါသည်။ Bit Jarvis ကို အလိုအလျောက် ပြန်စတင်လိမ့်မည်…",
+      "updateInstallManualHint": "ပြန်စတင်ခလုတ်ကို နှိပ်ပြီးမှ ထည့်သွင်းပါမည်၊ ပိတ်လိုက်ပါက အလိုအလျောက် ထည့်သွင်းမည် မဟုတ်ပါ",
+      "updateInstall": "ပြန်စတင်ပြီး အသစ်ဖြင့် ထည့်ပါ",
+      "updateInstallNow": "ယခုပင် ပြန်စတင်ပြီး ထည့်သွင်းပါ",
+      "updateApply": "အသစ်ဖြင့် လုပ်ပါ",
+      "updateApplyAutoHint": "ဤအချိန်ကို ချန်ထားပါက နောက်တစ်ခါ စတင်သည့်အခါ အလိုအလျောက် အသုံးချလိမ့်မည်",
+      "trainStickerTitle": "ဗားရှင်းအသစ် ရှိပါသည်",
+      "trainStickerDownloading": "ဒေါင်လိုဒ် လုပ်နေသည် {percent}%",
+      "trainStickerApplying": "အသုံးချနေပါသည်…",
+      "shellStickerTitle": "ပလက်ဖောင်း အသစ်ရှိသည်၊ ပြန်စတင်ရန် လိုအပ်သည်",
+      "shellStickerTitleBlocking": "နောက်ထပ် ဗားရှင်းများကို ရယူနိုင်ရန် ဤ ဗားရှင်းကို လုပ်ဆောင်ရန် လိုအပ်သည်",
+      "fallbackStickerTitle": "ဗားရှင်း {fromVersion} ကို အကြိမ်ကြိမ် စတင်၍ မရသဖြင့် {toVersion} ကို ပြန်လည်ထားရှိပြီးဖြစ်သည်။ ပြဿနရှိ ဗားရှင်ကို ခွဲထုတ်ထားပြီး အလိုအလျောက် ထပ်မံမကြိုးစားတော့ပါ။",
+      "fallbackStickerAckLabel": "နားလည်ပြီ",
+      "updateHistoryTitle": "ဗားရှင်း မှတ်တမ်း",
+      "updateHistorySubtitle": "လတ်တလော ထုတ်ပြန်ခဲ့သည့် ၅ ခု",
+      "updateHistoryLoading": "မှတ်တမ်းကို ဖွင့်နေပါသည်…",
+      "updateHistoryOffline": "ထုတ်ပြန်ဆိုဒ်ကို ရရှိ၍ မရပါ။ အက်ပလီကေးရှင်းနှင့်အတူ မှတ်တမ်းတင်ထားသော ဗားရှင်းကို ပြပါမည်။",
+      "updateHistoryPartial": "လက်ရှိတွင် ထုတ်ပြန်ချက် အချို့တွင်မှ မှတ်ချက်များ ပါဝင်သည်။",
+      "updateHistoryUnavailable": "မှတ်တမ်းကို ယာယီ ရရှိ၍ မရပါ။ နောက်တစ်ခါ ထပ်ကြိုးစားပါ။",
       "updateProgress": "{percent}%",
-      "updateError": "Update check failed",
-      "updateLatest": "You're up to date",
-      "updateLatestCheckedAt": "Up to date (last checked {time})",
-      "updateManifestReleasedAt": "Shelf manifest issued {date}",
+      "updateError": "ဗားရှင်း စစ်ဆေးခြင်း မအောင်မြင်ပါ",
+      "updateLatest": "နောက်ဆုံးဗားရှင်းကို အသုံးပြုနေပါသည်",
+      "updateLatestCheckedAt": "နောက်ဆုံးဗားရှင်း (နောက်ဆုံး စစ်ဆေးချိန် {time})",
+      "updateManifestReleasedAt": "စာရင်းတင်ပြီးနောက် {date}",
       "updateManifestReleasedAtViaMirror": "Shelf manifest issued {date} (via backup source)",
       "updateCheckBtn": "အပ်ဒိတ်ရှိမရှိ စစ်ဆေးပါ",
       "updateRetryBtn": "ပြန်ကြိုးစားပါ",
@@ -2728,15 +2728,15 @@
     "bold": "Bold",
     "italic": "Italic",
     "strikethrough": "Strikethrough",
-    "inlineCode": "Inline Code",
-    "heading1": "Heading 1",
-    "heading2": "Heading 2",
-    "heading3": "Heading 3",
-    "blockquote": "Blockquote",
+    "inlineCode": "ကြောင်းတစ်ကြောင်း ကုဒ်",
+    "heading1": "ခေါင်းစဉ် ၁",
+    "heading2": "ခေါင်းစဉ် ၂",
+    "heading3": "ခေါင်းစဉ် ၃",
+    "blockquote": "ကိုးကားချက်",
     "codeBlock": "Code Block",
-    "horizontalRule": "Horizontal Rule",
-    "list": "List",
-    "blockActions": "Block actions"
+    "horizontalRule": "အလျာလိုက်လိုင်း",
+    "list": "စာရင်း",
+    "blockActions": "ဘလော့ လုပ်ဆောင်ချက်များ"
   },
   "rightWorkspace": {
     "activity": {
