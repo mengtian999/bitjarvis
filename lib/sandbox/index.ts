@@ -378,6 +378,24 @@ function fileTouchToolPathParam(params) {
   return null;
 }
 
+// edit 工具参数防御：模型超长参数分片流式传输偶发丢字段，edits[].oldText/newText
+// 可能是 undefined。SDK (pi-coding-agent) 的 normalizeToLF(undefined) 会抛
+// "Cannot read properties of undefined (reading 'replace')" 炸穿工具调用。
+// 把 undefined 归一化为 ""，让编辑以"找不到匹配"的语义失败而不是炸栈。
+function normalizeEditToolEdits(params: any): any {
+  if (!params || typeof params !== "object") return params;
+  const edits = Array.isArray(params.edits) ? params.edits : null;
+  if (!edits) return params;
+  let touched = false;
+  const cleaned = edits.map((e: any) => {
+    if (!e || typeof e !== "object") return e;
+    if (e.oldText !== undefined && e.newText !== undefined) return e;
+    touched = true;
+    return { ...e, oldText: typeof e.oldText === "string" ? e.oldText : "", newText: typeof e.newText === "string" ? e.newText : "" };
+  });
+  return touched ? { ...params, edits: cleaned } : params;
+}
+
 function normalizeFileTouchToolParams(params) {
   const rawPath = fileTouchToolPathParam(params);
   if (!rawPath || params?.path === rawPath) return params;
@@ -393,7 +411,7 @@ function wrapFileTouchTool(tool, cwd, {
   return {
     ...tool,
     execute: async (toolCallId, params, ...rest) => {
-      const normalizedParams = normalizeFileTouchToolParams(params);
+      const normalizedParams = normalizeEditToolEdits(normalizeFileTouchToolParams(params));
       const absolutePath = resolveToolPath(fileTouchToolPathParam(normalizedParams), cwd);
       const operation = absolutePath ? operationForPath?.(absolutePath) : null;
       let result;
