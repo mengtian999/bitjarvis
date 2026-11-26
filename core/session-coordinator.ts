@@ -4899,6 +4899,44 @@ export class SessionCoordinator {
     return allowedModel;
   }
 
+  /**
+   * B 类断连自动续跑：检测最近一轮是否异常终止（stopReason=error / length），
+   * 是则生成一条内部继续指令返回给调用方重发 prompt。
+   * - error：LLM 超时/网络/限流等可恢复失败，直接重发原指令让 agent 从断点继续
+   * - length：输出被 max_tokens 截断，让 agent 接着上次输出继续
+   * - aborted（用户主动停）与正常 stop 返回 null（不续）
+   * 只自动续一次（调用方控制），避免 error 循环。
+   */
+  _autoResumeInterruptedTurn(sessionPath: any): string | null {
+    try {
+      if (!sessionPath) return null;
+      const session = this._session;
+      const manager = session?.sessionManager;
+      if (!manager) return null;
+      const branch = manager.getBranch?.() || [];
+      // 从尾部找最后一条 assistant 消息
+      for (let i = branch.length - 1; i >= 0; i -= 1) {
+        const entry = branch[i];
+        if (entry?.type !== "message" || entry.message?.role !== "assistant") continue;
+        const msg = entry.message;
+        const stopReason = msg.stopReason;
+        if (stopReason === "error") {
+          log.warn(`turn auto-resume: last assistant stopReason=error, resuming (${path.basename(sessionPath || "")})`);
+          return "上一轮回复因临时错误中断。请从中断处继续完成未完成的任务，不要重复已完成的部分。";
+        }
+        if (stopReason === "length") {
+          log.warn(`turn auto-resume: last assistant stopReason=length, resuming (${path.basename(sessionPath || "")})`);
+          return "上一轮回复因输出长度限制被截断。请从截断处继续输出剩余内容，不要重复已有部分。";
+        }
+        return null; // stop / aborted / toolUse 等正常结束：不续
+      }
+      return null;
+    } catch (err) {
+      log.warn(`turn auto-resume check failed: ${err?.message || err}`);
+      return null;
+    }
+  }
+
   async prompt(text: any, opts: any) {
     const turnContext = normalizeSessionTurnContext(opts?.context);
     if (!this._session) {
@@ -4933,6 +4971,14 @@ export class SessionCoordinator {
     try {
       if (sp) this.preflightSessionInput(sp);
       await this._session.prompt(text, promptOpts);
+      // ── B 类断连自动续跑 ──
+      // turn 内 LLM 失败（超时/网络/限流）时 SDK 记一条 stopReason="error" 的消息就结束
+      // turn，多步任务被腰斩，用户只能手动“继续”。这里检测异常终止并自动续跑一次。
+      // 仅续 error/length（可恢复）；aborted（用户主动停）和正常 stop 不碰。
+      const resumed = await this._autoResumeInterruptedTurn(sp);
+      if (resumed) {
+        await this._session.prompt(resumed);
+      }
     } finally {
       if (sp && turnContext) this._deleteRuntimeValueForPath(this._turnContextBySession, sp);
       engine?.endCurrentTurnNativeMedia?.(nativeMediaTurn);
