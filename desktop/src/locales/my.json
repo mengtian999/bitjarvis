@@ -105,17 +105,17 @@
     "hourly": "နာရီလျှင်",
     "dailyAt": "နေ့တိုင်း {hour}:{min} တွင်",
     "weeklyAt": "{days} {hour}:{min} တွင်",
-    "monthlyAt": "Monthly on day {day} at {hour}:{min}",
-    "dayNames": "ာ"
+    "monthlyAt": "လစဉ် {day} ရက် {hour}:{min} တွင်",
+    "dayNames": "တနင်္ဂနွေ"
   },
   "status": {
-    "connecting": "Connecting...",
-    "connected": "Connected",
-    "disconnected": "Disconnected",
-    "reconnecting": "Reconnecting",
-    "reconnect": "Reconnect",
-    "serverNotReady": "Server not ready",
-    "loading": "Loading..."
+    "connecting": "ချိတ်ဆက်နေသည်...",
+    "connected": "ချိတ်ဆက်ထားသည်",
+    "disconnected": "ချိတ်ဆက်မှုပြတ်သွားသည်",
+    "reconnecting": "ပြန်ချိတ်ဆက်နေသည်",
+    "reconnect": "ပြန်ချိတ်ဆက်ပါ",
+    "serverNotReady": "ဆာဗာ အသင့်မဖြစ်သေးပါ",
+    "loading": "လုဒ်လုပ်နေသည်..."
   },
   "common": {
     "copy": "ကော်ပီ",
@@ -174,54 +174,54 @@
       "placeholder": "စကားဝိုင်ထဲတွင် ရှာဖွေရန်"
     },
     "steer": "လမ်းညွှန်ရန်",
-    "browserScreenshot": "ဘရောင်ဇာမာန်ယာ",
+    "browserScreenshot": "ဝဘ်မျက်နှာပြင်ပုံ",
     "compacting": "အကြောင်းအရာကို ချုံ့နေသည်",
     "visionAuxiliary": "မြင်ရေးအထောက်အကူ",
-    "fileExpired": "File expired",
+    "fileExpired": "ဖိုင်သက်တမ်းကုန်သွားပြီ",
     "fileActions": {
-      "more": "More file actions",
-      "revealInFinder": "Reveal in file manager",
-      "copyPath": "Copy file path",
-      "downloadToDevice": "Download to this device"
+      "more": "နောက်ထပ် ဖိုင်လုပ်ဆောင်ချက်များ",
+      "revealInFinder": "ဖိုင်စီမံခန့်ခွဲမှုတွင် ပြပါ",
+      "copyPath": "ဖိုင်လမ်းကြောင်းကို ကော်ပီကူးပါ",
+      "downloadToDevice": "ဤစက်သို့ ဒင်းလုဒ်လုပ်ပါ"
     },
     "media": {
-      "kindVideo": "Video",
-      "kindImage": "Image",
-      "generationFailed": "{kind} generation failed",
-      "generationInProgress": "{kind} generating",
-      "retryFailed": "Regeneration failed",
-      "submitting": "Submitting",
-      "retryLabel": "Regenerate {kind}"
+      "kindVideo": "ဗီဒီယို",
+      "kindImage": "ပုံ",
+      "generationFailed": "{kind} ဖန်တီးမှု မအောင်မြင်ပါ",
+      "generationInProgress": "{kind} ဖန်တီနေသည်",
+      "retryFailed": "ပြန်ဖန်တီးခြင်း မအောင်မြင်ပါ",
+      "submitting": "တင်နေသည်",
+      "retryLabel": "{kind} ကို ပြန်ဖန်တီးပါ"
     },
     "subagentPreview": {
-      "historyUnrecoverable": "Historical sub-session link is unrecoverable",
-      "noSession": "No openable sub-agent session",
-      "connecting": "Connecting to sub-agent session...",
-      "loadingSession": "Loading session...",
-      "waitingContent": "Waiting for session content...",
-      "noContent": "No session content"
+      "historyUnrecoverable": "အောက်ခံဆက်ခံအပိုင်း လင့်ကို ပြန်ရယူနိုင်မည်မဟုတ်ပါ",
+      "noSession": "ဖွင့်နိုင်သည့် Agent ငယ်ဆက်ခံပုဒ် မရှိပါ",
+      "connecting": "Agent ငယ်ဆက်ခံပုဒ်သို့ ချိတ်ဆက်နေသည်...",
+      "loadingSession": "ဆက်ခံပုဒ်ကို လုဒ်လုပ်နေသည်...",
+      "waitingContent": "ဆက်ခံပုဒ်အကြောင်းအရာကို စောင့်နေသည်...",
+      "noContent": "ဆက်ခံပုဒ်အကြောင်းအရာ မရှိပါ"
     },
     "timeline": {
-      "navAriaLabel": "Turn navigation",
-      "jumpTo": "Jump to {label}",
-      "fallbackUser": "User message",
-      "fallbackAssistant": "Assistant message"
+      "navAriaLabel": "အပုဒ်များကြား လှည့်လာရန်",
+      "jumpTo": "{label} သို့ ခုန်ပါ",
+      "fallbackUser": "အသုံးပြုသူ မက်ဆေ့",
+      "fallbackAssistant": "အဖြေပေးစနစ် မက်ဆေ့"
     },
-    "modelSwitching": "Switching model, please wait",
-    "continueTaskPrompt": "Please continue the unfinished task from the previous turn. If it is actually already complete, just summarize the result.",
-    "unknownCommand": "[Unknown command] {text}",
+    "modelSwitching": "model ပြောင်းနေသည်၊ ခေတ္တစောင့်ပါ",
+    "continueTaskPrompt": "ယခင်ပုဒ်မှ မပြီးသေးသော လုပ်ငန်းကို ဆက်လက်လုပ်ပါ။ အလုပ်ပြီးနေပြီလျှင် အနှစ်ချုပ်ကိုသာ ပြပါ။",
+    "unknownCommand": "[မသိသော ညွှန်ကြားချက်] {text}",
     "workflowInline": {
-      "running": "◐ Running",
-      "done": "✓ Done",
-      "failed": "✗ Failed",
-      "aborted": "⊘ Stopped"
+      "running": "လုပ်ဆောင်နေသည်",
+      "done": "ပြီးပြီ",
+      "failed": "မအောင်မြင်ပါ",
+      "aborted": "ရပ်လိုက်ပြီ"
     }
   },
   "input": {
-    "placeholder": "Say something...",
-    "floatingInput": "Selection floating input",
-    "selectFolder": "Select folder",
-    "workspace": "Workspace: ",
+    "placeholder": "တစ်ခုခု ပြောပါ...",
+    "floatingInput": "ရွေးချယ်မှု မျှော်ထည့်သွင်းချက်",
+    "selectFolder": "ဖိုင်တွဲ ရွေးပါ",
+    "workspace": "အလုပ်နေရာ- ",
     "project": "Project: ",
     "selectWorkspace": "Select workspace",
     "currentWorkspace": "This workspace",
@@ -330,34 +330,34 @@
     "jian": "စားပွဲ",
     "bridge": "ဆိရှယ် ပလက်ဖောမ်များ",
     "toggle": "Sidebar",
-    "bridgeShort": "Bridge",
-    "pinned": "Pinned",
-    "searchPlaceholder": "Search chats",
-    "searchClear": "Clear search",
-    "searchTitleMatches": "Titles",
-    "searchContentMatches": "Content",
-    "searchingTitles": "Searching titles…",
-    "searchingContent": "Searching content…",
-    "searchNoResults": "No matching chats",
-    "searchFailed": "Search failed",
-    "metaRecoveryNoticeTitle": "Some chats need recovery",
+    "bridgeShort": "တံတား",
+    "pinned": "တွဲထားသည်",
+    "searchPlaceholder": "ချတ်မျာကို ရှာပါ",
+    "searchClear": "ရှာဖွေမှုကို ရှင်းလင်းပါ",
+    "searchTitleMatches": "ခေါင်းစဉ်မျာ",
+    "searchContentMatches": "အကြောင်းအရာမျာ",
+    "searchingTitles": "ခေါင်းစဉ်မျာကို ရှာနေသည်…",
+    "searchingContent": "အကြောင်းအရာမျာကို ရှာနေသည်…",
+    "searchNoResults": "ကိုက်ညာသော ချတ် မရှိပါ",
+    "searchFailed": "ရှာဖွေမှု မအောင်မြင်ပါ",
+    "metaRecoveryNoticeTitle": "ချတ်အချိုကို ပြန်လည်ထိန်းသိမ်းရန် လိုအပ်သည်",
     "metaRecoveryNoticeBody": "Session metadata looks damaged. Chat content is still saved on disk, but some session details may be temporarily missing",
     "metaRecoveryEmpty": "The chat list can't fully load right now. Your chats are still saved on disk — try again shortly or restart the app",
     "view": {
-      "time": "Sort by time",
-      "project": "Sort by project",
-      "sort": "Sort view"
+      "time": "အချိန်အလိုက် စီပါ",
+      "project": "ပရောဂျက်အလိုက် စီပါ",
+      "sort": "စီစဉ်ကြည့်ရှုမှု"
     },
     "projects": {
-      "title": "Projects",
-      "more": "Project view",
-      "create": "New project",
-      "newProject": "New project",
-      "newFolder": "New folder",
-      "renameProject": "Rename project",
-      "renameFolder": "Rename folder",
-      "deleteProject": "Delete project",
-      "deleteFolder": "Delete folder",
+      "title": "ပရောဂျက်မျာ",
+      "more": "ပရောဂျက်မြင်ကွင်း",
+      "create": "ပရောဂျက်အသစ်",
+      "newProject": "ပရောဂျက်အသစ်",
+      "newFolder": "ဖိုလ်ဒာအသစ်",
+      "renameProject": "ပရောဂျက်အမည်ပြောင်း",
+      "renameFolder": "ဖိုလ်ဒာအမည်ပြောင်း",
+      "deleteProject": "ပရောဂျက်ကို ဖျက်ပါ",
+      "deleteFolder": "ဖိုလ်ဒာကို ဖျက်ပါ",
       "deleteProjectConfirm": "Delete project \"{name}\"? Its chats will move to Uncategorized.",
       "deleteFolderConfirm": "Delete folder \"{name}\"? Its projects will move to the project root.",
       "newChatInProject": "Start a new chat in {name}",
@@ -428,65 +428,65 @@
     "subagentLinkUnrecoverable": "မှတ်တမ်းလိုင်းခွဲ၏ လင့်ခ်ကို ပြန်ရယူနိုင်မည် မဟုတ်ပါ"
   },
   "settings": {
-    "title": "Settings",
-    "back": "Back",
+    "title": "ဆက်တင်မျာ",
+    "back": "ပြန်သွား",
     "save": "Save",
-    "saved": "Saved ✿",
-    "saveFailed": "Failed to save",
-    "refreshFailed": "Refresh failed",
+    "saved": "သိမ်းပြီး ✿",
+    "saveFailed": "သိမ်းဆည်းလို့ မရပါ",
+    "refreshFailed": "ပြန်လည်ရယူလို့ မရပါ",
     "fileChangedOnDisk": "The file changed on disk, so the stale save was skipped",
-    "noChanges": "Nothing to save",
-    "autoSaved": "Auto-saved ✿",
+    "noChanges": "သိမ်းရန် မရှိပါ",
+    "autoSaved": "အလိုအလျောက် သိမ်းပြီး ✿",
     "settingsSearch": {
-      "placeholder": "Search settings",
-      "clear": "Clear search",
-      "results": "Search results",
-      "noResults": "No matching settings"
+      "placeholder": "ဆက်တင်မျာကို ရှာပါ",
+      "clear": "ရှာဖွေမှုကို ဖျက်ပါ",
+      "results": "ရှာဖွေမှု ရလဒ်မျာ",
+      "noResults": "ကိုက်ညီတဲ့ ဆက်တင် မရှိပါ"
     },
     "tabs": {
-      "interface": "Interface",
-      "general": "General",
-      "browser": "Browser",
+      "interface": "အသွင်အပြင်",
+      "general": "ယေဘုယျ",
+      "browser": "ဘရောင်ဇာ",
       "agent": "Agent",
-      "me": "Me",
-      "providers": "Providers",
-      "media": "Media",
-      "voice": "Voice",
+      "me": "ကျွန်ုပ်",
+      "providers": "ပံ့ပိုးသူမျာ",
+      "media": "မီဒီယာ",
+      "voice": "အသံ",
       "models": "Models",
-      "memory": "Memory",
-      "work": "Workspace",
-      "skills": "Skills",
-      "mcp": "Connectors",
-      "bridge": "Social Platforms",
-      "sharing": "Sharing",
-      "access": "Access & Devices",
-      "plugins": "Plugins",
-      "experiments": "Experiments",
-      "about": "About",
-      "security": "Security",
-      "pluginMarketplace": "Plugin Marketplace"
+      "memory": "မှတ်တမ်",
+      "work": "အလုပ်နေရာ",
+      "skills": "ကျွမ်းကျင်မှုမျာ",
+      "mcp": "ချိတ်ဆက်ကိရိယာမျာ",
+      "bridge": "ဆိရှယ် ပလ Wingဖောင်မျာ",
+      "sharing": "မျေးဝေ",
+      "access": "ဝင်ရောက်မှုနဲ့ စက်မျာ",
+      "plugins": "Plugin မျာ",
+      "experiments": "စမ်းသပ်ချက်မျာ",
+      "about": "အကြောင်း",
+      "security": "လုံခြုံမှု",
+      "pluginMarketplace": "Plugin စျေးဝယ်စင်တာ"
     },
     "browser": {
-      "cookiesTitle": "Cookies",
-      "acceptCookies": "Accept Cookies",
+      "cookiesTitle": "က kedေးကီမျာ",
+      "acceptCookies": "က1,748ေးကီကို လက်ခံပါ",
       "acceptCookiesHint": "When enabled, the in-app browser saves and sends website Cookies like a normal browser.",
-      "clearCookies": "Clear Cookies",
+      "clearCookies": "ကkedေးကီမျာကို ဖျက်ပါ",
       "clearCookiesHint": "Clear Cookies and site data saved by the in-app browser.",
-      "clearCookiesButton": "Clear",
-      "clearCookiesSuccess": "Cookies cleared",
-      "agentTitle": "Agent Default Behavior",
-      "agentOpenBehavior": "When opening webpages",
+      "clearCookiesButton": "ဖျက်",
+      "clearCookiesSuccess": "ကkedေးကီမျာ ဖျက်ပြီး",
+      "agentTitle": "Agent ပုံမှန် လုပ်ဆောင်ပုံ",
+      "agentOpenBehavior": "ဝ Ranဆိပ် ဖွင့်တဲ့အခါ",
       "agentOpenBehaviorHint": "Choose whether the agent reuses the current tab or opens a new tab by default.",
       "agentOpenBehaviorCurrentTab": "Use current tab",
-      "agentOpenBehaviorNewTab": "Open new tab",
-      "backendTitle": "Target Browser",
-      "backendLabel": "Which browser the agent drives",
+      "agentOpenBehaviorNewTab": "tab အသစ် ဖွင့်",
+      "backendTitle": "ပစ်မှတ် ဘရောင်ဇာ",
+      "backendLabel": "ဘရောင်ဇာကို Agent က ထိန်းချုပ်ပုံ",
       "backendHint": "Embedded runs in an isolated profile inside Jarvis. System drives your real Chrome or Edge with its existing logins.",
       "backendEmbedded": "Embedded (isolated)",
       "backendSystem": "My Chrome / Edge (logged-in)",
       "backendSystemHint": "Enable remote debugging in your browser: open chrome://inspect/#remote-debugging (or edge://inspect) and toggle it on. The first connection will show a permission prompt — click Allow.",
-      "externalProbe": "Check connection",
-      "externalProbeChecking": "Checking…",
+      "externalProbe": "ချိတ်ဆက်မှုကို စစ်ပါ",
+      "externalProbeChecking": "စစ်ဆေးနေပါသည်…",
       "externalProbeFound": "Connected — {channel} debugging endpoint found",
       "externalProbeMissing": "No debugging endpoint found. Make sure your browser is running with remote debugging enabled."
     },
@@ -847,25 +847,25 @@
       "updateLatest": "နောက်ဆုံးဗားရှင်းကို အသုံးပြုနေပါသည်",
       "updateLatestCheckedAt": "နောက်ဆုံးဗားရှင်း (နောက်ဆုံး စစ်ဆေးချိန် {time})",
       "updateManifestReleasedAt": "စာရင်းတင်ပြီးနောက် {date}",
-      "updateManifestReleasedAtViaMirror": "Shelf manifest issued {date} (via backup source)",
+      "updateManifestReleasedAtViaMirror": "စာရင်းထုတ်ပြန်ချက် {date} (အရံအရင်းအမြစ်မှတဆင့်)",
       "updateCheckBtn": "အပ်ဒိတ်ရှိမရှိ စစ်ဆေးပါ",
       "updateRetryBtn": "ပြန်ကြိုးစားပါ",
       "updateNeedInstall": "Please move Bit Jarvis to the Applications folder first",
       "updateDiskSpace": "Not enough disk space to download update",
-      "updateDigestCta": "ဤအပ်ဒိတ်တွင် ပါဝင်သည်မျာ",
-      "updateDigestTitle": "ဤအပ်ဒိတ်တွင် ပါဝင်သည်မျာ",
+      "updateDigestCta": "ဤအပ်ဒိတ်တွင် ပါဝင်သည်များ",
+      "updateDigestTitle": "ဤအပ်ဒိတ်တွင် ပါဝင်သည်များ",
       "updateDigestClose": "ပိတ်ပါ",
       "updateDigestKind": {
-        "feature": "Feature",
-        "fix": "Fix",
-        "improvement": "Improvement",
-        "migration": "Migration"
+        "feature": "အသစ်ထည့်သွင်းမှု",
+        "fix": "ချို့ယာမှု",
+        "improvement": "တိုးတက်အောင်ပြင်မှု",
+        "migration": "ဒေတာပြောင်းရွှေ့မှု"
       },
-      "launchAtLogin": "Launch at login",
-      "keepAwake": "Keep running while locked",
-      "betaUpdates": "Receive beta updates",
-      "autoCheckUpdates": "Check for updates automatically",
-      "inviteSectionTitle": "Test channel",
+      "launchAtLogin": "စက်စတင်ချင်း အလိုအလျောက်ဖွင့်ရန်",
+      "keepAwake": "လော့ခ်လုပ်ထားစဉ်လည်း လည်ပတ်နေစေရန်",
+      "betaUpdates": "ဘီတာဗာရှင်း အပ်ဒိတ်များ လက်ခံရန်",
+      "autoCheckUpdates": "အပ်ဒိတ်ကို အလိုအလျောက် စစ်ဆေးရန်",
+      "inviteSectionTitle": "စမ်းသပ်ချန်နယ်",
       "inviteCodeLabel": "ဖိတ်ကုဒ်",
       "inviteCodeHint": "An invite code unlocks the test channel. It does not unlock the app itself.",
       "inviteCodePlaceholder": "Paste your invite code",
@@ -911,46 +911,46 @@
       "mobileKeyHint": "Use this for first login on mobile. The browser session takes over afterwards",
       "mobileKey": "Access Key",
       "mobileKeyOnce": "The key is shown only once after creation",
-      "mobileKeyCreated": "Mobile access key created",
-      "mobileKeyFailed": "Creation failed",
+      "mobileKeyCreated": "ဖုန်းဝင်ရောက်ခြင်း ကီး ဖန်တီးပြီးပါပြီ",
+      "mobileKeyFailed": "ဖန်တီးမှု မအောင်မြင်ပါ",
       "desktopUrl": "ကွန်ပျူတာ URL",
-      "desktopUrlLanHint": "Open this address in another computer's browser",
-      "desktopUrlLocalHint": "Only this computer can connect until LAN access is enabled",
-      "generateDesktopKey": "Generate Computer Access Key",
+      "desktopUrlLanHint": "အခြားကွန်ပျူတာ၏ ဘရောက်ဇာတွင် ဤလိပ်စာကို ဖွင့်ပါ",
+      "desktopUrlLocalHint": "ဒေတhattan ချိတ်ဆက်ခြင်း မဖွင့်ထားမချင်း ဤကွန်ပျူတာသာ ချိတ်ဆက်နိုင်သည်",
+      "generateDesktopKey": "ကွန်ပျူတာဝင်ရောက်ခြင်း ကီး ဖန်တီးပါ",
       "desktopKeyHint": "Use this for the first browser login on another computer",
-      "desktopKey": "Computer Access Key",
-      "desktopKeyOnce": "The key is shown only once after creation",
-      "desktopKeyCreated": "Computer access key created",
-      "desktopKeyFailed": "Creation failed",
-      "connectLanServer": "Connect LAN Server",
+      "desktopKey": "ကွန်ပျူတာဝင်ရောက်ခြင်း ကီး",
+      "desktopKeyOnce": "ကီးကို ဖန်တီးပြီးလျှင် တစ်ခါသာ ပြမည်",
+      "desktopKeyCreated": "ကွန်ပျူတာဝင်ရောက်ခြင်း ကီး ဖန်တီးပြီးပါပြီ",
+      "desktopKeyFailed": "ဖန်တီးမှု မအောင်မြင်ပါ",
+      "connectLanServer": "ဒဖ getClient",
       "remoteServerUrl": "ဆာဗာ URL",
-      "remoteServerUrlHint": "Enter the Bit Jarvis Server URL on another computer or NAS",
-      "remoteServerKey": "Access key",
-      "remoteServerKeyHint": "Enter the computer access key generated on that server",
-      "remoteServerConnected": "LAN server connected",
+      "remoteServerUrlHint": "အခြားကွန်ပျူတ getClient",
+      "remoteServerKey": "ဝင်ရောက်ခြင်း ကီး",
+      "remoteServerKeyHint": "ထိုဆာဗာတွင် ဖန်တီးထားသည့် ကီးကို ထည့်ပါ",
+      "remoteServerConnected": "ဒတ်ဝိုင်း ဆာဗာကို ချိတ်ဆက်ပြီးပါပြီ",
       "remoteServerFailed": "ချိတ်ဆက်မရပါ",
-      "remoteConnection": "Connected to Remote Jarvis",
-      "remoteConnectionDesc": "Local account, password, LAN switches, and access keys in Access & Devices belong only to the local Jarvis instance.",
-      "remoteConnectionName": "Connection Name",
-      "remoteConnectionKind": "Connection Type",
-      "remoteConnectionUrl": "Server URL",
-      "remoteConnectionUnknown": "Unknown",
-      "remoteLocalOnlyNote": "Switch back to local Jarvis before managing this computer's LAN access, device keys, or local account.",
-      "returnToLocal": "Return to Local Jarvis",
-      "returnedToLocal": "Returned to local Jarvis",
-      "localConnectionUnavailable": "Local Jarvis connection is not ready",
-      "pairedDevices": "Paired Devices",
+      "remoteConnection": "အဝ getClient",
+      "remoteConnectionDesc": "Access & Devices ရှိ လ getClient",
+      "remoteConnectionName": "ချိတ်ဆက်မှုအမည်",
+      "remoteConnectionKind": "ချိတ်ဆက်မှု အမျိုးအစား",
+      "remoteConnectionUrl": "ဆာဗာ URL",
+      "remoteConnectionUnknown": "မသိပါ",
+      "remoteLocalOnlyNote": "ဤကွန်ပျူတာ၏ ချိတ်ဆက်မှုကို စီမံ getClient",
+      "returnToLocal": "လgetClient",
+      "returnedToLocal": "လ getClient",
+      "localConnectionUnavailable": "လ getClient",
+      "pairedDevices": "ချိတ်ဆက်ထားသည့် စက်များ",
       "noDevices": "ချိတ်ဆက်ထားသည့် စက်များ မရှိပါ",
       "revoke": "ပယ်ဖျက်ပါ",
-      "revokeCredential": "ကီကို ပယ်ဖျက်ပါ",
-      "credentialRevoked": "ကီကို ပယ်ဖျက်ပြီးပါပြီ",
-      "credentialRevokeFailed": "Failed to revoke key",
+      "revokeCredential": "ကီးကို ပယ်ဖျက်ပါ",
+      "credentialRevoked": "ကီးကို ပယ်ဖျက်ပြီးပါပြီ",
+      "credentialRevokeFailed": "ကီး ပယ်ဖျက်မှု မအောင်မြင်ပါ",
       "deviceRevoked": "စက်ကို ပယ်ဖျက်ပြီးပါပြီ",
-      "deviceRevokeFailed": "Failed to revoke",
-      "localAccount": "Local Account",
+      "deviceRevokeFailed": "ပယ်ဖျက်မှု မအောင်မြင်ပါ",
+      "localAccount": "လ getClient",
       "username": "အသုံးပြုသူအမည်",
       "displayName": "ပြသသည့်အမည်",
-      "saveAccount": "Save Account",
+      "saveAccount": "အကောင့် သိမ်းပါ",
       "accountSaved": "အကောင့် သိမ်းဆည်းပြီးပါပြီ။",
       "password": "စကားဝှက်",
       "passwordSet": "စကားဝှက် သတ်မှတ်ထားသည်",
@@ -1173,9 +1173,9 @@
       "sherpaModelInstalled": "Installed",
       "sherpaModelDownloading": "Downloading…",
       "sherpaModelExtracting": "Extracting…",
-      "sherpaModelVerifying": "Verifying…",
-      "sherpaModelError": "Failed",
-      "sherpaModelRetry": "Retry",
+      "sherpaModelVerifying": "စစ်ဆေးနေသည်",
+      "sherpaModelError": "မအောင်မြင်ပါ",
+      "sherpaModelRetry": "ပြန်ကြိုးစားပါ",
       "sherpaModelBusy": "Another download is in progress"
     },
     "voice": {
@@ -1847,34 +1847,34 @@
     }
   },
   "time": {
-    "justNow": "Just now",
-    "today": "Today",
-    "yesterday": "Yesterday",
-    "minutesAgo": "{n}m ago",
-    "hoursAgo": "{n}h ago",
-    "daysAgo": "{n}d ago",
+    "justNow": "ယခုတွင်",
+    "today": "ဒီနေ့",
+    "yesterday": "မနေ့",
+    "minutesAgo": "{n} မိနစ် အကြာက",
+    "hoursAgo": "{n} နာရီ အကြာက",
+    "daysAgo": "{n} ရက် အကြာက",
     "dateFormat": "{m}/{d}",
-    "thisWeek": "This Week",
-    "earlier": "Earlier"
+    "thisWeek": "ဤအပတ်",
+    "earlier": "ယခင်ပိုင်း"
   },
   "model": {
-    "notSelected": "Select a model",
-    "switchFailed": "Failed to switch model",
-    "unknown": "Unknown model",
-    "noneConfigured": "No models configured",
-    "unavailable": "Model unavailable",
-    "removed": "Model removed",
-    "providerNotConfigured": "Provider not configured",
+    "notSelected": "model ကို ရွေးပါ",
+    "switchFailed": "model လှဲဖလှယ်လို့ မရပါ",
+    "unknown": "မသိသော model",
+    "noneConfigured": "model မျာကို စီစဉ်မထားပါ",
+    "unavailable": "modelကို မရနိုင်ပါ",
+    "removed": "modelကို ဖယ်ရှာပြီးပါပြီ",
+    "providerNotConfigured": "ပံ့ပိုးသူကို စီစဉ်မထားပါ",
     "unavailableReason": {
-      "modelRemoved": "This conversation's model has been removed. Choose an available model to continue.",
-      "providerNotConfigured": "This conversation's model provider or credentials are not configured. Complete the setup or choose another model.",
+      "modelRemoved": "ဤချက်ချာ၏ modelကို ဖယ်ရှာပြီးပါပြီ။ ဆက်လက်လုပ်ဆောင်ရန် model တစခုကို ရွေးပါ။",
+      "providerNotConfigured": "ဤချက်ချာ-ိိ့ model ပရBo Nyာer နည်း ချိတ်ဆက်မှု စီစဉ်မထားပါ။ ပြင်ဆင်ပါ သို့မဟုတ် model အခြားကို ရွေးပါ။",
       "temporarilyUnavailable": "This conversation's model is currently unavailable. Check the provider or choose another model."
     },
-    "offline": "Offline",
-    "switchWhileStreaming": "Cannot switch models while replying",
+    "offline": "စက်ပိတ်",
+    "switchWhileStreaming": "အဖြေပြနေစဉ် model လှဲလို့ မရပါ",
     "adaptation": {
-      "compacted": "Conversation history compacted for new model",
-      "truncated": "Earlier conversation truncated for new model"
+      "compacted": "modelအသစ်အတွက် ချက်ချာမှတ်တမ်ကို ချုံ့ပြီးပါပြီ",
+      "truncated": "modelအသစ်အတွက် အရင်ချက်ချာကို ဖြတ်တောက်ပြီးပါပြီ"
     }
   },
   "tts": {
@@ -2174,169 +2174,169 @@
     "label": "✿ MOOD"
   },
   "xing": {
-    "title": "Reflection",
-    "thinking": "{name} is thinking"
+    "title": "ပြန်သုံးသပ်ချက်",
+    "thinking": "{name} စဉ်းစားနေသည်"
   },
   "yuan": {
     "types": {
       "jarvis": {
-        "label": "Balanced assistant",
+        "label": "ဟန်ချက်ညီ အကူအညီပေးသူ",
         "avatar": "Jarvis.png"
       },
       "butter": {
-        "label": "More expressive",
+        "label": "ခံစားမှု ပိုများသူ",
         "avatar": "Butter.png"
       },
       "ming": {
-        "label": "More dependable",
+        "label": "ပို၍ စိတ်ချရသူ",
         "avatar": "Ming.png"
       },
       "kong": {
-        "label": "No divergent-thinking module (such as MOOD) — the same experience as ordinary agents.",
-        "shortLabel": "No thinking block; answers directly.",
+        "label": "MOOD ကဲ့သို့ စဉ်းစားတီထွင်မှု မော်ဒယ် မပါပါ — ပုံမှန် Agent များနှင့် အတွေ့အကြုံ အတူတူပင် ဖြစ်သည်။",
+        "shortLabel": "စဉ်းစားချက် မရေးဘဲ တိုက်ရိုက် ဖြေဆိုသည်။",
         "avatar": "Kong.png"
       }
     },
     "title": "Yuan",
     "splash": {
-      "butter": "ာ",
-      "ming": "ာ"
+      "butter": "{name} မနေ့က မပြီးသေးတဲ့ စာမျက်နှာကို လှည့်လိုက်သည်",
+      "ming": "{name} စာရွက်နားတွင် တိုင်းကြောင်းတစ်ကြောင်း ဆွဲလိုက်သည်"
     },
     "welcome": {
-      "butter": "ာ",
-      "ming": "ာ"
+      "butter": "ဟိုင်လာ~",
+      "ming": "မင်္ဂလာပါ။ ပြင်ဆင်ပြီးလျှင် စတင်နိုင်ပါသည်။"
     },
     "placeholder": {
-      "butter": "Say whatever's on your mind...",
-      "ming": "Go ahead..."
+      "butter": "စိတ်ထဲမှာ ရှိတာကို လွတ်လပ်စွာ ပြောပါ...",
+      "ming": "စတင်ပါ..."
     }
   },
   "thinking": {
-    "phrases": "ာ",
-    "butter": "ာ",
-    "ming": "ာ",
-    "done": "Thinking complete",
-    "active": "Thinking"
+    "phrases": "စဉ်းစားနေသည်",
+    "butter": "ပြောခဲ့တာကို နှလုံးသွင်း စီစဉ်နေသည်",
+    "ming": "စစ်တင်နေသည်",
+    "done": "စဉ်းစားမှု ပြီးစီးပါပြီ",
+    "active": "စဉ်းစားနေသည်"
   },
   "toolGroup": {
-    "success": "✿ {name} all done, piece of cake ~ · {n} steps",
-    "failed": "⚠ Something seems off · {n} steps",
-    "countWithFail": "{total} tools ({fail} failed)",
-    "count": "{n} tools",
-    "running": "{n} tools running"
+    "success": "✿ {name} ပြီးစီးပါပြီ၊ လွယ်ကူလှပါသည် ~ · အဆင့် {n}",
+    "failed": "⚠ တစ်ခုခု မှားနေသလိုပါပဲ · အဆင့် {n}",
+    "countWithFail": "tool {total} ခု (မအောင်မြင်သည် {fail})",
+    "count": "tool {n} ခု",
+    "running": "tool {n} ခု လုပ်ဆောင်နေသည်"
   },
   "processFold": {
-    "summary": "✨ {name} worked for a while",
-    "tools": "{n} tools",
-    "thinking": "{n} thoughts",
-    "unsuccessful": "{n} attempts not successful"
+    "summary": "✨ {name} ခဏတာ လုပ်ဆောင်ခဲ့သည်",
+    "tools": "tool {n} ခု",
+    "thinking": "အကြံ {n} ခု",
+    "unsuccessful": "ကြိုးစားမှု {n} ခု မအောင်မြင်ပါ"
   },
   "tool": {
     "web_search": {
-      "running": "🌐 {name} is surfing the web",
-      "done": "🌐 {name} is back from surfing",
-      "failed": "🌐 {name} couldn't catch a wave"
+      "running": "🌐 {name} အင်တာနင်ပေါ်တွင် လမ်းလှည့်နေသည်",
+      "done": "🌐 {name} လမ်းလှည့်မှုမှ ပြန်လာပြီ",
+      "failed": "🌐 {name} လိုင်းကို မဖမ်းနိုင်ပါ"
     },
     "web_fetch": {
-      "running": "📄 {name} is peeking at a webpage",
-      "done": "📄 {name} got it all",
-      "failed": "📄 {name} couldn't reach the page"
+      "running": "📄 {name} စာမျက်နှာကို တစ်ချက်ကြည့်နေသည်",
+      "done": "📄 {name} အကုန်ရရှိပြီ",
+      "failed": "📄 {name} စာမျက်နှာကို မရောက်နိုင်ပါ"
     },
     "search_memory": {
-      "running": "💭 {name} is trying to remember",
-      "done": "💭 {name} remembered!",
-      "failed": "💭 {name} can't seem to remember"
+      "running": "💭 {name} မှတ်မိအောင် ကြိုးစားနေသည်",
+      "done": "💭 {name} မှတ်မိပြီ!",
+      "failed": "💭 {name} မှတ်မိတာ မထင်ပါ"
     },
     "bash": {
-      "running": "💻 {name} is tiptoeing through your computer",
-      "done": "💻 {name} is done with the computer",
-      "failed": "💻 {name}'s computer didn't cooperate"
+      "running": "💻 {name} ကွန်ပျူတာပေါ်တွင် တိတ်တိတ်လျှော့ လုပ်နေသည်",
+      "done": "💻 {name} ကွန်ပျူတာလုပ်ငန်း ပြီးပါပြီ",
+      "failed": "💻 {name} ကွန်ပျူတာက မထောက်ခံပါ"
     },
     "read": {
-      "running": "📖 {name} is flipping through a file",
-      "done": "📖 {name} done flipping",
-      "failed": "📖 {name} found nothing there"
+      "running": "📖 {name} ဖိုင်ကို လှည့်ကြည့်နေသည်",
+      "done": "📖 {name} လှည့်ပြီးပါပြီ",
+      "failed": "📖 {name} ဟိုမှာ မတွေ့ပါ"
     },
     "write": {
-      "running": "✏️ {name} is putting pen to paper",
-      "done": "✏️ {name} ink's down",
-      "failed": "✏️ {name} ran out of ink"
+      "running": "✏ {name} ဖိုင်ရေးနေသည်",
+      "done": "✏ {name} ရေးပြီးပါပြီ",
+      "failed": "✏ {name} မင်ကြယ် ကုန်သွားပြီ"
     },
     "edit": {
-      "running": "✏️ {name} is making edits",
-      "done": "✏️ {name} all fixed up",
-      "failed": "✏️ {name} made a bit of a mess"
+      "running": "✏ {name} ပြင်ဆင်နေသည်",
+      "done": "✏ {name} အကုန်ပြင်ပြီးပါပြီ",
+      "failed": "✏ {name} နည်းနည်း ရှုပ်သွားပြီ"
     },
     "grep": {
-      "running": "🔍 {name} is rummaging through files",
-      "done": "🔍 {name} found something",
-      "failed": "🔍 {name} rummaged through everything, nope"
+      "running": "🔍 {name} ဖိုင်များကို ရှာဖွေနေသည်",
+      "done": "🔍 {name} တစ်ခုခု တွေ့သည်",
+      "failed": "🔍 {name} အကုန်ရှာပြီး၊ မတွေ့ပါ"
     },
     "find": {
-      "running": "🔍 {name} is looking for files",
-      "done": "🔍 {name} found them",
-      "failed": "🔍 {name} searched high and low, nothing"
+      "running": "🔍 {name} ဖိုင်များကို ရှာနေသည်",
+      "done": "🔍 {name} တွေ့ပြီ",
+      "failed": "🔍 {name} အကုန်ရှာပြီး၊ မတွေ့ပါ"
     },
     "ls": {
-      "running": "📂 {name} is peeking inside a folder",
-      "done": "📂 {name} all seen",
-      "failed": "📂 {name} couldn't open this folder"
+      "running": "📂 {name} ဖိုလ်ဒါထဲကို ကြည့်နေသည်",
+      "done": "📂 {name} အကုန်ကြည့်ပြီးပါပြီ",
+      "failed": "📂 {name} ဖိုလ်ဒါကို မဖွင့်နိုင်ပါ"
     },
     "stage_files": {
-      "running": "📎 Getting the file ready",
-      "done": "📎 File is ready",
-      "failed": "📎 The file wasn't ready"
+      "running": "📎 ဖိုင်ကို ပြင်ဆင်နေသည်",
+      "done": "📎 ဖိုင် ပြင်ဆင်ပြီးပါပြီ",
+      "failed": "📎 ဖိုင် ပြင်ဆင်မထားပါ"
     },
     "browser": {
-      "running": "🌐 {name} is browsing the web",
-      "done": "🌐 {name} done with the browser",
-      "failed": "🌐 {name}'s browser wouldn't cooperate"
+      "running": "🌐 {name} ဝက်ဘဆိုက် လမ်းလှည့်နေသည်",
+      "done": "🌐 {name} ဘရောက်ဇာ လုပ်ငန်း ပြီးပါပြီ",
+      "failed": "🌐 {name} ဘရောက်ဇာက မထောက်ခံပါ"
     },
     "subagent": {
-      "running": "🧭 The subagent is working",
-      "done": "🧭 The subagent finished",
-      "failed": "🧭 The subagent didn't finish"
+      "running": "🧭 အကူ Agent လုပ်နေသည်",
+      "done": "🧭 အကူ Agent ပြီးပါပြီ",
+      "failed": "🧭 အကူ Agent မပြီးပါ"
     },
     "check_pending_tasks": {
-      "running": "📋 Checking on the background tasks",
-      "done": "📋 Caught up on the background tasks",
-      "failed": "📋 The background tasks wouldn't report"
+      "running": "📋 နောက်ကွေးလုပ်ငန်းများကို စစ်ဆေးနေသည်",
+      "done": "📋 နောက်ကွေးလုပ်ငန်းများ စစ်တင်ပြီးပါပြီ",
+      "failed": "📋 နောက်ကွေးလုပ်ငန်းများက အစီရင်ခံ မလာပါ"
     },
     "notify": {
-      "running": "🔔 {name} is sending a notification",
-      "done": "🔔 {name} sent the notification",
-      "failed": "🔔 The notification didn't go through"
+      "running": "🔔 {name} အကြောင်းကြားချက် ပို့နေသည်",
+      "done": "🔔 {name} အကြောင်းကြားချက် ပို့ပြီးပါပြီ",
+      "failed": "🔔 အကြောင်းကြားချက် မရောက်ပါ"
     },
     "create_artifact": {
-      "running": "🖼️ {name} is making an image",
-      "done": "🖼️ {name} finished the image",
-      "failed": "🖼️ The image didn't come out"
+      "running": "🖼 {name} ပုံတစ်ပုံ ဖန်တီးနေသည်",
+      "done": "🖼 {name} ပုံ ဖန်တီးပြီးပါပြီ",
+      "failed": "🖼 ပုံ မထွက်လာပါ"
     },
     "dm": {
-      "running": "✉️ {name} is sending a DM",
-      "done": "✉️ {name} sent the DM",
-      "failed": "✉️ The DM didn't go through"
+      "running": "✉ {name} DM ပို့နေသည်",
+      "done": "✉ {name} DM ပို့ပြီးပါပြီ",
+      "failed": "✉ DM မရောက်ပါ"
     },
     "channel": {
-      "running": "📢 {name} is posting to the channel",
-      "done": "📢 {name} posted to the channel",
-      "failed": "📢 The message didn't reach the channel",
-      "heading": "# Channels",
-      "ambiguousName": "Channel name \"{name}\" is not unique. Please use a channel ID instead: {choices}"
+      "running": "📢 {name} ချာန်နယ်သို့ ပို့စတ်နေသည်",
+      "done": "📢 {name} ချာန်နယ်သို့ ပို့စတ်ပြီးပါပြီ",
+      "failed": "📢 မက်ဆေ့ချ် ချာန်နယ်ကို မရောက်ပါ",
+      "heading": "# ချာန်နယ်များ",
+      "ambiguousName": "ချာန်နယ် အမျယ \"{name}\" ထပ်တူမဖြစ်ပါ။ ချာန်နယ် ID ကို အသုံးပြပါ: {choices}"
     },
     "install_skill": {
-      "running": "📥 {name} is installing a skill",
-      "done": "📥 {name} installed the skill",
-      "failed": "📥 The skill didn't install"
+      "running": "📥 {name} skill တစ်ခု ထည့်သွင်းနေသည်",
+      "done": "📥 {name} skill ထည့်သွင်းပြီးပါပြီ",
+      "failed": "📥 skill ထည့်သွင်းမှု မအောင်မြင်ပါ"
     },
     "update_settings": {
-      "running": "⚙️ {name} is changing settings",
-      "done": "⚙️ {name} changed the settings",
-      "failed": "⚙️ The settings didn't change"
+      "running": "⚙ {name} ဆက်တင်များကို ပြင်နေသည်",
+      "done": "⚙ {name} ဆက်တင်များ ပြင်ပြီးပါပြီ",
+      "failed": "⚙ ဆက်တင်များ မပြောင်းလဲပါ"
     },
     "automation": {
-      "running": "🤖 {name} is setting up an automation",
-      "done": "🤖 {name} set up the automation",
+      "running": "🤖 {name} အလိုအလျောက် လုပ်ဆောင်စနစ်ကို စီစဉ်နေသည်",
+      "done": "🤖 {name} အလိုအလျောက် လုပ်ဆောင်စနစ် စီစဉ်ပြီးပါပြီ",
       "failed": "🤖 အလိုအလျောက်လုပ်ငန်ကို စတင်မထားနိုင်ခဲ့ပါ"
     },
     "computer": {
@@ -2499,70 +2499,70 @@
     },
     "beautify_create-cover": {
       "running": "🖼️ {name} is putting a cover on the piece",
-      "done": "🖼️ {name} gave the piece a cover",
-      "failed": "🖼️ The cover wouldn't go on"
+      "done": "🖼် {name} က လုံးချင်းကို အလှအကာ ဖုံးအုပ်ပြီးပါပြီ",
+      "failed": "🖼် အလှအကာ ဖုံးအုပ်လို့ မရပါ"
     },
     "beautify_apply-cover-candidate": {
-      "running": "🖼️ {name} is swapping the cover",
-      "done": "🖼️ {name} swapped the cover",
-      "failed": "🖼️ The cover wouldn't swap"
+      "running": "🖼် {name} က အလှအကာကို လှဲလှောင်နေပါပြီ",
+      "done": "🖼် {name} က အလှအကာကို လှဲလှောင်ပြီးပါပြီ",
+      "failed": "🖼် အလှအကာကို လှဲလှောင်လို့ မရပါ"
     },
     "beautify_get-cover-style-guide": {
-      "running": "🖼️ Looking up how covers should look",
-      "done": "🖼️ Got how covers should look",
-      "failed": "🖼️ Couldn't find the cover notes"
+      "running": "🖼် အလှအကာ ပုံစံကို ကြည့်နေပါပြီ",
+      "done": "🖼် အလှအကာ ပုံစံကို ရပြီးပါပြီ",
+      "failed": "🖼် အလှအကာ မှတ်စုကို မတွေ့ပါ"
     },
     "beautify_get-html-style-guide": {
-      "running": "🖼️ Looking up how the layout should look",
-      "done": "🖼️ Got how the layout should look",
-      "failed": "🖼️ Couldn't find the layout notes"
+      "running": "🖼် အနေအထား ပုံစံကို ကြည့်နေပါပြီ",
+      "done": "🖼် အနေအထား ပုံစံကို ရပြီးပါပြီ",
+      "failed": "🖼် အနေအထား မှတ်စုကို မတွေ့ပါ"
     },
     "beautify_list-capabilities": {
-      "running": "🖼️ Checking what can be polished",
-      "done": "🖼️ Got what can be polished",
-      "failed": "🖼️ Couldn't find what can be polished"
+      "running": "🖼် ဘယ်အရာကို လှပစေနိုင်လဲ စစ်နေပါပြီ",
+      "done": "🖼် လှပစေနိုင်တာကို ရပြီးပါပြီ",
+      "failed": "🖼် လှပစေနိုင်တာကို မတွေ့ပါ"
     },
     "office_read-document": {
-      "running": "📑 Reading the document",
-      "done": "📑 Finished the document",
-      "failed": "📑 The document wouldn't open"
+      "running": "📑 စာတမ်းကို ဖတ်နေပါပြီ",
+      "done": "📑 စာတမ်း ပြီးပါပြီ",
+      "failed": "📑 စာတမ်းကို ဖွင့်လို့ မရပါ"
     },
     "office_html-to-pdf": {
-      "running": "📑 {name} is exporting a PDF",
-      "done": "📑 {name} got the PDF out",
-      "failed": "📑 The PDF didn't export"
+      "running": "📑 {name} က PDF ထုတ်နေပါပြီ",
+      "done": "📑 {name} က PDF ရပြီးပါပြီ",
+      "failed": "📑 PDF ထုတ်လို့ မရပါ"
     },
     "office_list-capabilities": {
-      "running": "📑 Checking which documents can be handled",
-      "done": "📑 Got which documents can be handled",
-      "failed": "📑 Couldn't find which documents can be handled"
+      "running": "📑 ဘယ်စာတမ်းမျာကို ကိုင်နိုင်လဲ စစ်နေပါပြီ",
+      "done": "📑 ကိုင်နိုင်တဲ့ စာတမ်းမျာကို ရပြီးပါပြီ",
+      "failed": "📑 ကိုင်နိုင်တဲ့ စာတမ်းမျာကို မတွေ့ပါ"
     },
     "_plugin": {
-      "running": "🧩 {name} is working through a plugin",
-      "done": "🧩 {name} finished with the plugin",
-      "failed": "🧩 The plugin didn't help"
+      "running": "🧩 {name} က plugin နှင့်အလုပ်လုပ်နေပါပြီ",
+      "done": "🧩 {name} က plugin လုပ်ငန်းပြီးပါပြီ",
+      "failed": "🧩 plugin က အထောက်အကူမဖြစ်ပါ"
     },
     "session_send": {
-      "running": "💬 Drafting a message to another session",
-      "done": "💬 Message drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the message"
+      "running": "💬 အခြား session ကို မက်ဆေချ ရေးနေပါပြီ",
+      "done": "💬 မက်ဆေချ ရေးပြီး၊ ခွင့်ပြုချက်ကို စောင့်နေပါပြီ",
+      "failed": "💬 မက်ဆေချ ရေးလို့ မရပါ"
     },
     "session_create": {
-      "running": "💬 Drafting a new session",
-      "done": "💬 New session drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the new session"
+      "running": "💬 session အသစ် ပြင်ဆင်နေပါပြီ",
+      "done": "💬 session အသစ် ပြင်ဆင်ပြီး၊ ခွင့်ပြုချက်ကို စောင့်နေပါပြီ",
+      "failed": "💬 session အသစ် ပြင်ဆင်လို့ မရပါ"
     }
   },
   "file_output": {
-    "open": "Open",
-    "copied": "Path copied"
+    "open": "ဖွင့်",
+    "copied": "လမ်းကြောင်းကို ကူးယူပြီး"
   },
   "splash": {
     "lines": "ာ",
-    "installing": "{name} is updating to v{version}, please wait…",
+    "installing": "{name} က v{version} သို့ မ-hို့ချက်နေပါသည်၊ ခေတ္တစောင့်ပါ…",
     "preparing": {
-      "named": "{name} is preparing a new home…",
-      "anonymous": "Your assistant is preparing a new home…"
+      "named": "{name} က အိမ်သာသစ် ပြင်ဆင်နေပါသည်…",
+      "anonymous": "သင့် အကူအညီပေးသူ က အိမ်သာသစ် ပြင်ဆင်နေပါသည်…"
     }
   },
   "onboarding": {
