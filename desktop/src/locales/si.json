@@ -1911,53 +1911,53 @@
     "playbackNotAllowed": "Autoplay was blocked; please click again"
   },
   "cover": {
-    "make": "Add cover",
+    "make": "කවරයක් එක් කරන්න",
     "agentGenerate": {
       "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
-      "defaultModelMissing": "Configure a default image model in settings first.",
-      "defaultModelInvalid": "The default image model is unavailable. Reconfigure it in settings.",
-      "imageGenUnavailable": "The image generation tool is disabled. Enable it in settings first.",
-      "agentUnavailable": "The main agent is temporarily unavailable, so Agent generation can't start.",
-      "disabled": "Agent generation is currently unavailable.",
-      "label": "Agent generate"
+      "defaultModelMissing": "සැකසුම්වල පෙරනිමි රූප ආකෘතිය පළමුව වින්‍යාස කරන්න.",
+      "defaultModelInvalid": "පෙරනිමි රූප ආකෘතිය ලබාගත නොහැක. සැකසුම්වල එය නැවත වින්‍යාස කරන්න.",
+      "imageGenUnavailable": "රූප ජනන tool එක අක්‍රීය කර ඇත. පළමුව සැකසුම්වල එය සබල කරන්න.",
+      "agentUnavailable": "ප්‍රධාන Agent තාවකාලිකව ලබාගත නොහැකි නිසා Agent ජනනය ආරම්භ කළ නොහැක.",
+      "disabled": "Agent ජනනය දැනට ලබාගත නොහැක.",
+      "label": "Agent ජනනය"
     },
     "gallery": {
-      "title": "Jarvis Gallery",
-      "upload": "Upload your own",
-      "close": "Close Jarvis Gallery"
+      "title": "Jarvis ගැලරිය",
+      "upload": "ඔබේම එකක් උඩුගත කරන්න",
+      "close": "Jarvis ගැලරිය වසන්න"
     },
     "notice": {
-      "taskCreated": "Cover background task created.",
-      "generateFailed": "Cover generation failed: {error}",
-      "applySuccess": "Uploaded image applied as cover.",
-      "applySuccessGallery": "Applied \"{title}\" as cover.",
-      "applyFailed": "Failed to apply cover: {error}",
-      "selectImageFile": "Please choose an image file for the cover.",
-      "readImageFailed": "Failed to read the image."
+      "taskCreated": "කවර පසුබිම් කාර්යය සෑදිණි.",
+      "generateFailed": "කවර ජනනය අසාර්ථක විය: {error}",
+      "applySuccess": "උඩුගත කළ රූපය කවරය ලෙස යොදන ලදී.",
+      "applySuccessGallery": "\"{title}\" කවරය ලෙස යොදන ලදී.",
+      "applyFailed": "කවරය යොදීම අසාර්ථක විය: {error}",
+      "selectImageFile": "කවරය සඳහා රූප ගොනුවක් තෝරන්න.",
+      "readImageFailed": "රූපය කියවීම අසාර්ථක විය."
     }
   },
   "selection": {
-    "quoteToChat": "Quote to chat"
+    "quoteToChat": "chat එකට උපහරණය කරන්න"
   },
   "mermaid": {
-    "viewSource": "View source",
-    "hideSource": "Hide source",
-    "copySource": "Copy source"
+    "viewSource": "මූලාශ්‍රය පෙන්වන්න",
+    "hideSource": "මූලාශ්‍රය සඟවන්න",
+    "copySource": "මූලාශ්‍රය පිටපත් කරන්න"
   },
   "quickChat": {
-    "title": "Quick Chat",
-    "close": "Close Quick Chat",
-    "openFullSession": "Open full chat",
-    "waitingReply": "Waiting for reply...",
-    "attachImage": "Add image",
-    "serviceUnavailable": "Could not connect to Jarvis service",
-    "createSessionFailed": "Failed to create chat",
-    "sendFailed": "Send failed"
+    "title": "ක්ෂණික Chat",
+    "close": "ක්ෂණික Chat වසන්න",
+    "openFullSession": "සම්පූර්ණ chat එක විවෘත කරන්න",
+    "waitingReply": "පිළිතුර සඳහා රැඳී සිටිමින්...",
+    "attachImage": "රූපයක් එක් කරන්න",
+    "serviceUnavailable": "Jarvis සේවාවට සම්බන්ධ විය නොහැක",
+    "createSessionFailed": "chat එක සෑදීම අසාර්ථක විය",
+    "sendFailed": "යැවීම අසාර්ථක විය"
   },
   "channel": {
-    "tab": "Channels",
+    "tab": "නාලිකා",
     "chatTab": "Bit Jarvis",
-    "moreTabs": "More tabs",
+    "moreTabs": "තව tab",
     "empty": "No channels yet ✿",
     "dmLabel": "Messages",
     "dmHint": "Primary Agent Only",

@@ -1879,64 +1879,64 @@
     "playbackNotAllowed": "Autoplay was blocked; please click again"
   },
   "cover": {
-    "make": "Add cover",
+    "make": "ເພີ່ມໜ້າປົກ",
     "agentGenerate": {
       "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
-      "defaultModelMissing": "Configure a default image model in settings first.",
-      "defaultModelInvalid": "The default image model is unavailable. Reconfigure it in settings.",
-      "imageGenUnavailable": "The image generation tool is disabled. Enable it in settings first.",
-      "agentUnavailable": "The main agent is temporarily unavailable, so Agent generation can't start.",
-      "disabled": "Agent generation is currently unavailable.",
-      "label": "Agent generate"
+      "defaultModelMissing": "ຕັ້ງຄ່າໂມເດລສ້າງຮູບເລີ່ມຕົ້ນໃນການຕັ້ງຄ່າກ່ອນ.",
+      "defaultModelInvalid": "ໂມເດລສ້າງຮູບເລີ່ມຕົ້ນບໍ່ສາມາດໃຊ້ງານໄດ້ ກະລຸນາຕັ້ງຄ່າໃໝ່ໃນໜ້າຕັ້ງຄ່າ.",
+      "imageGenUnavailable": "tool ສ້າງຮູບພາບຍັງປິດຢູ່ ກະລຸນາເປີດໃນໜ້າຕັ້ງຄ່າກ່ອນ.",
+      "agentUnavailable": "Agent ຫຼັກບໍ່ສາມາດໃຊ້ງານໄດ້ຊົ່ວຄາວ ຈຶ່ງເລີ່ມການສ້າງດ້ວຍ Agent ບໍ່ໄດ້.",
+      "disabled": "ຕອນນີ້ການສ້າງດ້ວຍ Agent ບໍ່ສາມາດໃຊ້ໄດ້.",
+      "label": "ສ້າງດ້ວຍ Agent"
     },
     "gallery": {
-      "title": "Jarvis Gallery",
-      "upload": "Upload your own",
-      "close": "Close Jarvis Gallery"
+      "title": "ຄັງຮູບ Jarvis",
+      "upload": "ອັບໂຫລດຮູບຂອງທ່ານເອງ",
+      "close": "ປິດຄັງຮູບ Jarvis"
     },
     "notice": {
-      "taskCreated": "Cover background task created.",
-      "generateFailed": "Cover generation failed: {error}",
-      "applySuccess": "Uploaded image applied as cover.",
-      "applySuccessGallery": "Applied \"{title}\" as cover.",
-      "applyFailed": "Failed to apply cover: {error}",
-      "selectImageFile": "Please choose an image file for the cover.",
-      "readImageFailed": "Failed to read the image."
+      "taskCreated": "ສ້າງວຽກພື້ນຫຼັງສຳລັບໜ້າປົກແລ້ວ.",
+      "generateFailed": "ສ້າງໜ້າປົກບໍ່ສຳເລັດ: {error}",
+      "applySuccess": "ໃຊ້ຮູບທີ່ອັບໂຫລດເປັນໜ້າປົກແລ້ວ.",
+      "applySuccessGallery": "ໃຊ້ \"{title}\" ເປັນໜ້າປົກແລ້ວ.",
+      "applyFailed": "ໃສ່ໜ້າປົກບໍ່ສຳເລັດ: {error}",
+      "selectImageFile": "ກະລຸນາເລືອກໄຟລ໌ຮູບພາບສຳລັບໜ້າປົກ.",
+      "readImageFailed": "ອ່ານຮູບພາບບໍ່ສຳເລັດ."
     }
   },
   "selection": {
-    "quoteToChat": "Quote to chat"
+    "quoteToChat": "ອ້າງອີງໃສ່ Chat"
   },
   "mermaid": {
-    "viewSource": "View source",
-    "hideSource": "Hide source",
-    "copySource": "Copy source"
+    "viewSource": "ເບິ່ງໂຄດຕົ້ນສະບັບ",
+    "hideSource": "ເຊື່ອງໂຄດຕົ້ນສະບັບ",
+    "copySource": "ຄັດລອກໂຄດຕົ້ນສະບັບ"
   },
   "quickChat": {
-    "title": "Quick Chat",
-    "close": "Close Quick Chat",
-    "openFullSession": "Open full chat",
-    "waitingReply": "Waiting for reply...",
-    "attachImage": "Add image",
-    "serviceUnavailable": "Could not connect to Jarvis service",
-    "createSessionFailed": "Failed to create chat",
-    "sendFailed": "Send failed"
+    "title": "Chat ດ່ວນ",
+    "close": "ປິດ Chat ດ່ວນ",
+    "openFullSession": "ເປີດ Chat ເຕັມຮູບແບບ",
+    "waitingReply": "ກຳລັງລໍຖ້າການຕອບກັບ...",
+    "attachImage": "ເພີ່ມຮູບພາບ",
+    "serviceUnavailable": "ເຊື່ອມຕໍ່ກັບບໍລິການຂອງ Jarvis ບໍ່ໄດ້",
+    "createSessionFailed": "ສ້າງ Chat ບໍ່ສຳເລັດ",
+    "sendFailed": "ສົ່ງບໍ່ສຳເລັດ"
   },
   "channel": {
-    "tab": "Channels",
+    "tab": "ຊ່ອງທາງ",
     "chatTab": "Bit Jarvis",
-    "moreTabs": "More tabs",
+    "moreTabs": "tab ເພີ່ມເຕີມ",
     "empty": "No channels yet ✿",
-    "dmLabel": "Messages",
+    "dmLabel": "ຂໍ້ຄວາມ",
     "dmHint": "Primary Agent Only",
     "groupLabel": "Channels",
-    "noMessages": "No messages yet",
+    "noMessages": "ຍັງບໍ່ມີຂໍ້ຄວາມ",
     "selectHint": "Select a channel or DM to start",
     "nameExists": "This channel name already exists",
-    "membersCount": " members",
+    "membersCount": " ສະມາຊິກ",
     "info": "Channel info",
     "readOnly": "🔒 This is a private message between agents, view only",
-    "inputPlaceholder": "Send a message...",
+    "inputPlaceholder": "ສົ່ງຂໍ້ຄວາມ...",
     "playMessage": "Play voice",
     "stopPlayback": "Stop playback",
     "autoPlayEnable": "Enable auto read-aloud",
@@ -1959,7 +1959,7 @@
     "unpinPluginTab": "Unpin \"{label}\"",
     "deleteChannel": "Delete channel",
     "deleteConfirm": "Delete channel \"{name}\"? Message history cannot be recovered.",
-    "deleted": "Channel deleted",
+    "deleted": "ລຶບຊານເນລແລ້ວ",
     "deleteFailed": "Delete failed",
     "warningTitle": "About Channels",
     "warningBody": "I believe letting assistants with different memories and thinking styles interact can spark more inspiration, so I built a place where agents can talk to each other, even when you're away.\n\nPlease note that channels are experimental and may cause:\n1. Higher token usage\n2. Unexpected responses\n3. Memory confusion\n\nUse with caution",
@@ -1993,9 +1993,9 @@
     "replyRangeInvalid": "Minimum length cannot exceed maximum length",
     "settingsSaveFailed": "Failed to save settings",
     "proactiveInitiation": "Assistant initiates",
-    "proactiveOff": "Off",
+    "proactiveOff": "ປິດ",
     "proactiveOn": "On",
-    "proactiveInterval": "Initiation interval (min)",
+    "proactiveInterval": "ໄລຍະເລThank",
     "reminderInterval": "Initiation interval (min)",
     "guardLimit": "Turn guard limit",
     "modelOverride": "Model override",
