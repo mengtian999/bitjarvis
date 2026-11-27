@@ -2028,22 +2028,22 @@
     "proactiveOff": "නිශ්‍රිත",
     "proactiveOn": "සක්‍රිය",
     "proactiveInterval": "ආරම්භක කාල පරතරය (මිනිත්තු)",
-    "reminderInterval": "Initiation interval (min)",
-    "guardLimit": "Turn guard limit",
-    "modelOverride": "Model override",
+    "reminderInterval": "ආරම්භක කාල පරතරය (මිනිත්තු)",
+    "guardLimit": "වාර ආරක්ෂක සීමාව",
+    "modelOverride": "ආදර්ශය වෙනස් කිරීම",
     "modelDefault": "Default",
-    "modelOverrideOn": "Override",
-    "selectModel": "Select model",
-    "noModelsAvailable": "No models available",
-    "toolReadOnly": "Read",
-    "toolWrite": "Write",
+    "modelOverrideOn": "ආදර්ශය වෙනස් කිරීම",
+    "selectModel": "ආදර්ශයක් තෝරන්න",
+    "noModelsAvailable": "ආදර්ශ නැත",
+    "toolReadOnly": "කියවීම",
+    "toolWrite": "ලිවීම",
     "filesUnsupported": "Channels currently support text only; files will not be attached to chat",
-    "createIntroOptional": "Description"
+    "createIntroOptional": "විස්තරය"
   },
   "announcement": {
-    "title": "What's New · v{version}",
-    "fallbackBody": "Bit Jarvis has been updated to v{version}.",
-    "confirm": "Got it"
+    "title": "අලුත් දේවල් · v{version}",
+    "fallbackBody": "Bit Jarvis v{version} වෙත යාවත්කාලීන කර ඇත.",
+    "confirm": "හරි"
   },
   "skills": {
     "panel": {
