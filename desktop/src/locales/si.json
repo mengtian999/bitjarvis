@@ -327,8 +327,8 @@
   },
   "sidebar": {
     "title": "Chats",
-    "newChat": "New Chat",
-    "im": "Messages",
+    "newChat": "නව Chat",
+    "im": "පණිවිඩ",
     "cyberEgg": "Cyber Egg",
     "cyberEggHint": "Open Cyber Egg in the in-app browser window",
     "collapse": "Collapse sidebar",
@@ -2047,11 +2047,11 @@
   },
   "skills": {
     "panel": {
-      "title": "Skills",
-      "allTab": "All Skills",
-      "agentTabs": "View skills by assistant",
-      "previousAgent": "Previous assistant",
-      "nextAgent": "Next assistant"
+      "title": "දක්ෂතා",
+      "allTab": "සියලුම දක්ෂතා",
+      "agentTabs": "සහායක අනුව දක්ෂතා බලන්න",
+      "previousAgent": "කලින් සහායක",
+      "nextAgent": "ඊළඟ සහායක"
     }
   },
   "cyberegg": {
