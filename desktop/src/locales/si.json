@@ -418,7 +418,7 @@
       "empty": "තවම සුරැකි Chat නැත",
       "stats": "{count} දෑ {size}",
       "cleanup30": "දින 30ට වඩා ඉවත් කරන්න",
-      "cleanup90": "Clean up >90 days",
+      "cleanup90": "දින 90ට වැඩි ඒවා පිරිසිදු කරන්න",
       "cleanupConfirm": "Permanently delete {count} archives ({size} total)? This cannot be undone.",
       "cleanupDone": "Cleaned up {count} archives",
       "cleanupNoMatch": "No archives match the criteria",
