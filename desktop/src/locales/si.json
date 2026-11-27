@@ -380,7 +380,7 @@
     }
   },
   "session": {
-    "untitled": "New Chat",
+    "untitled": "නව Chat",
     "rename": "Rename",
     "pin": "Pin",
     "unpin": "Unpin",
@@ -2092,41 +2092,41 @@
     "origin": {
       "live": "සජීවී",
       "disk": "දිස්කය",
-      "bundled": "Baseline"
+      "bundled": "මූලික මට්ටම"
     },
     "period": {
-      "daily": "Daily",
-      "weekly": "Weekly",
-      "monthly": "Monthly",
-      "yearly": "Yearly",
-      "once": "Once"
+      "daily": "දෛනික",
+      "weekly": "සතිපතා",
+      "monthly": "මාසික",
+      "yearly": "වාර්ෂික",
+      "once": "එක් වරක්"
     },
-    "openOriginal": "View original page",
-    "expired": "Expired",
-    "validity": "Valid until",
-    "deadline": "Ends",
-    "verifiedAt": "Verified",
+    "openOriginal": "මුල් පිටුව බලන්න",
+    "expired": "කල් ඉකුත් විය",
+    "validity": "වලංගු කාලය",
+    "deadline": "අවසන් වන දිනය",
+    "verifiedAt": "තහවුරු කළ දිනය",
     "sectionLabels": {
-      "daily": "Claimable daily",
-      "weekly": "Claimable weekly",
-      "monthly": "Claimable monthly",
-      "other": "Other freebies"
+      "daily": "දෛනිකව ලබාගත හැකි",
+      "weekly": "සතිපතා ලබාගත හැකි",
+      "monthly": "මාසිකව ලබාගත හැකි",
+      "other": "වෙනත් නොමිලේ දේවල්"
     },
     "api": {
-      "toggle": "Use as API",
-      "title": "Use as API",
+      "toggle": "API ලෙස භාවිත කරන්න",
+      "title": "API ලෙස භාවිත කරන්න",
       "desc": "Behind this page are two read-only JSON endpoints: no login, no key, CORS enabled — just GET the same list.",
-      "feed": "All offers (feed.json)",
-      "status": "Collector status (status.json)",
-      "copy": "Copy",
-      "copied": "Copied",
+      "feed": "සියලුම නොමිලේ ලබාගැනීම් (feed.json)",
+      "status": "තත්ත්වය (status.json)",
+      "copy": "පිටපත් කරන්න",
+      "copied": "පිටපත් කළා",
       "hint": "Auto-collected and human-verified daily on two tracks — please don't poll aggressively. Check the upstream terms for commercial use.",
-      "open": "Open",
-      "chips": "No login · no key · CORS on",
-      "cardItems": "offers",
-      "examples": "Usage examples",
-      "examplesHint": "curl for a shell, fetch for the browser console",
-      "live": "last successful fetch"
+      "open": "බලන්න",
+      "chips": "ලොග්වීමක් නැත · යතුරක් නැත · CORS සක්‍රීයයි",
+      "cardItems": "ලබාගැනීම්",
+      "examples": "භාවිත උදාහරණ",
+      "examplesHint": "shell සඳහා curl, browser console සඳහා fetch",
+      "live": "අවසන් ලබාගැනීම්"
     },
     "err": {
       "badData": "Unexpected response data",
