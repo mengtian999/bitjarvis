@@ -2115,27 +2115,27 @@
     "api": {
       "toggle": "API ලෙස භාවිත කරන්න",
       "title": "API ලෙස භාවිත කරන්න",
-      "desc": "Behind this page are two read-only JSON endpoints: no login, no key, CORS enabled — just GET the same list.",
+      "desc": "මෙම පිටුවට පිටුපස කියවීමට පමණක් වන JSON endpoints දෙකක් ඇත: ලොග් වීමක් හෝ යතුරක් නැත, CORS සක්්රීයයි — එම ලැයිස්තුවම GET කරන්න.",
       "feed": "සියලුම නොමිලේ ලබාගැනීම් (feed.json)",
       "status": "තත්ත්වය (status.json)",
       "copy": "පිටපත් කරන්න",
       "copied": "පිටපත් කළා",
-      "hint": "Auto-collected and human-verified daily on two tracks — please don't poll aggressively. Check the upstream terms for commercial use.",
+      "hint": "දිනපතා ස්වයංක්්රීයව ලබාගෙන මිනිසුන් විසින් තහවුරු කරන ලදී. වැඩි වාර ගණන් ඉල්ලන්න එපාය.",
       "open": "බලන්න",
-      "chips": "ලොග්වීමක් නැත · යතුරක් නැත · CORS සක්‍රීයයි",
+      "chips": "ලොග්වීමක් නැත · යතුරක් නැත · CORS සක්්රීයයි",
       "cardItems": "ලබාගැනීම්",
       "examples": "භාවිත උදාහරණ",
       "examplesHint": "shell සඳහා curl, browser console සඳහා fetch",
       "live": "අවසන් ලබාගැනීම්"
     },
     "err": {
-      "badData": "Unexpected response data",
-      "contract": "Feed contract validation failed",
-      "load": "Failed to load"
+      "badData": "අනපේක්ෂිත දත්ත",
+      "contract": "Feed ගිවිසුම් තත්ත්ව පරීක්ෂාව අසාර්ථක විය",
+      "load": "ලෝඩ් කිරීම අසාර්ථක විය"
     }
   },
   "titlebar": {
-    "currentChatTitle": "Current chat title"
+    "currentChatTitle": "දැනට ඇති Chat ටයිටලය"
   },
   "agentReview": {
     "running": "Reviewing this Session",

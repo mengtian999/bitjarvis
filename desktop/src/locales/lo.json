@@ -149,7 +149,7 @@
     "executing": "Executing...",
     "user": "User",
     "me": "Me",
-    "empty": "ວວວ",
+    "empty": "Empty",
     "screenshot": "Screenshot",
     "screenshotShare": "Share screenshot",
     "selectMessage": "ເລືອກຂ",
@@ -167,7 +167,7 @@
     "saving": "ກຳລັງບັນທຶກ..."
   },
   "chat": {
-    "send": "ສົ",
+    "send": "Send",
     "stop": "Stop",
     "find": {
       "locateFailed": "Could not locate that message",
@@ -319,16 +319,16 @@
   },
   "sidebar": {
     "title": "Chats",
-    "newChat": "New Chat",
-    "im": "Messages",
+    "newChat": "Chat ໃໝ່",
+    "im": "ຂໍ້ຄວາມ",
     "cyberEgg": "Cyber Egg",
-    "cyberEggHint": "Open Cyber Egg in the in-app browser window",
-    "collapse": "Collapse sidebar",
-    "expand": "Expand chat list",
-    "empty": "No chats yet ✿",
-    "activity": "Activity",
-    "jian": "Desk",
-    "bridge": "Social Platforms",
+    "cyberEggHint": "ເປີດ Cyber Egg ໃນແອັບ",
+    "collapse": "ເກັບ",
+    "expand": "ຂະຍາຍ",
+    "empty": "ຍັງບໍ່ມີ Chat",
+    "activity": "ກິດການ",
+    "jian": "ຕາງ",
+    "bridge": "ແພລດຟອມ ສງສວັດ",
     "toggle": "Sidebar",
     "bridgeShort": "Bridge",
     "pinned": "Pinned",
@@ -372,14 +372,14 @@
     }
   },
   "session": {
-    "untitled": "ການສົນທະນາໃໝ່",
+    "untitled": "Chat ໃໝ່",
     "rename": "ປຽນຊື່",
     "pin": "ປັກໄວ້",
     "unpin": "ຖອດປັກ",
     "archive": "ເກັບໄວ້",
     "messageCount": "{n} ຂໍ້ຄວາມ",
-    "switchFailed": "ປ່ຽນເຊດຊັນລົ້ມເຫລວ",
-    "createFailed": "ສສາງເຊດຊັນລົ້ມເຫລວ",
+    "switchFailed": "ເປີດການສົນທະນາຜິດພາດ",
+    "createFailed": "Failed to create session",
     "archiveFailed": "ເກັບເຊດຊັນລົ້ມເຫລວ",
     "pinFailed": "ການປັກໄວ້ບໍ່ສຳເລັດ",
     "unpinFailed": "ການຖອດປັກບໍ່ສຳເລັດ",
@@ -1995,31 +1995,31 @@
     "proactiveInitiation": "ເລີ່ມການສົນທະນາເອງ",
     "proactiveOff": "ປິດ",
     "proactiveOn": "ເປີດ",
-    "proactiveInterval": "ໄລຍະເລີ່ມຕົ້ນ (ນາທີ)",
-    "reminderInterval": "ໄລຍະເລີ່ມຕົ້ນ (ນາທີ)",
-    "guardLimit": "Turn guard limit",
-    "modelOverride": "ການແທນທີ່ໂມເດລ",
-    "modelDefault": "ຄ່າເລີ່ມຕົ້ນ",
-    "modelOverrideOn": "ແທນທີ່",
+    "proactiveInterval": "ໄລຍະຫ່າງ (ນາທີ)",
+    "reminderInterval": "ໄລຍະຫ່າງເຕືອນ (ນາທີ)",
+    "guardLimit": "ຂີດຈຳກັດ (turn)",
+    "modelOverride": "ແກ້ໄຂ",
+    "modelDefault": "ເລີ່ມຕົ້ນ",
+    "modelOverrideOn": "ແກ້ໄຂ",
     "selectModel": "ເລືອກໂມເດລ",
-    "noModelsAvailable": "No models available",
-    "toolReadOnly": "ອ່ານ",
+    "noModelsAvailable": "ບໍ່ມີໂມເດລ",
+    "toolReadOnly": "ອານ",
     "toolWrite": "ຂຽນ",
-    "filesUnsupported": "Channels currently support text only; files will not be attached to chat",
-    "createIntroOptional": "Description"
+    "filesUnsupported": "ຮອງຮັບຂໍ້ຄວາມເທົ່ານັ້ນ",
+    "createIntroOptional": "ຄຳອະທິບາຍ"
   },
   "announcement": {
-    "title": "What's New · v{version}",
-    "fallbackBody": "Bit Jarvis has been updated to v{version}.",
-    "confirm": "Got it"
+    "title": "ມີຫຍັງ ໃໝ່ · v{version}",
+    "fallbackBody": "Bit Jarvis ມີເວີຊັນ v{version} ແລ້ວ",
+    "confirm": "ຍອມຮັບ"
   },
   "skills": {
     "panel": {
       "title": "ທັກສະ",
-      "allTab": "All Skills",
-      "agentTabs": "View skills by assistant",
-      "previousAgent": "Previous assistant",
-      "nextAgent": "Next assistant"
+      "allTab": "ທັກສະທັງ",
+      "agentTabs": "ເບິ່ງທັກສະຕາມ Agent",
+      "previousAgent": "Agent ກ່ອນ",
+      "nextAgent": "Agent ຕືໄປ"
     }
   },
   "cyberegg": {
