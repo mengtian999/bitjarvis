@@ -373,10 +373,10 @@
       "newFolderPrompt": "ෆෝල්ඩර් නම",
       "createAction": "සාදන්න",
       "save": "සුරකින්න",
-      "cancel": "Cancel",
-      "showMore": "Show more",
-      "loading": "Loading projects…",
-      "empty": "No projects yet"
+      "cancel": "අවලංගු කරන්න",
+      "showMore": "තව පෙන්වන්න",
+      "loading": "ව්‍යාපෘති පූරණය වෙමින්…",
+      "empty": "තවම ව්‍යාපෘති නැත"
     }
   },
   "session": {
@@ -2055,43 +2055,43 @@
     }
   },
   "cyberegg": {
-    "title": "Cyber Egg",
-    "subtitle": "Free LLM credits and APIs — collected automatically, verified by a human daily",
-    "refresh": "Refresh",
-    "refreshing": "Refreshing…",
-    "updatedAt": "Updated {time}",
-    "stale": "Data may not be up to date ({warning}), showing last successful fetch.",
-    "refreshAgain": "Retry",
-    "claim": "Claim",
-    "claimed": "Claimed",
-    "appliesTo": "Applies to",
-    "details": "Details",
+    "title": "සයබර බටු",
+    "subtitle": "නොමිලේ LLM ක්‍රෙදිට් සහ API — ස්වයංක්‍රීයව එකතු කර, මනුෂ්‍යයෙකු විසින් දිනපතා තහවුරු කර ඇත",
+    "refresh": "නැවුම් කරන්න",
+    "refreshing": "නැවුම් කරමින්…",
+    "updatedAt": "යාවත්කාලීන කළේ {time}",
+    "stale": "දත්ත යාවත්කාලීන නොවිය හැකීයි ({warning}); සාර්ථකව ලබාගත් දත්ත පෙන්වමින්.",
+    "refreshAgain": "නැවත උත්සාහ කරන්න",
+    "claim": "ලබා ගන්න",
+    "claimed": "ලබාගත්තා",
+    "appliesTo": "වලංගු වන්නේ",
+    "details": "විස්තර",
     "section": {
-      "all": "All"
+      "all": "සියල්ල"
     },
     "region": {
-      "all": "All regions",
+      "all": "සියලුම කලාප",
       "cn": "cn",
       "intl": "intl"
     },
-    "regionGroup": "Filter by region",
+    "regionGroup": "කලාපය අනුව පෙරහන් කරන්න",
     "verify": {
-      "verified": "Verified",
-      "stale": "Needs review",
-      "unverified": "Unverified"
+      "verified": "තහවුරු කර ඇත",
+      "stale": "සමාලෝචනය අවශ්‍යයි",
+      "unverified": "තහවුරු නොකළ"
     },
-    "sourceBoth": "Both sources",
-    "sectionGroup": "Group filter",
-    "search": "Search",
-    "searchPlaceholder": "Search platforms, credits, requirements…",
-    "itemsTotal": "items total",
-    "expiredCount": "expired",
-    "loading": "Loading…",
-    "empty": "No matching items, try a different keyword.",
-    "source": "Source:",
+    "sourceBoth": "මූලාශ්‍ර දෙකම",
+    "sectionGroup": "සමූහ පෙරහන්",
+    "search": "සොයන්න",
+    "searchPlaceholder": "සේවා, ක්‍රෙදිට්, අවශ්‍යතා සොයන්න…",
+    "itemsTotal": "මුළු අයිතම",
+    "expiredCount": "අක්‍රීය වූ",
+    "loading": "පූරණය වෙමින්…",
+    "empty": "ගැළපෙන අයිතම නැත; වෙනත් වචනයකින් උත්සාහ කරන්න.",
+    "source": "මූලාශ්‍රය:",
     "origin": {
-      "live": "Live",
-      "disk": "Disk",
+      "live": "සජීවී",
+      "disk": "දිස්කය",
       "bundled": "Baseline"
     },
     "period": {
