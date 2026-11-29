@@ -1170,11 +1170,11 @@
       "howTo": "คู่มือตั้งค่า",
       "tutorialTitle": "คู่มือตั้งค่าแพลตฟอร์ม",
       "tutorialTgSteps": [
-        "Search for <code>@BotFather</code> in Telegram and open the chat",
-        "Send <code>/newbot</code> and follow the prompts to set a name and username",
-        "BotFather will reply with a Bot Token (like <code>123456:ABC-DEF...</code>)",
-        "Paste the Token into the input field above and turn on the switch",
-        "Find your Bot in Telegram and send a message to test it"
+        "ค้นหา <code>@BotFather</code> ใน Telegram แล้วเปิดแชท",
+        "ส่ง <code>/newbot</code> แล้วทำตามคำแนะนำเพื่อตั้งชื่อและชื่อผู้ใช้",
+        "BotFather จะตอบกลับพร้อม Bot Token (เช่น <code>123456:ABC-DEF...</code>)",
+        "วาง Token ลงในช่องด้านบนแล้วเปิดสวิตช์",
+        "ค้นหา Bot ของคุณใน Telegram แล้วส่งข้อความเพื่อทดสอบ"
       ],
       "ownerSelect": "บัญชีไหนเป็นคุณ",
       "ownerWarning": "คำเตือน: บัญชีที่เลือกจะเข้าถึงคอมพิวเตอร์ ความจำและข้อมูลส่วนตัวของคุณได้",
@@ -1185,24 +1185,24 @@
       "ownerConfirmCancel": "ยกเลิก",
       "ownerConfirmSave": "ยืนยัน",
       "tutorialFsSteps": [
-        "Go to <code>open.feishu.cn</code>, log in and open the Developer Console",
-        "Click \"Create Enterprise Custom App\", fill in the app name and description",
-        "On the \"Credentials & Basic Info\" page, copy the <code>App ID</code> and <code>App Secret</code>",
-        "Find \"Add App Capabilities\" in the left menu, add \"Bot\" capability and give it a name",
-        "Go to \"Permissions\", search and enable <code>im:message</code> (send and receive messages)",
-        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
-        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
-        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
-        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+        "ไปที่ <code>open.feishu.cn</code> เข้าสู่ระบบแล้วเปิด Developer Console",
+        "คลิก \"Create Enterprise Custom App\" กรอกชื่อและคำอธิบายแอป",
+        "ในหน้า \"Credentials & Basic Info\" คัดลอก <code>App ID</code> และ <code>App Secret</code>",
+        "หา \"Add App Capabilities\" ในเมนูด้านซ้าย เพิ่มความสามารถ \"Bot\" แล้วตั้งชื่อให้มัน",
+        "ไปที่ \"Permissions\" ค้นหาและเปิดใช้งาน <code>im:message</code> (ส่งและรับข้อความ)",
+        "ไปที่ \"Events & Callbacks\" → \"Event Configuration\" เปลี่ยนเป็น \"Receive events via long connection\"",
+        "คลิก \"Add Event\" เพิ่ม <code>im.message.receive_v1</code> (รับข้อความ)",
+        "สำคัญ: ไปที่ \"Version Management\" สร้างและเผยแพร่เวอร์ชันก่อน (การตั้งค่า long connection ต้องมีแอปที่เผยแพร่แล้ว)",
+        "วาง App ID และ App Secret ลงในช่องด้านบนแล้วเปิดสวิตช์"
       ],
       "tutorialDtSteps": [
-        "Go to <code>open.dingtalk.com</code> and open the Developer Console",
-        "Copy the enterprise <code>Corp ID</code> from the organization information",
-        "Create an internal enterprise app, then copy <code>Client ID/AppKey</code> and <code>Client Secret/AppSecret</code> from app credentials",
-        "Add the app robot capability and copy the <code>Robot Code</code> from the robot details",
-        "Make sure the app has the robot message permissions it needs and is published to the target enterprise scope",
-        "Keep API Base URL as <code>https://api.dingtalk.com/v1.0</code> unless you intentionally use a DingTalk-compatible gateway",
-        "Paste Corp ID, Client ID, Client Secret, Robot Code, and API Base URL into the fields above. The token test and Stream connection must both succeed before replies can be sent"
+        "ไปที่ <code>open.dingtalk.com</code> แล้วเปิด Developer Console",
+        "คัดลอก <code>Corp ID</code> ขององค์กรจากข้อมูลองค์กร",
+        "สร้างแอปภายในองค์กร แล้วคัดลอก <code>Client ID/AppKey</code> และ <code>Client Secret/AppSecret</code> จากข้อมูลรับรองของแอป",
+        "เพิ่มความสามารถหุ่นยนต์ (robot) ให้แอป แล้วคัดลอก <code>Robot Code</code> จากรายละเอียดหุ่นยนต์",
+        "ตรวจสอบว่าแอปมีสิทธิ์ส่งข้อความของหุ่นยนต์ที่จำเป็นและเผยแพร่ไปยังขอบเขตองค์กรเป้าหมายแล้ว",
+        "คง API Base URL เป็น <code>https://api.dingtalk.com/v1.0</code> เว้นแต่คุณตั้งใจใช้เกตเวย์ที่รองรับ DingTalk",
+        "วาง Corp ID, Client ID, Client Secret, Robot Code และ API Base URL ลงในช่องด้านบน การทดสอบโทเคนและการเชื่อมต่อ Stream ต้องสำเร็จทั้งคู่ก่อนจึงจะส่งการตอบกลับได้"
       ],
       "whatsappHint": "เร็ว ๆ นี้"
     },
@@ -2193,13 +2193,13 @@
     "weeklyAt": "{days} เวลา {hour}:{min} น.",
     "monthlyAt": "รายเดือนวันที่ {day} เวลา {hour}:{min} น.",
     "dayNames": [
-      "Sun",
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat"
+      "อา.",
+      "จ.",
+      "อ.",
+      "พ.",
+      "พฤ.",
+      "ศ.",
+      "ส."
     ]
   },
   "error": {
