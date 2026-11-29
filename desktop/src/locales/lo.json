@@ -106,7 +106,15 @@
     "dailyAt": "ທຸກວັນ ເວລາ {hour}:{min}",
     "weeklyAt": "{days} ເວລາ {hour}:{min}",
     "monthlyAt": "ທຸກເດືອນ ວັນທີ {day} ເວລາ {hour}:{min}",
-    "dayNames": "າ"
+    "dayNames": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ]
   },
   "status": {
     "connecting": "ກຳລັງເຊື່ອມຕໍ່...",
@@ -1790,7 +1798,13 @@
       "readOnlyDesc": "Bot ຂອງ Bridge ອ່ານໄຟລ໌ໄດ້ຢ່າງດຽວ, ບໍ່ສາມາດຂຽນ ຫຼື ດຳເນີນຄຳສັ່ງ",
       "howTo": "ຄູ່ມືການຕັ້ງຄ່າ",
       "tutorialTitle": "ຄູ່ມືການຕັ້ງຄ່າແພລັດຟອມ",
-      "tutorialTgSteps": "າ",
+      "tutorialTgSteps": [
+        "Search for <code>@BotFather</code> in Telegram and open the chat",
+        "Send <code>/newbot</code> and follow the prompts to set a name and username",
+        "BotFather will reply with a Bot Token (like <code>123456:ABC-DEF...</code>)",
+        "Paste the Token into the input field above and turn on the switch",
+        "Find your Bot in Telegram and send a message to test it"
+      ],
       "ownerSelect": "ບັນຊີໃດແມ່ນຂອງທ່ານ",
       "ownerWarning": "ຄຳເຕືອນ: ບັນຊີທີ່ເລືອກຈະເຂົ້າເຖິງຄອມພິວເຕີ, ຄວາມຈຳ ແລະ ຂໍ້ມູນສ່ວນຕົວຂອງທ່ານໄດ້. ກະລຸນາກວດຄືນວ່າບັນຊີນັ້ນເປັນຂອງທ່ານ.",
       "ownerNone": "ສົ່ງຂໍ້ຄວາມກ່ອນເພື່ອເລືອກ",
@@ -1799,8 +1813,26 @@
       "ownerConfirmText": "Owner ຈະມີສິດເຂົ້າເຖິງ Agent ທັງໝົດ ລວມທັງຄວາມຈຳ, ເຄື່ອງມື ແລະ ບຸກຄະລິກກະພາບ. ກະລຸນາກວດຄືນວ່ານີ້ເປັນບັນຊີຂອງທ່ານເອງ.",
       "ownerConfirmCancel": "ຍົກເລີກ",
       "ownerConfirmSave": "ຢືນຢັນ",
-      "tutorialFsSteps": "າ",
-      "tutorialDtSteps": "າ",
+      "tutorialFsSteps": [
+        "Go to <code>open.feishu.cn</code>, log in and open the Developer Console",
+        "Click \"Create Enterprise Custom App\", fill in the app name and description",
+        "On the \"Credentials & Basic Info\" page, copy the <code>App ID</code> and <code>App Secret</code>",
+        "Find \"Add App Capabilities\" in the left menu, add \"Bot\" capability and give it a name",
+        "Go to \"Permissions\", search and enable <code>im:message</code> (send and receive messages)",
+        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
+        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
+        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
+        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+      ],
+      "tutorialDtSteps": [
+        "Go to <code>open.dingtalk.com</code> and open the Developer Console",
+        "Copy the enterprise <code>Corp ID</code> from the organization information",
+        "Create an internal enterprise app, then copy <code>Client ID/AppKey</code> and <code>Client Secret/AppSecret</code> from app credentials",
+        "Add the app robot capability and copy the <code>Robot Code</code> from the robot details",
+        "Make sure the app has the robot message permissions it needs and is published to the target enterprise scope",
+        "Keep API Base URL as <code>https://api.dingtalk.com/v1.0</code> unless you intentionally use a DingTalk-compatible gateway",
+        "Paste Corp ID, Client ID, Client Secret, Robot Code, and API Base URL into the fields above. The token test and Stream connection must both succeed before replies can be sent"
+      ],
       "whatsappHint": "ໄວໆນີ້ຈະມາ"
     },
     "characterCard": {
@@ -2149,12 +2181,40 @@
       "privacyNotice": "ການສົນທະນາຖືກປະມວນຜົນໂດຍຜູ້ໃຫ້ບໍລິການໂມເດວປັດຈຸບັນ. ທ່ານສາມາດປ່ຽນຜູ້ໃຫ້ບໍລິການໃນການຕັ້ງຄ່າໄດ້",
       "privacyOk": "ເຂົ້າໃຈແລ້ວ"
     },
-    "messages": "າ",
+    "messages": [
+      "What do you need? Leave it to {name}",
+      "What's on your mind today?",
+      "{name} is always here",
+      "Need a hand with anything?",
+      "Just say whatever comes to mind."
+    ],
     "memoryOn": "ຄວາມຈຳ",
     "memoryOff": "ບໍ່ໃຊ້ຄວາມຈຳສຳລັບການສົນທະນານີ້",
     "memoryDisabled": "ຄວາມຈຳປິດຢູ່",
     "agentSelector": "ເລືອກ agent",
-    "placeholderTips": "າ"
+    "placeholderTips": [
+      "Type / to bring up the command menu",
+      "Use @ to reference files in your workspace",
+      "Drop a file into the input to send it along",
+      "Paste an image to send it directly",
+      "Select any text on the page — a floating input will appear",
+      "The diamond button below the avatar toggles memory for this chat",
+      "The workspace button lets you switch or add folders",
+      "The right panel holds notes and context for this chat",
+      "Tap the small dots under the avatar to switch assistants",
+      "Ask-before-acting mode makes the assistant confirm before doing things",
+      "Try /rc to control your computer from your phone",
+      "Enable Vision Assist in settings — text models can understand images too",
+      "Looking for something new? Check out the plugin marketplace",
+      "File backup helps if you're worried about losing data",
+      "Use subagents for Agent collaboration at work; channels are for play",
+      "Each Agent can be configured with its own Skills",
+      "Try sunbathing in Sunny mode!",
+      "Markdown files in the workspace can be edited directly when opened",
+      "After spending some time with your assistant, try the diary feature!",
+      "Diaries and screenshots are saved in the main assistant's workspace",
+      "Each assistant can have its own workspace; with Patrol on, they'll act on their own there"
+    ]
   },
   "drop": {
     "hint": "ວາງໄຟລ໌ເພື່ອສົ່ງໃຫ້ {name}"
@@ -2196,12 +2256,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": "າ",
-      "ming": "າ"
+      "butter": [
+        "{name} flipped to a page left unfinished yesterday",
+        "Some words haven't been said yet, {name} remembers",
+        "{name} is napping",
+        "They're piecing together memories too precious to forget",
+        "{name} carefully tucked away your last mood",
+        "A sentence has been sitting on the tip of the tongue for a while",
+        "When they woke up, they first wondered what you were doing",
+        "There are unfinished stories hidden in those ellipses",
+        "{name} is folding what they want to say into tiny tiny notes",
+        "Today's clouds look just like the photo you took that day"
+      ],
+      "ming": [
+        "{name} drew a reference line in the margin of the draft paper",
+        "Old questions are settling, new ideas are emerging",
+        "They reviewed yesterday's clues once more",
+        "{name} thinks the derivation of that formula was beautiful",
+        "Some answers take time",
+        "{name} is thinking about how to optimize work",
+        "{name} is trying to keep everything in order",
+        "They verified last time's conclusion again",
+        "{name} thinks your reasoning that day was sharp",
+        "{name} organized their thoughts while waiting for the coffee to cool"
+      ]
     },
     "welcome": {
-      "butter": "າ",
-      "ming": "າ"
+      "butter": [
+        "Hey there~",
+        "You came to find me?",
+        "How's your day going?",
+        "{name} has been here waiting for you",
+        "{name} was just thinking of saying something to you"
+      ],
+      "ming": [
+        "Hello. Whenever you're ready.",
+        "{name} is ready",
+        "What needs handling?",
+        "Go ahead, {name} is listening"
+      ]
     },
     "placeholder": {
       "butter": "ເວົ້າຕາມໃຈທີ່ຄິດໄດ້ເລີຍ...",
@@ -2209,9 +2302,44 @@
     }
   },
   "thinking": {
-    "phrases": "າ",
-    "butter": "າ",
-    "ming": "າ",
+    "phrases": [
+      "Thinking",
+      "Mumbling to themselves",
+      "Choosing their words",
+      "Gears turning",
+      "Gathering thoughts",
+      "Brewing inspiration",
+      "Digging through memories",
+      "Something came to mind",
+      "Bubbling with ideas",
+      "Digesting what you said",
+      "Drafting in their head",
+      "Weaving their thoughts"
+    ],
+    "butter": [
+      "Gently sorting through what you said",
+      "Slowly unfolding your feelings",
+      "Looking for the softest way to say it",
+      "Words are lining up inside",
+      "Folding their thoughts neatly",
+      "Quietly reflecting",
+      "Searching through memories for something",
+      "Crafting a hug-sized reply",
+      "Some feelings need time to untangle",
+      "Making a soft space for your words"
+    ],
+    "ming": [
+      "Analyzing",
+      "Running scenarios",
+      "Fact-checking",
+      "Organizing thoughts",
+      "Tracing the logic",
+      "Outlining in their head",
+      "Retrieving relevant info",
+      "Verifying",
+      "Breaking down the problem",
+      "Synthesizing"
+    ],
     "done": "ຄິດສຳເລັດແລ້ວ",
     "active": "ກຳລັງຄິດ"
   },
@@ -2555,7 +2683,18 @@
     "copied": "ຄັດລອກເສັ້ນທາງແລ້ວ"
   },
   "splash": {
-    "lines": "າ",
+    "lines": [
+      "{name} remembers the evening light",
+      "Some words sprouted in their memory",
+      "They found your silhouette in memories",
+      "Wind drifted through old conversations",
+      "Those words soaked in time, turning soft",
+      "{name} remembers you laughing that day",
+      "A memory was dog-eared by you",
+      "They gathered the scattered feelings",
+      "{name} smelled oranges from an afternoon",
+      "Those conversations still carry warmth"
+    ],
     "installing": "{name} ກຳລັງອັບເດດເປັນ v{version} ກະລຸນາລໍຖ້າ…",
     "preparing": {
       "named": "{name} ກຳລັງກະກຽມບ່ອນຢູ່ໃໝ່…",

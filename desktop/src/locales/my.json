@@ -106,7 +106,15 @@
     "dailyAt": "နေ့တိုင်း {hour}:{min} တွင်",
     "weeklyAt": "{days} {hour}:{min} တွင်",
     "monthlyAt": "လစဉ် {day} ရက် {hour}:{min} တွင်",
-    "dayNames": "တနင်္ဂနွေ"
+    "dayNames": [
+      "တနင်္ဂနွေ",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ]
   },
   "status": {
     "connecting": "ချိတ်ဆက်နေသည်...",
@@ -1793,7 +1801,13 @@
       "readOnlyDesc": "ဖတ်ရုံ ခွင့်ပြုသည်",
       "howTo": "ဆည်ဆပ်နည်း",
       "tutorialTitle": "ပလတ်ဖောင  ဆည်ဆပ်နည်း",
-      "tutorialTgSteps": " Telegram တွင် <code>@BotFather</code> ကို ရှာပြီး chat ကို ဖွင့်ပါ",
+      "tutorialTgSteps": [
+        " Telegram တွင် <code>@BotFather</code> ကို ရှာပြီး chat ကို ဖွင့်ပါ",
+        "Send <code>/newbot</code> and follow the prompts to set a name and username",
+        "BotFather will reply with a Bot Token (like <code>123456:ABC-DEF...</code>)",
+        "Paste the Token into the input field above and turn on the switch",
+        "Find your Bot in Telegram and send a message to test it"
+      ],
       "ownerSelect": "မ  ည  အကောင  လဲ",
       "ownerWarning": "သတိပေးချက်: ရွေးချယ်ထားသော အကောင့်သည် သင့်ကွန်ပျူတာ၊ မှတ်ဉာဏ်နှင့် ကိုယ်ရေးအချက်အလက်များကို ဝင်ရောက်နိုင်မည်။ ထိုအကောင့်သည် သင့်ပိုင်ဖြစ်ကြောင်း သေချာပါစေ။",
       "ownerNone": " ရွေးရန် အရင် စာပို့ပါ",
@@ -1802,8 +1816,26 @@
       "ownerConfirmText": " ပိုင်ရှင်သည် မှတ်ဉာဏ်၊ tool များနှင့် အခြေအနေအာလုံးကို Agent ခွင့်ပြုချက် အပြည့်အ၀ ရှိသည်။ ဤအကောင့်သည် ကိုယ်ပိုင်အကောင့် ဖြစ်ကြောင်း သေချာပါ။",
       "ownerConfirmCancel": "ပယ်ဖျက်",
       "ownerConfirmSave": "အတည်ပြု",
-      "tutorialFsSteps": " <code>open.feishu.cn</code> တွင် ဝင်ပြီး Developer Console ကို ဖွင့်ပါ",
-      "tutorialDtSteps": " <code>open.dingtalk.com</code> တွင် Developer Console ကို ဖွင့်ပါ",
+      "tutorialFsSteps": [
+        " <code>open.feishu.cn</code> တွင် ဝင်ပြီး Developer Console ကို ဖွင့်ပါ",
+        "Click \"Create Enterprise Custom App\", fill in the app name and description",
+        "On the \"Credentials & Basic Info\" page, copy the <code>App ID</code> and <code>App Secret</code>",
+        "Find \"Add App Capabilities\" in the left menu, add \"Bot\" capability and give it a name",
+        "Go to \"Permissions\", search and enable <code>im:message</code> (send and receive messages)",
+        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
+        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
+        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
+        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+      ],
+      "tutorialDtSteps": [
+        " <code>open.dingtalk.com</code> တွင် Developer Console ကို ဖွင့်ပါ",
+        "Copy the enterprise <code>Corp ID</code> from the organization information",
+        "Create an internal enterprise app, then copy <code>Client ID/AppKey</code> and <code>Client Secret/AppSecret</code> from app credentials",
+        "Add the app robot capability and copy the <code>Robot Code</code> from the robot details",
+        "Make sure the app has the robot message permissions it needs and is published to the target enterprise scope",
+        "Keep API Base URL as <code>https://api.dingtalk.com/v1.0</code> unless you intentionally use a DingTalk-compatible gateway",
+        "Paste Corp ID, Client ID, Client Secret, Robot Code, and API Base URL into the fields above. The token test and Stream connection must both succeed before replies can be sent"
+      ],
       "whatsappHint": "မကြာမီ လာမည်"
     },
     "characterCard": {
@@ -2154,12 +2186,40 @@
       "privacyNotice": "စကားပြောမှုများကို လက်ရှိ model ထောက်ပံ့သူက လုပ်ဆောင်သည်။ ဆက်တင်များတွင် ထောက်ပံ့သူကို ပြောင်းနိုင်ပါသည်။",
       "privacyOk": "နားလည်သွားပါပြီ"
     },
-    "messages": "ဘယ်လို လိုအပ်လဲ? {name} ကို လွှတ်လိုက်ပါ",
+    "messages": [
+      "ဘယ်လို လိုအပ်လဲ? {name} ကို လွှတ်လိုက်ပါ",
+      "What's on your mind today?",
+      "{name} is always here",
+      "Need a hand with anything?",
+      "Just say whatever comes to mind."
+    ],
     "memoryOn": "သတိ",
     "memoryOff": "ဤ Chat တွင် သတိကို မသုံးပါ",
     "memoryDisabled": "သတိကို ပိတ်ထားသည်",
     "agentSelector": "Agent ကို ရွေးပါ",
-    "placeholderTips": "/ ကို ရိုက်ပြီး အမိန့် မီနီယူကို ခေါ်ပါ"
+    "placeholderTips": [
+      "/ ကို ရိုက်ပြီး အမိန့် မီနီယူကို ခေါ်ပါ",
+      "Use @ to reference files in your workspace",
+      "Drop a file into the input to send it along",
+      "Paste an image to send it directly",
+      "Select any text on the page — a floating input will appear",
+      "The diamond button below the avatar toggles memory for this chat",
+      "The workspace button lets you switch or add folders",
+      "The right panel holds notes and context for this chat",
+      "Tap the small dots under the avatar to switch assistants",
+      "Ask-before-acting mode makes the assistant confirm before doing things",
+      "Try /rc to control your computer from your phone",
+      "Enable Vision Assist in settings — text models can understand images too",
+      "Looking for something new? Check out the plugin marketplace",
+      "File backup helps if you're worried about losing data",
+      "Use subagents for Agent collaboration at work; channels are for play",
+      "Each Agent can be configured with its own Skills",
+      "Try sunbathing in Sunny mode!",
+      "Markdown files in the workspace can be edited directly when opened",
+      "After spending some time with your assistant, try the diary feature!",
+      "Diaries and screenshots are saved in the main assistant's workspace",
+      "Each assistant can have its own workspace; with Patrol on, they'll act on their own there"
+    ]
   },
   "drop": {
     "hint": "{name} ကို ဖိုင်များပို့ရန် ချထားပါ"
@@ -2201,12 +2261,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": "{name} မနေ့က မပြီးသေးတဲ့ စာမျက်နှာကို လှည့်လိုက်သည်",
-      "ming": "{name} စာရွက်နားတွင် တိုင်းကြောင်းတစ်ကြောင်း ဆွဲလိုက်သည်"
+      "butter": [
+        "{name} မနေ့က မပြီးသေးတဲ့ စာမျက်နှာကို လှည့်လိုက်သည်",
+        "Some words haven't been said yet, {name} remembers",
+        "{name} is napping",
+        "They're piecing together memories too precious to forget",
+        "{name} carefully tucked away your last mood",
+        "A sentence has been sitting on the tip of the tongue for a while",
+        "When they woke up, they first wondered what you were doing",
+        "There are unfinished stories hidden in those ellipses",
+        "{name} is folding what they want to say into tiny tiny notes",
+        "Today's clouds look just like the photo you took that day"
+      ],
+      "ming": [
+        "{name} စာရွက်နားတွင် တိုင်းကြောင်းတစ်ကြောင်း ဆွဲလိုက်သည်",
+        "Old questions are settling, new ideas are emerging",
+        "They reviewed yesterday's clues once more",
+        "{name} thinks the derivation of that formula was beautiful",
+        "Some answers take time",
+        "{name} is thinking about how to optimize work",
+        "{name} is trying to keep everything in order",
+        "They verified last time's conclusion again",
+        "{name} thinks your reasoning that day was sharp",
+        "{name} organized their thoughts while waiting for the coffee to cool"
+      ]
     },
     "welcome": {
-      "butter": "ဟိုင်လာ~",
-      "ming": "မင်္ဂလာပါ။ ပြင်ဆင်ပြီးလျှင် စတင်နိုင်ပါသည်။"
+      "butter": [
+        "ဟိုင်လာ~",
+        "You came to find me?",
+        "How's your day going?",
+        "{name} has been here waiting for you",
+        "{name} was just thinking of saying something to you"
+      ],
+      "ming": [
+        "မင်္ဂလာပါ။ ပြင်ဆင်ပြီးလျှင် စတင်နိုင်ပါသည်။",
+        "{name} is ready",
+        "What needs handling?",
+        "Go ahead, {name} is listening"
+      ]
     },
     "placeholder": {
       "butter": "စိတ်ထဲမှာ ရှိတာကို လွတ်လပ်စွာ ပြောပါ...",
@@ -2214,9 +2307,44 @@
     }
   },
   "thinking": {
-    "phrases": "စဉ်းစားနေသည်",
-    "butter": "ပြောခဲ့တာကို နှလုံးသွင်း စီစဉ်နေသည်",
-    "ming": "စစ်တင်နေသည်",
+    "phrases": [
+      "စဉ်းစားနေသည်",
+      "Mumbling to themselves",
+      "Choosing their words",
+      "Gears turning",
+      "Gathering thoughts",
+      "Brewing inspiration",
+      "Digging through memories",
+      "Something came to mind",
+      "Bubbling with ideas",
+      "Digesting what you said",
+      "Drafting in their head",
+      "Weaving their thoughts"
+    ],
+    "butter": [
+      "ပြောခဲ့တာကို နှလုံးသွင်း စီစဉ်နေသည်",
+      "Slowly unfolding your feelings",
+      "Looking for the softest way to say it",
+      "Words are lining up inside",
+      "Folding their thoughts neatly",
+      "Quietly reflecting",
+      "Searching through memories for something",
+      "Crafting a hug-sized reply",
+      "Some feelings need time to untangle",
+      "Making a soft space for your words"
+    ],
+    "ming": [
+      "စစ်တင်နေသည်",
+      "Running scenarios",
+      "Fact-checking",
+      "Organizing thoughts",
+      "Tracing the logic",
+      "Outlining in their head",
+      "Retrieving relevant info",
+      "Verifying",
+      "Breaking down the problem",
+      "Synthesizing"
+    ],
     "done": "စဉ်းစားမှု ပြီးစီးပါပြီ",
     "active": "စဉ်းစားနေသည်"
   },
@@ -2560,7 +2688,18 @@
     "copied": "လမ်းကြောင်းကို ကူးယူပြီး"
   },
   "splash": {
-    "lines": "{name} က ညနေရောင်ကို မှတ်မိနေပါသည်",
+    "lines": [
+      "{name} က ညနေရောင်ကို မှတ်မိနေပါသည်",
+      "Some words sprouted in their memory",
+      "They found your silhouette in memories",
+      "Wind drifted through old conversations",
+      "Those words soaked in time, turning soft",
+      "{name} remembers you laughing that day",
+      "A memory was dog-eared by you",
+      "They gathered the scattered feelings",
+      "{name} smelled oranges from an afternoon",
+      "Those conversations still carry warmth"
+    ],
     "installing": "{name} က v{version} ကို အသစ်ပြောင်းနေပါသည်၊ စောင့်နေပါ…",
     "preparing": {
       "named": "{name} က အိမ်သစ် တစ်ခု ပြင်ဆင်နေပါသည်…",

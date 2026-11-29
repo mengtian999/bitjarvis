@@ -2188,7 +2188,15 @@
     "dailyAt": "Hằng ngày lúc {hour}:{min}",
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Hằng tháng ngày {day} lúc {hour}:{min}",
-    "dayNames": " ้"
+    "dayNames": [
+      "Sun",
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat"
+    ]
   },
   "error": {
     "pathsRequired": "Cần chỉ định paths",
@@ -3060,12 +3068,45 @@
     },
     "title": "Yuan",
     "splash": {
-      "butter": " ้",
-      "ming": " ้"
+      "butter": [
+        "{name} flipped to a page left unfinished yesterday",
+        "Some words haven't been said yet, {name} remembers",
+        "{name} is napping",
+        "They're piecing together memories too precious to forget",
+        "{name} carefully tucked away your last mood",
+        "A sentence has been sitting on the tip of the tongue for a while",
+        "When they woke up, they first wondered what you were doing",
+        "There are unfinished stories hidden in those ellipses",
+        "{name} is folding what they want to say into tiny tiny notes",
+        "Today's clouds look just like the photo you took that day"
+      ],
+      "ming": [
+        "{name} drew a reference line in the margin of the draft paper",
+        "Old questions are settling, new ideas are emerging",
+        "They reviewed yesterday's clues once more",
+        "{name} thinks the derivation of that formula was beautiful",
+        "Some answers take time",
+        "{name} is thinking about how to optimize work",
+        "{name} is trying to keep everything in order",
+        "They verified last time's conclusion again",
+        "{name} thinks your reasoning that day was sharp",
+        "{name} organized their thoughts while waiting for the coffee to cool"
+      ]
     },
     "welcome": {
-      "butter": " ้",
-      "ming": " ้"
+      "butter": [
+        "Hey there~",
+        "You came to find me?",
+        "How's your day going?",
+        "{name} has been here waiting for you",
+        "{name} was just thinking of saying something to you"
+      ],
+      "ming": [
+        "Hello. Whenever you're ready.",
+        "{name} is ready",
+        "What needs handling?",
+        "Go ahead, {name} is listening"
+      ]
     },
     "placeholder": {
       "butter": "Nói bất cứ điều gì trong lòng...",
@@ -3073,9 +3114,44 @@
     }
   },
   "thinking": {
-    "phrases": " ้",
-    "butter": " ้",
-    "ming": " ้",
+    "phrases": [
+      "Thinking",
+      "Mumbling to themselves",
+      "Choosing their words",
+      "Gears turning",
+      "Gathering thoughts",
+      "Brewing inspiration",
+      "Digging through memories",
+      "Something came to mind",
+      "Bubbling with ideas",
+      "Digesting what you said",
+      "Drafting in their head",
+      "Weaving their thoughts"
+    ],
+    "butter": [
+      "Gently sorting through what you said",
+      "Slowly unfolding your feelings",
+      "Looking for the softest way to say it",
+      "Words are lining up inside",
+      "Folding their thoughts neatly",
+      "Quietly reflecting",
+      "Searching through memories for something",
+      "Crafting a hug-sized reply",
+      "Some feelings need time to untangle",
+      "Making a soft space for your words"
+    ],
+    "ming": [
+      "Analyzing",
+      "Running scenarios",
+      "Fact-checking",
+      "Organizing thoughts",
+      "Tracing the logic",
+      "Outlining in their head",
+      "Retrieving relevant info",
+      "Verifying",
+      "Breaking down the problem",
+      "Synthesizing"
+    ],
     "done": "Đã suy nghĩ xong",
     "active": "Đang suy nghĩ"
   },
