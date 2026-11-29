@@ -132,22 +132,16 @@ export function AgentIntroBubble({
 
         {provisioningPending && <p className={styles.introNotice}>{t('welcome.intro.notReady')}</p>}
 
-        <div className={styles.introCta}>
-          {provisioningPending ? (
-            <>
-              <button type="button" className={styles.introBtnPrimary} onClick={() => openSettingsModal('providers')}>
-                {t('welcome.intro.btnModel')}
-              </button>
-              <button type="button" className={styles.introBtnGhost} onClick={dismiss}>
-                {t('welcome.intro.btnLook')}
-              </button>
-            </>
-          ) : (
-            <button type="button" className={styles.introBtnPrimary} onClick={dismiss}>
-              {t('welcome.intro.btnStart')}
+        {provisioningPending && (
+          <div className={styles.introCta}>
+            <button type="button" className={styles.introBtnPrimary} onClick={() => openSettingsModal('providers')}>
+              {t('welcome.intro.btnModel')}
             </button>
-          )}
-        </div>
+            <button type="button" className={styles.introBtnGhost} onClick={dismiss}>
+              {t('welcome.intro.btnLook')}
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
