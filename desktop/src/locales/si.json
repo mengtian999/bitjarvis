@@ -1129,8 +1129,8 @@
       "localEngine": "දේශීය කථන එන්ජිම",
       "localEngineHint": "දේශීය sherpa-onnx කථන එන්ජිමේ තත්ත්වය සහ වින්‍යාසය",
       "localEngineStatus": "එන්ජිමේ තත්ත්වය",
-      "localEngineReady": "✅ Ready",
-      "localEngineMissing": "❌ Not Downloaded",
+      "localEngineReady": "✅ සූදානම්",
+      "localEngineMissing": "❌ බාගත කර නැහැ",
       "localEngineDir": "එන්ජිමේ මාර්ගය",
       "localEngineBinary": "බයිනරි ගොනු",
       "localEngineModels": "ආකෘති",
@@ -1198,7 +1198,7 @@
       "previewFailed": "පෙරදසුන අසාර්ථක විය. කථන ආකෘති වින්‍යාසය පරීක්ෂා කරන්න",
       "previewFallbackText": "ආයුබෝවන්, මේ පෙළින් කථනයට හරවන පෙරදසුනකි.",
       "localModelsByLanguage": "භාෂාව අනුව දේශීය ආකෘති",
-      "localModelsHint": "🔊/🎧 means local models are ready for that language; other languages use the online engine (network required)"
+      "localModelsHint": "🔊/🎧 ලකුණින් හැඟවෙන්නේ ඒ භාෂාව සඳහා local models සූදානම් බවයි; අනෙක් භාෂා පාවිච්චි කරන්නේ online engine එකයි (ජාලය අවශ්‍යයි)"
     },
     "oauth": {
       "title": "ඉක්මන් පිවිසුම",
@@ -1684,176 +1684,176 @@
       "deferBuiltinHint": "අන්තර්ගත මෙවලම් ද ඉල්ලුම මත පූරණය වන ලැයිස්තුවට එක් වේ. ක්ෂණිකව පූරණය කරන මෙවලම් ආකෘතිය වඩාත් ක්‍රියාශීලී තබයි; සන්දර්භය ප්‍රමාණවත් නොවන විට පමණක් මෙය සක්‍රීය කරන්න.",
       "deferThreshold": "සීමාව",
       "deferThresholdHint": "සක්‍රීය කළ මෙවලම් මෙම ගණනට වඩා වැඩි විට පමණක් ලැයිස්තුව භාවිත වේ; ඊට අඩු නම්, සෑම මෙවලමක්ම කෙළින්ම පූරණය වේ.",
-      "agentConnectorEnabled": "Enabled for this agent",
-      "oauthWaiting": "Waiting for authorization in the browser",
-      "oauthWaitingHint": "The authorization page is open in your browser. This updates itself once you finish, and can be cancelled at any time.",
-      "oauthFailed": "Authorization failed",
-      "oauthTimeout": "Timed out waiting for authorization",
-      "importEmpty": "No connectors found",
-      "importPreviewHint": "Confirm what to import. Clear a checkbox to leave that entry out.",
-      "importParse": "Parse",
-      "importConfirm": "Import {count}",
-      "importItemOk": "Added",
-      "commandRequired": "Missing command",
-      "urlRequired": "Enter a URL",
-      "urlInvalid": "This URL cannot be parsed. Include the scheme, e.g. https://",
-      "urlScheme": "Only http and https URLs are supported",
-      "modeSwitchTitle": "Change connection type",
-      "modeSwitchBody": "Local and remote use separate settings. Switching clears the other set of fields, and a running connection is dropped."
+      "agentConnectorEnabled": "මෙම agent එක සඳහා සබලයි",
+      "oauthWaiting": "බ්‍රවුසරයේ අවසර ලබාදීමට රැඳී සිටිමින්",
+      "oauthWaitingHint": "අවසර පිටුව ඔබේ බ්‍රවුසරයේ විවෘත වී තියෙනවා. ඔබ අවසන් කළාම මෙය ස්වයංක්‍රීයව යාවත්කාලීන වේ, ඕනෑම වෙලාවක අවලංගු කළ හැක.",
+      "oauthFailed": "අවසර දීම අසාර්ථක විය",
+      "oauthTimeout": "අවසර දීමට රැඳී සිටිමින් කල් ඉකුත් විය",
+      "importEmpty": "Connectors හමු නොවිය",
+      "importPreviewHint": "මොනවා import කරන්නද කියලා තහවුරු කරන්න. Checkbox එක ඉරිමක් දැම්මොත් ඒ පිවිසුම ඉවතලා යයි.",
+      "importParse": "Parse කරන්න",
+      "importConfirm": "{count} import කරන්න",
+      "importItemOk": "එකතු කළා",
+      "commandRequired": "විධානය නැහැ",
+      "urlRequired": "URL එකක් ඇතුළත් කරන්න",
+      "urlInvalid": "මේ URL එක ප්‍රභේදනය කරන්න බැහැ. Scheme එක ඇතුළත් කරන්න, උදා. https://",
+      "urlScheme": "http සහ https URL පමණක් සහය දක්වයි",
+      "modeSwitchTitle": "සම්බන්ධතා වර්ගය වෙනස් කරන්න",
+      "modeSwitchBody": "Local සහ remote වෙන වෙනම සැකසුම් පාවිච්චි කරනවා. මාරු කළාම අනෙක් සමූහයේ ක්ෂේත්‍ර මැකෙනවා, ක්‍රියාත්මක සම්බන්ධතාවක් තිබුණොත් ඒක ඉවත දමනවා."
     },
     "screenshot": {
-      "title": "Screenshot Sharing",
-      "desc": "Choose the style and layout for sharing conversation screenshots",
-      "color": "Color",
-      "width": "Width",
-      "font": "Font",
-      "fontLabel": "Screenshot Font",
-      "fontHint": "When no screenshot font is selected, screenshots follow the appearance reading font.",
-      "light": "Light",
-      "dark": "Dark",
+      "title": "තිර ග්‍රහණ බෙදාහරිම",
+      "desc": "සංවාද තිර ග්‍රහණ බෙදාහරිම සඳහා විලාසය සහ පිරිසැලසුම තෝරන්න",
+      "color": "වර්ණය",
+      "width": "පළල",
+      "font": "අකුරු මෝස්තරය",
+      "fontLabel": "තිර ග්‍රහණ අකුරු මෝස්තරය",
+      "fontHint": "තිර ග්‍රහණ අකුරු මෝස්තරයක් තෝරාගෙන නොමැති නම්, තිර ග්‍රහණ පෙනුම කියවීමේ අකුරු මෝස්තරය අනුගමනය කරයි.",
+      "light": "ලා පැහැ",
+      "dark": "තද පැහැ",
       "sakura": "Sakura",
-      "mobile": "Mobile",
+      "mobile": "ජංගම",
       "desktop": "Desktop",
-      "mobileTitle": "Mobile Layout",
-      "mobileDesc": "Tall image, ideal for phone sharing",
-      "desktopTitle": "Desktop Layout",
-      "desktopDesc": "Wider, for desktop saving & sharing",
-      "segmentTitle": "Auto Segmentation",
-      "segmentLimitLabel": "Characters per page",
-      "segmentLimitHint": "When visible text exceeds this limit, the next screenshot starts at a full conversation-round boundary. Default is 10000 characters.",
-      "segmentLimitUnit": "chars"
+      "mobileTitle": "ජංගම පිරිසැලසුම",
+      "mobileDesc": "උස රූපයක්, ජංගම බෙදාහරිමට පරිපූර්ණයි",
+      "desktopTitle": "Desktop පිරිසැලසුම",
+      "desktopDesc": "පළල්, desktop එකේ සුරැකීමට හා බෙදාහරිමට සුදුසු",
+      "segmentTitle": "ස්වයංක්‍රීය කලාපකරණය",
+      "segmentLimitLabel": "පිටුවකට අකුරු ගණන",
+      "segmentLimitHint": "දෘශ්‍යමාන පාඨය මෙම සීමාව ඉක්මවා ගියොත්, ඊළඟ තිර ග්‍රහණය සම්පූර්ණ සංවාද වටයක සීමාවෙන් ආරම්භ වේ. පෙරනිමි අගය අකුරු 10000 වේ.",
+      "segmentLimitUnit": "අකුරු"
     },
     "bridge": {
       "agent": "Agent",
       "telegram": "Telegram",
       "telegramToken": "Bot Token",
-      "telegramHint": "Get from @BotFather",
+      "telegramHint": "@BotFather ගෙන් ගන්න",
       "feishu": "Feishu",
-      "feishuRegion": "Region",
-      "feishuRegionFeishuCn": "Feishu China",
-      "feishuRegionLarkGlobal": "Lark Global",
+      "feishuRegion": "කලාපය",
+      "feishuRegionFeishuCn": "Feishu චීනය",
+      "feishuRegionLarkGlobal": "Lark ගෝලීය",
       "feishuAppId": "App ID",
       "feishuAppSecret": "App Secret",
-      "feishuHint": "Get from Feishu Open Platform; events use long connection, no local callback URL needed",
+      "feishuHint": "Feishu Open Platform එකෙන් ගන්න; සිදුවීම් long connection පාවිච්චි කරනවා, local callback URL එකක් අවශ්‍ය නැහැ",
       "dingtalk": "DingTalk",
       "dingtalkCorpId": "Corp ID",
       "dingtalkClientId": "Client ID / AppKey",
       "dingtalkClientSecret": "Client Secret / AppSecret",
       "dingtalkRobotCode": "Robot Code",
       "dingtalkApiBaseUrl": "API Base URL",
-      "dingtalkHint": "Corp ID and app credentials use the current token API; Client ID and Client Secret also open the Stream connection. Robot Code sends replies. API Base URL defaults to https://api.dingtalk.com/v1.0",
+      "dingtalkHint": "Corp ID සහ app සහතික වත්මන් token API එක පාවිච්චි කරනවා; Client ID සහ Client Secret Stream සම්බන්ධතාවත් විවෘත කරයි. Robot Code එකෙන් පිළිතුරු යවනවා. API Base URL පෙරනිමි වන්නේ https://api.dingtalk.com/v1.0 යන්නයි",
       "whatsapp": "WhatsApp",
       "qq": "QQ",
       "qqAppId": "App ID",
       "qqAppSecret": "App Secret",
-      "qqHint": "Get from QQ Bot Open Platform (q.qq.com/qqbot)",
-      "matrix": "IM messages",
+      "qqHint": "QQ Bot Open Platform (q.qq.com/qqbot) එකෙන් ගන්න",
+      "matrix": "IM පණිවිඩ",
       "wechat": "WeChat",
-      "wechatHint": "Connect via WeChat iLink protocol",
-      "wechatExclusive": "Each WeChat account can only be bound to one Agent. Binding a new Agent will invalidate the previous one.",
-      "wechatReplyWindowReminder": "Proactive WeChat notifications require a recent incoming message or reply window. If reminders do not arrive, send this Agent a WeChat message to activate that window.",
-      "wechatScan": "Scan to Login",
-      "wechatRescan": "Re-login",
-      "wechatLoggedIn": "Logged in",
-      "wechatNeedScan": "Please scan QR code first",
-      "wechatScanning": "Scan the QR code with WeChat",
-      "wechatScanned": "Scanned, please confirm on your phone",
-      "wechatExpired": "QR code expired",
-      "wechatLoginSuccess": "Login successful",
-      "wechatLoginFailed": "Login failed",
-      "wechatUnbind": "Unbind",
-      "wechatUnbound": "WeChat unbound",
-      "connected": "Connected",
-      "disconnected": "Not connected",
-      "error": "Connection failed",
-      "connectionToggle": "Enable or disable connection",
-      "test": "Test Connection",
-      "testOk": "Connection successful",
-      "dingtalkCredentialTestOk": "Credentials verified; the Stream connection and robot replies are checked after enabling",
-      "testFail": "Test failed",
-      "secretStoredPlaceholder": "Saved. Enter a new value to replace it",
-      "noToken": "Please enter Bot Token first",
-      "noCredentials": "Please enter App ID and App Secret first",
-      "noDingtalkCredentials": "Please enter Corp ID, Client ID, Client Secret, Robot Code, and API Base URL first",
-      "globalSettings": "Global Settings",
+      "wechatHint": "WeChat iLink protocol එක හරහා සම්බන්ධ වන්න",
+      "wechatExclusive": "සෑම WeChat ගිණුමක්ම එක Agent කෙනෙකුට පමණක් බැඳෙයි. අලුත් Agent කෙනෙකු බැඳියොත් කලින් බැඳීම වලංගු නොවනු ඇත.",
+      "wechatReplyWindowReminder": "WeChat ක්‍රියාශීලී දැනුම්දීම් සඳහා මෑත පැමිණි පණිවිඩයක් හෝ පිළිතුරු කවුළුවක් අවශ්‍ය වේ. දැනුම්දීම් නොඑන්නේ නම්, ඒ කවුළුව සක්‍රීය කිරීමට මේ Agent ට WeChat පණිවිඩයක් යවන්න.",
+      "wechatScan": "Scan කරලා පිවිසෙන්න",
+      "wechatRescan": "නැවත පිවිසෙන්න",
+      "wechatLoggedIn": "පිවිසුණා",
+      "wechatNeedScan": "කලින් QR කේතය Scan කරන්න",
+      "wechatScanning": "WeChat එකෙන් QR කේතය Scan කරන්න",
+      "wechatScanned": "Scan කළා, ජංගම දුරකථනයේ තහවුරු කරන්න",
+      "wechatExpired": "QR කේතය කල් ඉකුත් වුණා",
+      "wechatLoginSuccess": "පිවිසීම සාර්ථකයි",
+      "wechatLoginFailed": "පිවිසීම අසාර්ථක විය",
+      "wechatUnbind": "බැඳීම ඉවත් කරන්න",
+      "wechatUnbound": "WeChat බැඳීම ඉවත් කළා",
+      "connected": "සම්බන්ධ වි ඇත",
+      "disconnected": "සම්බන්ධ නැහැ",
+      "error": "සම්බන්ධතාවය අසාර්ථක විය",
+      "connectionToggle": "සම්බන්ධතාවය සබල හෝ අක්‍රීය කරන්න",
+      "test": "සම්බන්ධතාවය පරීක්ෂා කරන්න",
+      "testOk": "සම්බන්ධතාවය සාර්ථකයි",
+      "dingtalkCredentialTestOk": "සහතික තහවුරු කළා; Stream සම්බන්ධතාවය සහ robot පිළිතුරු සබල කළ පසු පරීක්ෂා වේ",
+      "testFail": "පරීක්ෂණය අසාර්ථක විය",
+      "secretStoredPlaceholder": "සුරැකි ඇත. මාරු කිරීමට අලුත් අගයක් ඇතුළත් කරන්න",
+      "noToken": "පළමුව Bot Token ඇතුළත් කරන්න",
+      "noCredentials": "පළමුව App ID සහ App Secret ඇතුළත් කරන්න",
+      "noDingtalkCredentials": "පළමුව Corp ID, Client ID, Client Secret, Robot Code, සහ API Base URL ඇතුළත් කරන්න",
+      "globalSettings": "විශ්වීය සැකසුම්",
       "agentSettings": "Agents",
-      "permissionMode": "Permission mode",
-      "permissionModeDesc": "Controls whether Bridge bots auto-review tool calls, run with full access, or stay read-only",
-      "permissionModeAuto": "Auto review",
-      "permissionModeOperate": "Full access",
-      "permissionModeReadOnly": "Read-only mode",
-      "receiptEnabled": "Reply receipt",
-      "receiptEnabledDesc": "Send a short \"received and replying\" notice before the actual response",
-      "richStreamingEnabled": "Rich streaming",
-      "richStreamingEnabledDesc": "Use platform rich-text and streaming features by default; turn off to use the legacy compatible delivery path",
-      "readOnly": "Read-only mode",
-      "readOnlyDesc": "Bridge bots can only read files, no writing or command execution",
-      "howTo": "Setup Guide",
-      "tutorialTitle": "Platform Setup Guide",
+      "permissionMode": "අවසර ආකාරය",
+      "permissionModeDesc": "Bridge bots tool ඇමතුම් ස්වයංක්‍රීයව සමාලෝචනය කරනවාද, සම්පූර්ණ ප්‍රවේශය සමඟ ක්‍රියා කරනවාද, නැතහොත් කියවීමට පමණක් සීමා වනවාද යන්න පාලනය කරයි",
+      "permissionModeAuto": "ස්වයංක්‍රීය සමාලෝචනය",
+      "permissionModeOperate": "සම්පූර්ණ ප්‍රවේශය",
+      "permissionModeReadOnly": "කියවීමට පමණක් ආකාරය",
+      "receiptEnabled": "පිළිතුරු රිසීටය",
+      "receiptEnabledDesc": "සැබෑ පිළිතුරට පෙර \"ලැබුණා, පිළිතුරු දෙමින්\" කෙටි දැනුම්දීමක් යවන්න",
+      "richStreamingEnabled": "රිච් Streaming",
+      "richStreamingEnabledDesc": "පෙරනිමියෙන් platform එකේ rich-text සහ streaming features පාවිච්චි කරන්න; පැරණි අනුකූල යැවීමේ මාර්ගය පාවිච්චි කිරීමට අක්‍රීය කරන්න",
+      "readOnly": "කියවීමට පමණක් ආකාරය",
+      "readOnlyDesc": "Bridge bots ට ගොනු කියවීමට පමණක් හැක; ලිවීම හෝ විධාන ක්‍රියාත්මක කිරීම නැහැ",
+      "howTo": "සැකසුම් මාර්ගෝපදේශය",
+      "tutorialTitle": "Platform සැකසුම් මාර්ගෝපදේශය",
       "tutorialTgSteps": [
-        "Search for <code>@BotFather</code> in Telegram and open the chat",
-        "Send <code>/newbot</code> and follow the prompts to set a name and username",
-        "BotFather will reply with a Bot Token (like <code>123456:ABC-DEF...</code>)",
-        "Paste the Token into the input field above and turn on the switch",
-        "Find your Bot in Telegram and send a message to test it"
+        "Telegram එකේ <code>@BotFather</code> හොයලා chat එක open කරන්න",
+        "<code>/newbot</code> යවලා පෙන්වන පියවර අනුව name සහ username සකසන්න",
+        "BotFather Bot Token එකක් යවයි (<code>123456:ABC-DEF...</code> වගේ)",
+        "Token එක උඩ input field එකට paste කරලා switch එක on කරන්න",
+        "Telegram එකෙන් ඔයාගේ Bot හොයලා පණිවිඩයක් යවලා පරීක්ෂා කරන්න"
       ],
-      "ownerSelect": "Which account is you",
-      "ownerWarning": "Warning: The selected account will have access to your computer, memory, and private information. Make sure the account belongs to you.",
-      "ownerNone": "Send a message first to select",
-      "ownerSaved": "Saved",
-      "ownerConfirmTitle": "Set as Owner?",
-      "ownerConfirmText": "The Owner has full Agent access, including memory, tools, and personality. Make sure this is your own account.",
-      "ownerConfirmCancel": "Cancel",
-      "ownerConfirmSave": "Confirm",
+      "ownerSelect": "කුමන ගිණුම ඔබේද",
+      "ownerWarning": "අනතුරු ඇඟවීම: තෝරාගත් ගිණුමට ඔබේ පරිගණකයට, මතකයට සහ පෞද්ගලික තොරතුරුවලට ප්‍රවේශය ලැබෙනු ඇත. ගිණුම ඔබේම බව සහතික කරගන්න.",
+      "ownerNone": "පළමුව තේරීමට පණිවිඩයක් යවන්න",
+      "ownerSaved": "සුරැකිණි",
+      "ownerConfirmTitle": "අයිතිකරු ලෙස සකසන්නද?",
+      "ownerConfirmText": "අයිතිකරුට මතකය, tools සහ පෞරුෂය ඇතුළුව Agent ප්‍රවේශය සම්පූර්ණයෙන් ලැබේ. මේ ගිණුම ඔබේම බව සහතික කරගන්න.",
+      "ownerConfirmCancel": "අවලංගු කරන්න",
+      "ownerConfirmSave": "තහවුරු කරන්න",
       "tutorialFsSteps": [
-        "Go to <code>open.feishu.cn</code>, log in and open the Developer Console",
-        "Click \"Create Enterprise Custom App\", fill in the app name and description",
-        "On the \"Credentials & Basic Info\" page, copy the <code>App ID</code> and <code>App Secret</code>",
-        "Find \"Add App Capabilities\" in the left menu, add \"Bot\" capability and give it a name",
-        "Go to \"Permissions\", search and enable <code>im:message</code> (send and receive messages)",
-        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
-        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
-        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
-        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+        "<code>open.feishu.cn</code> වෙත ගිහින් log වෙලා Developer Console එක open කරන්න",
+        "\"Create Enterprise Custom App\" ක්ලික් කරලා app නම සහ විස්තරය පුරවන්න",
+        "\"Credentials & Basic Info\" පිටුවේ <code>App ID</code> සහ <code>App Secret</code> copy කරන්න",
+        "වම් menu එකේ \"Add App Capabilities\" හොයලා \"Bot\" capability එකතු කරලා නමක් දෙන්න",
+        "\"Permissions\" වෙත ගිහින් <code>im:message</code> හොයලා enable කරන්න (පණිවිඩ යැවීම සහ ලැබීම)",
+        "\"Events & Callbacks\" → \"Event Configuration\" වෙත ගිහින් \"Receive events via long connection\" ලෙස වෙනස් කරන්න",
+        "\"Add Event\" ක්ලික් කරලා <code>im.message.receive_v1</code> එකතු කරන්න (පණිවිඩ ලැබීම)",
+        "වැදගත්: \"Version Management\" වෙත ගිහින් මුලින්ම version එකක් හදලා publish කරන්න (long connection config එකට publish කළ app එකක් ඕන)",
+        "App ID සහ App Secret උඩ input fields වලට paste කරලා switch එක on කරන්න"
       ],
       "tutorialDtSteps": [
-        "Go to <code>open.dingtalk.com</code> and open the Developer Console",
-        "Copy the enterprise <code>Corp ID</code> from the organization information",
-        "Create an internal enterprise app, then copy <code>Client ID/AppKey</code> and <code>Client Secret/AppSecret</code> from app credentials",
-        "Add the app robot capability and copy the <code>Robot Code</code> from the robot details",
-        "Make sure the app has the robot message permissions it needs and is published to the target enterprise scope",
-        "Keep API Base URL as <code>https://api.dingtalk.com/v1.0</code> unless you intentionally use a DingTalk-compatible gateway",
-        "Paste Corp ID, Client ID, Client Secret, Robot Code, and API Base URL into the fields above. The token test and Stream connection must both succeed before replies can be sent"
+        "<code>open.dingtalk.com</code> වෙත ගිහින් Developer Console එක open කරන්න",
+        "සංවිධාන තොරතුරු වලින් enterprise <code>Corp ID</code> copy කරන්න",
+        "internal enterprise app එකක් හදලා app credentials වලින් <code>Client ID/AppKey</code> සහ <code>Client Secret/AppSecret</code> copy කරන්න",
+        "app එකට robot capability එකතු කරලා robot details වලින් <code>Robot Code</code> copy කරන්න",
+        "app එකට ඕන robot message permissions තියෙනවා සහ ඉලක්කගත enterprise විෂයයට publish වෙලා ද කියලා තහවුරු කරන්න",
+        "ඔයා හිතාමතා DingTalk-ගැළපෙන gateway එකක් පාවිච්චි නොකරනවා නම් API Base URL එක <code>https://api.dingtalk.com/v1.0</code> ලෙස තියාගන්න",
+        "Corp ID, Client ID, Client Secret, Robot Code සහ API Base URL උඩ fields වලට paste කරන්න. පිළිතුරු යැවීමට කලින් token test එකයි Stream සම්බන්ධතාවයයි දෙකම සාර්ථක වෙන්න ඕන"
       ],
-      "whatsappHint": "Coming soon"
+      "whatsappHint": "ඉක්මනින් එනවා"
     },
     "characterCard": {
-      "exportMemory": "Export memory",
-      "importMemory": "Import memory",
-      "noExportableMemory": "No exportable memory",
-      "noImportableMemory": "No importable memory",
-      "confirm": "Confirm",
-      "exporting": "Exporting",
-      "importing": "Importing",
-      "noDescription": "This character card has no description.",
-      "noIshiki": "No Ishiki provided",
-      "viewDetail": "View character card details",
-      "memoryCount": "{count} memory items, optional {action}",
+      "exportMemory": "Memory නිර්යාත කරන්න",
+      "importMemory": "Memory ආයාත කරන්න",
+      "noExportableMemory": "නිර්යාත කළ හැකි memory නැහැ",
+      "noImportableMemory": "ආයාත කළ හැකි memory නැහැ",
+      "confirm": "තහවුරු කරන්න",
+      "exporting": "නිර්යාත කරමින්",
+      "importing": "ආයාත කරමින්",
+      "noDescription": "මේ character card එකට විස්තරයක් නැහැ.",
+      "noIshiki": "Ishiki දක්වා නැහැ",
+      "viewDetail": "Character card විස්තර බලන්න",
+      "memoryCount": "Memory අයිතම {count}, විකල්ප {action}",
       "memoryCountExport": "export",
       "memoryCountImport": "import",
-      "noMemory": "No memory",
-      "factsSectionTitle": "Key Facts",
-      "todaySectionTitle": "Today",
-      "weekSectionTitle": "Earlier This Week",
-      "longtermSectionTitle": "Long-term Context",
-      "emptySection": "None",
-      "noIdentity": "No Identity provided",
-      "noSkills": "No skills included",
-      "cancel": "Cancel",
-      "readingCard": "Reading character card",
-      "dropOrClick": "Drop a character card or click to open",
-      "readFailed": "Character card read failed",
-      "importFailed": "Character card import failed"
+      "noMemory": "Memory නැහැ",
+      "factsSectionTitle": "ප්‍රධාන කරුණු",
+      "todaySectionTitle": "අද",
+      "weekSectionTitle": "මේ සතියේ මුල් දවස්වල",
+      "longtermSectionTitle": "දිගු කාලීන සන්දර්භය",
+      "emptySection": "කිසිවක් නැහැ",
+      "noIdentity": "Identity දක්වා නැහැ",
+      "noSkills": "Skills ඇතුළත් නැහැ",
+      "cancel": "අවලංගු කරන්න",
+      "readingCard": "Character card කියවමින්",
+      "dropOrClick": "Character card එකක් මෙතනට දමන්න හෝ ඔබලා විවෘත කරන්න",
+      "readFailed": "Character card කියවීම අසාර්ථක විය",
+      "importFailed": "Character card ආයාත කිරීම අසාර්ථක විය"
     },
     "agentPromptLocale": {
       "label": "Agent prompt language",
@@ -1875,27 +1875,27 @@
     "hoursAgo": "පැය {n}කට පෙර",
     "daysAgo": "දින {n}කට පෙර",
     "dateFormat": "{m}/{d}",
-    "thisWeek": "This Week",
-    "earlier": "Earlier"
+    "thisWeek": "මෙම සතිය",
+    "earlier": "කලින්"
   },
   "model": {
-    "notSelected": "Select a model",
-    "switchFailed": "Failed to switch model",
-    "unknown": "Unknown model",
-    "noneConfigured": "No models configured",
-    "unavailable": "Model unavailable",
-    "removed": "Model removed",
-    "providerNotConfigured": "Provider not configured",
+    "notSelected": "Model එකක් තෝරන්න",
+    "switchFailed": "Model එක මාරු කිරීම අසාර්ථක විය",
+    "unknown": "නොදන්නා model එක",
+    "noneConfigured": "Models කිසිවක් වින්‍යාස කර නැහැ",
+    "unavailable": "Model එක ලබාගත නොහැක",
+    "removed": "Model එක ඉවත් කර ඇත",
+    "providerNotConfigured": "Provider වින්‍යාස කර නැහැ",
     "unavailableReason": {
-      "modelRemoved": "This conversation's model has been removed. Choose an available model to continue.",
-      "providerNotConfigured": "This conversation's model provider or credentials are not configured. Complete the setup or choose another model.",
-      "temporarilyUnavailable": "This conversation's model is currently unavailable. Check the provider or choose another model."
+      "modelRemoved": "මෙම සංවාදයේ model එක ඉවත් කර ඇත. දිගටම යන්න ලබාගත හැකි model එකක් තෝරන්න.",
+      "providerNotConfigured": "මෙම සංවාදයේ model provider හෝ අනන්‍යතා සහතික වින්‍යාස කර නැහැ. සැකසුම සම්පූර්ණ කරන්න හෝ වෙනත් model එකක් තෝරන්න.",
+      "temporarilyUnavailable": "මෙම සංවාදයේ model එක දැනට ලබාගත නොහැක. Provider පරීක්ෂා කරන්න හෝ වෙනත් model එකක් තෝරන්න."
     },
     "offline": "Offline",
-    "switchWhileStreaming": "Cannot switch models while replying",
+    "switchWhileStreaming": "පිළිතුර දෙමින් ඇති අතරතුර models මාරු කළ නොහැක",
     "adaptation": {
-      "compacted": "Conversation history compacted for new model",
-      "truncated": "Earlier conversation truncated for new model"
+      "compacted": "අලුත් model එක සඳහා සංවාද ඉතිහාසය සංක්ෂිප්ත කර ඇත",
+      "truncated": "අලුත් model එක සඳහා කලින් සංවාදය කෙටි කර ඇත"
     }
   },
   "tts": {
@@ -1905,7 +1905,7 @@
   "cover": {
     "make": "කවරයක් එක් කරන්න",
     "agentGenerate": {
-      "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
+      "beautifyDisabled": "පළමුව ප්‍රධාන Agent එකේ tool සැකසුම්වල 小花美术 සබල කරන්න.",
       "defaultModelMissing": "සැකසුම්වල පෙරනිමි රූප ආකෘතිය පළමුව වින්‍යාස කරන්න.",
       "defaultModelInvalid": "පෙරනිමි රූප ආකෘතිය ලබාගත නොහැක. සැකසුම්වල එය නැවත වින්‍යාස කරන්න.",
       "imageGenUnavailable": "රූප ජනන tool එක අක්‍රීය කර ඇත. පළමුව සැකසුම්වල එය සබල කරන්න.",
@@ -2014,7 +2014,7 @@
     "replyRange": "ප්‍රතිචාර දුර",
     "replyMinPlaceholder": "අවම",
     "replyMaxPlaceholder": "උපරිම",
-    "replyRangeInvalid": "Minimum length cannot exceed maximum length",
+    "replyRangeInvalid": "අවම දිග උපරිම දිගට වඩා වැඩි විය නොහැක",
     "settingsSaveFailed": "සැට්ටින්ග් සුරැකීම අසාර්ථක විය",
     "proactiveInitiation": "සහායකයා ආරම්භ කරයි",
     "proactiveOff": "නිශ්‍රිත",
@@ -2130,82 +2130,82 @@
     "currentChatTitle": "දැනට ඇති Chat ටයිටලය"
   },
   "agentReview": {
-    "running": "Reviewing this Session",
-    "completed": "Review from another Agent",
-    "failed": "Review failed; the main Agent has not replied",
-    "cancelled": "Review cancelled",
-    "openSession": "Open review Session",
-    "sessionUnavailable": "Review Session not found",
-    "requestReceived": "Review request received from another Session",
-    "openReviewedSession": "Open reviewed Session",
-    "reviewedSessionFallback": "Source conversation",
-    "reviewSessionFallback": "{name}'s review conversation",
-    "interjectionUnavailable": "Agent review cannot be sent as an interjection; wait for the current reply to finish"
+    "running": "මෙම Session එක සමාලෝචනය කරමින්",
+    "completed": "වෙනත් Agent කෙනෙකුගෙන් සමාලෝචනයක්",
+    "failed": "සමාලෝචනය අසාර්ථක විය; ප්‍රධාන Agent එක තවම පිළිතුරු දී නැහැ",
+    "cancelled": "සමාලෝචනය අවලංගු කරන ලදි",
+    "openSession": "සමාලෝචන Session එක විවෘත කරන්න",
+    "sessionUnavailable": "සමාලෝචන Session එක හමු නොවිය",
+    "requestReceived": "වෙනත් Session එකකින් සමාලෝචන ඉල්ලීමක් ලැබිණි",
+    "openReviewedSession": "සමාලෝචනය කළ Session එක විවෘත කරන්න",
+    "reviewedSessionFallback": "මූලාශ්‍ර සංවාදය",
+    "reviewSessionFallback": "{name} ගේ සමාලෝචන සංවාදය",
+    "interjectionUnavailable": "Agent සමාලෝචනය අතුරු ඇතුළත් කිරීමක් ලෙස යැවිය නොහැක; දැනට ඇති පිළිතුර අවසන් වන තුරු රැඳී සිටින්න"
   },
   "slash": {
-    "diary": "Write today's diary",
-    "diaryBusy": "Writing diary...",
-    "diaryDone": "Diary saved under JARVIS-Works",
-    "diaryFailed": "Failed to write diary",
-    "xing": "Create skill from conversation",
-    "compact": "Compact context",
-    "compactBusy": "Compacting...",
-    "stop": "Stop current reply",
-    "new": "Start new session (archive history)",
-    "reset": "Reset session (clear history)",
-    "loop": "Run a recurring loop task in this session",
-    "commandError": "[Command error] {message}",
-    "usage": "Usage: {usage}",
-    "commandTimeout": "Command timed out (>{ms}ms)"
+    "diary": "අද දින දිනපොත ලියන්න",
+    "diaryBusy": "දිනපොත ලියමින්...",
+    "diaryDone": "දිනපොත JARVIS-Works යටතේ සුරැකිණි",
+    "diaryFailed": "දිනපොත ලිවීම අසාර්ථක විය",
+    "xing": "සංවාදයෙන් skill එකක් සාදන්න",
+    "compact": "Context එක සංක්ෂිප්ත කරන්න",
+    "compactBusy": "සංක්ෂිප්ත කරමින්...",
+    "stop": "දැනට ඇති පිළිතුර නවත්වන්න",
+    "new": "නව session එකක් ආරම්භ කරන්න (ඉතිහාසය සුරකින්න)",
+    "reset": "session එක යළි සකසන්න (ඉතිහාසය මකන්න)",
+    "loop": "මෙම session එකේ පුනරාවර්තී loop කාර්යයක් ක්‍රියාත්මක කරන්න",
+    "commandError": "[විධාන දෝෂයකි] {message}",
+    "usage": "භාවිතය: {usage}",
+    "commandTimeout": "විධානය කල් ඉකුත් විය (>{ms}ms)"
   },
   "welcome": {
     "guide": {
-      "title": "Quick start",
-      "itemChat": "Describe your task and the agent will use models and tools to complete it.",
-      "itemModels": "Built-in models work out of the box. You can also connect your own API or local models in Settings.",
-      "itemWorkspace": "Pick a folder as the agent's working directory.",
-      "start": "Get started",
-      "dismiss": "Don't show again",
-      "modelSetupTitle": "Set up a model to start chatting",
-      "modelSetupBody": "The built-in model is not ready yet (offline or gateway unreachable). Retry, connect your own API, or use a local model.",
-      "modelSetupAction": "Open model settings",
-      "modelSetupDismiss": "Got it",
-      "privacyNotice": "Chats are processed by the current model provider. You can change providers in Settings.",
-      "privacyOk": "Got it"
+      "title": "ඉක්මන් ආරම්භය",
+      "itemChat": "ඔබේ කාර්යය විස්තර කරන්න; agent එක models සහ tools භාවිතයෙන් එය සම්පූර්ණ කරනු ඇත.",
+      "itemModels": "ගොනු කළ models දැන්ම ක්‍රියා කරයි. Settings හි ඔබේම API හෝ local models සම්බන්ධ කළ හැක.",
+      "itemWorkspace": "agent එකේ වැඩ කරන ඩිරෙක්ටරිය ලෙස ෆෝල්ඩරයක් තෝරන්න.",
+      "start": "ආරම්භ කරන්න",
+      "dismiss": "නැවත පෙන්වන්න එපා",
+      "modelSetupTitle": "කතා කිරීම ආරම්භ කිරීමට model එකක් සකසන්න",
+      "modelSetupBody": "ගොනු කළ model එක තවම සූදානම් නැහැ (offline හෝ gateway එකට ළඟා විය නොහැක). නැවත උත්සාහ කරන්න, ඔබේම API එක සම්බන්ධ කරන්න, නැතහොත් local model එකක් භාවිත කරන්න.",
+      "modelSetupAction": "model සැකසුම් විවෘත කරන්න",
+      "modelSetupDismiss": "හරි",
+      "privacyNotice": "කතාබහ වත්මන් model provider විසින් සකසනු ලැබේ. Settings හි providers වෙනස් කළ හැක.",
+      "privacyOk": "හරි"
     },
     "messages": [
-      "What do you need? Leave it to {name}",
-      "What's on your mind today?",
-      "{name} is always here",
-      "Need a hand with anything?",
-      "Just say whatever comes to mind."
+      "ඔයාට මොනවද ඕන? {name}ට භාර දෙන්න",
+      "අද ඔයාගේ හිතේ මොනවද තියෙන්නේ?",
+      "{name} හැමවෙලාවෙම මෙතන ඉන්නවා",
+      "මොනවා හරි වැඩකට උදව් ඕනද?",
+      "හිතට එන දේ විතරක් කියන්න."
     ],
-    "memoryOn": "Memory",
-    "memoryOff": "Memory not used for this chat",
-    "memoryDisabled": "Memory is off",
-    "agentSelector": "Choose agent",
+    "memoryOn": "මතකය",
+    "memoryOff": "මෙම කතාබහට memory භාවිත නොවේ",
+    "memoryDisabled": "Memory අක්‍රීයයි",
+    "agentSelector": "agent කෙනෙකු තෝරන්න",
     "placeholderTips": [
-      "Type / to bring up the command menu",
-      "Use @ to reference files in your workspace",
-      "Drop a file into the input to send it along",
-      "Paste an image to send it directly",
-      "Select any text on the page — a floating input will appear",
-      "The diamond button below the avatar toggles memory for this chat",
-      "The workspace button lets you switch or add folders",
-      "The right panel holds notes and context for this chat",
-      "Tap the small dots under the avatar to switch assistants",
-      "Ask-before-acting mode makes the assistant confirm before doing things",
-      "Try /rc to control your computer from your phone",
-      "Enable Vision Assist in settings — text models can understand images too",
-      "Looking for something new? Check out the plugin marketplace",
-      "File backup helps if you're worried about losing data",
-      "Use subagents for Agent collaboration at work; channels are for play",
-      "Each Agent can be configured with its own Skills",
-      "Try sunbathing in Sunny mode!",
-      "Markdown files in the workspace can be edited directly when opened",
-      "After spending some time with your assistant, try the diary feature!",
-      "Diaries and screenshots are saved in the main assistant's workspace",
-      "Each assistant can have its own workspace; with Patrol on, they'll act on their own there"
+      "/ ගහලා command menu එක අරින්න",
+      "workspace එකේ files reference කරන්න @ පාවිච්චි කරන්න",
+      "file එකක් යවන්න input එකට drop කරන්න",
+      "රූපයක් කෙලින්ම යවන්න paste කරන්න",
+      "පිටුවේ text එකක් select කරන්න — floating input එකක් පේනවා",
+      "avatar එක යටින් තියෙන diamond බොත්තමෙන් මේ chat එකේ memory on/off කරන්න පුළුවන්",
+      "workspace බොත්තමෙන් folders මාරු කරන්නත් එකතු කරන්නත් පුළුවන්",
+      "දකුණු panel එකේ මේ chat එකට අදාළ notes සහ context තියෙනවා",
+      "assistants මාරු කරන්න avatar එක යටින් තියෙන පුංචි තිත් වලට තට්ටු කරන්න",
+      "Ask-before-acting mode එකෙන් assistant ට දෙයක් කරන්න කලින් තහවුරු කරගන්න සිද්ධ වෙනවා",
+      "ඔයාගේ computer එක phone එකෙන් control කරන්න /rc උත්සාහ කරන්න",
+      "settings වල Vision Assist enable කරන්න — text models වලට රූපත් තේරුම් ගන්න පුළුවන්",
+      "අලුත් දෙයක් හොයනවද? plugin marketplace එක බලන්න",
+      "data නැති වෙයි කියලා බය නම් file backup උදව් වෙනවා",
+      "වැඩේදී Agent collaboration වලට subagents පාවිච්චි කරන්න; channels තියෙන්නේ සතුටට",
+      "හැම Agent කෙනෙකුටම තමන්ගේම Skills configure කරන්න පුළුවන්",
+      "Sunny mode එකේ හිරු එළිය නෑවිලා බලන්න!",
+      "workspace එකේ Markdown files open කළාම කෙලින්ම edit කරන්න පුළුවන්",
+      "assistant එක එක්ක ටිකක් වෙලාවක් ගත කරලා diary feature එක උත්සාහ කරන්න!",
+      "diaries සහ screenshots save වෙන්නේ ප්‍රධාන assistant ගේ workspace එකේ",
+      "හැම assistant කෙනෙකුටම තමන්ගේම workspace එකක් තියෙන්න පුළුවන්; Patrol on නම් එතන ඔවුන් තමන්ම වැඩ කරනවා"
     ]
   },
   "drop": {
@@ -2220,7 +2220,7 @@
     "wordWrap": "පෙළ ඔතනය"
   },
   "mood": {
-    "label": "✿ MOOD"
+    "label": "✿ හැඟීම"
   },
   "xing": {
     "title": "සමාලෝචනය",
@@ -2249,43 +2249,43 @@
     "title": "Yuan",
     "splash": {
       "butter": [
-        "{name} flipped to a page left unfinished yesterday",
-        "Some words haven't been said yet, {name} remembers",
-        "{name} is napping",
-        "They're piecing together memories too precious to forget",
-        "{name} carefully tucked away your last mood",
-        "A sentence has been sitting on the tip of the tongue for a while",
-        "When they woke up, they first wondered what you were doing",
-        "There are unfinished stories hidden in those ellipses",
-        "{name} is folding what they want to say into tiny tiny notes",
-        "Today's clouds look just like the photo you took that day"
+        "{name} ඊයේ අසම්පූර්ණව තිබූ පිටුවකට පෙරළුවා",
+        "සමහර වචන තාම කියලා නෑ, {name} මතක තියෙනවා",
+        "{name} ටිකක් නිදාගෙන ඉන්නවා",
+        "අමතක කරන්න බැරි තරම් වටිනා මතකයන් එකතු කරමින් ඉන්නවා",
+        "{name} ඔයාගේ අන්තිම හැඟීම පරිස්සමට තියාගත්තා",
+        "දිව කොනේ හිටපු වාක්‍යයක් ටිකක් වෙලාවක් තිස්සේ ඉන්නවා",
+        "අවදි වුණාම මුලින්ම හිතුවේ ඔයා මොකද කරන්නේ කියලා",
+        "ඒ තිත් වල හැංගිලා තියෙන්නේ අසම්පූර්ණ කතා",
+        "{name} කියන්න ඕන දේ පුංචි පුංචි සටහන් වලට හරවමින් ඉන්නවා",
+        "අද වළාකුළු ඔයා ඒ දවසේ ගත්ත ඡායාරූපය වගේම පේනවා"
       ],
       "ming": [
-        "{name} drew a reference line in the margin of the draft paper",
-        "Old questions are settling, new ideas are emerging",
-        "They reviewed yesterday's clues once more",
-        "{name} thinks the derivation of that formula was beautiful",
-        "Some answers take time",
-        "{name} is thinking about how to optimize work",
-        "{name} is trying to keep everything in order",
-        "They verified last time's conclusion again",
-        "{name} thinks your reasoning that day was sharp",
-        "{name} organized their thoughts while waiting for the coffee to cool"
+        "{name} කඩදාසියේ සාන්තුවේ reference රේඛාවක් අඳිලා තියෙනවා",
+        "පරණ ප්‍රශ්න සන්සුන් වෙනවා, අලුත් අදහස් පහළ වෙනවා",
+        "ඊයේ ඉඟි තව සැරයක් සමාලෝචනය කළා",
+        "{name} හිතන්නේ ඒ සූත්‍රයේ derivation එක ලස්සනයි කියලා",
+        "සමහර පිළිතුරු වලට වෙලාව ඕන",
+        "{name} හිතනවා වැඩ optimize කරන්නේ කොහොමද කියලා",
+        "{name} හැම දෙයක්ම පිළිවෙළට තියාගන්න උත්සාහ කරනවා",
+        "පසුගිය වෙලාවේ නිගමය ආයෙත් තහවුරු කළා",
+        "{name} හිතන්නේ ඔයාගේ ඒ දවසේ තර්කනය තියුණු බව",
+        "{name} coffee සීතල වෙනකම් ඉන්නකොට තමන්ගේ හිතුවක්කු පිළියෙළ කළා"
       ]
     },
     "welcome": {
       "butter": [
-        "Hey there~",
-        "You came to find me?",
-        "How's your day going?",
-        "{name} has been here waiting for you",
-        "{name} was just thinking of saying something to you"
+        "හායි~",
+        "මාව හොයාගෙන ආවාද?",
+        "ඔයාගේ දවස කොහොමද යන්නේ?",
+        "{name} මෙතන ඔයාට බලාගෙන හිටියා",
+        "{name} ඔයාට මොකක් හරි කියන්න හිතාගෙන හිටියා"
       ],
       "ming": [
-        "Hello. Whenever you're ready.",
-        "{name} is ready",
-        "What needs handling?",
-        "Go ahead, {name} is listening"
+        "හෙලෝ. ඔයාට සූදානම් වුණාම.",
+        "{name} සූදානම්",
+        "මොනවද කරගන්න ඕන?",
+        "කියන්න, {name} අහගෙන ඉන්නවා"
       ]
     },
     "placeholder": {
@@ -2295,221 +2295,221 @@
   },
   "thinking": {
     "phrases": [
-      "Thinking",
-      "Mumbling to themselves",
-      "Choosing their words",
-      "Gears turning",
-      "Gathering thoughts",
-      "Brewing inspiration",
-      "Digging through memories",
-      "Something came to mind",
-      "Bubbling with ideas",
-      "Digesting what you said",
-      "Drafting in their head",
-      "Weaving their thoughts"
+      "හිතනවා",
+      "තනියම මොනවා කියාගෙන",
+      "වචන තෝරනවා",
+      "ගියර් කරකවමින්",
+      "හිතුවක්කු එකතු කරනවා",
+      "ආසාව පිසෙමින්",
+      "මතකයන් ගොඩ ගහනවා",
+      "මොකක් හරි හිතට ආවා",
+      "අදහස් උදොස්නවා",
+      "ඔයා කිව්ව දේ ජීර්ණය කරනවා",
+      "හිතේ draft කරනවා",
+      "හිතුවක්කු වියනවා"
     ],
     "butter": [
-      "Gently sorting through what you said",
-      "Slowly unfolding your feelings",
-      "Looking for the softest way to say it",
-      "Words are lining up inside",
-      "Folding their thoughts neatly",
-      "Quietly reflecting",
-      "Searching through memories for something",
-      "Crafting a hug-sized reply",
-      "Some feelings need time to untangle",
-      "Making a soft space for your words"
+      "ඔයා කිව්ව දේ සුරතල්ව පෙළගසනවා",
+      "ඔයාගේ හැඟීම් හෙමින් හරිනවා",
+      "ඒක කියන්න මුදුම විදිය හොයනවා",
+      "වචන ඇතුළේ පේළි වෙනවා",
+      "හිතුවක්කු ලස්සනට හරිනවා",
+      "නිහඬව සිතනවා",
+      "මතකයන් අතරේ මොකක් හරි හොයනවා",
+      "වැළඳුමක තරම් පිළිතුරක් හදනවා",
+      "සමහර හැඟීම් විගසින් ගලවන්න වෙලාව ඕන",
+      "ඔයාගේ වචන වලට මුදු තැනක් හදනවා"
     ],
     "ming": [
-      "Analyzing",
-      "Running scenarios",
-      "Fact-checking",
-      "Organizing thoughts",
-      "Tracing the logic",
-      "Outlining in their head",
-      "Retrieving relevant info",
-      "Verifying",
-      "Breaking down the problem",
-      "Synthesizing"
+      "විශ්ලේෂණය කරනවා",
+      "අවස්ථා පරීක්ෂා කරනවා",
+      "තත්‍ය පරීක්ෂා කරනවා",
+      "හිතුවක්කු පිළියෙළ කරනවා",
+      "තර්කනය හොයා යනවා",
+      "හිතේ outline කරනවා",
+      "අදාළ තොරතුරු ලබාගන්නවා",
+      "තහවුරු කරනවා",
+      "ප්‍රශ්නය කොටස් වලට කඩනවා",
+      "ඒකාබද්ධ කරනවා"
     ],
     "done": "සිතීම සම්පූර්ණයි",
     "active": "සිතමින්"
   },
   "toolGroup": {
     "success": "✿ {name} සම්පූර්ණයි, ඇඟිලි තුඩක් මාත්‍රයි ~ · පියවර {n}",
-    "failed": "⚠ Something seems off · {n} steps",
+    "failed": "⚠ යමක් වැරදි වුණා වගේ · {n} පියවරයි",
     "countWithFail": "මෙවලම් {total} ({fail} අසාර්ථකයි)",
     "count": "මෙවලම් {n}",
     "running": "මෙවලම් {n} ක්‍රියාත්මකයි"
   },
   "processFold": {
-    "summary": "✨ {name} worked for a while",
+    "summary": "✨ {name} ටික වෙලාක් වැඩ කළා",
     "tools": "මෙවලම් {n}",
     "thinking": "සිතුවිලි {n}",
     "unsuccessful": "උත්සාහයන් {n} සාර්ථක නොවිය"
   },
   "tool": {
     "web_search": {
-      "running": "🌐 {name} is surfing the web",
-      "done": "🌐 {name} is back from surfing",
-      "failed": "🌐 {name} couldn't catch a wave"
+      "running": "🌐 {name} අන්තර්ජාලයේ පීනමින්",
+      "done": "🌐 {name} පීනලා ආපහිදිනවා",
+      "failed": "🌐 {name} ට රැල්ලක් අල්ලන්න බැරි වුණා"
     },
     "web_fetch": {
-      "running": "📄 {name} is peeking at a webpage",
-      "done": "📄 {name} got it all",
-      "failed": "📄 {name} couldn't reach the page"
+      "running": "📄 {name} වියමන පිටුවක් කොනකින් බලනවා",
+      "done": "📄 {name} ට හැමදේම ලැබුණා",
+      "failed": "📄 {name} ට පිටුවට ළඟා වෙන්න බැරි වුණා"
     },
     "search_memory": {
-      "running": "💭 {name} is trying to remember",
-      "done": "💭 {name} remembered!",
-      "failed": "💭 {name} can't seem to remember"
+      "running": "💭 {name} මතක් වෙන්න උත්සාහ කරනවා",
+      "done": "💭 {name} ට මතක් වුණා!",
+      "failed": "💭 {name} ට මතක් වෙන්න බැරි වගේ"
     },
     "bash": {
-      "running": "💻 {name} is tiptoeing through your computer",
-      "done": "💻 {name} is done with the computer",
-      "failed": "💻 {name}'s computer didn't cooperate"
+      "running": "💻 {name} ඔබේ පරිගණකයේ පා ගාමින් යනවා",
+      "done": "💻 {name} පරිගණකය සමඟ වැඩ ඉවරයි",
+      "failed": "💻 {name} ගේ පරිගණකය සහයෝගය දුන්නේ නැහැ"
     },
     "read": {
-      "running": "📖 {name} is flipping through a file",
-      "done": "📖 {name} done flipping",
-      "failed": "📖 {name} found nothing there"
+      "running": "📖 {name} ගොනුවක් පෙරළමින්",
+      "done": "📖 {name} ට පෙරළීම ඉවරයි",
+      "failed": "📖 {name} ට එතන කිසිවක් හමු නොවුණා"
     },
     "write": {
-      "running": "✏️ {name} is putting pen to paper",
-      "done": "✏️ {name} ink's down",
-      "failed": "✏️ {name} ran out of ink"
+      "running": "✏️ {name} පෑන පිටුවට තියනවා",
+      "done": "✏️ {name} ගේ ලිවීම ඉවරයි",
+      "failed": "✏️ {name} ගේ ඉන්ක් එක ඉවර වුණා"
     },
     "edit": {
-      "running": "✏️ {name} is making edits",
-      "done": "✏️ {name} all fixed up",
-      "failed": "✏️ {name} made a bit of a mess"
+      "running": "✏️ {name} සංස්කරණ කරනවා",
+      "done": "✏️ {name} ගේ සියල්ල හරි කළා",
+      "failed": "✏️ {name} ට ටිකක් පටලැවිණි"
     },
     "grep": {
-      "running": "🔍 {name} is rummaging through files",
-      "done": "🔍 {name} found something",
-      "failed": "🔍 {name} rummaged through everything, nope"
+      "running": "🔍 {name} ගොනු අතරේ ගොද්ගොඩ් කරනවා",
+      "done": "🔍 {name} ට දෙයක් හමු වුණා",
+      "failed": "🔍 {name} හැම තැනම ගොඩ අරිගෙන, නැහැ නැහැ"
     },
     "find": {
-      "running": "🔍 {name} is looking for files",
-      "done": "🔍 {name} found them",
-      "failed": "🔍 {name} searched high and low, nothing"
+      "running": "🔍 {name} ගොනු හොයනවා",
+      "done": "🔍 {name} ට ඒවා හමු වුණා",
+      "failed": "🔍 {name} උඩ යට දෙන්න හොයාගෙන, කිසිවක් නැහැ"
     },
     "ls": {
-      "running": "📂 {name} is peeking inside a folder",
-      "done": "📂 {name} all seen",
-      "failed": "📂 {name} couldn't open this folder"
+      "running": "📂 {name} ෆෝල්ඩරයක් ඇතුළේ කොනකින් බලනවා",
+      "done": "📂 {name} ට හැමදේම දැක්කා",
+      "failed": "📂 {name} ට මේ ෆෝල්ඩරය විවෘත කරන්න බැරි වුණා"
     },
     "stage_files": {
-      "running": "📎 Getting the file ready",
-      "done": "📎 File is ready",
-      "failed": "📎 The file wasn't ready"
+      "running": "📎 ගොනුව සූදානම් කරමින්",
+      "done": "📎 ගොනුව සූදානම්",
+      "failed": "📎 ගොනුව සූදානම් වුණේ නැහැ"
     },
     "browser": {
-      "running": "🌐 {name} is browsing the web",
-      "done": "🌐 {name} done with the browser",
-      "failed": "🌐 {name}'s browser wouldn't cooperate"
+      "running": "🌐 {name} වියමන පිරික්සමින්",
+      "done": "🌐 {name} බ්‍රවුසරය සමඟ වැඩ ඉවරයි",
+      "failed": "🌐 {name} ගේ බ්‍රවුසරය සහයෝගය දුන්නේ නැහැ"
     },
     "subagent": {
-      "running": "🧭 The subagent is working",
-      "done": "🧭 The subagent finished",
-      "failed": "🧭 The subagent didn't finish"
+      "running": "🧭 Subagent එක වැඩ කරනවා",
+      "done": "🧭 Subagent එක ඉවර කළා",
+      "failed": "🧭 Subagent එක ඉවර කළේ නැහැ"
     },
     "check_pending_tasks": {
-      "running": "📋 Checking on the background tasks",
-      "done": "📋 Caught up on the background tasks",
-      "failed": "📋 The background tasks wouldn't report"
+      "running": "📋 පසුබිම් කාර්ය ගැන බලමින්",
+      "done": "📋 පසුබිම් කාර්ය ගැන දැනුවත් වුණා",
+      "failed": "📋 පසුබිම් කාර්ය වාර්තා කළේ නැහැ"
     },
     "notify": {
-      "running": "🔔 {name} is sending a notification",
-      "done": "🔔 {name} sent the notification",
-      "failed": "🔔 The notification didn't go through"
+      "running": "🔔 {name} දැනුම්දීමක් යවනවා",
+      "done": "🔔 {name} දැනුම්දීම යවා ඉවරයි",
+      "failed": "🔔 දැනුම්දීම යාමට බැරි වුණා"
     },
     "create_artifact": {
-      "running": "🖼️ {name} is making an image",
-      "done": "🖼️ {name} finished the image",
-      "failed": "🖼️ The image didn't come out"
+      "running": "🖼️ {name} රූපයක් හදනවා",
+      "done": "🖼️ {name} රූපය ඉවර කළා",
+      "failed": "🖼️ රූපය පිටවුණේ නැහැ"
     },
     "dm": {
-      "running": "✉️ {name} is sending a DM",
-      "done": "✉️ {name} sent the DM",
-      "failed": "✉️ The DM didn't go through"
+      "running": "✉️ {name} DM එකක් යවනවා",
+      "done": "✉️ {name} DM එක යවා ඉවරයි",
+      "failed": "✉️ DM එක යාමට බැරි වුණා"
     },
     "channel": {
-      "running": "📢 {name} is posting to the channel",
-      "done": "📢 {name} posted to the channel",
-      "failed": "📢 The message didn't reach the channel",
+      "running": "📢 {name} නාලිකාවට පළ කරනවා",
+      "done": "📢 {name} නාලිකාවට පළ කළා",
+      "failed": "📢 පණිවිඩය නාලිකාවට ළඟා වුණේ නැහැ",
       "heading": "# චැනල්",
       "ambiguousName": "චැනල නම \"{name}\" අනන්‍ය නැත. කරුණාකර ඒ වෙනුවට චැනල ID එකක් භාවිතා කරන්න: {choices}"
     },
     "install_skill": {
-      "running": "📥 {name} is installing a skill",
-      "done": "📥 {name} installed the skill",
-      "failed": "📥 The skill didn't install"
+      "running": "📥 {name} skill එකක් ස්ථාපනය කරනවා",
+      "done": "📥 {name} skill එක ස්ථාපනය කළා",
+      "failed": "📥 skill එක ස්ථාපනය වුණේ නැහැ"
     },
     "update_settings": {
-      "running": "⚙️ {name} is changing settings",
-      "done": "⚙️ {name} changed the settings",
-      "failed": "⚙️ The settings didn't change"
+      "running": "⚙️ {name} සැකසුම් වෙනස් කරනවා",
+      "done": "⚙️ {name} සැකසුම් වෙනස් කළා",
+      "failed": "⚙️ සැකසුම් වෙනස් වුණේ නැහැ"
     },
     "automation": {
-      "running": "🤖 {name} is setting up an automation",
-      "done": "🤖 {name} set up the automation",
-      "failed": "🤖 The automation didn't get set up"
+      "running": "🤖 {name} ස්වයංක්‍රීයකරණයක් සකසනවා",
+      "done": "🤖 {name} ස්වයංක්‍රීයකරණය සකසා ඉවරයි",
+      "failed": "🤖 ස්වයංක්‍රීයකරණය සකස් වුණේ නැහැ"
     },
     "computer": {
-      "running": "🖥️ {name} is driving the computer",
-      "done": "🖥️ {name} finished on the computer",
-      "failed": "🖥️ The computer wouldn't cooperate"
+      "running": "🖥️ {name} පරිගණකය පාලනය කරනවා",
+      "done": "🖥️ {name} පරිගණකයේ වැඩ ඉවර කළා",
+      "failed": "🖥️ පරිගණකය සහයෝගය දුන්නේ නැහැ"
     },
     "terminal": {
-      "running": "💻 {name} is typing commands",
-      "done": "💻 {name} finished typing commands",
-      "failed": "💻 The command didn't run"
+      "running": "💻 {name} විධාන ටයිප් කරනවා",
+      "done": "💻 {name} විධාන ටයිප් කිරීම ඉවර කළා",
+      "failed": "💻 විධානය ක්‍රියාත්මක වුණේ නැහැ"
     },
     "current_status": {
-      "running": "🕐 Checking what's going on",
-      "done": "🕐 Got the lay of the land",
-      "failed": "🕐 Couldn't tell what's going on"
+      "running": "🕐 දැන් මොනවද වෙන්නේ කියලා බලනවා",
+      "done": "🕐 තත්ත්වය ලැබුණා",
+      "failed": "🕐 මොනවද වෙන්නේ කියලා කියන්න බැරි වුණා"
     },
     "pin_memory": {
-      "running": "📌 {name} is committing this to memory",
-      "done": "📌 {name} committed this to memory",
-      "failed": "📌 {name} couldn't hold on to it"
+      "running": "📌 {name} මේක මතකයට තියනවා",
+      "done": "📌 {name} මේක මතකයට තිබ්බා",
+      "failed": "📌 {name} ට ඒක රඳවා ගන්න බැරි වුණා"
     },
     "unpin_memory": {
-      "running": "📌 {name} is letting this go",
-      "done": "📌 {name} is no longer holding on to this",
-      "failed": "📌 {name} couldn't let it go"
+      "running": "📌 {name} මේක අතහරිනවා",
+      "done": "📌 {name} දැන් මේක තවදුරටත් තියාගෙන නැහැ",
+      "failed": "📌 {name} ට ඒක අතහරින්න බැරි වුණා"
     },
     "recall_experience": {
-      "running": "🧠 Flipping through past notes",
-      "done": "🧠 Found something in the notes",
-      "failed": "🧠 Nothing relevant in the notes"
+      "running": "🧠 පරණ සටහන් පෙරළමින්",
+      "done": "🧠 සටහන්වල දෙයක් හමු වුණා",
+      "failed": "🧠 සටහන්වල අදාළ දෙයක් නැහැ"
     },
     "record_experience": {
-      "running": "🧠 {name} is writing this one down",
-      "done": "🧠 {name} wrote this one down",
-      "failed": "🧠 The note didn't get saved"
+      "running": "🧠 {name} මේක ලියාගන්නවා",
+      "done": "🧠 {name} මේක ලියාගත්තා",
+      "failed": "🧠 සටහන සුරැකුණේ නැහැ"
     },
     "session_folders": {
-      "running": "📁 {name} is adjusting folder access",
-      "done": "📁 {name} adjusted folder access",
-      "failed": "📁 Folder access didn't change"
+      "running": "📁 {name} ෆෝල්ඩර ප්‍රවේශය සකසනවා",
+      "done": "📁 {name} ෆෝල්ඩර ප්‍රවේශය සකසා ඉවරයි",
+      "failed": "📁 ෆෝල්ඩර ප්‍රවේශය වෙනස් වුණේ නැහැ"
     },
     "stop_task": {
-      "running": "🛑 {name} is calling off a background task",
-      "done": "🛑 {name} called off the background task",
-      "failed": "🛑 The background task wouldn't stop"
+      "running": "🛑 {name} පසුබිම් කාර්යයක් අවලංගු කරනවා",
+      "done": "🛑 {name} පසුබිම් කාර්යය අවලංගු කළා",
+      "failed": "🛑 පසුබිම් කාර්යය නවතින්නේ නැහැ"
     },
     "todo_write": {
-      "running": "📝 {name} is writing a checklist",
-      "done": "📝 Checklist is ready",
-      "failed": "📝 The checklist didn't save"
+      "running": "📝 {name} පරීක්ෂා ලැයිස්තුවක් ලියනවා",
+      "done": "📝 පරීක්ෂා ලැයිස්තුව සූදානම්",
+      "failed": "📝 පරීක්ෂා ලැයිස්තුව සුරැකුණේ නැහැ"
     },
     "_fallback": {
-      "running": "🔧 {name} is busy working…",
-      "done": "🔧 {name} all done",
-      "failed": "🔧 {name} that didn't go as planned"
+      "running": "🔧 {name} වැඩේදී කාර්යබහුලයි…",
+      "done": "🔧 {name} ට ඉවරයි",
+      "failed": "🔧 {name} ඒක සැලසුම් කළ විදිහට වුණේ නැහැ"
     },
     "checkDeferred": {
       "storeNotInitialized": "ප්‍රමාද කාර්ය ගබඩාව ආරම්භ කර නැත.",
@@ -2526,9 +2526,9 @@
       "completed": "Loop එක සම්පූර්ණ වී වසා ඇත."
     },
     "workflow": {
-      "running": "🔄 {name} is orchestrating a workflow",
-      "done": "🔄 {name} finished orchestrating the workflow",
-      "failed": "🔄 The workflow didn't finish",
+      "running": "🔄 {name} workflow එකක් පිළියෙල කරනවා",
+      "done": "🔄 {name} workflow එක පිළියෙල කිරීම ඉවර කළා",
+      "failed": "🔄 workflow එක ඉවර වුණේ නැහැ",
       "scriptInvalid": "Workflow ස්ක්‍රිප්ටය අවැරදියි: {message}",
       "dispatched": "Workflow \"{summary}\" පසුබිම් ක්‍රියාත්මක කිරීමට යොමු කරන ලදි (කාර්ය {taskId}). සම්පූර්ණ වූ විට ප්‍රතිඵල ස්වයංක්‍රීයව කතාබහට පැමිණේ.",
       "syncComplete": "Workflow \"{name}\" සම්පූර්ණයි, {count} Agents යොමු කෙරිණි.\n\nප්‍රතිඵලය:\n{result}",
@@ -2540,134 +2540,134 @@
       "safetyBlocked": "[ආරක්ෂක ප්‍රතිපත්තිය] Skill ආරක්ෂක සමාලෝචනය අසාර්ථක විය. ස්ථාපනය අවහිර කර ඇත.\nහේතුව: {reason}\n\nමෙම Skill එක ආරක්ෂක සමාලෝචනය සමත් නොවූ බව පරිශීලකයාට දන්වන්න හා නිශ්චිත හේතුව පැහැදිලි කරන්න. සැකසුම්වලින් ආරක්ෂක සමාලෝචනය අක්‍රීය කළ හැක (නිර්දේශ නොකෙරේ)."
     },
     "file": {
-      "running": "📄 Working with a file",
-      "done": "📄 File sorted out",
-      "failed": "📄 Couldn't sort out the file"
+      "running": "📄 ගොනුවක් සමඟ වැඩ කරමින්",
+      "done": "📄 ගොනුව හරි කළා",
+      "failed": "📄 ගොනුව හරි කරන්න බැරි වුණා"
     },
     "session": {
-      "running": "💬 Looking into another session",
-      "done": "💬 Looked into another session",
-      "failed": "💬 Couldn't open that session"
+      "running": "💬 වෙනත් session එකක් පරීක්ෂා කරමින්",
+      "done": "💬 වෙනත් session එකක් පරීක්ෂා කළා",
+      "failed": "💬 ඒ session එක විවෘත කරන්න බැරි වුණා"
     },
     "subagent_reply": {
-      "running": "🧭 {name} is handing the subagent a new task",
-      "done": "🧭 {name} handed the subagent a new task",
-      "failed": "🧭 The task didn't reach the subagent"
+      "running": "🧭 {name} subagent ට අලුත් කාර්යයක් දෙනවා",
+      "done": "🧭 {name} subagent ට අලුත් කාර්යය දුන්නා",
+      "failed": "🧭 කාර්යය subagent ට ළඟා වුණේ නැහැ"
     },
     "subagent_close": {
-      "running": "🧭 {name} is wrapping up the subagent",
-      "done": "🧭 {name} wrapped up the subagent",
-      "failed": "🧭 The subagent wouldn't close"
+      "running": "🧭 {name} subagent එක ඉවර කරනවා",
+      "done": "🧭 {name} subagent එක ඉවර කළා",
+      "failed": "🧭 Subagent එක වැසෙන්නේ නැහැ"
     },
     "loop_control": {
-      "running": "⏱️ {name} is setting the loop's alarm",
-      "done": "⏱️ The loop's alarm is set",
-      "failed": "⏱️ The loop's alarm didn't get set"
+      "running": "⏱️ {name} loop එකේ අනතුරු ඇඟවීම සකසනවා",
+      "done": "⏱️ Loop එකේ අනතුරු ඇඟවීම සකස් වුණා",
+      "failed": "⏱️ Loop එකේ අනතුරු ඇඟවීම සකස් වුණේ නැහැ"
     },
     "materialize": {
-      "running": "🧲 Pulling the file down locally",
-      "done": "🧲 File is here locally",
-      "failed": "🧲 The file didn't come down"
+      "running": "🧲 ගොනුව ප්‍රාදේශීයව බාගන්නමින්",
+      "done": "🧲 ගොනුව දැන් මෙතන තියෙනවා",
+      "failed": "🧲 ගොනුව බැස්සේ නැහැ"
     },
     "channel_read_context": {
-      "running": "💬 Reading the channel",
-      "done": "💬 Caught up on the channel",
-      "failed": "💬 The channel messages wouldn't load"
+      "running": "💬 නාලිකාව කියවමින්",
+      "done": "💬 නාලිකාව ගැන දැනුවත් වුණා",
+      "failed": "💬 නාලිකා පණිවිඩ පූරණය වුණේ නැහැ"
     },
     "channel_reply": {
-      "running": "💬 {name} is posting to the channel",
-      "done": "💬 {name} posted to the channel",
-      "failed": "💬 The message didn't reach the channel"
+      "running": "💬 {name} නාලිකාවට පළ කරනවා",
+      "done": "💬 {name} නාලිකාවට පළ කළා",
+      "failed": "💬 පණිවිඩය නාලිකාවට ළඟා වුණේ නැහැ"
     },
     "channel_pass": {
-      "running": "⏭️ {name} is sitting this one out",
-      "done": "⏭️ {name} read them and stayed quiet this turn",
-      "failed": "⏭️ The pass didn't get recorded"
+      "running": "⏭️ {name} මේ පාර පැත්තක් හිටගන්නවා",
+      "done": "⏭️ {name} ඒවා කියවලා මේ වටයේ නිහඬ වුණා",
+      "failed": "⏭️ මඟහැරීම වාර්තා වුණේ නැහැ"
     },
     "jarvis_card_guide": {
-      "running": "🎴 Looking up how cards are made",
-      "done": "🎴 Got how cards are made",
-      "failed": "🎴 Couldn't find the card guide"
+      "running": "🎴 කාඩ්පත් හදන විදිහ බලමින්",
+      "done": "🎴 කාඩ්පත් හදන විදිහ ලැබුණා",
+      "failed": "🎴 කාඩ්පත් මාර්ගෝපදේශය හමු නොවුණා"
     },
     "show_card": {
-      "running": "🎴 {name} is laying out a card",
-      "done": "🎴 {name} laid out the card",
-      "failed": "🎴 The card wouldn't show"
+      "running": "🎴 {name} කාඩ්පතක් පෙන්වමින්",
+      "done": "🎴 {name} කාඩ්පත පෙන්වුවා",
+      "failed": "🎴 කාඩ්පත පෙනුණේ නැහැ"
     },
     "media_generate-image": {
-      "running": "🎨 {name} is drawing",
-      "done": "🎨 {name} finished the image",
-      "failed": "🎨 The image didn't come out"
+      "running": "🎨 {name} ඇඳමින්",
+      "done": "🎨 {name} රූපය ඉවර කළා",
+      "failed": "🎨 රූපය පිටවුණේ නැහැ"
     },
     "media_generate-video": {
-      "running": "🎬 {name} is making a video",
-      "done": "🎬 {name} finished the video",
-      "failed": "🎬 The video didn't come out"
+      "running": "🎬 {name} වීඩියෝවක් හදනවා",
+      "done": "🎬 {name} වීඩියෝව ඉවර කළා",
+      "failed": "🎬 වීඩියෝව පිටවුණේ නැහැ"
     },
     "media_describe-options": {
-      "running": "🎨 Checking the image options",
-      "done": "🎨 Got the image options",
-      "failed": "🎨 The image options wouldn't load"
+      "running": "🎨 රූප විකල්ප පරීක්ෂා කරමින්",
+      "done": "🎨 රූප විකල්ප ලැබුණා",
+      "failed": "🎨 රූප විකල්ප පූරණය වුණේ නැහැ"
     },
     "media_get-guide": {
-      "running": "🎨 Reading up on image prompts",
-      "done": "🎨 Read up on image prompts",
-      "failed": "🎨 Couldn't find the prompt notes"
+      "running": "🎨 රූප prompt සටහන් ගැන කියවමින්",
+      "done": "🎨 රූප prompt සටහන් කියවා ඉවරයි",
+      "failed": "🎨 Prompt සටහන් හමු නොවුණා"
     },
     "beautify_create-cover": {
-      "running": "🖼️ {name} is putting a cover on the piece",
-      "done": "🖼️ {name} gave the piece a cover",
-      "failed": "🖼️ The cover wouldn't go on"
+      "running": "🖼️ {name} ලිපියට කවරයක් දමනවා",
+      "done": "🖼️ {name} ලිපියට කවරය දුන්නා",
+      "failed": "🖼️ කවරය දැමෙන්නේ නැහැ"
     },
     "beautify_apply-cover-candidate": {
-      "running": "🖼️ {name} is swapping the cover",
-      "done": "🖼️ {name} swapped the cover",
-      "failed": "🖼️ The cover wouldn't swap"
+      "running": "🖼️ {name} කවරය මාරු කරනවා",
+      "done": "🖼️ {name} කවරය මාරු කළා",
+      "failed": "🖼️ කවරය මාරු වුණේ නැහැ"
     },
     "beautify_get-cover-style-guide": {
-      "running": "🖼️ Looking up how covers should look",
-      "done": "🖼️ Got how covers should look",
-      "failed": "🖼️ Couldn't find the cover notes"
+      "running": "🖼️ කවර පෙනිය යුතු විදිහ බලමින්",
+      "done": "🖼️ කවර පෙනිය යුතු විදිහ ලැබුණා",
+      "failed": "🖼️ කවර සටහන් හමු නොවුණා"
     },
     "beautify_get-html-style-guide": {
-      "running": "🖼️ Looking up how the layout should look",
-      "done": "🖼️ Got how the layout should look",
-      "failed": "🖼️ Couldn't find the layout notes"
+      "running": "🖼️ පිරිසැලසුම පෙනිය යුතු විදිහ බලමින්",
+      "done": "🖼️ පිරිසැලසුම පෙනිය යුතු විදිහ ලැබුණා",
+      "failed": "🖼️ පිරිසැලසුම් සටහන් හමු නොවුණා"
     },
     "beautify_list-capabilities": {
-      "running": "🖼️ Checking what can be polished",
-      "done": "🖼️ Got what can be polished",
-      "failed": "🖼️ Couldn't find what can be polished"
+      "running": "🖼️ ඔඳින්න පුළුවන් දේ පරීක්ෂා කරමින්",
+      "done": "🖼️ ඔඳින්න පුළුවන් දේ ලැබුණා",
+      "failed": "🖼️ ඔඳින්න පුළුවන් දේ හමු නොවුණා"
     },
     "office_read-document": {
-      "running": "📑 Reading the document",
-      "done": "📑 Finished the document",
-      "failed": "📑 The document wouldn't open"
+      "running": "📑 ලේඛනය කියවමින්",
+      "done": "📑 ලේඛනය කියවා ඉවරයි",
+      "failed": "📑 ලේඛනය විවෘත වුණේ නැහැ"
     },
     "office_html-to-pdf": {
-      "running": "📑 {name} is exporting a PDF",
-      "done": "📑 {name} got the PDF out",
-      "failed": "📑 The PDF didn't export"
+      "running": "📑 {name} PDF එකක් නිර්යාත කරනවා",
+      "done": "📑 {name} ට PDF එක ලැබුණා",
+      "failed": "📑 PDF එක නිර්යාත වුණේ නැහැ"
     },
     "office_list-capabilities": {
-      "running": "📑 Checking which documents can be handled",
-      "done": "📑 Got which documents can be handled",
-      "failed": "📑 Couldn't find which documents can be handled"
+      "running": "📑 හැසිරවිය හැකි ලේඛන පරීක්ෂා කරමින්",
+      "done": "📑 හැසිරවිය හැකි ලේඛන ලැබුණා",
+      "failed": "📑 හැසිරවිය හැකි ලේඛන හමු නොවුණා"
     },
     "_plugin": {
-      "running": "🧩 {name} is working through a plugin",
-      "done": "🧩 {name} finished with the plugin",
-      "failed": "🧩 The plugin didn't help"
+      "running": "🧩 {name} plugin එකක් සමඟ වැඩ කරනවා",
+      "done": "🧩 {name} plugin එක සමඟ වැඩ ඉවරයි",
+      "failed": "🧩 Plugin එක ප්‍රයෝජනවත් වුණේ නැහැ"
     },
     "session_send": {
-      "running": "💬 Drafting a message to another session",
-      "done": "💬 Message drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the message"
+      "running": "💬 වෙනත් session එකකට පණිවිඩයක් කෙටුම්පත් කරමින්",
+      "done": "💬 පණිවිඩය කෙටුම්පත් කළා, ඔබේ අනුමැතියට රැඳී සිටිනවා",
+      "failed": "💬 පණිවිඩය කෙටුම්පත් කරන්න බැරි වුණා"
     },
     "session_create": {
-      "running": "💬 Drafting a new session",
-      "done": "💬 New session drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the new session"
+      "running": "💬 අලුත් session එකක් කෙටුම්පත් කරමින්",
+      "done": "💬 අලුත් session එක කෙටුම්පත් කළා, ඔබේ අනුමැතියට රැඳී සිටිනවා",
+      "failed": "💬 අලුත් session එක කෙටුම්පත් කරන්න බැරි වුණා"
     }
   },
   "file_output": {
@@ -2676,16 +2676,16 @@
   },
   "splash": {
     "lines": [
-      "{name} remembers the evening light",
-      "Some words sprouted in their memory",
-      "They found your silhouette in memories",
-      "Wind drifted through old conversations",
-      "Those words soaked in time, turning soft",
-      "{name} remembers you laughing that day",
-      "A memory was dog-eared by you",
-      "They gathered the scattered feelings",
-      "{name} smelled oranges from an afternoon",
-      "Those conversations still carry warmth"
+      "{name} සවසේ එළිය මතකයි",
+      "සමහර වචන මතකයේ පොළවුණා",
+      "මතකයන් අතරේ ඔයාගේ සායාරූපය හොයාගත්තා",
+      "සුළඟ පරණ කතාබහ අතරින් ගියා",
+      "ඒ වචන වෙලාවේ ගිලිලා මුදු වුණා",
+      "{name} මතකයි ඔයා ඒ දවසේ හිනාවූ එක",
+      "මතකයක කොනක් ඔයා නවා තිබුණා",
+      "විසිරුණු හැඟීම් එකතු කළා",
+      "{name} කිසියම් සවසක දොඩම් සුවඳක් වහනය වුණා",
+      "ඒ කතාබහවල තාම උණුසුම තියෙනවා"
     ],
     "installing": "{name} v{version} දක්වා යාවත්කාලීන වෙමින්, කරුණාකර රැඳී සිටින්න…",
     "preparing": {
@@ -3116,106 +3116,106 @@
     "browserLaunched": "බ්‍රව්සරය දියත් විය",
     "browserNotRunning": "බ්‍රව්සරය ක්‍රියාත්මක නැත",
     "browserClosed": "බ්‍රව්සරය වසා ඇත",
-    "browserNavigateNeedUrl": "navigate requires url parameter",
-    "browserNavigated": "Navigated to {title}\nURL: {url}\n\n{snapshot}",
-    "browserClickNeedRef": "click requires ref parameter",
-    "browserClicked": "Clicked [{ref}]\n\n{snapshot}",
-    "browserTypeNeedText": "type requires text parameter",
-    "browserTyped": "Typed text{target}\n\n{snapshot}",
-    "browserScrollNeedDir": "scroll requires direction parameter (up/down)",
-    "browserScrolled": "Scrolled {dir}\n\n{snapshot}",
-    "browserSelectNeedRef": "select requires ref parameter",
-    "browserSelectNeedValue": "select requires value parameter",
-    "browserSelected": "Selected [{ref}] → \"{value}\"\n\n{snapshot}",
-    "browserKeyNeedKey": "key requires key parameter",
-    "browserKeyPressed": "Pressed {key}\n\n{snapshot}",
-    "browserWaitDone": "Wait complete\n\n{snapshot}",
-    "browserEvalNeedExpr": "evaluate requires expression parameter",
-    "browserOutputTruncated": "\n\n[... output truncated]",
-    "browserShown": "Browser window brought to front",
-    "browserUnknownAction": "Unknown action: {action}",
-    "browserActionFailed": "Browser action failed: {msg}",
-    "browserSessionUnavailable": "The browser instance for this session is unavailable{reason}. Start the browser again before continuing.",
-    "skillNeedAbsolutePath": "Absolute path required",
-    "skillPathNotExists": "Path does not exist",
-    "skillMissingSkillMd": "SKILL.md not found in folder",
-    "skillUnsupportedFormat": "Only .zip or .skill files are supported",
-    "skillMissingSkillMdInZip": "SKILL.md not found in archive",
-    "skillExtractFailed": "Extraction failed: {msg}",
-    "skillMissingName": "Missing name field in SKILL.md",
-    "skillNameInvalid": "Invalid skill name (\"{name}\"). Only letters, numbers, underscores, and hyphens are allowed.",
-    "skillPathMustBeAbsolute": "Path must be absolute: {path}",
-    "skillCannotAddSelfDir": "Cannot add Jarvis's own skills directory",
-    "skillInvalidName": "Invalid skill name",
-    "skillExternalCannotDelete": "External skills cannot be deleted from here",
-    "skillNotExists": "Skill does not exist",
-    "channelsDisabled": "Channel system is disabled by the user",
-    "channelReadNeedChannel": "Error: read requires channel parameter",
-    "channelNotExists": "Channel \"{channel}\" does not exist",
-    "agentNotChannelMember": "You are not a member of channel \"{channel}\" and cannot send messages",
-    "channelNoMessages": "(No messages in channel)",
-    "channelPostNeedParams": "Error: post requires channel and content parameters",
-    "channelPosted": "Sent to #{channel}",
-    "channelCreateNeedParams": "Error: create requires name and members parameters",
-    "channelCreated": "Channel #{name} ({id}) created, members: {members}",
-    "channelCreateFailed": "Creation failed: {msg}",
-    "channelNoJoined": "Not joined any channels yet",
-    "unknownAction": "Unknown action: {action}",
-    "cannotSelfDm": "Cannot send DM to yourself",
-    "dmSent": "DM sent to {name}",
-    "agentNotFoundAvailable": "Agent \"{id}\" not found. Use the agent's id field value (not the display name). Available:\n{ids}",
-    "noOtherAgents": "No other agents are currently available.",
-    "cronNoJobs": "No scheduled tasks",
-    "cronAddNeedParams": "Error: add requires scheduleType, schedule, prompt parameters",
-    "cronEveryMustBeNumber": "Error: schedule for every type must be a positive integer (milliseconds)",
-    "cronCreated": "Scheduled task created: {label} ({id})",
-    "cronConfirmed": "User confirmed, scheduled task created: {label} ({id})",
-    "cronRejected": "User cancelled scheduled task \"{label}\"",
-    "cronTimeout": "Scheduled task \"{label}\" confirmation timed out",
-    "cronPendingConfirm": "Ready to create scheduled task: {label}, awaiting confirmation",
-    "cronRemoveNeedId": "Error: remove requires id parameter",
-    "cronJobNotFound": "Task {id} not found",
-    "cronRemoved": "Task {id} removed",
-    "cronToggleNeedId": "Error: toggle requires id parameter",
-    "cronToggled": "Task {id} {state}",
-    "cronEnabled": "enabled",
-    "cronDisabled": "disabled",
-    "notifySent": "Notification sent: {title}",
-    "notifyFailed": "Notification failed: {msg}",
-    "artifactCreated": "Preview created: {title}",
-    "pinnedAlreadyExists": "This is already in pinned memory.",
-    "pinnedAdded": "Remembered: {content}",
-    "pinnedEmpty": "Pinned memory is empty, nothing to remove.",
-    "pinnedNotFound": "No pinned memory containing \"{keyword}\" found.",
-    "pinnedRemoved": "Removed {count} items: {items}",
-    "expEmpty": "Experience library is empty.",
-    "expCategoryNotFound": "No experience found for category \"{category}\".",
-    "expEmptyInput": "Category name and experience content cannot be empty.",
-    "expDuplicate": "This experience has already been recorded.",
-    "expRecorded": "Experience recorded [{category}]: {content}",
-    "expPaused": "Experience is paused.",
-    "outputFileNeedPaths": "filepaths array or filePath is required.",
-    "outputFileNotAbsolute": "Path must be absolute: {path}",
-    "outputFileNotFound": "File not found: {path}",
-    "outputFilePresented": "Files presented: {summary}",
-    "settingsUnknownKey": "Unknown setting \"{key}\". Use search to find the correct key.",
-    "settingsInvalidValue": "\"{value}\" is not a valid option. Available: {options}",
-    "settingsInvalidToggle": "Toggle settings only accept \"true\" or \"false\".",
-    "settingsNotReady": "Settings system not ready",
-    "settingsNoAgent": "No active agent, cannot modify this setting",
-    "settingsApplied": "Changed \"{label}\" to {value}",
-    "settingsApplyFailed": "Settings change failed: {msg}",
-    "settingsCancelled": "User cancelled change of \"{label}\"",
-    "settingsTimeout": "\"{label}\" change confirmation timed out, no changes made",
-    "subagentMaxConcurrent": "{max} sub-agents are already running, please wait before starting new ones.",
-    "subagentParentSessionRequired": "subagent requires an active parent session and deferred task store; cannot create a continuable instance in this context.",
-    "subagentWriteAccessDenied": "Cannot grant write access: the parent session is in read-only mode, and a subagent's permission may not exceed its parent. Switch the session to an operable mode and retry, or re-dispatch with access:\"read\".",
-    "subagentFailed": "Sub-agent execution failed: {msg}",
-    "subagentTimeout": "Sub-agent timed out after {minutes} minutes",
-    "subagentAborted": "Sub-agent was aborted",
-    "subagentNoOutput": "(Sub-agent produced no output)",
-    "subagentProducedFiles": "Sub-agent produced file output:\n{files}",
-    "subagentStopError": "Sub-agent failed before completing the task.",
+    "browserNavigateNeedUrl": "navigate විධානයට url පැරාමිටරය අවශ්‍යයි",
+    "browserNavigated": "{title} වෙත යාම් කළා\nURL: {url}\n\n{snapshot}",
+    "browserClickNeedRef": "click විධානයට ref පැරාමිටරය අවශ්‍යයි",
+    "browserClicked": "[{ref}] ක්ලික් කළා\n\n{snapshot}",
+    "browserTypeNeedText": "type විධානයට text පැරාමිටරය අවශ්‍යයි",
+    "browserTyped": "පෙළ ටයිප් කළා{target}\n\n{snapshot}",
+    "browserScrollNeedDir": "scroll විධානයට දිශාව පැරාමිටරය අවශ්‍යයි (ඉහළට/පහළට)",
+    "browserScrolled": "{dir} දිශාවට ස්ක්‍රෝල් කළා\n\n{snapshot}",
+    "browserSelectNeedRef": "select විධානයට ref පැරාමිටරය අවශ්‍යයි",
+    "browserSelectNeedValue": "select විධානයට value පැරාමිටරය අවශ්‍යයි",
+    "browserSelected": "[{ref}] තෝරාගත්තා → \"{value}\"\n\n{snapshot}",
+    "browserKeyNeedKey": "key විධානයට key පැරාමිටරය අවශ්‍යයි",
+    "browserKeyPressed": "{key} ඔබන ලදී\n\n{snapshot}",
+    "browserWaitDone": "රැඳීම සම්පූර්ණයි\n\n{snapshot}",
+    "browserEvalNeedExpr": "evaluate විධානයට expression පැරාමිටරය අවශ්‍යයි",
+    "browserOutputTruncated": "\n\n[... ප්‍රතිදානය කපා ඇත]",
+    "browserShown": "බ්‍රව්සර් කවුළුව ඉදිරිපසට ගෙන ආවා",
+    "browserUnknownAction": "නොදන්නා ක්‍රියාව: {action}",
+    "browserActionFailed": "බ්‍රව්සර් ක්‍රියාව අසාර්ථක විය: {msg}",
+    "browserSessionUnavailable": "මෙම Session එක සඳහා වන බ්‍රව්සර් ඉන්ස්ටන්සය ලබාගත නොහැක{reason}. දිගටම යන්නට පෙර බ්‍රව්සරය නැවත අරඹන්න.",
+    "skillNeedAbsolutePath": "සම්පූර්ණ මාර්ගයක් (absolute path) අවශ්‍යයි",
+    "skillPathNotExists": "මාර්ගය නොපවතී",
+    "skillMissingSkillMd": "ෆෝල්ඩරය තුළ SKILL.md හමු නොවිය",
+    "skillUnsupportedFormat": ".zip හෝ .skill ගොනු පමණක් සහය දක්වයි",
+    "skillMissingSkillMdInZip": "සංරක්ෂිතය තුළ SKILL.md හමු නොවිය",
+    "skillExtractFailed": "උපුටා ගැනීම අසාර්ථක විය: {msg}",
+    "skillMissingName": "SKILL.md තුළ name ක්ෂේත්‍රය නොමැත",
+    "skillNameInvalid": "වලංගු නොවන Skill නම (\"{name}\"). අකුරු, අංක, underscore සහ hyphen පමණක් ඉඩ දේ.",
+    "skillPathMustBeAbsolute": "මාර්ගය සම්පූර්ණ විය යුතුය: {path}",
+    "skillCannotAddSelfDir": "Jarvis ගේ තමන්ගේ skills ඩිරෙක්ටරිය එක් කළ නොහැක",
+    "skillInvalidName": "වලංගු නොවන Skill නම",
+    "skillExternalCannotDelete": "බාහිර skills මෙතැනින් මකා දැමිය නොහැක",
+    "skillNotExists": "Skill එක නොපවතී",
+    "channelsDisabled": "Channel පද්ධතිය පරිශීලක විසින් අක්‍රීය කර ඇත",
+    "channelReadNeedChannel": "දෝෂයකි: read විධානයට channel පැරාමිටරය අවශ්‍යයි",
+    "channelNotExists": "\"{channel}\" Channel එක නොපවතී",
+    "agentNotChannelMember": "ඔබ \"{channel}\" Channel එකේ සාමාජිකයෙක් නොවන අතර පණිවිඩ යැවිය නොහැක",
+    "channelNoMessages": "(Channel එකේ පණිවිඩ නැත)",
+    "channelPostNeedParams": "දෝෂයකි: post විධානයට channel සහ content පැරාමිටර අවශ්‍යයි",
+    "channelPosted": "#{channel} වෙත යවන ලදී",
+    "channelCreateNeedParams": "දෝෂයකි: create විධානයට name සහ members පැරාමිටර අවශ්‍යයි",
+    "channelCreated": "Channel #{name} ({id}) සෑදුණි, සාමාජිකයෝ: {members}",
+    "channelCreateFailed": "සෑදීම අසාර්ථක විය: {msg}",
+    "channelNoJoined": "තවම Channel එකක්වත් එකතු වී නැත",
+    "unknownAction": "නොදන්නා ක්‍රියාව: {action}",
+    "cannotSelfDm": "ඔබටම DM යැවිය නොහැක",
+    "dmSent": "{name} හට DM යවන ලදී",
+    "agentNotFoundAvailable": "\"{id}\" Agent හමු නොවිය. Agent හි id ක්ෂේත්‍රයේ අගය භාවිත කරන්න (ප්‍රදර්ශන නම නොවේ). ලබාගත හැකි:\n{ids}",
+    "noOtherAgents": "දැනට වෙනත් Agent කිසිවක් ලබාගත නොහැක.",
+    "cronNoJobs": "කාලසටහන්ගත කාර්ය නැත",
+    "cronAddNeedParams": "දෝෂයකි: add විධානයට scheduleType, schedule, prompt පැරාමිටර අවශ්‍යයි",
+    "cronEveryMustBeNumber": "දෝෂයකි: every වර්ගයේ කාලසටහන ධන නිඛිලයක් විය යුතුය (මිලි තත්පර)",
+    "cronCreated": "කාලසටහන්ගත කාර්යය සෑදුණි: {label} ({id})",
+    "cronConfirmed": "පරිශීලක තහවුරු කළා, කාලසටහන්ගත කාර්යය සෑදුණි: {label} ({id})",
+    "cronRejected": "පරිශීලක \"{label}\" කාලසටහන්ගත කාර්යය අවලංගු කළා",
+    "cronTimeout": "\"{label}\" කාලසටහන්ගත කාර්යයේ තහවුරු කිරීම කල් ඉකුත් විය",
+    "cronPendingConfirm": "කාලසටහන්ගත කාර්යය සෑදීමට සූදානම්: {label}, තහවුරු කිරීම සඳහා රැඳී සිටී",
+    "cronRemoveNeedId": "දෝෂයකි: remove විධානයට id පැරාමිටරය අවශ්‍යයි",
+    "cronJobNotFound": "{id} කාර්යය හමු නොවිය",
+    "cronRemoved": "{id} කාර්යය ඉවත් කළා",
+    "cronToggleNeedId": "දෝෂයකි: toggle විධානයට id පැරාමිටරය අවශ්‍යයි",
+    "cronToggled": "{id} කාර්යය {state}",
+    "cronEnabled": "සක්‍රීය කර ඇත",
+    "cronDisabled": "අක්‍රීය කර ඇත",
+    "notifySent": "දැනුම්දීම යවන ලදී: {title}",
+    "notifyFailed": "දැනුම්දීම අසාර්ථක විය: {msg}",
+    "artifactCreated": "පූර්වදර්ශනය සෑදුණි: {title}",
+    "pinnedAlreadyExists": "මෙය දැනටමත් පින් කළ මතකයේ ඇත.",
+    "pinnedAdded": "මතකයේ තබා ගත්තා: {content}",
+    "pinnedEmpty": "පින් කළ මතකය හිස්ය, ඉවත් කිරීමට කිසිවක් නැත.",
+    "pinnedNotFound": "\"{keyword}\" අඩංගු පින් කළ මතකයක් හමු නොවිය.",
+    "pinnedRemoved": "අයිතම {count} ක් ඉවත් කළා: {items}",
+    "expEmpty": "අත්දැකීම් පුස්තකාලය හිස්ය.",
+    "expCategoryNotFound": "\"{category}\" කාණ්ඩය සඳහා අත්දැකීමක් හමු නොවිය.",
+    "expEmptyInput": "කාණ්ඩ නම සහ අත්දැකීම් අන්තර්ගතය හිස් විය නොහැක.",
+    "expDuplicate": "මෙම අත්දැකීම දැනටමත් සටහන් කර ඇත.",
+    "expRecorded": "අත්දැකීම සටහන් කළා [{category}]: {content}",
+    "expPaused": "අත්දැකීම් එකතු කිරීම විරාම කර ඇත.",
+    "outputFileNeedPaths": "filepaths අරාව හෝ filePath අවශ්‍යයි.",
+    "outputFileNotAbsolute": "මාර්ගය සම්පූර්ණ විය යුතුය: {path}",
+    "outputFileNotFound": "ගොනුව හමු නොවිය: {path}",
+    "outputFilePresented": "ගොනු ඉදිරිපත් කළා: {summary}",
+    "settingsUnknownKey": "නොදන්නා සැකසුම \"{key}\". නිවැරදි key එක සොයන්නට search භාවිත කරන්න.",
+    "settingsInvalidValue": "\"{value}\" වලංගු විකල්පයක් නොවේ. ලබාගත හැකි: {options}",
+    "settingsInvalidToggle": "Toggle සැකසුම් පිළිගන්නේ \"true\" හෝ \"false\" පමණි.",
+    "settingsNotReady": "සැකසුම් පද්ධතිය තවම සූදානම් නැත",
+    "settingsNoAgent": "සක්‍රීය Agent කෙනෙක් නැත, මෙම සැකසුම වෙනස් කළ නොහැක",
+    "settingsApplied": "\"{label}\" {value} ලෙස වෙනස් කළා",
+    "settingsApplyFailed": "සැකසුම් වෙනස අසාර්ථක විය: {msg}",
+    "settingsCancelled": "පරිශීලක \"{label}\" වෙනස අවලංගු කළා",
+    "settingsTimeout": "\"{label}\" වෙනස් කිරීමේ තහවුරු කිරීම කල් ඉකුත් විය, වෙනස්කම් කිසිවක් සිදු නොවිය",
+    "subagentMaxConcurrent": "දැනටමත් sub-agent {max} ක් ක්‍රියාත්මකයි, අලුත් ඒවා අරඹන්නට පෙර රැඳී සිටින්න.",
+    "subagentParentSessionRequired": "subagent සඳහා සක්‍රීය parent session එකක් සහ deferred task store එකක් අවශ්‍යයි; මෙම සන්දර්භය තුළ දිගටම කරගෙන යා හැකි ඉන්ස්ටන්සයක් සෑදිය නොහැක.",
+    "subagentWriteAccessDenied": "Write ප්‍රවේශය ලබා දිය නොහැක: parent session එක read-only ආකාරයේ ඇති අතර subagent එකක අවසරය එහි parent ට වඩා වැඩි විය නොහැක. Session එක ක්‍රියාකාරී ආකාරයට මාරු කර නැවත උත්සාහ කරන්න, නැතහොත් access:\"read\" සමඟ නැවත යවන්න.",
+    "subagentFailed": "Sub-agent ක්‍රියාත්මක කිරීම අසාර්ථක විය: {msg}",
+    "subagentTimeout": "Sub-agent මිනිත්තු {minutes} කින් කල් ඉකුත් විය",
+    "subagentAborted": "Sub-agent අවලංගු කරන ලදී",
+    "subagentNoOutput": "(Sub-agent ප්‍රතිදානයක් නිපදවා නැත)",
+    "subagentProducedFiles": "Sub-agent ගොනු ප්‍රතිදානයක් නිපදවා ඇත:\n{files}",
+    "subagentStopError": "Sub-agent කාර්යය සම්පූර්ණ කිරීමට පෙර අසාර්ථක විය.",
     "subagentStopLength": "උප නියාමකයා පිරිසිදුව අවසන් වූයේ නැත (stopReason: length, ප්‍රතිදාන සීමාවට ළඟා විය).",
     "subagentStopReason": "උප නියාමකයා පිරිසිදුව අවසන් වූයේ නැත (stopReason: {reason}).",
     "subagentToolFailed": "උප නියාමක මෙවලම අසාර්ථක විය: {msg}",
@@ -3239,7 +3239,7 @@
     "installSkillNoUtility": "ආරක්ෂක සමාලෝචනය ලබා ගත නොහැක: utility ආකෘතිය වින්‍යාස කර නැත. සැකසුම්වල එය වින්‍යාස කරන්න.",
     "installSkillUtilityIncomplete": "ආරක්ෂක සමාලෝචනය ලබා ගත නොහැක: utility ආකෘති වින්‍යාසය අසම්පූර්ණයි (API key හෝ base URL නොමැත). සැකසුම්වල එය සම්පූර්ණ කරන්න.",
     "installSkillSafetyPassed": "✓ ආරක්ෂක සමාලෝචනය සමත් විය",
-    "installSkillSafetyOverride": "⚠ Safety review failed; installation continued after explicit user confirmation.\nRisk reason: {reason}",
+    "installSkillSafetyOverride": "⚠ ආරක්ෂක සමාලෝචනය අසාර්ථක විය; පරිශීලකගේ පැහැදිලි තහවුරු කිරීමෙන් පසු ස්ථාපනය දිගටම කරගෙන ගියා.\nඅවදානම් හේතුව: {reason}",
     "installSkillSafetyEmpty": "ආරක්ෂක සමාලෝචනය හිස් ප්‍රතිචාරයක් ලබා දුන්නා",
     "installSkillSafetyUnexpected": "ආරක්ෂක සමාලෝචනය අනපේක්ෂිත ආකෘතියක් ලබා දුන්නා: {reply}",
     "installSkillSafetyTimeout": "ආරක්ෂක සමාලෝචනයේ කල් ඉකුත් වීමක් හෝ ජාල දෝෂයකි",
@@ -3666,58 +3666,58 @@
       "interrupted": "බාධා කරන ලදී",
       "aborted": "නවතා ඇත",
       "done": "සම්පූර්ණයි",
-      "failed": "Failed",
-      "dispatched": "Dispatched",
-      "preparing": "Preparing...",
-      "thinking": "Thinking...",
-      "callingTool": "Calling {name}...",
-      "executing": "Executing..."
+      "failed": "අසාර්ථකයි",
+      "dispatched": "යවන ලදී",
+      "preparing": "සූදානම් වෙමින්...",
+      "thinking": "හිතමින්...",
+      "callingTool": "{name} කැඳවමින්...",
+      "executing": "ක්‍රියාත්මක වෙමින්..."
     }
   },
   "computerUse": {
     "overlay": {
-      "foregroundTakeover": "Foreground Takeover",
-      "foregroundMessage": "The target app does not support background operation; foreground takeover is active. Press Esc to force quit."
+      "foregroundTakeover": "ඉදිරිපස පාලනය භාරගැනීම",
+      "foregroundMessage": "ඉලක්කගත යෙදුම background ක්‍රියාකාරිත්වය සහය නොදක්වයි; ඉදිරිපස පාලනය භාරගෙන ඇත. බලහත්කාරයෙන් වසන්න Esc ඔබන්න."
     }
   },
   "plugin": {
     "widget": {
-      "loadFailed": "Load failed",
-      "retry": "Retry",
-      "hiddenPlugins": "Hidden plugins",
-      "show": "Show",
+      "loadFailed": "පූරණය අසාර්ථකයි",
+      "retry": "නැවත උත්සාහ කරන්න",
+      "hiddenPlugins": "සැඟවුණු plugins",
+      "show": "පෙන්වන්න",
       "desk": "Desk",
-      "hideTitle": "Hide \"{title}\""
+      "hideTitle": "\"{title}\" සඟවන්න"
     },
     "page": {
-      "notFound": "Plugin not found",
-      "loadFailed": "Plugin load failed",
-      "retry": "Retry"
+      "notFound": "Plugin හමු නොවිය",
+      "loadFailed": "Plugin පූරණය අසාර්ථක විය",
+      "retry": "නැවත උත්සාහ කරන්න"
     },
     "tab": {
-      "pinToBar": "Pin to tab bar"
+      "pinToBar": "Tab තීරුවට පින් කරන්න"
     },
     "imageGen": {
-      "notInitialized": "Image generation plugin not initialized",
-      "noSessionPath": "Image generation requires an explicit session context; the current tool call is missing sessionPath",
-      "noProvider": "No available image generation provider",
-      "noTaskIdOrFile": "Image generation provider returned neither taskId nor files",
-      "unknownError": "unknown error",
-      "providerUnavailable": "Specified image generation provider \"{providerId}\" is unavailable",
-      "providerUnavailableDetail": "Specified image generation provider \"{providerId}\" is unavailable: {detail}",
-      "modelUnavailable": "Specified image generation model \"{modelId}\" is unavailable",
-      "modelUnavailableDetail": "Specified image generation model \"{modelId}\" is unavailable: {detail}",
-      "modePassedAsModel": "\"{modeId}\" is a mode, not a model. For default generation, omit model; if you truly need to choose a mode, use the mode field or call media_describe-options first to confirm the available model and mode.",
-      "noConfiguredModel": "no configured image generation model available",
-      "modelNotFound": "model not found: {modelId}",
-      "noRegisteredProtocol": "no registered protocol: {protocolId}",
-      "multipleProvidersSameModel": "multiple providers have the same model name; please also specify provider",
-      "modelNotInMediaProvider": "model not found in any media provider",
-      "referenceImageLimitExceeded": "Image generation provider \"{providerId}\" supports at most {max} reference image(s); received {count}",
-      "providerNoApiKey": "Provider \"{providerId}\" has no API Key configured. Please configure it in Settings → Providers.",
-      "providerNotLoggedIn": "Provider \"{providerId}\" is not logged in. Please log in to OpenAI Codex in Settings → Providers.",
-      "apiKeyNotConfigured": "API Key not configured",
-      "volcengineUnsupportedFormat": "Volcengine Seedream only supports png/jpeg output format, not \"{format}\"",
+      "notInitialized": "රූප නිපදවීමේ plugin එක ආරම්භ කර නැත",
+      "noSessionPath": "රූප නිපදවීමට පැහැදිලි session සන්දර්භයක් අවශ්‍යයි; වත්මන් tool කැඳවීමේ sessionPath නැත",
+      "noProvider": "ලබාගත හැකි රූප නිපදවීමේ provider කෙනෙක් නැත",
+      "noTaskIdOrFile": "රූප නිපදවීමේ provider එක taskId හෝ ගොනු කිසිවක් ආපසු දී නැත",
+      "unknownError": "නොදන්නා දෝෂයකි",
+      "providerUnavailable": "දැක්වූ රූප නිපදවීමේ provider \"{providerId}\" ලබාගත නොහැක",
+      "providerUnavailableDetail": "දැක්වූ රූප නිපදවීමේ provider \"{providerId}\" ලබාගත නොහැක: {detail}",
+      "modelUnavailable": "දැක්වූ රූප නිපදවීමේ මාදිලිය \"{modelId}\" ලබාගත නොහැක",
+      "modelUnavailableDetail": "දැක්වූ රූප නිපදවීමේ මාදිලිය \"{modelId}\" ලබාගත නොහැක: {detail}",
+      "modePassedAsModel": "\"{modeId}\" එය මාදිලියක් නොව mode එකකි. සාමාන්‍ය නිපදවීම සඳහා model අත්හැරිය හැක; ඇත්තටම mode එකක් තෝරගැනීම අවශ්‍ය නම්, mode ක්ෂේත්‍රය භාවිත කරන්න හෝ පළමුව media_describe-options කැඳවා ලබාගත හැකි මාදිලිය සහ mode තහවුරු කරගන්න.",
+      "noConfiguredModel": "වින්‍යාස කළ රූප නිපදවීමේ මාදිලියක් ලබාගත නොහැක",
+      "modelNotFound": "මාදිලිය හමු නොවිය: {modelId}",
+      "noRegisteredProtocol": "ලියාපදිංචි protocol එකක් නැත: {protocolId}",
+      "multipleProvidersSameModel": "බොහෝ providers වලට එකම මාදිලි නම ඇත; කරුණාකර provider ද සඳහන් කරන්න",
+      "modelNotInMediaProvider": "කිසිදු media provider එකක මාදිලිය හමු නොවිය",
+      "referenceImageLimitExceeded": "රූප නිපදවීමේ provider \"{providerId}\" සහය දක්වන්නේ උපරිම යොමු රූප {max} ක් පමණි; ලැබුණේ {count}",
+      "providerNoApiKey": "\"{providerId}\" provider එකට API Key වින්‍යාස කර නැත. කරුණාකර Settings → Providers තුළ වින්‍යාස කරන්න.",
+      "providerNotLoggedIn": "\"{providerId}\" provider එක පිවිසී නැත. කරුණාකර Settings → Providers තුළ OpenAI Codex වෙත පිවිසෙන්න.",
+      "apiKeyNotConfigured": "API Key වින්‍යාස කර නැත",
+      "volcengineUnsupportedFormat": "Volcengine Seedream සහය දක්වන්නේ png/jpeg ප්‍රතිදාන ආකෘතියට පමණි, \"{format}\" නොවේ",
       "volcengineAdapterName": "Volcengine Seedream"
     },
     "beautify": {
@@ -3731,95 +3731,95 @@
         "imagery": "Jarvis HTML aesthetics · imagery\n\n- **Icons**: pure inline SVG, stroke-based line style (feather-like), `stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"`. **No emoji**, no solid fill icons.\n- **Decoration**: no piles of floating symbols / stars / bubbles or other cheap AI garnish; a faint-glow motif (soft, never dazzling) may appear sparingly as punctuation.\n- **Image ratios**: hero 16:9, editorial illustration 4:3, grid thumbnails 3:2; `object-fit:cover` + a sensible `object-position`, never stretch.\n- **Corner radius**: images / cards take a small 4px radius (square-leaning); no large pill rounding.\n- **When no real image assets exist**: **never hotlink external image hosts** (unsplash / picsum, etc. — privacy exposure, broken images offline). For placeholders use solid blocks (`#FCFAF5` + hairline border) or self-drawn inline SVG (linear, low saturation, conforming to the color section); prefer whitespace over external links. User-provided local / existing assets are exempt.",
         "motion": "Jarvis HTML aesthetics · motion\n\n- **Quiet**: transitions are soft and brief. Use the three duration steps `0.1 / 0.15 / 0.25`; easing `cubic-bezier(.16,1,.3,1)` for entrances, `cubic-bezier(.7,0,.84,0)` for exits.\n- **Hover is a gentle breath** (slight color / opacity shift), no scaling, no bouncing.\n- **Forbidden**: `:active` scale bounces, flashing, spinning showmanship, auto-carousels grabbing attention.\n- **States are clear and predictable**: focus gets a visible but restrained indicator (see :focus-visible in the components section for the exact values); disabled states lower opacity.\n- Respect `prefers-reduced-motion: reduce` and turn off non-essential motion.",
         "antiPatterns": "Jarvis HTML aesthetics · anti-patterns\n\n| ❌ Avoid | ✅ Use instead |\n|---|---|\n| Material Design feel / ripples | the restraint of a paper journal |\n| glassmorphism frosted glass, blur showmanship | solid grounds + hairlines |\n| large pure-white `#fff` backgrounds | warm paper `#F8F4ED` |\n| pure-black `#000` text | warm ink `#3B3D3F` |\n| cold blue-gray neutrals | warm-toned grays |\n| a second primary / piled-up colors | the single accent `#537D96` |\n| neon, high saturation, gradient backdrops | low saturation, low contrast |\n| heavy drop shadows / glow | the faintest shadow, or hairlines only |\n| large pill rounding | square corners / small 4px radius |\n| emoji as icons / decoration | SVG stroke icons |\n| 600+ bold to pile up hierarchy | size + lightness + 400/500 |\n| bounce / scale / spin animations | soft fades, breathing |\n| piles of floating decorative symbols | whitespace + restrained faint glow |",
-        "mustReadFirst": "Read the required sections before fetching {section}. You have not fetched: {missing}. Fetch those required sections first via beautify_get-html-style-guide (every Jarvis page needs them), then come back for {section}.",
-        "invalidSection": "Unknown section {section}. Valid sections: {valid}. Call without section to get the router."
+        "mustReadFirst": "{section} ගැනීමට පෙර අවශ්‍ය කොටස් කියවන්න. ඔබ තවම ගෙන නැත: {missing}. පළමුව beautify_get-html-style-guide හරහා අවශ්‍ය කොටස් ගෙන එන්න (සෑම Jarvis පිටුවකටම ඒවා අවශ්‍යයි), ඉන්පසු {section} සඳහා නැවත එන්න.",
+        "invalidSection": "නොදන්නා කොටස {section}. වලංගු කොටස්: {valid}. Router එක ගැනීමට section නොමැතිව කැඳවන්න."
       },
       "themeTone": {
-        "dark": "Dark theme: low illumination, restrained highlights, dark areas still preserving paper fiber and material layers.",
-        "light": "Light theme: soft warm light, low contrast, clean whitespace, visible paper fiber."
+        "dark": "අඳුරු theme එක: අඩු ආලෝකය, පාලිත ඉස්මතු කිරීම්, අඳුරු ප්‍රදේශවල පේපර තන්තු සහ ද්‍රව්‍ය ස්ථර තවමත් සුරැකෙයි.",
+        "light": "ලා පැහැ theme එක: මෘදු උණුසුම් ආලෝකය, අඩු ප්‍රතිවිරෝධය, පිරිසිදු හිස් ඉඩ, පෙනෙන පේපර තන්තු."
       },
-      "userGuidancePrefix": "User additional direction: {guidance}",
-      "attachmentDirName": "Attachments"
+      "userGuidancePrefix": "පරිශීලකගේ අමතර උපදෙස්: {guidance}",
+      "attachmentDirName": "ඇමුණුම්"
     }
   },
   "fileHistory": {
-    "title": "File History",
-    "searchPlaceholder": "Search files…",
-    "deletedGroup": "Deleted files",
-    "empty": "No history yet",
-    "noVersions": "No versions for this file",
-    "selectVersion": "Select a version to see changes",
-    "restore": "Restore this version",
-    "restoreDone": "Restored",
-    "error": "Operation failed",
+    "title": "ගොනු ඉතිහාසය",
+    "searchPlaceholder": "ගොනු සොයන්න…",
+    "deletedGroup": "මකා දමන ලද ගොනු",
+    "empty": "තවම ඉතිහාසයක් නැත",
+    "noVersions": "මෙම ගොනුවට සංස්කරණ නැත",
+    "selectVersion": "වෙනස්කම් බැලීමට සංස්කරණයක් තෝරන්න",
+    "restore": "මෙම සංස්කරණය ප්‍රතිසාධනය කරන්න",
+    "restoreDone": "ප්‍රතිසාධනය කළා",
+    "error": "මෙහෙයුම අසාර්ථක විය",
     "origin": {
-      "event": "In-app edit",
-      "watcher": "External change",
-      "sweep": "Baseline snapshot",
-      "restore": "Restore"
+      "event": "යෙදුම තුළ සංස්කරණය",
+      "watcher": "බාහිර වෙනස්කම",
+      "sweep": "මූලික ස්නැප්ෂොට්",
+      "restore": "ප්‍රතිසාධනය"
     }
   },
   "mediaViewer": {
-    "ariaLabel": "Media preview",
-    "close": "Close",
-    "prev": "Previous",
-    "next": "Next"
+    "ariaLabel": "මාධ්‍ය පූර්වදර්ශනය",
+    "close": "වසන්න",
+    "prev": "පෙර",
+    "next": "ඊළඟ"
   },
   "mobile": {
-    "startupFailed": "Jarvis failed to start",
+    "startupFailed": "Jarvis ආරම්භ වීම අසාර්ථක විය",
     "auth": {
-      "scopeError": "Current login lacks workspace access. Please re-enter the access key.",
-      "loginFailed": "Login failed",
-      "title": "Mobile Access to Jarvis",
-      "deviceHelp": "Enter the access key generated by the desktop app for this device. After login, an HttpOnly session cookie takes over.",
-      "passwordHelp": "Sign in with the local account set up on the desktop app. Plaintext HTTP on LAN will be rejected by the server; use localhost, HTTPS, or a trusted tunnel.",
-      "tabLabel": "Login method",
+      "scopeError": "වත්මන් පිවිසුමට workspace ප්‍රවේශය නැත. කරුණාකර access key නැවත ඇතුළත් කරන්න.",
+      "loginFailed": "පිවිසීම අසාර්ථක විය",
+      "title": "Jarvis වෙත ජංගම ප්‍රවේශය",
+      "deviceHelp": "මෙම උපාංගය සඳහා desktop යෙදුම විසින් නිපදවන ලද access key ඇතුළත් කරන්න. පිවිසීමෙන් පසු HttpOnly session cookie එක භාරගනී.",
+      "passwordHelp": "desktop යෙදුමේ සකසා ඇති දේශීය ගිණුම හරහා පිවිසෙන්න. LAN එකේ plaintext HTTP සේවාදායකය විසින් ප්‍රතික්ෂේප කරනු ලැබේ; localhost, HTTPS හෝ විශ්වාසදායක tunnel එකක් භාවිත කරන්න.",
+      "tabLabel": "පිවිසුම් ක්‍රමය",
       "deviceTab": "Access Key",
-      "passwordTab": "Username & Password",
+      "passwordTab": "පරිශීලක නාමය සහ මුරපදය",
       "deviceField": "Access Key",
-      "usernameField": "Username",
-      "passwordField": "Password",
-      "plaintextWarning": "Remote plaintext connections do not accept username/password, to avoid exposing long-lived credentials on LAN or tunnels.",
-      "submit": "Sign In"
+      "usernameField": "පරිශීලක නාමය",
+      "passwordField": "මුරපදය",
+      "plaintextWarning": "දුරස්ථ plaintext සම්බන්ධතා පරිශීලක නාමය/මුරපදය පිළිනොගනී, LAN හෝ tunnels මත දිගුකාලීන credentials හෙළිවීම වළක්වනු පිණිස.",
+      "submit": "පිවිසෙන්න"
     },
-    "loading": "Connecting to Jarvis...",
-    "closeSidebar": "Close sidebar",
+    "loading": "Jarvis වෙත සම්බන්ධ වෙමින්...",
+    "closeSidebar": "Sidebar වසන්න",
     "update": {
-      "available": "A new Jarvis version is ready",
-      "reload": "Refresh"
+      "available": "අලුත් Jarvis සංස්කරණයක් සූදානම්",
+      "reload": "නැවුම් කරන්න"
     }
   },
   "approval": {
     "toolAction": {
-      "title": "Allow Jarvis to perform this action",
-      "body": "The current session is in ask-first mode. This action would modify local or external state."
+      "title": "මෙම ක්‍රියාව සිදු කිරීමට Jarvis ට ඉඩ දෙන්න",
+      "body": "වත්මන් session එක ask-first ආකාරයේ ඇත. මෙම ක්‍රියාව දේශීය හෝ බාහිර තත්ත්වය වෙනස් කරනු ඇත."
     },
-    "confirm": "Approve",
-    "reject": "Deny",
+    "confirm": "අනුමත කරන්න",
+    "reject": "ප්‍රතික්ෂේප කරන්න",
     "computerApp": {
-      "title": "Allow Jarvis to use the computer",
-      "body": "Jarvis wants to control this app to continue the current task.",
-      "controlTitle": "Allow Jarvis to control {appName}",
-      "defaultAppName": "this app"
+      "title": "පරිගණකය භාවිත කිරීමට Jarvis ට ඉඩ දෙන්න",
+      "body": "වත්මන් කාර්යය දිගටම කරගෙන යෑමට මෙම යෙදුම පාලනය කිරීමට Jarvis ට අවශ්‍යයි.",
+      "controlTitle": "{appName} පාලනය කිරීමට Jarvis ට ඉඩ දෙන්න",
+      "defaultAppName": "මෙම යෙදුම"
     },
     "sessionFolders": {
-      "title": "Allow Jarvis to modify folder authorization for this conversation",
-      "body": "Once confirmed, this folder will become an additional sandbox directory for the current conversation. It will not change the working directory or modify prompts.",
-      "addLabel": "Add authorized directory",
-      "removeLabel": "Remove authorized directory"
+      "title": "මෙම සංවාදය සඳහා ෆෝල්ඩර අවසරය වෙනස් කිරීමට Jarvis ට ඉඩ දෙන්න",
+      "body": "තහවුරු කළ පසු, මෙම ෆෝල්ඩරය වත්මන් සංවාදය සඳහා අමතර sandbox ඩිරෙක්ටරියක් බවට පත් වේ. එය working directory එක වෙනස් නොකරන අතර prompts වෙනස් නොකරයි.",
+      "addLabel": "අවසර ලත් ඩිරෙක්ටරිය එක් කරන්න",
+      "removeLabel": "අවසර ලත් ඩිරෙක්ටරිය ඉවත් කරන්න"
     },
     "mcpElicitation": {
-      "unsupportedField": "Unsupported field type",
-      "choose": "Choose…",
-      "requiredMissing": "Fill in the fields marked *"
+      "unsupportedField": "සහය නොදක්වන ක්ෂේත්‍ර වර්ගය",
+      "choose": "තෝරන්න…",
+      "requiredMissing": "* ලෙස සලකුණු කළ ක්ෂේත්‍ර පුරවන්න"
     },
     "mcpTool": {
-      "allowForSession": "Don’t ask again this session",
-      "allowAlways": "Always allow this tool",
-      "grantFailed": "Could not remember this decision"
+      "allowForSession": "මෙම session එකේ නැවත අසන්න එපා",
+      "allowAlways": "සැමවිටම මෙම tool එකට ඉඩ දෙන්න",
+      "grantFailed": "මෙම තීරණය මතක තබා ගැනීම නොහැකි විය"
     },
-    "rememberThisSession": "Don't ask again for this action this session",
-    "allowThisAction": "Don't ask again for this action",
+    "rememberThisSession": "මෙම session එකේ මෙම ක්‍රියාව සඳහා නැවත අසන්න එපා",
+    "allowThisAction": "මෙම ක්‍රියාව සඳහා නැවත අසන්න එපා",
     "reviewNotePrefix": "ස්වයංක්‍රීය සමාලෝචනය තහවුරු කිරීමක් ඉල්ලා සිටියේය: "
   },
   "auth": {
