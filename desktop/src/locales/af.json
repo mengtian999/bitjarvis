@@ -678,7 +678,7 @@
       "Wo",
       "Don",
       "Vry",
-      "Sat"
+      "Sa"
     ],
     "weekPrefix": ""
   },
@@ -2540,10 +2540,10 @@
       "howTo": "Opstelgids",
       "tutorialTitle": "Platform Opstelgids",
       "tutorialTgSteps": [
-        "Soek vir <code>@BotFather</code> in Telegram en maak die klets oop",
-        "Stuur <code>/newbot</code> en volg die aanwysings om 'n naam en gebruikersnaam op te stel",
+        "Soek <code>@BotFather</code> in Telegram en maak die klets oop",
+        "Stuur <code>/newbot</code> en volg die aanwysings om 'n naam en gebruikersnaam te stel",
         "BotFather sal antwoord met 'n Bot-token (soos <code>123456:ABC-DEF...</code>)",
-        "Plak die Token in die invoerveld hierbo en skakel die skakelaar aan",
+        "Plak die token in die invoerveld hierbo en skakel die skakelaar aan",
         "Vind jou Bot in Telegram en stuur 'n boodskap om dit te toets"
       ],
       "ownerSelect": "Watter rekening is jy",
@@ -2555,24 +2555,24 @@
       "ownerConfirmCancel": "Kanselleer",
       "ownerConfirmSave": "Bevestig",
       "tutorialFsSteps": [
-        "Gaan na <code>open.feishu.cn</code>, teken in en maak die Ontwikkelaarkonsole oop",
-        "Klik op \"Create Enterprise Custom App\", vul die app-naam en beskrywing in",
-        "Op die \"Credentials & Basic Info\" bladsy, kopieer die <code>App ID</code> en <code>App Secret</code>",
-        "Vind \"Add App Capabilities\" in die linker-kieslys, voeg \"Bot\" vermoë by en gee dit 'n naam",
+        "Gaan na <code>open.feishu.cn</code>, teken in en maak die Developer Console oop",
+        "Klik \"Create Enterprise Custom App\", vul die app-naam en beskrywing in",
+        "Op die \"Credentials & Basic Info\"-blad, kopieer die <code>App ID</code> en <code>App Secret</code>",
+        "Vind \"Add App Capabilities\" in die linkermenu, voeg \"Bot\"-vermoë by en gee dit 'n naam",
         "Gaan na \"Permissions\", soek en aktiveer <code>im:message</code> (stuur en ontvang boodskappe)",
         "Gaan na \"Events & Callbacks\" → \"Event Configuration\", verander na \"Receive events via long connection\"",
-        "Klik op \"Add Event\", voeg <code>im.message.receive_v1</code> by (ontvang boodskappe)",
-        "Belangrik: Gaan na \"Version Management\", skep en publiseer eers 'n weergawe (lang-konneksie konfigurasie vereis 'n gepubliseerde app)",
+        "Klik \"Add Event\", voeg <code>im.message.receive_v1</code> by (ontvang boodskappe)",
+        "Belangrik: Gaan na \"Version Management\", skep en publiseer eers 'n weergawe (langverbinding-konfigurasie vereis 'n gepubliseerde app)",
         "Plak die App ID en App Secret in die invoervelde hierbo en skakel die skakelaar aan"
       ],
       "tutorialDtSteps": [
-        "Gaan na <code>open.dingtalk.com</code> en maak die Ontwikkelaarkonsole oop",
-        "Kopieer die onderneming se <code>Corp ID</code> vanaf die organisasie-inligting",
-        "Skep 'n interne onderneming-app, kopieer dan <code>Client ID/AppKey</code> en <code>Client Secret/AppSecret</code> vanaf app-geloofsbriewe",
-        "Voeg die app-robot vermoë by en kopieer die <code>Robot Code</code> vanaf die robot-besonderhede",
-        "Maak seker die app het die robot-boodskap toestemmings wat dit benodig en is gepubliseer na die teiken-onderneming omvang",
-        "Hou die API-basis-URL as <code>https://api.dingtalk.com/v1.0</code>, tensyens jy doelbewust 'n DingTalk-versoenbare gateway gebruik",
-        "Plak Corp ID, Client ID, Client Secret, Robot Code en API-basis-URL in die velde hierbo. Die token-toets en Stream-konneksie moet albei slaag voordat antwoorde gestuur kan word"
+        "Gaan na <code>open.dingtalk.com</code> en maak die Developer Console oop",
+        "Kopieer die onderneming se <code>Corp ID</code> uit die organisasie-inligting",
+        "Skep 'n interne ondernemingsapp en kopieer dan <code>Client ID/AppKey</code> en <code>Client Secret/AppSecret</code> uit die app-credentials",
+        "Voeg die app se robot-vermoë by en kopieer die <code>Robot Code</code> uit die robot-besonderhede",
+        "Maak seker die app het die nodige robot-boodskapregte en is gepubliseer na die teiken-ondernemingsomvang",
+        "Hou die API Base URL as <code>https://api.dingtalk.com/v1.0</code>, tensy jy doelbewus 'n DingTalk-versoenbare gateway gebruik",
+        "Plak Corp ID, Client ID, Client Secret, Robot Code en API Base URL in die velde hierbo. Die token-toets en Stream-verbinding moet albei slaag voordat antwoorde gestuur kan word"
       ],
       "whatsappHint": "Binnekort beskikbaar"
     },

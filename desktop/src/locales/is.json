@@ -672,7 +672,7 @@
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Mánaðarlega á degi {day} kl {hour}:{min}",
     "dayNames": [
-      "Sun",
+      "Sun.",
       "Mán",
       "Þri",
       "Mið",
@@ -2540,11 +2540,11 @@
       "howTo": "Uppsetningarleiðbeiningar",
       "tutorialTitle": "Vettvangsuppsetningarleiðbeiningar",
       "tutorialTgSteps": [
-        "Search for <code>@BotFather</code> in Telegram and open the chat",
-        "Send <code>/newbot</code> and follow the prompts to set a name and username",
-        "BotFather will reply with a Bot Token (like <code>123456:ABC-DEF...</code>)",
-        "Paste the Token into the input field above and turn on the switch",
-        "Find your Bot in Telegram and send a message to test it"
+        "Leitaðu að <code>@BotFather</code> í Telegram og opnaðu spjallið",
+        "Sendu <code>/newbot</code> og fylgdu leiðbeiningunum til að stilla nafn og notandanafn",
+        "BotFather svarar með Bot-tákni (eins og <code>123456:ABC-DEF...</code>)",
+        "Límdu táknið í innsláttarreitinn hér að ofan og kveiktu á rofanum",
+        "Finndu Botinn þinn í Telegram og sendu skilaboð til að prófa hann"
       ],
       "ownerSelect": "Hver aðgangurinn er þú",
       "ownerWarning": "Viðvörun: Valinn aðgangur mun hafa aðgang að tölvunni þinni, minni, og persónulegum upplýsingum. Gakktu úr skugga um að aðgangurinn sé þinn.",
@@ -2555,24 +2555,24 @@
       "ownerConfirmCancel": "Hætta við",
       "ownerConfirmSave": "Staðfesta",
       "tutorialFsSteps": [
-        "Go to <code>open.feishu.cn</code>, log in and open the Developer Console",
-        "Click \"Create Enterprise Custom App\", fill in the app name and description",
-        "On the \"Credentials & Basic Info\" page, copy the <code>App ID</code> and <code>App Secret</code>",
-        "Find \"Add App Capabilities\" in the left menu, add \"Bot\" capability and give it a name",
-        "Go to \"Permissions\", search and enable <code>im:message</code> (send and receive messages)",
-        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
-        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
-        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
-        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+        "Farðu á <code>open.feishu.cn</code>, skráðu þig inn og opnaðu Developer Console",
+        "Smelltu á \"Create Enterprise Custom App\", fylltu út nafn og lýsingu appsins",
+        "Á síðunni \"Credentials & Basic Info\" skaltu afrita <code>App ID</code> og <code>App Secret</code>",
+        "Finndu \"Add App Capabilities\" í vinstri valmyndinni, bættu við \"Bot\"-getu og gefðu henni nafn",
+        "Farðu í \"Permissions\", leitaðu og virkjaðu <code>im:message</code> (senda og taka á móti skilaboðum)",
+        "Farðu í \"Events & Callbacks\" → \"Event Configuration\", breyttu í \"Receive events via long connection\"",
+        "Smelltu á \"Add Event\", bættu við <code>im.message.receive_v1</code> (taka á móti skilaboðum)",
+        "Mikilvægt: Farðu í \"Version Management\", búðu til og birtu útgáfu fyrst (langtengingarstilling krefst birts apps)",
+        "Límdu App ID og App Secret í innsláttarreitina hér að ofan og kveiktu á rofanum"
       ],
       "tutorialDtSteps": [
-        "Go to <code>open.dingtalk.com</code> and open the Developer Console",
-        "Copy the enterprise <code>Corp ID</code> from the organization information",
-        "Create an internal enterprise app, then copy <code>Client ID/AppKey</code> and <code>Client Secret/AppSecret</code> from app credentials",
-        "Add the app robot capability and copy the <code>Robot Code</code> from the robot details",
-        "Make sure the app has the robot message permissions it needs and is published to the target enterprise scope",
-        "Keep API Base URL as <code>https://api.dingtalk.com/v1.0</code> unless you intentionally use a DingTalk-compatible gateway",
-        "Paste Corp ID, Client ID, Client Secret, Robot Code, and API Base URL into the fields above. The token test and Stream connection must both succeed before replies can be sent"
+        "Farðu á <code>open.dingtalk.com</code> og opnaðu Developer Console",
+        "Afritaðu fyrirtækis-<code>Corp ID</code> úr upplýsingum stofnunarinnar",
+        "Búðu til innra fyrirtækjaapp og afritaðu síðan <code>Client ID/AppKey</code> og <code>Client Secret/AppSecret</code> úr app-skírteinum",
+        "Bættu við robotgetu appsins og afritaðu <code>Robot Code</code> úr upplýsingum robotsins",
+        "Gakktu úr skugga um að appið hafi nauðsynleg skilaboðaréttindi robots og sé birt fyrir markfyrirtækjasviðið",
+        "Haltu API Base URL sem <code>https://api.dingtalk.com/v1.0</code> nema þú notir viljandi DingTalk-samhæfa gátt",
+        "Límdu Corp ID, Client ID, Client Secret, Robot Code og API Base URL í reitina hér að ofan. Táknprófið og Stream-tengingin verða bæði að takast áður en hægt er að senda svör"
       ],
       "whatsappHint": "Koma bráðum"
     },
