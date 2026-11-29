@@ -296,3 +296,143 @@
     border-radius: 50%;
     object-fit: cover;
 }
+
+/* ===== Agent 预置欢迎气泡（方案甲 · 欢迎页/空态；非真实消息） ===== */
+.introBubble {
+    position: relative;
+    width: min(560px, 92vw);
+    text-align: left;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 18px;
+    box-shadow: 0 6px 24px var(--shadow);
+    color: var(--text);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    -webkit-app-region: no-drag;
+}
+
+.introClose {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    width: 24px;
+    height: 24px;
+    line-height: 20px;
+    text-align: center;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all var(--duration-fast) var(--ease-out);
+}
+
+.introClose:hover {
+    background: var(--overlay-subtle);
+    color: var(--text);
+}
+
+.introGreeting {
+    margin: 0 0 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.introLead {
+    margin: 0 0 10px;
+    color: var(--text-muted);
+}
+
+.introList {
+    margin: 0 0 12px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.introItem {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+.introEmoji {
+    flex: 0 0 auto;
+    line-height: 1.6;
+}
+
+.introText {
+    color: var(--text);
+}
+
+.introLabel {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.introSoul {
+    margin: 0 0 10px;
+    color: var(--text);
+}
+
+.introOutro {
+    margin: 0 0 12px;
+    color: var(--text-muted);
+}
+
+.introNotice {
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 0.85em;
+    color: var(--text);
+    background: rgba(245, 158, 11, 0.12);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.introCta {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.introBtnPrimary {
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+    transition: filter var(--duration-fast) var(--ease-out);
+}
+
+.introBtnPrimary:hover {
+    filter: brightness(1.06);
+}
+
+.introBtnGhost {
+    font: inherit;
+    font-size: 0.88rem;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all var(--duration-fast) var(--ease-out);
+}
+
+.introBtnGhost:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}

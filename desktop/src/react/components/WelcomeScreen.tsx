@@ -10,6 +10,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useStore } from '../stores';
 import { jarvisFetch } from '../hooks/use-jarvis-fetch';
 import { OnboardingGuide } from './OnboardingGuide';
+import { AgentIntroBubble } from './AgentIntroBubble';
 import { useI18n } from '../hooks/use-i18n';
 import { loadModels } from '../utils/ui-helpers';
 import {
@@ -71,6 +72,7 @@ function WelcomeInner() {
   const homeFolder = useStore(s => s.homeFolder);
   const workspaceFolders = useStore(s => s.workspaceFolders);
   const cwdHistory = useStore(s => s.cwdHistory);
+  const [introVisible, setIntroVisible] = useState(false);
 
   // Determine the displayed agent
   const displayAgent = useMemo(() => {
@@ -114,7 +116,8 @@ function WelcomeInner() {
   return (
     <div className={styles.welcome}>
       <WelcomeAvatar info={displayInfo} />
-      <p className={styles.welcomeText}>{greeting}</p>
+      {!introVisible && <p className={styles.welcomeText}>{greeting}</p>}
+      <AgentIntroBubble onVisibilityChange={setIntroVisible} />
       {agents.length >= 2 && (
         <AgentChips
           agents={agents}
