@@ -1996,7 +1996,7 @@
         "<code>/newbot</code भेेजें और नाम व उपयोगकर्तानाम सेट करने के लिए संकेतों का पांालन करें",
         "BotFather बॉट टोकन केे साथ उत्तर देेगा (जैसे <code>123456:ABC-DEF...</code>)",
         "टोकन ऊपर इनपुट फ़ील्ड में पेस्ट करें और स्विच चाेालू करें",
-        "Find your Bot in Telegram and send a message to test it"
+        "Telegram में अपना Bot खोजें और उसे परखने के लिए एक संदेश भेजें"
       ],
       "ownerSelect": "कौन सा खाता आपका है",
       "ownerWarning": "चेतावनी: चुना गया खाता आपके कंप्यूटर, स्मृत्य और निजी जानकारी तक पहुंच पाएगा। सुनिश्चित करें क ि खाता आपका ही है।",
@@ -2007,24 +2007,24 @@
       "ownerConfirmCancel": "रद्द करें",
       "ownerConfirmSave": "पुष्ट करें",
       "tutorialFsSteps": [
-        "Go to <code>open.feishu.cn</code>, log in and open the Developer Console",
-        "Click \"Create Enterprise Custom App\", fill in the app name and description",
-        "On the \"Credentials & Basic Info\" page, copy the <code>App ID</code> and <code>App Secret</code>",
-        "Find \"Add App Capabilities\" in the left menu, add \"Bot\" capability and give it a name",
-        "अनुमतियां पर जाएं, खोजें और im संदेश चालू करें",
-        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
-        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
-        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
-        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+        "<code>open.feishu.cn</code> पर जाएँ, लॉग इन करें और Developer Console खोलें",
+        "\"Create Enterprise Custom App\" पर क्लिक करें, ऐप का नाम और विवरण भरें",
+        "\"Credentials & Basic Info\" पेज पर <code>App ID</code> और <code>App Secret</code> कॉपी करें",
+        "बाएँ मेनू में \"Add App Capabilities\" खोजें, \"Bot\" क्षमता जोड़ें और उसे एक नाम दें",
+        "अनुमतियों पर जाएँ, खोजें और <code>im:message</code> चालू करें (संदेश भेजें और प्राप्त करें)",
+        "\"Events & Callbacks\" → \"Event Configuration\" पर जाएँ, इसे \"Receive events via long connection\" में बदलें",
+        "\"Add Event\" पर क्लिक करें, <code>im.message.receive_v1</code> जोड़ें (संदेश प्राप्त करें)",
+        "महत्वपूर्ण: \"Version Management\" पर जाएँ, पहले एक संस्करण बनाएँ और प्रकाशित करें (long connection कॉन्फ़िग के लिए प्रकाशित ऐप आवश्यक है)",
+        "App ID और App Secret को ऊपर के इनपुट फ़ील्ड में पेस्ट करें और स्विच चालू करें"
       ],
       "tutorialDtSteps": [
-        "Go to <code>open.dingtalk.com</code> and open the Developer Console",
-        "Copy the enterprise <code>Corp ID</code> from the organization information",
-        "Create an internal enterprise app, then copy <code>Client ID/AppKey</code> and <code>Client Secret/AppSecret</code> from app credentials",
-        "ऐप रोबोट क्षमता जोड़ें और रोबोट विवर सेे रोबोट कोड कॉपी करें",
-        "Make sure the app has the robot message permissions it needs and is published to the target enterprise scope",
-        "Keep API Base URL as <code>https://api.dingtalk.com/v1.0</code> unless you intentionally use a DingTalk-compatible gateway",
-        "Paste Corp ID, Client ID, Client Secret, Robot Code, and API Base URL into the fields above. The token test and Stream connection must both succeed before replies can be sent"
+        "<code>open.dingtalk.com</code> पर जाएँ और Developer Console खोलें",
+        "संगठन जानकारी से एंटरप्राइज़ <code>Corp ID</code> कॉपी करें",
+        "एक आंतरिक एंटरप्राइज़ ऐप बनाएँ, फिर ऐप क्रेडेंशियल से <code>Client ID/AppKey</code> और <code>Client Secret/AppSecret</code> कॉपी करें",
+        "ऐप में रोबोट क्षमता जोड़ें और रोबोट विवरण से <code>Robot Code</code> कॉपी करें",
+        "सुनिश्चित करें कि ऐप के पास आवश्यक रोबोट संदेश अनुमतियाँ हैं और यह लक्षित एंटरप्राइज़ स्कोप में प्रकाशित है",
+        "API Base URL को <code>https://api.dingtalk.com/v1.0</code> ही रखें, जब तक कि आप जानबूझकर DingTalk-संगत गेटवे का उपयोग न कर रहे हों",
+        "Corp ID, Client ID, Client Secret, Robot Code और API Base URL को ऊपर के फ़ील्ड में पेस्ट करें। उत्तर भेजे जाने से पहले टोकन परीक्षण और Stream कनेक्शन दोनों सफल होने चाहिए"
       ],
       "whatsappHint": "शीघ्र आ रहा है"
     },
@@ -2865,7 +2865,7 @@
       "संबंधिेत जाानकारी निकााल रहा है",
       "सत्याापन कर रहा है",
       "समस्याा तोड़ रहा हैसंश्लेेषण कर रहा है",
-      "Synthesizing"
+      "संश्लेषण कर रहे हैं"
     ],
     "done": "सोच पूरी हुई",
     "active": "सोच रहा है"
