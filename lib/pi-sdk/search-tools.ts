@@ -246,62 +246,133 @@ function findBinaryRecursively(rootDir, binaryFileName) {
   return null;
 }
 
+/**
+ * 同机其它 Jarvis home 里现成的同版本二进制（复用逃避重复下载）。
+ * 背景：安装版与 dev 各自一份 JARVIS_HOME，binary 目录互不可见；某 home 一旦
+ * 下载/解压到一半挂死，下次还会重蹈覆辙。与其重下 1.7MB，不如借兄弟 home 已验证可用的文件。
+ */
+function siblingJarvisHomes(managedBinDir) {
+  const seen = new Set();
+  const homes = [];
+  const add = (home) => {
+    if (!home) return;
+    const resolved = path.resolve(home);
+    if (seen.has(resolved)) return;
+    seen.add(resolved);
+    homes.push(resolved);
+  };
+  add(process.env.JARVIS_HOME);
+  add(process.env.JARVIS_DEV_HOME);
+  add(path.join(homedir(), ".jarvis"));
+  add(path.join(homedir(), ".jarvis-dev"));
+  add(path.resolve(managedBinDir, "..", "..", ".."));
+  const own = path.resolve(managedBinDir);
+  return homes.filter((h) => path.resolve(h, "runtime", "pi-sdk", "bin") !== own);
+}
+
+/** 从兄弟 home 复制一份现成二进制（存在则直接返回目标路径）。 */
+function adoptSiblingBinary(tool, toolPaths) {
+  const config = TOOL_CONFIGS[tool];
+  if (!config) return null;
+  const binaryExt = platform() === "win32" ? ".exe" : "";
+  const name = `${config.binaryName}${binaryExt}`;
+  const dest = path.join(toolPaths.managedBinDir, name);
+  if (existsSync(dest)) return dest;
+  for (const home of siblingJarvisHomes(toolPaths.managedBinDir)) {
+    const candidate = path.join(home, "runtime", "pi-sdk", "bin", name);
+    try {
+      if (!existsSync(candidate)) continue;
+      if (statSync(candidate).size < 1024) continue; // 截断文件不借
+      mkdirSync(toolPaths.managedBinDir, { recursive: true });
+      copyFileSync(candidate, dest);
+      if (platform() !== "win32") chmodSync(dest, 0o755);
+      return dest;
+    } catch {
+      // 借不到就找下一个
+    }
+  }
+  return null;
+}
+
 async function downloadTool(tool, toolPaths) {
   const config = TOOL_CONFIGS[tool];
   if (!config) throw new Error(`Unknown tool: ${tool}`);
 
   const plat = platform();
-  const architecture = arch();
-  const version = await getLatestVersion(config.repo);
-  const assetName = config.getAssetName(version, plat, architecture);
-  if (!assetName) throw new Error(`Unsupported platform: ${plat}/${architecture}`);
-
-  const managedBinDir = toolPaths.managedBinDir;
-  mkdirSync(managedBinDir, { recursive: true });
-  const archiveUrl = `https://github.com/${config.repo}/releases/download/${config.tagPrefix}${version}/${assetName}`;
-  const archivePath = path.join(managedBinDir, assetName);
   const binaryExt = plat === "win32" ? ".exe" : "";
   const binaryFileName = `${config.binaryName}${binaryExt}`;
+  const managedBinDir = toolPaths.managedBinDir;
   const binaryPath = path.join(managedBinDir, binaryFileName);
-  const extractDir = path.join(
-    managedBinDir,
-    `extract_tmp_${config.binaryName}_${process.pid}_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`,
-  );
+  if (existsSync(binaryPath)) return binaryPath;
 
-  await downloadFile(archiveUrl, archivePath);
-  mkdirSync(extractDir, { recursive: true });
+  // 1) 同机其它 home 已装好？直接借，不重下。
+  const adopted = adoptSiblingBinary(tool, toolPaths);
+  if (adopted) return adopted;
 
-  try {
-    if (assetName.endsWith(".tar.gz")) {
-      const result = spawnSyncHidden("tar", ["xzf", archivePath, "-C", extractDir], { stdio: "pipe" });
-      if (result.error || result.status !== 0) {
-        const message = result.error?.message ?? result.stderr?.toString().trim() ?? "unknown error";
-        throw new Error(`Failed to extract ${assetName}: ${message}`);
+  // 2) 整段（解析版本 -> 下载 -> 解压 -> 改名）硬超时。
+  //    任何一步僵住都必须抛错；executeGrep 的第一个 await 永久 pending
+  //    会让 UI 卡在"工具运行中"三点转圈——这是 2026-11-29 两次假死的机理。
+  return await withTimeout(120_000, `${binaryFileName} setup timed out (network or unzip hung)`, async () => {
+    const architecture = arch();
+    const version = await getLatestVersion(config.repo);
+    const assetName = config.getAssetName(version, plat, architecture);
+    if (!assetName) throw new Error(`Unsupported platform: ${plat}/${architecture}`);
+
+    mkdirSync(managedBinDir, { recursive: true });
+    const archiveUrl = `https://github.com/${config.repo}/releases/download/${config.tagPrefix}${version}/${assetName}`;
+    const archivePath = path.join(managedBinDir, assetName);
+    const extractDir = path.join(
+      managedBinDir,
+      `extract_tmp_${config.binaryName}_${process.pid}_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`,
+    );
+
+    try {
+      await downloadFile(archiveUrl, archivePath);
+      mkdirSync(extractDir, { recursive: true });
+
+      if (assetName.endsWith(".tar.gz")) {
+        const result = spawnSyncHidden("tar", ["xzf", archivePath, "-C", extractDir], { stdio: "pipe" });
+        if (result.error || result.status !== 0) {
+          const message = result.error?.message ?? result.stderr?.toString().trim() ?? "unknown error";
+          throw new Error(`Failed to extract ${assetName}: ${message}`);
+        }
+      } else if (assetName.endsWith(".zip")) {
+        await extractZip(archivePath, extractDir);
+      } else {
+        throw new Error(`Unsupported archive format: ${assetName}`);
       }
-    } else if (assetName.endsWith(".zip")) {
-      await extractZip(archivePath, extractDir);
-    } else {
-      throw new Error(`Unsupported archive format: ${assetName}`);
+
+      const extractedDir = path.join(extractDir, assetName.replace(/\.(tar\.gz|zip)$/, ""));
+      const extractedBinary = [
+        path.join(extractedDir, binaryFileName),
+        path.join(extractDir, binaryFileName),
+        findBinaryRecursively(extractDir, binaryFileName),
+      ].find((candidate) => candidate && existsSync(candidate));
+
+      if (!extractedBinary) {
+        throw new Error(`Binary not found in archive: expected ${binaryFileName} under ${extractDir}`);
+      }
+
+      renameSync(extractedBinary, binaryPath);
+      if (plat !== "win32") chmodSync(binaryPath, 0o755);
+      return binaryPath;
+    } finally {
+      // 失败也清：残留的 extract_tmp_* 会让下次重试重复踩同一个坑（现场已积 3 个）。
+      rmSync(archivePath, { force: true });
+      rmSync(extractDir, { recursive: true, force: true });
     }
+  });
+}
 
-    const extractedDir = path.join(extractDir, assetName.replace(/\.(tar\.gz|zip)$/, ""));
-    const extractedBinary = [
-      path.join(extractedDir, binaryFileName),
-      path.join(extractDir, binaryFileName),
-      findBinaryRecursively(extractDir, binaryFileName),
-    ].find((candidate) => candidate && existsSync(candidate));
-
-    if (!extractedBinary) {
-      throw new Error(`Binary not found in archive: expected ${binaryFileName} under ${extractDir}`);
-    }
-
-    renameSync(extractedBinary, binaryPath);
-    if (plat !== "win32") chmodSync(binaryPath, 0o755);
-    return binaryPath;
-  } finally {
-    rmSync(archivePath, { force: true });
-    rmSync(extractDir, { recursive: true, force: true });
-  }
+/** 把 promise 包成硬超时；超时抛带上下文的 Error（而不是永远 pending）。 */
+function withTimeout<T>(ms: number, message: string, work: () => Promise<T>): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const timeout = new Promise<T>((_resolve, reject) => {
+    timer = setTimeout(() => reject(new Error(message)), ms);
+  });
+  return Promise.race([work(), timeout]).finally(() => {
+    if (timer) clearTimeout(timer);
+  });
 }
 
 async function ensureSearchTool(tool, toolPaths) {
