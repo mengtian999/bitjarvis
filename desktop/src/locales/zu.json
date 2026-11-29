@@ -2258,11 +2258,11 @@
     "splash": {
       "butter": [
         "{name} wakula ilanga ukhona ezwe",
-        "Imizwa eyandiswayo esibhula ibonakala",
-        "I-uvu lakhe ukhona yonke wemiba",
+        "Amanye amagama awakashiwanga okwamanje, u-{name} uyakhumbula",
+        "U-{name} ulele",
         "I-isu lokwanda kwamazinga ilanga",
-        "Lezi zinto zigaya ibizo nakho konke",
-        "{name} wakhumbula ibizo lakhe",
+        "U-{name} ugcine umuzwa wakho wokugcina ngokucophelela",
+        "wakhumbula ibizo lakhe",
         "Ibizo lakhe ilangazelela",
         "Yaivuka emalungelo alinganayo",
         "{name} wamukela ibizo izigi eziningi",
@@ -2420,64 +2420,64 @@
     "subagent": {
       "running": "🧭 I-ejenti encane isebenza",
       "done": "🧭 I-ejenti encane iphelile",
-      "failed": " Editor {name} i-ejenti encane ayiphumelelanga"
+      "failed": "🧭 i-ejenti encane ayiphumelelanga"
     },
     "check_pending_tasks": {
-      "running": "🔄 {name} ibheka imisebenzi yangemuva",
-      "done": "🖊 {name} imisebenzi yangemuva iyabonwa",
-      "failed": "🖨 {name} imisebenzi yangemuva ayitholakali"
+      "running": "📋 ibheka imisebenzi yangemuva",
+      "done": "📋 imisebenzi yangemuva iyabonwa",
+      "failed": "📋 imisebenzi yangemuva ayitholakali"
     },
     "notify": {
       "running": "🔔 {name} ithumela isaziso",
       "done": "🖥 {name} isaziso sithunyelwe",
-      "failed": "🖨 {name} isaziso asifikile"
+      "failed": "🔔 isaziso asifikile"
     },
     "create_artifact": {
       "running": "🖼 {name} iyadala ubucwebe",
       "done": "🖼 {name} ubucwebe bufezekile",
-      "failed": "🖨 {name} ubucwebe abuphumelelanga"
+      "failed": "🖼️ ubucwebe abuphumelelanga"
     },
     "dm": {
       "running": "🖊 {name} ithumela umyalezo",
       "done": "🖨 {name} umyalezo uthunyelwe",
-      "failed": "🖨 {name} umyalezo awufiki"
+      "failed": "✉️ umyalezo awufiki"
     },
     "channel": {
       "running": "🖨 {name} ithumela ku-channel",
       "done": "🖨 {name} uthumele ku-channel",
-      "failed": "🖨 {name} umyalezo awufiki ku-channel",
+      "failed": "📢 umyalezo awufiki ku-channel",
       "heading": "# Amashaneli",
       "ambiguousName": "Igama leshaneli \"{name}\" alinamahleboni. Sicela usebenzise ID yeshaneli: {choices}"
     },
     "install_skill": {
       "running": "🖊 {name} ifaka ikhono",
       "done": "🖊 {name} ikhono lifakwe",
-      "failed": "🖨 {name} ikhono alifaki"
+      "failed": "📥 ikhono alifaki"
     },
     "update_settings": {
       "running": "🖨 {name} itshintsha izilungiselelo",
       "done": "🖥 {name} izilungiselelo zitshintshile",
-      "failed": "🖨 {name} izilungiselelo azitshintshile"
+      "failed": "⚙️ izilungiselelo azitshintshile"
     },
     "automation": {
       "running": "🖨 {name} ilungiselela automation",
       "done": "🖨 {name} automation ilungile",
-      "failed": "🖨 {name} automation alilungile"
+      "failed": "🤖 automation alilungile"
     },
     "computer": {
       "running": "🖨 {name} iyasebenza kukhompyutha",
       "done": "🖥 {name} iphelile kukhompyutha",
-      "failed": "🖨 {name} ikhompyutha ayiphenduli"
+      "failed": "🖥️ ikhompyutha ayiphenduli"
     },
     "terminal": {
       "running": "🖨 {name} iyabhala umyalelo",
       "done": "🖨 {name} umyalelo uphelile",
-      "failed": "🖨 {name} umyalelo awuphumelelanga"
+      "failed": "💻 umyalelo awuphumelelanga"
     },
     "current_status": {
-      "running": "🖨 {name} ibheka isimo",
-      "done": "🖨 {name} isimo ibonile",
-      "failed": "🖨 {name} ayikwazanga ukubona isimo"
+      "running": "🕐 ibheka isimo",
+      "done": "🕐 isimo ibonile",
+      "failed": "🕐 ayikwazanga ukubona isimo"
     },
     "pin_memory": {
       "running": "🖨 {name} iqoqa umkhuba",
@@ -2490,29 +2490,29 @@
       "failed": "🖨 {name} umkhuba awususwa"
     },
     "recall_experience": {
-      "running": "🖊 {name} ibheka umkhuba",
-      "done": "🖊 {name} umkhuba utholakala",
-      "failed": "🖨 {name} umkhuba awutholakali"
+      "running": "🧠 ibheka umkhuba",
+      "done": "🧠 umkhuba utholakala",
+      "failed": "🧠 umkhuba awutholakali"
     },
     "record_experience": {
       "running": "🖊 {name} ibhala umkhuba",
       "done": "🖊 {name} umkhuba ubhaliwe",
-      "failed": "🖨 {name} umkhuba abubhaliwa"
+      "failed": "🧠 umkhuba abubhaliwa"
     },
     "session_folders": {
       "running": "🖱 {name} ibheka imvume yemigqamula",
       "done": "🖊 {name} imvume yemigqamula itshintshile",
-      "failed": "🖨 {name} imvume yemigqamula ayitshintshile"
+      "failed": "📁 imvume yemigqamula ayitshintshile"
     },
     "stop_task": {
       "running": "🖨 {name} imisa umsebenzi",
       "done": "🖥 {name} umsebenzi umisiwe",
-      "failed": "🖨 {name} umsebenzi awumisiwa"
+      "failed": "🛑 umsebenzi awumisiwa"
     },
     "todo_write": {
       "running": "🖊 {name} ibhala uhlu lomsebenzi",
-      "done": "🖊 {name} uhlu lomsebenzi ulungile",
-      "failed": "🖨 {name} uhlu lomsebenzi alulungile"
+      "done": "📝 uhlu lomsebenzi ulungile",
+      "failed": "📝 uhlu lomsebenzi alulungile"
     },
     "_fallback": {
       "running": "🖨 {name} isebenza…",
@@ -2536,7 +2536,7 @@
     "workflow": {
       "running": " Workflow {name} iyahlela imifula",
       "done": "🖨 {name} imifula iphelile",
-      "failed": "🖨 {name} imifula ayiphumelelanga",
+      "failed": "🔄 imifula ayiphumelelanga",
       "scriptInvalid": "Iscript yesifundiswa sifuna ukuchazwa: {message}",
       "dispatched": "Imisebenzi \"{summary}\" ifakwe kwicala lendlela yangemuva (task {taskId}). Iziphumo ziza kubuyela emva kokuba sezityenzekile.",
       "syncComplete": "Imisebenzi \"{name}\" iphelile, {count} ama-ejenti athunyelwe.\n\nIziphumo:\n{result}",
@@ -2548,134 +2548,134 @@
       "safetyBlocked": "[Imigomo yokuphepha] Ukugunyazwa kokuphepha wekhono kwehlulekile. Ibulula kwalindelwe.\nIsizathu: {reason}\n\nSicela uxoxe nomsebenzisi ngokuthi leli khono aliphumelelanga ukugunyazwa kukuphepha kanye nesizathu. Umsebenzisi angakwazi ukulibhulalha ukugunyazwa kukuphepha kwizilungiselelo (akufanele)."
     },
     "file": {
-      "running": "🖊 {name} iyasebenza nefayela",
-      "done": "🖊 {name} ifayela iphelile",
-      "failed": "🖨 {name} ifayela ayiphumelelanga"
+      "running": "📄 iyasebenza nefayela",
+      "done": "📄 ifayela iphelile",
+      "failed": "📄 ifayela ayiphumelelanga"
     },
     "session": {
-      "running": "🖨 {name} ibheka isiseshoni enye",
-      "done": "🖨 {name} isiseshoni enye ibhekile",
-      "failed": "🖨 {name} isiseshoni enye ayibonakali"
+      "running": "💬 ibheka isiseshoni enye",
+      "done": "💬 isiseshoni enye ibhekile",
+      "failed": "💬 isiseshoni enye ayibonakali"
     },
     "subagent_reply": {
       "running": "🖨 {name} i-ejenti encane ithumela umsebenzi",
       "done": "🖨 {name} i-ejenti encane ithumele umsebenzi",
-      "failed": "🖨 {name} umsebenzi awufiki ku-ejenti encane"
+      "failed": "🧭 umsebenzi awufiki ku-ejenti encane"
     },
     "subagent_close": {
       "running": "🖨 {name} ivala isiseshoni ye-ejenti encane",
       "done": "🖊 {name} isiseshoni ye-ejenti encane ivaliwe",
-      "failed": "🖨 {name} isiseshoni ye-ejenti encane ayivala"
+      "failed": "🧭 isiseshoni ye-ejenti encane ayivala"
     },
     "loop_control": {
       "running": "🖨 {name} ilungiselela iphayimende",
-      "done": "🖨 {name} iphayimende ilungile",
-      "failed": "🖨 {name} iphayimende ayilungile"
+      "done": "⏱️ iphayimende ilungile",
+      "failed": "⏱️ iphayimende ayilungile"
     },
     "materialize": {
-      "running": "🖨 {name} iyabhala ifayela",
-      "done": "🖊 {name} ifayela ibhaliwe",
-      "failed": "🖨 {name} ifayela ayibhaliwa"
+      "running": "🧲 iyabhala ifayela",
+      "done": "🧲 ifayela ibhaliwe",
+      "failed": "🧲 ifayela ayibhaliwa"
     },
     "channel_read_context": {
-      "running": "🖨 {name} ifunda ichaneli",
-      "done": "🖊 {name} ichaneli ifundiwe",
-      "failed": "🖨 {name} ichaneli ayifundiwe"
+      "running": "💬 ifunda ichaneli",
+      "done": "💬 ichaneli ifundiwe",
+      "failed": "💬 ichaneli ayifundiwe"
     },
     "channel_reply": {
       "running": "🖨 {name} ithumela ku-channel",
       "done": "🖊 {name} ithumele ku-channel",
-      "failed": "🖨 {name} umyalezo awufiki ku-channel"
+      "failed": "💬 umyalezo awufiki ku-channel"
     },
     "channel_pass": {
       "running": "🖨 {name} ihamba",
       "done": "🖊 {name} ithathe isabelo",
-      "failed": "🖨 {name} isabelo asithethwanga"
+      "failed": "⏭️ isabelo asithethwanga"
     },
     "jarvis_card_guide": {
-      "running": "🖌 {name} ibheka izitshuku",
-      "done": "🖨 {name} izitshuku zitholakala",
-      "failed": "🖨 {name} izitshuku azitholakali"
+      "running": "🎴 ibheka izitshuku",
+      "done": "🎴 izitshuku zitholakala",
+      "failed": "🎴 izitshuku azitholakali"
     },
     "show_card": {
       "running": "🖨 {name} ibeka ikhadi",
       "done": "🖨 {name} ikhadi libekile",
-      "failed": "🖨 {name} ikhadi alibekwa"
+      "failed": "🎴 ikhadi alibekwa"
     },
     "media_generate-image": {
       "running": "🖨 {name} izama ukwenza isithombe",
       "done": "🖊 {name} isithombe senziwe",
-      "failed": "🖨 {name} isithombe asenziwa"
+      "failed": "🎨 isithombe asenziwa"
     },
     "media_generate-video": {
       "running": "🖨 {name} izama ukwenza ividiyo",
       "done": "🖊 {name} ividiyo yenziwe",
-      "failed": "🖨 {name} ividiyo asenziwa"
+      "failed": "🎬 ividiyo asenziwa"
     },
     "media_describe-options": {
-      "running": "🖨 {name} ibheka izinketho",
-      "done": "🖊 {name} izinketho zitholakala",
-      "failed": "🖨 {name} izinketho azitholakali"
+      "running": "🎨 ibheka izinketho",
+      "done": "🎨 izinketho zitholakala",
+      "failed": "🎨 izinketho azitholakali"
     },
     "media_get-guide": {
-      "running": "🖨 {name} ibheka ikhono",
-      "done": "🖊 {name} ikhono litholakala",
-      "failed": "🖨 {name} ikhono alitholakali"
+      "running": "🎨 ibheka ikhono",
+      "done": "🎨 ikhono litholakala",
+      "failed": "🎨 ikhono alitholakali"
     },
     "beautify_create-cover": {
       "running": "🖨 {name} ibeka isihloko",
       "done": "🖊 {name} isihloko ibekile",
-      "failed": "🖨 {name} isihloko abibekwa"
+      "failed": "🖼️ isihloko abibekwa"
     },
     "beautify_apply-cover-candidate": {
       "running": "🖨 {name} itshintsha isihloko",
       "done": "🖊 {name} isihloko sitshintshile",
-      "failed": "🖨 {name} isihloko asitshintshile"
+      "failed": "🖼️ isihloko asitshintshile"
     },
     "beautify_get-cover-style-guide": {
-      "running": "🖨 {name} ibheka umthetho wesihloko",
-      "done": "🖊 {name} umthetho wesihloko utholakala",
-      "failed": "🖨 {name} umthetho wesihloko awutholakali"
+      "running": "🖼️ ibheka umthetho wesihloko",
+      "done": "🖼️ umthetho wesihloko utholakala",
+      "failed": "🖼️ umthetho wesihloko awutholakali"
     },
     "beautify_get-html-style-guide": {
-      "running": "🖨 {name} ibheka umthetho we-HTML",
-      "done": "🖊 {name} umthetho we-HTML utholakala",
-      "failed": "🖨 {name} umthetho we-HTML awutholakali"
+      "running": "🖼️ ibheka umthetho we-HTML",
+      "done": "🖼️ umthetho we-HTML utholakala",
+      "failed": "🖼️ umthetho we-HTML awutholakali"
     },
     "beautify_list-capabilities": {
-      "running": "🖨 {name} ibheka izinketho",
-      "done": "🖊 {name} izinketho zitholakala",
-      "failed": "🖨 {name} izinketho azitholakali"
+      "running": "🖼️ ibheka izinketho",
+      "done": "🖼️ izinketho zitholakala",
+      "failed": "🖼️ izinketho azitholakali"
     },
     "office_read-document": {
-      "running": "🖨 {name} ifunda isihloko",
-      "done": "🖊 {name} isihloko sifundile",
-      "failed": "🖨 {name} isihloko asifundwa"
+      "running": "📑 ifunda isihloko",
+      "done": "📑 isihloko sifundile",
+      "failed": "📑 isihloko asifundwa"
     },
     "office_html-to-pdf": {
       "running": "🖨 {name} ithumela ku-PDF",
       "done": "🖊 {name} PDF ithunyelwe",
-      "failed": "🖨 {name} PDF ayithunyelwa"
+      "failed": "📑 PDF ayithunyelwa"
     },
     "office_list-capabilities": {
-      "running": "🖨 {name} ibheka izinketho zenhloko",
-      "done": "🖊 {name} izinketho zenhloko zitholakala",
-      "failed": "🖨 {name} izinketho zenhloko azitholakali"
+      "running": "📑 ibheka izinketho zenhloko",
+      "done": "📑 izinketho zenhloko zitholakala",
+      "failed": "📑 izinketho zenhloko azitholakali"
     },
     "_plugin": {
       "running": "🖨 {name} isebenza ngepulagi",
       "done": "🖊 {name} ipulagi iphelile",
-      "failed": "🖨 {name} ipulagi ayiphumelelanga"
+      "failed": "🧩 ipulagi ayiphumelelanga"
     },
     "session_send": {
-      "running": "🖨 {name} ithumela umyalezo kwenye isiseshoni",
-      "done": "🖊 {name} umyalezo uthunyelwe, silinde ukuqinisekiswa kwakho",
-      "failed": "🖨 {name} umyalezo awuthunywa"
+      "running": "💬 ithumela umyalezo kwenye isiseshoni",
+      "done": "💬 umyalezo uthunyelwe, silinde ukuqinisekiswa kwakho",
+      "failed": "💬 umyalezo awuthunywa"
     },
     "session_create": {
-      "running": "🖨 {name} idala isiseshoni entsha",
-      "done": "🖊 {name} isiseshoni entsha idaliwe, silinde ukuqinisekiswa kwakho",
-      "failed": "🖨 {name} isiseshoni entsha ayidaliwa"
+      "running": "💬 idala isiseshoni entsha",
+      "done": "💬 isiseshoni entsha idaliwe, silinde ukuqinisekiswa kwakho",
+      "failed": "💬 isiseshoni entsha ayidaliwa"
     }
   },
   "file_output": {
