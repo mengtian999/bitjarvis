@@ -288,7 +288,17 @@ export function InterfaceTab() {
   const localeVal = localeMap?.resolveLocaleKey?.(locale) || 'en';
   const localeOptions = (localeMap?.LOCALE_DEFINITIONS || [])
     .map(def => ({ value: def.key, label: def.endonym }));
-  localeOptions.sort((a, b) => (a.value === localeVal ? -1 : b.value === localeVal ? 1 : 0));
+  // 语言下拉默认顺序：当前语言置顶（保持原有体验），其余固定优先 简/繁/日/韩/英/法/德，再按原定义顺序
+  const localePriorityOrder = ['zh', 'zh-TW', 'ja', 'ko', 'en', 'fr', 'de'];
+  const localeRank = (code: string) => {
+    const i = localePriorityOrder.indexOf(code);
+    return i === -1 ? Number.MAX_SAFE_INTEGER : i;
+  };
+  localeOptions.sort((a, b) => {
+    if (a.value === localeVal && b.value !== localeVal) return -1;
+    if (b.value === localeVal && a.value !== localeVal) return 1;
+    return localeRank(a.value) - localeRank(b.value);
+  });
   const languageOptions = localeOptions.length > 0 ? localeOptions : [
     { value: 'zh-CN', label: t('settings.locale.zhCN') },
     { value: 'zh-TW', label: t('settings.locale.zhTW') },
