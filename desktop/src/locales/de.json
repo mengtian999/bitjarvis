@@ -640,7 +640,7 @@
     ],
     "intro": {
       "greeting": "Hallo {userName},",
-      "lead": "Grob gesagt kann ich das hier:",
+      "lead": "Ich bin {agentName}, dein persönlicher Assistent – grob gesagt kann ich das:",
       "fileLabel": "Dateien & Projekte",
       "fileDesc": "Code und Dokumente lesen, schreiben und ändern, Skripte ausführen, bauen, testen, PDFs/Tabellen verarbeiten, HTML in PDF umwandeln.",
       "infoLabel": "Informationen beschaffen",

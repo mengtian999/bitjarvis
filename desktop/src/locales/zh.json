@@ -640,7 +640,7 @@
     ],
     "intro": {
       "greeting": "你好，{userName}。",
-      "lead": "我能做的事挺多的，大概这几类：",
+      "lead": "我是{agentName}，你的专属助手，能做大概这几类：",
       "fileLabel": "文件与项目",
       "fileDesc": "读写、修改代码和文档，跑脚本、构建、测试，处理 PDF / 表格、HTML 转 PDF。",
       "infoLabel": "信息获取",

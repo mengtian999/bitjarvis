@@ -43,7 +43,7 @@ export function OnboardingGuide() {
   if (uiState.privacyNoticeSeen === true) return null;
 
   return (
-    <div style={{ opacity: 0.65, fontSize: '0.78rem', display: 'flex', gap: 8, alignItems: 'center', justifyContent: 'center', maxWidth: 520, margin: '0 auto' }}>
+    <div style={{ opacity: 0.65, fontSize: '0.78rem', display: 'flex', gap: 8, alignItems: 'center', justifyContent: 'flex-start' }}>
       <span>{t('welcome.guide.privacyNotice')}</span>
       <button
         className="ob-btn ob-btn-secondary"

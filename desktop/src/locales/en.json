@@ -640,7 +640,7 @@
     ],
     "intro": {
       "greeting": "Hi {userName},",
-      "lead": "Here's the gist of what I can do:",
+      "lead": "I'm {agentName}, your dedicated assistant — here's roughly what I can do:",
       "fileLabel": "Files & projects",
       "fileDesc": "Read, write and edit code and docs, run scripts, build, test, handle PDFs/spreadsheets, and convert HTML to PDF.",
       "infoLabel": "Information",

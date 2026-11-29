@@ -112,7 +112,7 @@ export function AgentIntroBubble({
 
       <div className={styles.introMessageBody}>
         <p className={styles.introGreeting}>{t('welcome.intro.greeting', { userName: displayUser })}</p>
-        <p className={styles.introLead}>{t('welcome.intro.lead')}</p>
+        <p className={styles.introLead}>{t('welcome.intro.lead', { agentName })}</p>
 
         <ul className={styles.introList}>
           {CATEGORIES.map(c => (
