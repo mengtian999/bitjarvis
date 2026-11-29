@@ -16,6 +16,8 @@ interface ModelInfo {
   provider: string;
   contextWindow?: number | null;
   input?: string[];
+  /** 网关隐藏档投影：不进下拉，但已选值名称解析要用全量列表。 */
+  hidden?: boolean;
 }
 
 interface ModelRef {
@@ -74,13 +76,19 @@ export function ModelWidget({
   }, [open]);
 
   const query = search.toLowerCase();
+  // 隐藏模型（网关隐藏档）：下拉不列出，但已选值的名称解析仍用全量列表，
+  // 否则设置页会显示原始 provider/id 而不是友好名。
+  const selectableModels = useMemo(
+    () => models.filter(m => m.hidden !== true),
+    [models],
+  );
   const visibleModels = useMemo(
-    () => (filterModel ? models.filter(filterModel) : models),
-    [models, filterModel],
+    () => (filterModel ? selectableModels.filter(filterModel) : selectableModels),
+    [selectableModels, filterModel],
   );
   const valueKey = value?.id && value?.provider ? `${value.provider}/${value.id}` : '';
   const selectedModel = valueKey
-    ? visibleModels.find(m => m.id === value?.id && m.provider === value?.provider)
+    ? models.find(m => m.id === value?.id && m.provider === value?.provider)
     : null;
   const displayValue = (selectedModel ? localizedModelName(selectedModel, locale) : '')
     || (value?.id ? (value.provider ? `${value.provider}/${value.id}` : value.id) : '');

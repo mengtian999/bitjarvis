@@ -18,6 +18,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_vodozemac/flutter_vodozemac.dart' as vod;
+import 'package:http/http.dart' as http;
 import 'package:matrix/matrix.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:universal_html/universal_html.dart' as web;
@@ -151,8 +152,32 @@ void main(List<String> args) async {
   kEnableMatrixSdkBenchmarks = AppSettings.benchmarksInLogs.value;
 
   if (!_vodozemacInitialized) {
-    await vod.init(wasmPath: './assets/assets/vodozemac/');
-    _vodozemacInitialized = true;
+    // Stage 1（纯 IM 客户端）不打包 vodozemac WASM。init() 内部用 <script>
+    // 注入加载 JS，404 时 Future 永不完成（不抛异常），await 会永久挂起
+    // 导致白屏；因此 web 端先探测资产，缺失则直接跳过（无 E2E 降级）。
+    var vodozemacAvailable = true;
+    if (kIsWeb) {
+      try {
+        final probe = await http.head(
+          Uri.parse('./assets/assets/vodozemac/vodozemac_bindings_dart.js'),
+        );
+        vodozemacAvailable = probe.statusCode == 200;
+      } catch (_) {
+        vodozemacAvailable = false;
+      }
+    }
+    if (vodozemacAvailable) {
+      try {
+        await vod.init(wasmPath: './assets/assets/vodozemac/');
+        _vodozemacInitialized = true;
+      } catch (e) {
+        Logs().w('vodozemac init failed, running without E2E encryption', e);
+      }
+    } else {
+      Logs().w(
+        'vodozemac assets not bundled, running without E2E encryption',
+      );
+    }
   }
 
   Logs().nativeColors = !PlatformInfos.isIOS;

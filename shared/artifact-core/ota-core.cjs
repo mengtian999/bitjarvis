@@ -45,7 +45,7 @@
  * write bytes to an artifacts directory without a human in the loop.
  *
  * Gate order (both entry points), each short-circuits the rest on failure:
- *   fetch the GitHub channel manifest once (ETag-cached for checkOnce,
+ *   fetch the signed channel manifest (ETag-cached for checkOnce,
  *   ETag-bypassed for downloadAndApplyArtifacts)
  *     -> ed25519 verify + schema validate happens INSIDE the fetch step
  *        above (one atomic call into the protected artifact-core
@@ -119,12 +119,12 @@
  * XML/YAML parser would have), the net security delta between the two
  * orderings is negligible.
  *
- * Public channel lookup deliberately has one source and one bounded
- * attempt: GitHub. A failed round is recorded and returned to the UI so a
- * person can press Retry again; the transport never performs a hidden
- * source switch or an internal retry loop. Detached signature verification,
- * ETag handling, and the trusted archive URLs inside a verified manifest
- * remain unchanged.
+ * Public channel lookup tries AtomGit first and GitHub second (or the reverse
+ * when explicitly requested), one bounded attempt per source. Every candidate
+ * must pass the same detached signature verification. A failed round is
+ * recorded and returned to the UI so a person can press Retry again. ETag
+ * handling and the trusted archive mirrors inside a verified manifest remain
+ * part of the same verified pipeline.
  *
  * Channel assertion (why it lives in checkOnce/downloadAndApplyArtifacts,
  * not deeper): `verifyManifest` is a context-free validator — it has no
@@ -187,7 +187,7 @@ const OTA_STATE_FILENAME = "ota-state.json";
 const ROLLOUT_ID_FILENAME = "rollout-id";
 
 const FIRST_CHECK_DELAY_MS = 30_000;
-const RECHECK_INTERVAL_MS = 4 * 60 * 60 * 1000;
+const RECHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
 
 const MAX_REDIRECTS = 5;
 const MANIFEST_REQUEST_TIMEOUT_MS = 30_000;
@@ -204,22 +204,23 @@ const DOWNLOAD_ATTEMPT_DEADLINE_MS = 60 * 60 * 1000;
 const MAX_MANIFEST_BYTES = 256 * 1024; // generous for a schema-1 manifest + mirrors array
 const MAX_SIG_BYTES = 4 * 1024; // raw ed25519 sig is 64 bytes; PEM-wrapped is still tiny
 // Kept as an exported compatibility alias for consumers that used the old
-// constant name. There is no separate race budget anymore: the one GitHub
-// attempt uses the ordinary bounded manifest timeout.
+// constant name. There is no separate race budget anymore: each source uses
+// the ordinary bounded manifest timeout.
 const ORIGIN_MANIFEST_RACE_TIMEOUT_MS = MANIFEST_REQUEST_TIMEOUT_MS;
 
-// ── channel pointer URLs: clients poll ONLY these static asset
-//    URLs, never the GitHub/Gitee API ───────────────────────────────────────
-// 桌面端只发 GitHub（Windows 商店版由 Store 更新，其余走 Releases）。
-// Gitee 镜像已废弃：那边没有 channels release，留着只会多一次注定失败的请求。
+// ── channel pointer URLs: clients poll signed static assets, never the API ──
+const ATOMGIT_CHANNEL_BASE = "https://atomgit.com/gcw_KxmcQJPr/bitjarvis/releases/download/channels";
 const GITHUB_CHANNEL_BASE = "https://github.com/mengtian999/Bitjarvis/releases/download/channels";
 
 /**
- * Returns the signed channel manifest URL(s). One source: GitHub.
+ * AtomGit 优先、GitHub 回退；显式 preferredSource="github" 只调整顺序，
+ * 不会在首选源失败后把用户困在不可达的源上。
  * @returns {string[]}
  */
-function channelManifestUrls(channel) {
-  return [`${GITHUB_CHANNEL_BASE}/${channel}.json`];
+function channelManifestUrls(channel, preferredSource = "atomgit") {
+  const atomgit = `${ATOMGIT_CHANNEL_BASE}/${channel}.json`;
+  const github = `${GITHUB_CHANNEL_BASE}/${channel}.json`;
+  return preferredSource === "github" ? [github, atomgit] : [atomgit, github];
 }
 
 // ── low-level https transport: manual redirect following, injectable for
@@ -397,7 +398,7 @@ async function downloadToFile(url, destPath, opts = {}) {
   return { statusCode, headers, bytesWritten: total };
 }
 
-// ── channel manifest fetch (one GitHub source, ETag cache, dev bypass) ──
+// ── channel manifest fetch (AtomGit + GitHub, ETag cache, dev bypass) ──
 
 function fetchDevOverrideManifest(devOverride, keyset, log) {
   if (/^https?:\/\//i.test(devOverride)) {
@@ -465,16 +466,13 @@ function tryVerifyManifestCandidate(fetchResult, keyset, log) {
 }
 
 /**
- * Fetches this round's channel manifest. Tries the preferred source
- * first, falls back to the other if it fails. Both sources serve the
- * same signed manifest; the mirror exists so domestic users get a fast
- * path via Gitee without depending on GitHub reachability.
- *
- * ETags are tracked per source key ("origin" for GitHub, "mirror" for
- * Gitee) so conditional GETs hit the right source.
+ * Fetches this round's channel manifest from AtomGit and GitHub in preference
+ * order. Every candidate must pass the same detached-signature and schema
+ * verification; a transport failure or invalid candidate falls through to the
+ * other source. ETags are tracked independently per source.
  * @param {{channel: string, keyset: Array<{keyId:string, publicKey:string}>,
  *   cachedEtags?: {origin?: string|null, mirror?: string|null},
- *   preferredSource?: "github"|"gitee",
+ *   preferredSource?: "atomgit"|"github",
  *   log?: (msg: string) => void, fetchOnce?: Function,
  *   devBypass?: {hasDevOverride: () => boolean, resolveDevManifestOverride: () => string|null}}} opts
  * @returns {Promise<
@@ -483,51 +481,64 @@ function tryVerifyManifestCandidate(fetchResult, keyset, log) {
  *    originUnreachable: boolean, etag: string|null, localDir: string|null,
  *    sourceEtagUpdate: {origin?: string|null, mirror?: string|null}}>}
  */
-async function fetchChannelManifest({ channel, keyset, cachedEtags = {}, log = () => {}, fetchOnce, devBypass = NO_DEV_OVERRIDE }) {
+async function fetchChannelManifest({ channel, keyset, cachedEtags = {}, preferredSource = "atomgit", log = () => {}, fetchOnce, devBypass = NO_DEV_OVERRIDE }) {
   if (devBypass.hasDevOverride()) {
     return fetchDevOverrideManifest(devBypass.resolveDevManifestOverride(), keyset, log);
   }
-  const [originUrl] = channelManifestUrls(channel);
-  const result = await fetchOneChannelSource(originUrl, {
-    cachedEtag: cachedEtags.origin,
-    fetchOnce,
-    log,
-    timeoutMs: MANIFEST_REQUEST_TIMEOUT_MS,
-  });
 
-  if (result.status === "not-modified") {
-    return { notModified: true, sourceEtagUpdate: { origin: cachedEtags.origin ?? null } };
-  }
-  if (result.status === "error") {
-    // 只有一个源，失败就是失败：不再吞进 "all sources failed"、不再重试。
-    throw new Error(`artifact-ota: GitHub channel manifest fetch failed: ${result.error.message}`);
+  let lastError = null;
+  let originUnreachable = false;
+  for (const url of channelManifestUrls(channel, preferredSource)) {
+    const sourceKind = url.includes("github.com") ? "origin" : "mirror";
+    const result = await fetchOneChannelSource(url, {
+      cachedEtag: cachedEtags[sourceKind],
+      fetchOnce,
+      log,
+      timeoutMs: MANIFEST_REQUEST_TIMEOUT_MS,
+    });
+
+    if (result.status === "not-modified") {
+      return {
+        notModified: true,
+        sourceEtagUpdate: { [sourceKind]: cachedEtags[sourceKind] ?? null },
+      };
+    }
+    if (result.status === "error") {
+      lastError = result.error;
+      if (sourceKind === "origin") originUnreachable = true;
+      continue;
+    }
+
+    const verified = tryVerifyManifestCandidate(result, keyset, log);
+    if (!verified) {
+      lastError = new Error(`${sourceKind} channel manifest failed signature or schema verification`);
+      if (sourceKind === "origin") originUnreachable = true;
+      continue;
+    }
+
+    return {
+      manifest: verified,
+      sourceUrl: result.sourceUrl,
+      sourceKind,
+      originUnreachable,
+      etag: result.etag,
+      localDir: null,
+      sourceEtagUpdate: { [sourceKind]: result.etag },
+    };
   }
 
-  const verified = tryVerifyManifestCandidate(result, keyset, log);
-  if (!verified) {
-    throw new Error("artifact-ota: GitHub channel manifest failed signature or schema verification");
-  }
-
-  return {
-    manifest: verified,
-    sourceUrl: result.sourceUrl,
-    sourceKind: "origin",
-    originUnreachable: false,
-    etag: result.etag,
-    localDir: null,
-    sourceEtagUpdate: { origin: result.etag },
-  };
+  throw new Error(`artifact-ota: channel manifest fetch failed from all sources: ${lastError?.message || "unknown error"}`);
 }
 
 /**
- * ETag cache merge. 只剩 GitHub 一个源，所以只有 origin 一个键；历史
- * 状态里残留的 mirror 值直接丢弃。
+ * ETag cache merge：origin=GitHub，mirror=AtomGit，两个源独立保留。
  */
 function mergeSourceEtags(previous, update) {
   const prev = previous && typeof previous === "object" ? previous : {};
   const upd = update && typeof update === "object" ? update : {};
   return {
     origin: Object.prototype.hasOwnProperty.call(upd, "origin") ? upd.origin : (prev.origin ?? null),
+    mirror: Object.prototype.hasOwnProperty.call(upd, "mirror") ? upd.mirror : (prev.mirror ?? null),
   };
 }
 
@@ -891,7 +902,7 @@ function buildAvailableDescriptor({ manifest, serverEntry, rendererEntry, versio
  *
  * @param {{homeDir: string, keyset: Array<{keyId:string, publicKey:string}>,
  *   currentShellVersion: string, platformArch: string, channel?: string,
- *   preferredSource?: "github"|"gitee",
+ *   preferredSource?: "atomgit"|"github",
  *   log?: (msg: string) => void, fetchOnce?: Function,
  *   devBypass?: {hasDevOverride: () => boolean, resolveDevManifestOverride: () => string|null}}} opts
  *   `fetchOnce` is a test-only low-level transport override (see
@@ -1117,7 +1128,7 @@ async function checkOnce(opts) {
  *
  * @param {{homeDir: string, keyset: Array<{keyId:string, publicKey:string}>,
  *   currentShellVersion: string, platformArch: string, channel?: string,
- *   preferredSource?: "github"|"gitee",
+ *   preferredSource?: "atomgit"|"github",
  *   onProgress?: (event: {phase: "downloading"|"verifying"|"activating",
  *     kind: "server"|"renderer", receivedBytes: number, totalBytes: number,
  *     overallReceivedBytes: number, overallTotalBytes: number}) => void,
@@ -1407,7 +1418,7 @@ async function downloadAndApplyArtifacts(opts) {
  *
  * @param {{homeDir: string, keyset: Array<{keyId:string, publicKey:string}>,
  *   channel?: string, serverProtocolVersion: number,
- *   preferredSource?: "github"|"gitee",
+ *   preferredSource?: "atomgit"|"github",
  *   onProgress?: (event: {phase: "downloading"|"verifying"|"activating",
  *     kind: "renderer", receivedBytes: number, totalBytes: number,
  *     overallReceivedBytes: number, overallTotalBytes: number}) => void,

@@ -88,6 +88,7 @@ const SUBAGENT_BLOCKED_TOOLS = new Set([
   "channel",
   "dm",
   "notify",
+  "ask_user",         // 向用户提问：后台任务不能被一次用户回答挂住
   "install_skill",
   "update_settings",
   "session_folders",

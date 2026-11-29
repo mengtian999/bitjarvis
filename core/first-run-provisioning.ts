@@ -125,9 +125,15 @@ async function runProvisioning(engine: any): Promise<ProvisioningStatus> {
     const agent = engine.getAgent?.("jarvis");
     await engine.onProviderChanged?.();
     await engine.setDefaultModel(defaultModelId, providerId, { agentId: "jarvis" });
+    // [T-gateway-utility-tiers] utility/utility_large 指向网关隐藏档（utility_small /
+    // utility_large），不能用 defaultModelId（auto）：那是用户聊天档，高频后台任务
+    // （标题/摘要/记忆编译）烧主档配额正是本方案要解决的问题。与 engine.ts 启动迁移
+    // gateway-default-tool-and-vision-models 的默认值保持一致；provisioning 在迁移
+    // 之后异步跑，若这里仍写 auto 会把迁移结果覆盖回去（2026-11-22 实测踩过）。
+    // 档名与服务端隐藏档约定（hidden-tiers.ts）一致；不可用时调用方自带降级链。
     engine.setSharedModels?.({
-      utility: { id: defaultModelId, provider: providerId },
-      utility_large: { id: defaultModelId, provider: providerId },
+      utility: { id: "utility_small", provider: providerId },
+      utility_large: { id: "utility_large", provider: providerId },
     });
     agent?.updateConfig?.({ api: { provider: providerId } });
     if (typeof engine.markSetupComplete === "function") engine.markSetupComplete();

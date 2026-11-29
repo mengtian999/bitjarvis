@@ -264,6 +264,8 @@ export interface Model {
   nameEn?: string;
   provider: string;
   isCurrent?: boolean;
+  /** 网关隐藏档投影（utility_small/utility_large/vision_aux）：执行链可用，选择型 UI 不展示。 */
+  hidden?: boolean;
   reasoning?: boolean;
   xhigh?: boolean;
   thinkingLevels?: ThinkingLevel[];
@@ -539,6 +541,8 @@ export interface PlatformApi {
   runEditCommand?(command: 'cut' | 'copy' | 'paste' | 'selectAll'): Promise<boolean>;
   openSettings(tab?: string): void;
   openBrowserViewer(target?: string | BrowserViewerOpenTarget): void;
+  /** 用应用内置的独立 BrowserWindow 打开外部网页（赛博鸡蛋菜单）。 */
+  openCyberEgg?(url: string): void;
   selectFolder(): Promise<string | null>;
   selectFiles(options?: { multiple?: boolean }): Promise<string[]>;
   selectSkill(): Promise<string | null>;

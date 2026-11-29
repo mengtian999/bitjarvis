@@ -2371,6 +2371,21 @@ export class JarvisEngine {
   }
 
   /**
+   * 按焦点 agent 的 models.chat 绑定 defaultModel（仅缺失时）。
+   * provider 刷新会把 defaultModel 重绑成 null（syncAndRefresh → _rebindDefaultModel），
+   * 全新 home 没有设置页动作可依赖，启动期必须在每次刷新后补回。
+   */
+  _ensureDefaultModelBound() {
+    if (this._models.defaultModel) return this._models.defaultModel;
+    const chatRef = this.agent?.config?.models?.chat;
+    const ref = (typeof chatRef === "object" && chatRef?.id && chatRef?.provider) ? chatRef : null;
+    if (!ref) return null;
+    const model = findModel(this._models.availableModels, ref.id, ref.provider);
+    if (model) this._models.defaultModel = model;
+    return model;
+  }
+
+  /**
    * 网关模型组后台同步（技术方案 §2.1：模型列表服务端下发，上下架不发版）。
    * 不阻塞启动：网络不可达时保留既有 provider 配置；成功后走 onProviderChanged 全量刷新。
    * 新用户（agent 从未配置 models.chat）把默认模型指向 jarvis-gateway/auto。
@@ -2398,6 +2413,9 @@ export class JarvisEngine {
           ? `；图片档位：${result.imageModels.join(", ")}`
           : ""));
       await this.onProviderChanged();
+      // provider 刷新会把 defaultModel 重绑成 null（syncAndRefresh → _rebindDefaultModel），
+      // 全新 home 没有设置页动作可依赖，这里补回一次。
+      this._ensureDefaultModelBound();
       const chatRef = this.agent?.config?.models?.chat;
       const hasChat = typeof chatRef === "object" && !!chatRef?.id && !!chatRef?.provider && chatRef.provider !== "jarvis";
       if (!hasChat) {
@@ -2510,30 +2528,33 @@ export class JarvisEngine {
       seedGatewayMediaDefaultModels({ prefs: this._prefs, log });
     }, log);
 
-    // 设置大工具模型和小工具模型为办公友好，辅助视觉模型开关打开并选择角色友好
+    // 设置大工具模型和小工具模型为网关隐藏档（utility_small/utility_large），
+    // 辅助视觉模型开关打开并选择网关隐藏档 vision_aux。
+    // 隐藏档不在 /v1/models 下发，客户端按名直调（同 im_translate 模式）；
+    // 服务端管理员可随时换上游模型池，客户端零发版。
     runBestEffortStartupMigrationStep("gateway-default-tool-and-vision-models", () => {
       const nextPrefs = this._prefs._mutableCopy();
       let changed = false;
 
       const curUtil = nextPrefs.utility_model;
       if (!curUtil || (typeof curUtil === "object" && (curUtil.provider === "jarvis" || curUtil.provider === "jarvis-gateway"))) {
-        if (!curUtil || curUtil.provider !== "jarvis-gateway" || curUtil.id !== "office") {
-          nextPrefs.utility_model = { provider: "jarvis-gateway", id: "office" };
+        if (!curUtil || curUtil.provider !== "jarvis-gateway" || curUtil.id !== "utility_small") {
+          nextPrefs.utility_model = { provider: "jarvis-gateway", id: "utility_small" };
           changed = true;
         }
       }
       const curLarge = nextPrefs.utility_large_model;
       if (!curLarge || (typeof curLarge === "object" && (curLarge.provider === "jarvis" || curLarge.provider === "jarvis-gateway"))) {
-        if (!curLarge || curLarge.provider !== "jarvis-gateway" || curLarge.id !== "office") {
-          nextPrefs.utility_large_model = { provider: "jarvis-gateway", id: "office" };
+        if (!curLarge || curLarge.provider !== "jarvis-gateway" || curLarge.id !== "utility_large") {
+          nextPrefs.utility_large_model = { provider: "jarvis-gateway", id: "utility_large" };
           changed = true;
         }
       }
 
       const curVision = nextPrefs.vision_model;
       if (!curVision || (typeof curVision === "object" && (curVision.provider === "jarvis" || curVision.provider === "jarvis-gateway"))) {
-        if (!curVision || curVision.provider !== "jarvis-gateway" || curVision.id !== "role") {
-          nextPrefs.vision_model = { provider: "jarvis-gateway", id: "role" };
+        if (!curVision || curVision.provider !== "jarvis-gateway" || curVision.id !== "vision_aux") {
+          nextPrefs.vision_model = { provider: "jarvis-gateway", id: "vision_aux" };
           changed = true;
         }
       }
@@ -2544,7 +2565,7 @@ export class JarvisEngine {
 
       if (changed) {
         this._prefs.savePreferences(nextPrefs);
-        log(`[gateway-defaults] set utility/large to office, vision to role, vision_auxiliary_enabled to true`);
+        log(`[gateway-defaults] set utility to utility_small, utility_large to utility_large, vision to vision_aux, vision_auxiliary_enabled to true`);
       }
     }, log);
 
@@ -2712,24 +2733,9 @@ export class JarvisEngine {
       moduleLog.warn("⚠ 未找到可用模型，请在设置中配置 API key");
       this._models.defaultModel = null;
     } else {
-      // migrations #5 之后 models.chat 必为 {id, provider} 对象；
-      // 非对象说明 agent 从未配置过或 migration 未识别（added-models.yaml 里
-      // 没对应 provider），保守视为未配置。
-      const chatRef = this.agent.config.models?.chat;
-      const ref = (typeof chatRef === "object" && chatRef?.id && chatRef?.provider) ? chatRef : null;
-      if (!ref) {
-        moduleLog.warn("⚠ 未配置 models.chat（或配置缺 provider），defaultModel 为 null");
-        this._models.defaultModel = null;
-      } else {
-        const model = findModel(availableModels, ref.id, ref.provider);
-        if (!model) {
-          moduleLog.error(`⚠ 配置的模型 "${ref.provider}/${ref.id}" 不在可用列表中，defaultModel 为 null`);
-          this._models.defaultModel = null;
-        } else {
-          this._models.defaultModel = model;
-          log(`✿ 使用模型: ${model.name} (${model.provider})`);
-        }
-      }
+      const model = this._ensureDefaultModelBound();
+      if (model) log(`✿ 使用模型: ${model.name} (${model.provider})`);
+      else moduleLog.warn("⚠ models.chat 未配置或缺 provider，defaultModel 为 null");
     }
 
     // 4b. 网关模型组后台同步（不阻塞启动；网络不可达时保留既有配置，成功后全量刷新）
@@ -2739,6 +2745,10 @@ export class JarvisEngine {
     //    watcher 热重载与清理类收尾移入 runBackgroundInit——A3，
     //    docs/SIZE_AND_STARTUP_OPT.md §5）
     this._syncAllAgentSkills();
+
+    // plugin 加载 / 技能同步可能再触发 provider 刷新，把 defaultModel 重绑成 null；
+    // 离线时 _syncGatewayModels 补不了，init 收尾再稳一次。
+    this._ensureDefaultModelBound();
 
     // 8. 沙盒日志（廉价，保留在 critical 保持日志顺序）
     const sandboxEnabled = this._readPreferences().sandbox !== false;

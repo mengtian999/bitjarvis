@@ -4,6 +4,7 @@ import { sessionScopedValue } from '../../stores/session-slice';
 import { jarvisFetch } from '../../hooks/use-jarvis-fetch';
 import { useI18n } from '../../hooks/use-i18n';
 import { localizedModelName } from '../../utils/localized-model-name';
+import { filterSelectableModels } from '../../utils/ui-helpers';
 import type { Model } from '../../types';
 import type { SessionModel } from '../../stores/chat-types';
 import { SelectWidget, ProviderIcon, ProviderGroupHeader, selectWidgetStyles, type SelectOption } from '@/ui';
@@ -112,7 +113,7 @@ export function ModelSelector({ models, sessionModel, isStreaming = false }: {
         }
         const res = await jarvisFetch('/api/models');
         const data = await res.json();
-        useStore.setState({ models: data.models || [] });
+        useStore.setState({ models: filterSelectableModels(data.models || []) });
       }
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err);

@@ -101,3 +101,12 @@ desktop/dist-renderer/
 desktop/dist-splash/
 
 desktop/preload.bundle.cjs
+
+# local tooling & scratch
+.opencode/
+.tmp-l10n/
+im/.vodozemac/
+desktop/src/locales/*-data-*.cjs
+desktop/src/locales/*-fill.cjs
+desktop/src/locales/check_all.cjs
+im/web/config.json

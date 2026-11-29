@@ -63,6 +63,15 @@ AuthError mapAuthError(
         );
       }
     }
+    // MatrixError 枚举未收录 M_WEAK_PASSWORD，需按原始 errcode 字符串匹配。
+    if (error.errcode == 'M_WEAK_PASSWORD') {
+      return AuthError(
+        kind: AuthErrorKind.weakPassword,
+        target: AuthErrorTarget.passwordField,
+        message: l10n.authErrorWeakPassword,
+        detail: detail,
+      );
+    }
     switch (error.error) {
       case MatrixError.M_FORBIDDEN:
         if (flow == AuthFlow.register) {
@@ -91,13 +100,6 @@ AuthError mapAuthError(
           kind: AuthErrorKind.invalidUsername,
           target: AuthErrorTarget.usernameField,
           message: l10n.authErrorInvalidUsername,
-          detail: detail,
-        );
-      case MatrixError.M_WEAK_PASSWORD:
-        return AuthError(
-          kind: AuthErrorKind.weakPassword,
-          target: AuthErrorTarget.passwordField,
-          message: l10n.authErrorWeakPassword,
           detail: detail,
         );
       case MatrixError.M_LIMIT_EXCEEDED:

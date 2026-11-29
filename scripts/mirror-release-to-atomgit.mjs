@@ -7,10 +7,10 @@ import process from "node:process";
 import { pathToFileURL } from "node:url";
 
 const DEFAULT_GITHUB_REPOSITORY = "mengtian999/Bitjarvis";
-const DEFAULT_ATOMGIT_OWNER = "mengtian999";
-const DEFAULT_ATOMGIT_REPO = "OpenJarvis-Releases";
-const ATOMGIT_API_BASE = "https://api.gitcode.com/api/v5";
-const ATOMGIT_WEB_API_BASE = "https://gitcode.com/api/v2";
+const DEFAULT_ATOMGIT_OWNER = "gcw_KxmcQJPr";
+const DEFAULT_ATOMGIT_REPO = "bitjarvis";
+const ATOMGIT_API_BASE = "https://api.atomgit.com/api/v5";
+const ATOMGIT_WEB_API_BASE = "https://atomgit.com/api/v2";
 // GitCode caps this endpoint at 20 items even when a larger per_page is sent.
 // Use the effective cap so a full first page cannot be mistaken for EOF.
 const ATOMGIT_RELEASE_PAGE_SIZE = 20;
@@ -106,14 +106,13 @@ function atomgitWebHeaders(env, extra = {}) {
 }
 
 function atomgitUrl(pathname, env, params = {}) {
-  const token = env.ATOMGIT_TOKEN || env.GITCODE_TOKEN || "";
   const url = new URL(`${ATOMGIT_API_BASE}${pathname}`);
   for (const [key, value] of Object.entries(params)) {
     if (value !== undefined && value !== null && value !== "") {
       url.searchParams.set(key, String(value));
     }
   }
-  if (token) url.searchParams.set("access_token", token);
+  // 凭据只走请求头，避免 access_token 出现在 URL、错误消息或日志里。
   return url;
 }
 
@@ -264,41 +263,27 @@ async function deleteAtomGitRelease(projectId, tag, { env, fetchImpl }) {
   await expectJson(response, `AtomGit release delete ${tag}`);
 }
 
-function newestRelease(releases) {
-  return [...releases].sort((left, right) => {
+async function makePrereleaseQuotaRoom(options, projectId, githubRelease, releases, dependencies) {
+  const targetExists = releases.some(release => release.tag_name === githubRelease.tag_name);
+  const prereleases = releases.filter(release => release.prerelease || release.release_status === "pre");
+  if (targetExists || !githubRelease.prerelease || prereleases.length < ATOMGIT_PRERELEASE_LIMIT) return releases;
+
+  // 只清理最旧的测试版，稳定版绝不能因为一次 beta 同步而被删掉。
+  const countToDelete = prereleases.length - ATOMGIT_PRERELEASE_LIMIT + 1;
+  const oldestFirst = [...prereleases].sort((left, right) => {
     const leftTime = Date.parse(left.created_at || "");
     const rightTime = Date.parse(right.created_at || "");
     if (Number.isFinite(leftTime) && Number.isFinite(rightTime) && leftTime !== rightTime) {
-      return rightTime - leftTime;
+      return leftTime - rightTime;
     }
-    return String(right.tag_name).localeCompare(String(left.tag_name), "en", { numeric: true });
-  })[0] || null;
-}
-
-async function makePrereleaseQuotaRoom(options, projectId, githubRelease, releases, dependencies) {
-  const targetExists = releases.some(release => release.tag_name === githubRelease.tag_name);
-  const prereleaseCount = releases.filter(release => release.prerelease || release.release_status === "pre").length;
-  if (targetExists || !githubRelease.prerelease || prereleaseCount < ATOMGIT_PRERELEASE_LIMIT) return releases;
-
-  const fallback = newestRelease(releases);
-  const toDelete = releases.filter(release => release.tag_name !== fallback?.tag_name);
-  for (const release of toDelete) {
-    console.log(`Deleting old AtomGit release ${release.tag_name} to make prerelease quota room`);
-    await deleteAtomGitRelease(projectId, release.tag_name, dependencies);
+    return String(left.tag_name).localeCompare(String(right.tag_name), "en", { numeric: true });
+  });
+  const toDelete = new Set(oldestFirst.slice(0, countToDelete).map(release => release.tag_name));
+  for (const tag of toDelete) {
+    console.log(`Deleting old AtomGit prerelease ${tag} to make prerelease quota room`);
+    await deleteAtomGitRelease(projectId, tag, dependencies);
   }
-  return fallback ? [fallback] : [];
-}
-
-async function retainOnlyTargetRelease(options, projectId, targetTag, dependencies) {
-  const releases = await listAtomGitReleases(options, dependencies);
-  if (!releases.some(release => release.tag_name === targetTag)) {
-    throw new Error(`AtomGit release ${targetTag} was not visible after upload; retaining fallback releases`);
-  }
-  for (const release of releases) {
-    if (release.tag_name === targetTag) continue;
-    console.log(`Deleting superseded AtomGit release ${release.tag_name}`);
-    await deleteAtomGitRelease(projectId, release.tag_name, dependencies);
-  }
+  return releases.filter(release => !toDelete.has(release.tag_name));
 }
 
 export function normalizeUploadUrlPayload(payload) {
@@ -377,23 +362,45 @@ function buildExistingAttachAssetMap(release) {
   return existing;
 }
 
-async function readExistingAtomGitAssetSize(options, tag, assetName, { env, fetchImpl }) {
+export async function readExistingAtomGitAssetSize(options, tag, assetName, { env, fetchImpl }) {
+  // AtomGit 下载接口不支持 HEAD；用 1 字节 Range 获取 Content-Range 里的总大小。
   const response = await fetchImpl(atomgitUrl(
     `/repos/${options.atomgitOwner}/${options.atomgitRepo}/releases/${encodeURIComponent(tag)}/attach_files/${encodeURIComponent(assetName)}/download`,
     env,
   ), {
-    method: "HEAD",
-    headers: atomgitHeaders(env),
+    headers: atomgitHeaders(env, { Range: "bytes=0-0" }),
     redirect: "follow",
   });
   if (!response.ok) {
     throw new Error(`AtomGit existing asset size check failed for ${assetName}: ${response.status} ${await response.text()}`);
   }
+  const contentRange = response.headers.get("content-range") || "";
+  const rangeMatch = /^bytes\s+\d+-\d+\/(\d+)$/i.exec(contentRange.trim());
   const contentLength = Number.parseInt(response.headers.get("content-length") || "", 10);
-  if (!Number.isFinite(contentLength) || contentLength < 0) {
-    throw new Error(`AtomGit asset ${assetName} already exists, but its size could not be verified; delete it and rerun the mirror`);
+  const size = rangeMatch
+    ? Number.parseInt(rangeMatch[1], 10)
+    : response.status === 200 && Number.isFinite(contentLength)
+      ? contentLength
+      : Number.NaN;
+  if (response.body) await response.body.cancel().catch(() => {});
+  if (!Number.isFinite(size) || size < 0) {
+    throw new Error(`AtomGit asset ${assetName} did not return a verifiable total size`);
   }
-  return contentLength;
+  return size;
+}
+
+export async function deleteExistingAtomGitAsset(options, tag, asset, { env, fetchImpl }) {
+  if (!asset || asset.id === undefined || asset.id === null) {
+    throw new Error(`AtomGit mutable asset ${asset?.name || "unknown"} has no attachment id; refusing to leave a stale pointer`);
+  }
+  const response = await fetchImpl(atomgitUrl(
+    `/repos/${options.atomgitOwner}/${options.atomgitRepo}/releases/${encodeURIComponent(tag)}/attach_files/${encodeURIComponent(asset.id)}`,
+    env,
+  ), {
+    method: "DELETE",
+    headers: atomgitHeaders(env),
+  });
+  await expectJson(response, `AtomGit mutable asset delete ${tag}/${asset.name}`);
 }
 
 async function shouldSkipExistingAsset(options, githubRelease, asset, { env, fetchImpl, existingAssets }) {
@@ -425,15 +432,24 @@ export async function mirrorRelease(options, githubRelease, { env = process.env,
 
   const dependencies = { env, fetchImpl };
   const githubLatestTag = await getGithubLatestTag(options, dependencies);
-  const atomgitProjectId = await getAtomGitProjectId(options, dependencies);
   const listedReleases = await listAtomGitReleases(options, dependencies);
-  const availableReleases = await makePrereleaseQuotaRoom(
-    options,
-    atomgitProjectId,
-    githubRelease,
-    listedReleases,
-    dependencies,
-  );
+  const targetExists = listedReleases.some(release => release.tag_name === githubRelease.tag_name);
+  const prereleaseCount = listedReleases.filter(release => release.prerelease || release.release_status === "pre").length;
+  const needsPrereleaseQuotaRoom = githubRelease.prerelease
+    && !targetExists
+    && prereleaseCount >= ATOMGIT_PRERELEASE_LIMIT;
+  const atomgitProjectId = needsPrereleaseQuotaRoom
+    ? await getAtomGitProjectId(options, dependencies)
+    : null;
+  const availableReleases = atomgitProjectId === null
+    ? listedReleases
+    : await makePrereleaseQuotaRoom(
+      options,
+      atomgitProjectId,
+      githubRelease,
+      listedReleases,
+      dependencies,
+    );
   const existingRelease = availableReleases.find(release => release.tag_name === githubRelease.tag_name) || null;
   const atomgitRelease = await upsertAtomGitRelease(
     options,
@@ -446,6 +462,16 @@ export async function mirrorRelease(options, githubRelease, { env = process.env,
   const tempDir = await fs.promises.mkdtemp(path.join(os.tmpdir(), `jarvis-atomgit-${githubRelease.tag_name}-`));
   try {
     for (const asset of githubRelease.assets || []) {
+      // channels 指针必须替换旧附件；同名同大小也可能装着新签名，不能跳过。
+      if (githubRelease.tag_name === "channels" && existingAssets.has(asset.name)) {
+        await deleteExistingAtomGitAsset(
+          options,
+          githubRelease.tag_name,
+          existingAssets.get(asset.name),
+          dependencies,
+        );
+        existingAssets.delete(asset.name);
+      }
       if (await shouldSkipExistingAsset(options, githubRelease, asset, { env, fetchImpl, existingAssets })) {
         console.log(`Skipping ${githubRelease.tag_name}/${asset.name} (already mirrored)`);
         continue;
@@ -469,8 +495,6 @@ export async function mirrorRelease(options, githubRelease, { env = process.env,
     await fs.promises.rm(tempDir, { recursive: true, force: true });
   }
 
-  await retainOnlyTargetRelease(options, atomgitProjectId, githubRelease.tag_name, dependencies);
-
   return {
     tag: githubRelease.tag_name,
     dryRun: false,
@@ -492,8 +516,7 @@ export async function run(argv = process.argv.slice(2), { env = process.env, fet
   }
 
   const summaries = [];
-  // Retention keeps one AtomGit Release, so backfills run oldest-to-newest and leave
-  // the newest selected GitHub Release as the final mirror target.
+  // 多版本补传按时间正序执行；版本历史保留，客户端按 semver 选择完整产物。
   for (const release of [...releases].reverse()) {
     console.log(`${args.dryRun ? "Would mirror" : "Mirroring"} ${release.tag_name} (${release.assets?.length || 0} assets)`);
     summaries.push(await mirrorRelease(args, release, { env, fetchImpl }));

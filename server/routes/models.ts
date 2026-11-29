@@ -107,6 +107,9 @@ function serializeModelInfo(model, { current = null, overrides = null, localized
     defaultThinkingLevel: resolveModelDefaultThinkingLevel(model),
     contextWindow: model.contextWindow,
     maxTokens: model.maxTokens,
+    // 网关隐藏档标记：选择型 UI 据此过滤（对话选择器、设置下拉、供应商列表），
+    // 执行链不经这条序列化路径，不受影响。
+    ...(model.hidden === true ? { hidden: true } : {}),
     ...(modelSupportsXhigh(model) ? { xhigh: true } : {}),
     ...(toolUse ? { toolUse } : {}),
   };

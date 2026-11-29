@@ -95,9 +95,10 @@ describe('ensureDefaultModelProvisioning', () => {
     expect(engine.onProviderChanged).toHaveBeenCalledTimes(1);
     expect(engine.setDefaultModel).toHaveBeenCalledWith('auto-plus', PROVIDER, { agentId: 'jarvis' });
     expect(calls.indexOf('onProviderChanged')).toBeLessThan(calls.indexOf('setDefaultModel'));
+    // [T-gateway-utility-tiers] utility 角色指向网关隐藏档，不随 defaultModelId（auto）
     expect(engine.setSharedModels).toHaveBeenCalledWith({
-      utility: { id: 'auto-plus', provider: PROVIDER },
-      utility_large: { id: 'auto-plus', provider: PROVIDER },
+      utility: { id: 'utility_small', provider: PROVIDER },
+      utility_large: { id: 'utility_large', provider: PROVIDER },
     });
     expect(agent.updateConfig).toHaveBeenCalledWith({ api: { provider: PROVIDER } });
     expect(agent.updateConfig).not.toHaveBeenCalledWith(

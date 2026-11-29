@@ -72,6 +72,10 @@ function buildProviderModelMetadataMap(projectionPlans: unknown) {
       if (isRecord(modelEntry)) {
         if (modelEntry.xhigh !== undefined) meta.xhigh = modelEntry.xhigh === true;
         if (modelEntry.defaultThinkingLevel !== undefined) meta.defaultThinkingLevel = modelEntry.defaultThinkingLevel;
+        // 网关隐藏档标记：Pi SDK parseModels 重建条目时丢弃未知字段，hidden
+        // 必须从这里回补，否则 serializeModelInfo 的 hidden===true 判定恒 false，
+        // 选择型 UI 的过滤全部空转（2026-11-24 对话框漏出三档的根因）。
+        if (modelEntry.hidden !== undefined) meta.hidden = modelEntry.hidden === true;
         const thinkingLevels = normalizeThinkingLevelChoices(modelEntry.thinkingLevels);
         if (thinkingLevels) meta.thinkingLevels = thinkingLevels;
         if (modelEntry.thinkingLevelMap !== undefined && isRecord(modelEntry.thinkingLevelMap)) {

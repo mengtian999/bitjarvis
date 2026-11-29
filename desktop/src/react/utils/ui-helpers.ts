@@ -8,6 +8,7 @@ import { useStore } from '../stores';
 import { jarvisFetch } from '../hooks/use-jarvis-fetch';
 import { errorBus } from '../../../../shared/error-bus.ts';
 import { AppError } from '../../../../shared/errors.ts';
+import type { Model } from '../types';
 
 // ── 连接状态 ──
 
@@ -21,6 +22,15 @@ export function showError(message: string): void {
   errorBus.report(new AppError('UNKNOWN', { message }));
 }
 
+/**
+ * 隐藏模型（网关隐藏档投影）：执行链可用，但不出现在任何选择型 UI。
+ * 对话模型选择器、自动化、频道等从 store.models 读列表的地方一律过滤；
+ * 设置页下拉用 ModelWidget 内部过滤（那里还要解析已选值的显示名）。
+ */
+export function filterSelectableModels<T>(models: (T & { hidden?: boolean })[] | undefined | null): T[] {
+  return ((models || []) as (T & { hidden?: boolean })[]).filter((m) => m.hidden !== true);
+}
+
 // ── 模型加载 ──
 
 export async function loadModels(): Promise<void> {
@@ -29,7 +39,7 @@ export async function loadModels(): Promise<void> {
     const data = await res.json();
     const { pendingNewSession } = useStore.getState();
     const activeModel = data.activeModel;
-    let models = data.models || [];
+    let models: Model[] = filterSelectableModels<Model>(data.models || []);
 
     // 非 pending 状态：用 session 实际绑定的 model 重写 isCurrent 标记
     // pending 状态：保持 API 返回的 isCurrent（跟 agent Chat model 走）

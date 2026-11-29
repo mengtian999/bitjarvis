@@ -143,7 +143,11 @@ export function ProviderModelList({ providerId, summary, onRefresh }: {
 
   useEffect(() => { loadDiscoveredModels(); }, [providerId]);
 
-  const rawModels = summary.models || [];
+  const rawModelsAll = summary.models || [];
+  // 网关隐藏档投影条目（hidden:true）不在供应商模型列表展示，也不允许从这里增删；
+  // 执行链直接用引用解析，不依赖这个列表。
+  const rawModels = rawModelsAll.filter((m: ProviderModelEntry) =>
+    !(typeof m === 'object' && m !== null && (m as { hidden?: unknown }).hidden === true));
   const currentModelIds = rawModels.map(modelIdOf);
   // Merge: discovered model IDs + custom_models, deduplicated, with currentModelIds included for display
   const discoveredIds = discoveredModels.map(m => m.id);
@@ -151,6 +155,7 @@ export function ProviderModelList({ providerId, summary, onRefresh }: {
   const query = search.toLowerCase();
   const filtered = query ? allModels.filter(m => m.toLowerCase().includes(query)) : allModels;
 
+  // 写回用全量列表（含隐藏档投影条目）：增删只动可见模型，不丢隐藏档。
   const addModelToProvider = async (mid: string) => {
     if (currentModelIds.includes(mid)) return;
     try {
@@ -159,7 +164,7 @@ export function ProviderModelList({ providerId, summary, onRefresh }: {
       await jarvisFetch('/api/config', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ providers: { [providerId]: { models: [...rawModels, nextEntry] } } }),
+        body: JSON.stringify({ providers: { [providerId]: { models: [...rawModelsAll, nextEntry] } } }),
       });
       invalidateConfigCache();
       await onRefresh();
@@ -171,7 +176,7 @@ export function ProviderModelList({ providerId, summary, onRefresh }: {
 
   const removeModelFromProvider = async (mid: string) => {
     try {
-      const next = rawModels.filter((m: ProviderModelEntry) => modelIdOf(m) !== mid);
+      const next = rawModelsAll.filter((m: ProviderModelEntry) => modelIdOf(m) !== mid);
       await jarvisFetch('/api/config', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -196,7 +201,7 @@ export function ProviderModelList({ providerId, summary, onRefresh }: {
       await jarvisFetch('/api/config', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ providers: { [providerId]: { models: [...rawModels, id] } } }),
+        body: JSON.stringify({ providers: { [providerId]: { models: [...rawModelsAll, id] } } }),
       });
       invalidateConfigCache();
       setCustomInput('');

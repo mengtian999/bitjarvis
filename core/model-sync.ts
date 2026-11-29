@@ -283,6 +283,9 @@ function buildModelEntry(
   };
   if (baseUrl !== providerBaseUrl) entry.baseUrl = baseUrl;
   if (xhigh === true) entry.xhigh = true;
+  // 隐藏档标记（网关隐藏档投影用）：跟随到 models.json，驱动选择型 UI 过滤；
+  // 执行链解析不读这个字段，照常可用。
+  if ((isObj && modelEntry.hidden === true) || known?.hidden === true) entry.hidden = true;
 
   const rawThinkingLevelMap = isObj && modelEntry.thinkingLevelMap !== undefined
     ? modelEntry.thinkingLevelMap

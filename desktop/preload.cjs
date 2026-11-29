@@ -116,6 +116,7 @@ contextBridge.exposeInMainWorld("jarvis", {
   openFolder: (path) => ipcRenderer.invoke("open-folder", path),
   openFile: (path) => ipcRenderer.invoke("open-file", path),
   openExternal: (url) => ipcRenderer.invoke("open-external", url),
+  openCyberEgg: (url) => ipcRenderer.invoke("open-cyber-egg", url),
   showInFinder: (path) => ipcRenderer.invoke("show-in-finder", path),
   trashItem: (path) => ipcRenderer.invoke("trash-item", path),
   readFile: (path) => ipcRenderer.invoke("read-file", path),

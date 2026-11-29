@@ -11,6 +11,7 @@ import type { CronJob, ModelOption } from './automation/automation-types';
 import { jobAgentId } from './automation/automation-utils';
 import type { Agent } from '../types';
 import { sessionScopedValue } from '../stores/session-slice';
+import { filterSelectableModels } from '../utils/ui-helpers';
 
 const EMPTY_FOLDERS: string[] = [];
 
@@ -76,11 +77,12 @@ export function AutomationPanel() {
       ]);
       const cronData = await cronRes.json();
       const modelsData = await modelsRes.json().catch(() => ({ models: [] }));
-      const modelOptions = (modelsData.models || [])
-        .filter((m: { id?: string; provider?: string }) => m.id && m.provider)
-        .map((m: { id: string; provider: string; name?: string; nameEn?: string }) => ({
-          id: m.id,
-          provider: m.provider,
+      const rawModels: Array<{ id?: string; provider?: string; name?: string; nameEn?: string; hidden?: boolean }> = modelsData.models || [];
+      const modelOptions = filterSelectableModels(rawModels)
+        .filter((m) => m.id && m.provider)
+        .map((m) => ({
+          id: m.id as string,
+          provider: m.provider as string,
           name: m.name,
           nameEn: m.nameEn,
         }));

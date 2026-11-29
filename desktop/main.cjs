@@ -212,13 +212,9 @@ function readUpdateChannelPreference() {
 }
 
 /**
- * 更新源偏好（github/gitee）：读 preferences.json 的 update_source 字段，
- * 经 update-source.cjs 决策——手动覆盖 > 时区检测（大陆时区 → gitee，其余 →
- * github）。同一个设置项同时驱动壳自动更新（auto-updater.cjs 的 feed）与列车
- * OTA（checkOnce/downloadAndApplyArtifacts 的 preferredSource），让用户在
- * 设置-关于页选一次，两条更新路径就一致地走同一个源。不缓存：每次调用重新读，
- * 用户切换后对下一次调用立刻生效（同 readUpdateChannelPreference 约定）。
- * @returns {"github" | "gitee"}
+ * 内容列车 OTA 的更新源偏好。壳更新源由 auto-updater.cjs 独立解析
+ * （AtomGit 优先、GitHub 回退），这里返回内容列车的首选源。
+ * @returns {"atomgit"}
  */
 function readUpdateSourcePreference() {
   const prefsPath = path.join(jarvisHome, "user", "preferences.json");
@@ -481,6 +477,8 @@ let registeredQuickChatShortcut = null;
 let settingsWindow = null;
 
 let browserViewerWindow = null;
+
+let cyberEggWindow = null;
 let _browserWebView = null;        // 当前活跃的 WebContentsView
 const _browserViews = new Map();   // sessionPath -> BrowserWorkspace; BrowserWorkspace.tabs: tabId -> WebContentsView
 let _currentBrowserSession = null; // 当前浏览器绑定的 sessionPath
@@ -3465,6 +3463,182 @@ function createBrowserViewerWindow(opts = {}) {
   });
 }
 
+// ── 赛博鸡蛋内置浏览器窗口 ──
+// 点击侧栏"赛博鸡蛋"时在应用内弹出独立 BrowserWindow 加载网页版，
+// 不再交给 shell.openExternal 唤起系统浏览器。
+// 该窗口不挂 preload（外部站点拿不到 platform API），只允许 http/https。
+//
+// 体验要点：
+//   1. 秒开：先显示本地加载页（创建即显示），再加载远程页面，
+//      避免冷启动 DNS/TLS 握手期间窗口迟迟不出现。
+//   2. 新页面：站内的 target=_blank / window.open 一律交给系统浏览器打开；
+//      先开 about:blank 再写内容的写法也兼容（临时空窗允许创建，
+//      其真实导航会转给系统浏览器并关闭空窗）。
+
+/** 仅当 url 是合法的 http/https 地址时返回 URL 对象，否则返回 null（非法协议一律拒绝） */
+function safeParseHttpUrl(url) {
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+/** 内置窗口的 webPreferences：外部站点，不注入 preload，隔离上下文。 */
+function cyberEggWebPreferences() {
+  return {
+    contextIsolation: true,
+    nodeIntegration: false,
+    sandbox: true,
+    spellcheck: false,
+  };
+}
+
+/** 生成本地占位页（data URL）：秒开窗口后、远程页面到达前先给用户可见反馈。 */
+function buildCyberEggNoticePage({ message, detail } = {}) {
+  const bg = getThemeBackgroundColor(undefined) || "#F7F7F8";
+  const rgb = /^#?([0-9a-f]{6})$/i.exec(bg);
+  let dark = false;
+  if (rgb) {
+    const n = parseInt(rgb[1], 16);
+    dark = (0.299 * ((n >> 16) & 255) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) < 140;
+  }
+  const fg = dark ? "rgba(255,255,255,.72)" : "rgba(0,0,0,.55)";
+  const ring = dark ? "rgba(255,255,255,.16)" : "rgba(0,0,0,.09)";
+  const accent = dark ? "#9BA6FF" : "#5B5BD6";
+  const detailText = typeof detail === "string" && detail.trim() ? detail.trim() : "";
+  const html = `<!doctype html><html><head><meta charset="utf-8"><style>
+    html,body{height:100%;margin:0}
+    body{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+      background:${bg};color:${fg};user-select:none}
+    .ring{width:30px;height:30px;border-radius:50%;border:2.5px solid ${ring};border-top-color:${accent};
+      animation:spin .8s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .text{font-size:12.5px;letter-spacing:.02em}
+    .detail{margin-top:-4px;font-size:11.5px;opacity:.7;max-width:70%;text-align:center;word-break:break-word}
+  </style></head><body>
+    <div class="ring"></div><div class="text">${escapeHtmlText(message || "Cyber Egg")}</div>
+    ${detailText ? `<div class="detail">${escapeHtmlText(detailText)}</div>` : ""}
+  </body></html>`;
+  return `data:text/html;charset=utf-8,${encodeURIComponent(html)}`;
+}
+
+/** 占位页用的最小 HTML 转义。 */
+function escapeHtmlText(value) {
+  return String(value).replace(/[&<>"]/g, (c) => (
+    c === "&" ? "&amp;" : c === "<" ? "&lt;" : c === ">" ? "&gt;" : "&quot;"
+  ));
+}
+
+/**
+ * 给内置窗口挂上导航策略，并对它派生出的子窗口递归挂载：
+ *   - http/https 的 window.open / target=_blank → 交给系统浏览器打开（新页面不进内置窗口）
+ *   - about:blank 的 window.open → allow（很多站点先开空白窗再写内容），
+ *     这个空白窗里的任何真实导航都转为系统浏览器打开并关闭窗口
+ *   - 其余协议一律拒绝
+ * 内置窗口自身同窗口内的普通导航仍然放行（站内浏览留在应用内）。
+ */
+function attachCyberEggNavigationPolicy(win, { popup = false } = {}) {
+  if (!win || win.isDestroyed()) return;
+  const wc = win.webContents;
+  wc.setWindowOpenHandler(({ url: targetUrl }) => {
+    if (safeParseHttpUrl(targetUrl)) {
+      shell.openExternal(targetUrl).catch(() => { });
+      return { action: "deny" };
+    }
+    if (!targetUrl || targetUrl === "about:blank") {
+      return {
+        action: "allow",
+        overrideBrowserWindowOptions: {
+          width: 1024,
+          height: 720,
+          autoHideMenuBar: true,
+          backgroundColor: getThemeBackgroundColor(undefined),
+          webPreferences: cyberEggWebPreferences(),
+        },
+      };
+    }
+    return { action: "deny" };
+  });
+  wc.on("will-navigate", (event, targetUrl) => {
+    if (targetUrl === "about:blank") return;
+    if (popup && safeParseHttpUrl(targetUrl)) {
+      // 程序打开的临时空白窗最终要访问真实页面：转交系统浏览器，并收起这个空窗。
+      event.preventDefault();
+      shell.openExternal(targetUrl).catch(() => { });
+      if (!win.isDestroyed()) win.close();
+      return;
+    }
+    if (!safeParseHttpUrl(targetUrl)) event.preventDefault();
+  });
+  // allow 出来的子窗口同样要遵守这套导航策略（否则它内部的 target=_blank 会弹到系统浏览器以外的地方）
+  wc.on("did-create-window", (childWindow) => {
+    attachCyberEggNavigationPolicy(childWindow, { popup: true });
+  });
+}
+
+/**
+ * 打开赛博鸡蛋内置窗口。
+ * @param {string} url http/https 地址
+ * @param {{ reuse?: boolean }} [opts] reuse=false 时强制新建窗口（站点弹窗用）
+ */
+function createCyberEggWindow(url, { reuse = true } = {}) {
+  if (reuse && cyberEggWindow && !cyberEggWindow.isDestroyed()) {
+    // 已打开：复用窗口，直接导航到最新地址并前置
+    cyberEggWindow.loadURL(url).catch(() => { });
+    cyberEggWindow.show();
+    cyberEggWindow.focus();
+    return cyberEggWindow;
+  }
+
+  const win = new BrowserWindow({
+    width: 1180,
+    height: 800,
+    minWidth: 480,
+    minHeight: 360,
+    title: "Cyber Egg",
+    autoHideMenuBar: true,
+    backgroundColor: getThemeBackgroundColor(undefined),
+    hasShadow: true,
+    show: true,
+    acceptFirstMouse: true,
+    webPreferences: cyberEggWebPreferences(),
+  });
+  if (reuse) cyberEggWindow = win;
+  attachRendererLaunchDiagnostics(win, "cyber-egg");
+  win.setMenuBarVisibility(false);
+  attachCyberEggNavigationPolicy(win);
+
+  // 先显示本地占位页（毫秒级），再加载远程页：
+  // 冷启动的 DNS/TLS 握手期间用户能立刻看到窗口，而不是几秒后才出现。
+  win.loadURL(buildCyberEggNoticePage({ message: "Cyber Egg" })).then(() => {
+    if (win.isDestroyed()) return;
+    return win.loadURL(url).catch((err) => {
+      console.warn("[cyber-egg] loadURL failed:", redactMainLogText(err?.message || String(err)));
+    });
+  }).catch(() => {
+    if (!win.isDestroyed()) win.loadURL(url).catch(() => { });
+  });
+
+  win.webContents.on("did-fail-load", (_event, errorCode, errorDescription, validatedURL, isMainFrame) => {
+    // -3 = ERR_ABORTED（被后续导航取消），属于正常流程，不盖错误页。
+    if (!isMainFrame || errorCode === -3 || win.isDestroyed()) return;
+    win.loadURL(buildCyberEggNoticePage({
+      message: "Cyber Egg",
+      detail: `${errorDescription || "load failed"} (${errorCode})`,
+    })).catch(() => { });
+  });
+
+  win.on("closed", () => {
+    if (win === cyberEggWindow) cyberEggWindow = null;
+  });
+
+  win.focus();
+  return win;
+}
+
 // ══════════════════════════════════════════
 //  嵌入式浏览器控制
 //  Server 通过 WebSocket (/internal/browser) 发送 browser-cmd，
@@ -6042,6 +6216,16 @@ wrapIpcBestEffortHandler("open-external", (_event, url) => {
       shell.openExternal(url);
     }
   } catch { }
+});
+
+// 赛博鸡蛋：应用内置浏览器窗口打开（复用已有窗口，仅 http/https）
+wrapIpcBestEffortHandler("open-cyber-egg", (_event, url) => {
+  if (!url || !safeParseHttpUrl(url)) return;
+  try {
+    createCyberEggWindow(url);
+  } catch (err) {
+    console.warn("[cyber-egg] open window failed:", redactMainLogText(err?.message || String(err)));
+  }
 });
 
 // 读取文件内容（仅文本文件，用于 Artifacts 预览）

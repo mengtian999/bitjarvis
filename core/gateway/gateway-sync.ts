@@ -16,9 +16,65 @@
 import { AppError } from "../../shared/errors.ts";
 import { isLocalProviderPlugin } from "../local-provider-plugin-store.ts";
 import { GATEWAY_IMAGE_TIER_ID, GATEWAY_VIDEO_TIER_ID } from "../media-protocols.ts";
+import { GATEWAY_HIDDEN_TIERS } from "./hidden-tiers.ts";
 import type { GatewayClient } from "./gateway-client.ts";
 
 export const GATEWAY_PROVIDER_ID = "jarvis-gateway";
+
+/**
+ * 隐藏档的客户端投影：/v1/models 不下发它们（服务端 hidden:true），
+ * 但桌面端要把 utility/utility_large/vision 角色指到这些档名直调，
+ * 所以同步时把这三条手工拼进 provider 的 models 数组，让
+ * _availableModels 能解析（findModel 不做降级查找，缺了就整体降级到 chat）。
+ * hidden:true 标记驱动全部选择型 UI 过滤（对话模型选择器、供应商模型列表、
+ * 设置下拉），执行链（ExecutionRouter/_resolveModel）不理会标记照常解析。
+ * 元数据与服务端 cfg_v36 保持一致：context 131072、maxOutput 512/2048/2048、
+ * vision_aux supports_image_input=true。改名/换参数在 known-models.json
+ * 与这里同步改；上游模型池在服务端换，客户端零发版。
+ */
+function hiddenTierModelEntries() {
+  return [
+    {
+      id: GATEWAY_HIDDEN_TIERS.utilitySmall,
+      name: "后台轻任务",
+      name_en: "Utility Light",
+      hidden: true,
+      api: "openai-completions",
+      context: 131072,
+      contextWindow: 131072,
+      maxOutput: 512,
+      image: false,
+      input: ["text"],
+      reasoning: false,
+    },
+    {
+      id: GATEWAY_HIDDEN_TIERS.utilityLarge,
+      name: "后台重任务",
+      name_en: "Utility Heavy",
+      hidden: true,
+      api: "openai-completions",
+      context: 131072,
+      contextWindow: 131072,
+      maxOutput: 2048,
+      image: false,
+      input: ["text"],
+      reasoning: false,
+    },
+    {
+      id: GATEWAY_HIDDEN_TIERS.visionAux,
+      name: "辅助视觉",
+      name_en: "Vision Aux",
+      hidden: true,
+      api: "openai-completions",
+      context: 131072,
+      contextWindow: 131072,
+      maxOutput: 2048,
+      image: true,
+      input: ["text", "image"],
+      reasoning: false,
+    },
+  ];
+}
 
 /**
  * 把 jarvis-gateway 注册为代码级 provider plugin（受管 provider）。
@@ -201,6 +257,13 @@ export async function syncGatewayModels(deps: GatewaySyncDeps): Promise<GatewayS
   });
   if (models.length === 0) {
     return { ok: false, error: "网关模型列表为空" };
+  }
+  // 隐藏档投影：不在 /v1/models 里，但客户端角色要按名直调，拼进 models
+  // 让 _availableModels 可解析（findModel 不做降级查找）。去重：服务端未来若
+  // 改为下发同名档位，以网关下发为准。
+  const visibleIds = new Set(models.map((m) => m.id));
+  for (const h of hiddenTierModelEntries()) {
+    if (!visibleIds.has(h.id)) models.push(h);
   }
   // 默认档：服务端 is_default 标记优先，其次 auto，兜底第一个
   const defaultModelId = entries.find((m) => m.is_default)?.id

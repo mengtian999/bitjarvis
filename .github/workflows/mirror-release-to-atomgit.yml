@@ -1,0 +1,35 @@
+name: Mirror release to AtomGit
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: GitHub Release tag to mirror (for example v0.0.5)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Mirror release metadata and assets
+        env:
+          ATOMGIT_TOKEN: ${{ secrets.ATOMGIT_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.tag }}" ]; then
+            node scripts/mirror-release-to-atomgit.mjs --tag "${{ inputs.tag }}"
+          else
+            node scripts/mirror-release-to-atomgit.mjs --tag "${{ github.event.release.tag_name }}"
+          fi

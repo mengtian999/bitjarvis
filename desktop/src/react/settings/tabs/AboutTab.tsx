@@ -463,6 +463,10 @@ export function AboutTab() {
     await jarvis?.autoUpdateInstall?.();
   }, [jarvis]);
 
+  const handleDownloadShell = useCallback(async () => {
+    await jarvis?.autoUpdateDownload?.();
+  }, [jarvis]);
+
   const handleHistoryOpen = useCallback(async () => {
     setHistoryOpen(true);
     setHistoryLoading(true);
@@ -489,16 +493,18 @@ export function AboutTab() {
     await loadSettingsConfig();
   }, []);
 
-  // 切换更新源不再需要：桌面端只走 GitHub（见 update-source.cjs）。
-
-  // 平台更新条件行：仅当壳更新待命时出现，平时不渲染——一个
-  // 一年两次的事件不该常年占一行。两层文案：minShell 真的挡住
-  // 新列车时升级成更明确的警告措辞。这一行是唯一还会触发壳安装
-  // （autoUpdateInstall）的地方——Hero 区的主更新按钮只会走 applyTrainNow。
-  const showPlatformRow = shellUpdate?.status === 'downloaded';
-  const platformRowLabel = minShellBlocked
-    ? t('settings.about.shellStickerTitleBlocking')
-    : t('settings.about.shellStickerTitle');
+  // 壳更新与内容列车使用各自独立的更新源。
+  // 平台更新只在发现版本、下载中或下载完成时出现，平时不占一行。
+  const showPlatformRow = shellUpdate?.status === 'available'
+    || shellUpdate?.status === 'downloading'
+    || shellUpdate?.status === 'downloaded';
+  const platformRowLabel = shellUpdate?.status === 'available'
+    ? t('settings.about.updateAvailable', { version: shellUpdate.version ?? '' })
+    : shellUpdate?.status === 'downloading'
+      ? t('settings.about.updateDownloading', { agentName: settingsConfig?.agent?.name || 'Jarvis' })
+      : minShellBlocked
+        ? t('settings.about.shellStickerTitleBlocking')
+        : t('settings.about.shellStickerTitle');
 
   // 忙碌（checking/downloading/applying）、已经有明确可用更新、或已经在
   // 展示带"重试"按钮的错误态时，这颗通用检查按钮就是多余的——要么已经在
@@ -585,9 +591,17 @@ export function AboutTab() {
             hint={shellUpdate?.version ? `v${shellUpdate.version}` : undefined}
             hintVariant={minShellBlocked ? 'warn' : 'default'}
             control={
-              <button type="button" className={styles['about-check-update-btn']} onClick={handleInstallShell}>
-                {t('settings.about.updateInstall')}
-              </button>
+              shellUpdate.status === 'available' ? (
+                <button type="button" className={styles['about-check-update-btn']} onClick={handleDownloadShell}>
+                  {t('settings.about.updateDownload')}
+                </button>
+              ) : shellUpdate.status === 'downloading' ? (
+                <span>{t('settings.about.updateProgress', { percent: shellUpdate.progress?.percent ?? 0 })}</span>
+              ) : (
+                <button type="button" className={styles['about-check-update-btn']} onClick={handleInstallShell}>
+                  {t('settings.about.updateInstall')}
+                </button>
+              )
             }
           />
         )}

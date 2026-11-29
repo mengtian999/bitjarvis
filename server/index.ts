@@ -1270,14 +1270,19 @@ export async function startServer(root: CompositionRoot = {}): Promise<void> {
       void backgroundInit.catch((err) => log.error(`background init failed: ${err?.message || err}`));
     }
 
-    void import("../core/first-run-provisioning.ts").then(({ ensureDefaultModelProvisioning, migrateSeededLocaleOnce }) => {
-      migrateSeededLocaleOnce(engine);
-      return ensureDefaultModelProvisioning(engine).then((result) => {
-        if (result.status === "ready" || result.status === "pending") {
-          log.log(`default model provisioning: ${result.status}${result.error ? ` (${result.error})` : ""}`);
-        }
-      });
-    }).catch((err) => log.error(`default model provisioning failed: ${err?.message || err}`));
+    // 与 bridge 同理：单文件 ESM bundle 必须等当前模块完成求值后再触发动态
+    // import，否则内联 namespace（如 first-run-provisioning 的 chunk 绑定）
+    // 可能仍处于 TDZ — 否则启动即报 “Cannot access 'LM' before initialization”。
+    setImmediate(() => {
+      void import("../core/first-run-provisioning.ts").then(({ ensureDefaultModelProvisioning, migrateSeededLocaleOnce }) => {
+        migrateSeededLocaleOnce(engine);
+        return ensureDefaultModelProvisioning(engine).then((result) => {
+          if (result.status === "ready" || result.status === "pending") {
+            log.log(`default model provisioning: ${result.status}${result.error ? ` (${result.error})` : ""}`);
+          }
+        });
+      }).catch((err) => log.error(`default model provisioning failed: ${err?.message || err}`));
+    });
 
     // Bridge 平台依赖不属于 HTTP readiness 的前置条件。先让桌面端拿到
     // server-info，再在后台加载外部平台 adapter，避免 Windows 上依赖加载

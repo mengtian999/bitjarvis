@@ -1,25 +1,24 @@
 "use strict";
 
 /**
- * update-source.cjs — 桌面端更新源
+ * update-source.cjs — 内容列车 OTA 更新源（不控制 Electron 壳更新）
  *
- * 事实上的发布渠道决定更新源，不需要客户端去猜：
- *   - Windows 商店版：Microsoft Store 负责更新，不读这里的 feed
- *   - Windows 安装包版 / Linux：只走 GitHub Releases
+ * 壳更新与内容列车都使用 AtomGit 优先、GitHub 回退：
+ *   - Windows 商店版：Microsoft Store 负责壳更新
+ *   - 普通安装包：壳由 auto-updater.cjs 解析，列车由这里返回首选源
  *
- * 所以 Gitee 镜像已经废弃，地区检测与手动覆盖一并移除：一个永远只有
- * 一个取值的"选择器"不算选择器，留着只会让更新链路多一次注定失败的
- * 请求（Gitee 上没有 channels release）。
+ * 不再做地区检测：AtomGit 不可达时核心会回退 GitHub，海外与国内共用
+ * 同一条确定性链路。
  */
 
 const GITHUB_OWNER = "mengtian999";
 const GITHUB_REPO = "Bitjarvis";
 
 /**
- * @returns {"github"}
+ * @returns {"atomgit"}
  */
 function resolveUpdateSource() {
-  return "github";
+  return "atomgit";
 }
 
 module.exports = {

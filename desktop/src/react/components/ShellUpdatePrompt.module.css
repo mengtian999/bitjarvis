@@ -1,0 +1,80 @@
+.readyDialog {
+  position: relative;
+  width: min(400px, calc(100vw - 32px));
+  padding: 28px 28px 24px;
+  overflow: hidden;
+  color: var(--text-body);
+  text-align: center;
+  background: var(--bg-card);
+  border: 1px solid var(--overlay-light, rgba(0, 0, 0, 0.06));
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-2xl);
+}
+
+.closeButton {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  color: var(--text-muted);
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  cursor: default;
+}
+
+.closeButton:hover {
+  color: var(--text);
+  background: var(--overlay-light, rgba(0, 0, 0, 0.05));
+}
+
+.readyIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 2px auto 18px;
+  color: var(--accent);
+  background: var(--accent-soft, rgba(83, 125, 150, 0.1));
+  border-radius: 50%;
+}
+
+.readyTitle {
+  margin: 0;
+  color: var(--text);
+  font-size: var(--fs-title);
+  font-weight: 600;
+  line-height: 1.45;
+  outline: none;
+}
+
+.readyMessage {
+  margin: 10px 0 0;
+  color: var(--text-muted);
+  font-size: var(--fs-ui);
+  line-height: 1.6;
+}
+
+.readyActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.readyAction {
+  width: 100%;
+  min-height: 38px;
+}
+
+@media (max-width: 360px) {
+  .readyDialog {
+    padding: 24px 20px 20px;
+  }
+}

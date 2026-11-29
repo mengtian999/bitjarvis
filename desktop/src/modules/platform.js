@@ -93,6 +93,8 @@
     openFolder: () => {},
     openFile: () => {},
     openExternal: (url) => { try { window.open(url, "_blank"); } catch {} },
+    // Web 降级：没有内置窗口，退回新标签页
+    openCyberEgg: (url) => { try { window.open(url, "_blank"); } catch {} },
     showInFinder: () => {},
     startDrag: () => {},
 

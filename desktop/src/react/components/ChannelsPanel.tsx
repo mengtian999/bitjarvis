@@ -7,6 +7,7 @@ import { fetchConfig } from '../hooks/use-config';
 import { jarvisFetch } from '../hooks/use-jarvis-fetch';
 import { useI18n } from '../hooks/use-i18n';
 import { localizedModelName } from '../utils/localized-model-name';
+import { filterSelectableModels } from '../utils/ui-helpers';
 import { renderMarkdown } from '../utils/markdown';
 import { findOpenToolIndex, toolCallFromStartEvent, toolCallIdFromEvent } from '../utils/tool-call-identity';
 import { MarkdownContent } from './chat/MarkdownContent';
@@ -915,7 +916,7 @@ export function ChannelAgentSettingsPanel() {
     void jarvisFetch('/api/models')
       .then(res => res.ok ? res.json() : null)
       .then(data => {
-        if (data?.models) useStore.setState({ models: data.models });
+        if (data?.models) useStore.setState({ models: filterSelectableModels(data.models) });
       })
       .catch((err: unknown) => console.warn('[channels] load models failed:', err));
   }, [models.length]);

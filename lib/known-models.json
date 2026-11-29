@@ -92,6 +92,57 @@
         "fr",
         "de"
       ]
+    },
+    "utility_small": {
+      "name": "后台轻任务",
+      "hidden": true,
+      "context": 131072,
+      "maxOutput": 512,
+      "image": false,
+      "reasoning": false,
+      "toolUse": {
+        "supportsTools": false,
+        "dialect": "openai",
+        "toolResultFormat": "message"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ]
+    },
+    "utility_large": {
+      "name": "后台重任务",
+      "hidden": true,
+      "context": 131072,
+      "maxOutput": 2048,
+      "image": false,
+      "reasoning": false,
+      "toolUse": {
+        "supportsTools": false,
+        "dialect": "openai",
+        "toolResultFormat": "message"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ]
+    },
+    "vision_aux": {
+      "name": "辅助视觉",
+      "hidden": true,
+      "context": 131072,
+      "maxOutput": 2048,
+      "image": true,
+      "reasoning": false,
+      "toolUse": {
+        "supportsTools": false,
+        "dialect": "openai",
+        "toolResultFormat": "message"
+      },
+      "languages": [
+        "zh",
+        "en"
+      ]
     }
   },
   "opencode-go": {

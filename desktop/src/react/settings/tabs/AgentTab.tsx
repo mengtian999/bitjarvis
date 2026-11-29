@@ -16,6 +16,7 @@ import { SettingsSection } from '../components/SettingsSection';
 import { SettingsRow } from '../components/SettingsRow';
 import { readConfigBoolean } from '../resource-state';
 import { localizedModelName } from '../../utils/localized-model-name';
+import { filterSelectableModels } from '../../utils/ui-helpers';
 import styles from '../Settings.module.css';
 import {
   type ExpCategory, parseExperience,
@@ -83,7 +84,7 @@ export function AgentTab() {
   const [availableModels, setAvailableModels] = useState<Array<{ id: string; name: string; nameEn?: string; provider: string }>>([]);
   useEffect(() => {
     jarvisFetch('/api/models').then(r => r.json()).then(data => {
-      setAvailableModels(data.models || []);
+      setAvailableModels(filterSelectableModels(data.models || []));
     }).catch(() => {});
   }, [settingsConfig]); // settingsConfig 变化时刷新
 

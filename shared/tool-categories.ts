@@ -31,6 +31,7 @@ export const STANDARD_TOOL_NAMES = [
   "web_fetch",
   "todo_write",
   "notify",
+  "ask_user",
   "stage_files",
   "file",
   "materialize",

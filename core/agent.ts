@@ -34,6 +34,7 @@ import { createPinnedMemoryTools } from "../lib/tools/pinned-memory.ts";
 import { createExperienceTools } from "../lib/tools/experience.ts";
 import { createInstallSkillTool } from "../lib/tools/install-skill.ts";
 import { createNotifyTool } from "../lib/tools/notify-tool.ts";
+import { createAskUserTool } from "../lib/tools/ask-user-tool.ts";
 import { createUpdateSettingsTool } from "../lib/tools/update-settings-tool.ts";
 import { createSessionFoldersTool } from "../lib/tools/session-folders-tool.ts";
 import {
@@ -123,6 +124,8 @@ export class Agent {
   declare _memoryTicker: any;
   declare _notifyHandler: any;
   declare _notifyTool: any;
+
+  declare _askUserTool: any;
   declare _onInstallCallback: any;
   declare _pinnedMemoryTools: any;
   declare _repairState: any;
@@ -594,6 +597,11 @@ export class Agent {
     this._notifyTool = createNotifyTool({
       onNotify: (payload, context) => this._notifyHandler?.(payload, context),
     });
+    this._askUserTool = createAskUserTool({
+      getConfirmStore: () => this._cb?.getConfirmStore?.(),
+      emitEvent: (event, sp) => { if (sp) this._cb?.emitEvent?.(event, sp); },
+      getSessionPath: () => this._cb?.getCurrentSessionPath?.(),
+    });
     this._stopTaskTool = createStopTaskTool({
       getTaskRegistry: () => this._cb?.getTaskRegistry?.(),
       getSessionIdForPath: (sessionPath) => this._cb?.getEngine?.()?.getSessionIdForPath?.(sessionPath) || null,
@@ -975,6 +983,7 @@ export class Agent {
       ...computerUseTools,
       ...installSkillTools,
       this._notifyTool,
+      this._askUserTool,
       this._stopTaskTool,
       this._updateSettingsTool,
       this._sessionFoldersTool,

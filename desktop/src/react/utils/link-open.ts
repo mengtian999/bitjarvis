@@ -192,6 +192,26 @@ export function openExternalLink(href: string, context: LinkOpenContext = {}): b
   return true;
 }
 
+/**
+ * 赛博鸡蛋菜单专用：优先走应用内置浏览器窗口（platform.openCyberEgg），
+ * 不再唤起系统浏览器。老版本主进程没有该 API 时退回 openExternal。
+ */
+export function openCyberEggLink(href: string): boolean {
+  const target = resolveLinkTarget(href);
+  if (target.kind === 'anchor') return false;
+  if (target.kind === 'file') {
+    window.platform?.openFile?.(target.filePath);
+    return true;
+  }
+  const url = target.kind === 'web' ? target.url : target.href;
+  if (typeof window.platform?.openCyberEgg === 'function') {
+    window.platform.openCyberEgg(url);
+  } else {
+    window.platform?.openExternal?.(url);
+  }
+  return true;
+}
+
 export function copyValueForLink(href: string, context: LinkOpenContext = {}): string {
   const target = resolveLinkTarget(href, context);
   if (target.kind === 'file') return target.filePath;

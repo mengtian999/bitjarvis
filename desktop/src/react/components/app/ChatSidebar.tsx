@@ -1,6 +1,6 @@
 import type { ActivePanel } from '../../types';
 import { useStore } from '../../stores';
-import { openExternalLink } from '../../utils/link-open';
+import { openCyberEggLink } from '../../utils/link-open';
 import { cyberEggWebUrl } from '../../../../../shared/cyber-egg-contract';
 import { ChannelListSidebar } from '../channels/ChannelList';
 import { RegionalErrorBoundary } from '../RegionalErrorBoundary';
@@ -101,11 +101,11 @@ export function ChatSidebarContent({
             </svg>
             <span>{t('skills.panel.title')}</span>
           </button>
-          {/* 赛博鸡蛋只在网页版维护：点菜单直接用系统浏览器打开，
+          {/* 赛博鸡蛋只在网页版维护：点菜单用应用内置浏览器窗口打开，
               不再切到应用内页面（内置页面会占住 currentTab，回来点会话没反应）。 */}
           <button
             className="sidebar-activity-bar"
-            onClick={() => openExternalLink(cyberEggWebUrl(useStore.getState().locale))}
+            onClick={() => openCyberEggLink(cyberEggWebUrl(useStore.getState().locale))}
             title={t('sidebar.cyberEggHint')}
             aria-label={t('sidebar.cyberEggHint')}
           >

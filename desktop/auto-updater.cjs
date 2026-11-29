@@ -1,7 +1,7 @@
 /**
  * auto-updater.cjs — electron-updater 集成
  *
- * 行为：启动时静默检查 → 静默下载 → renderer 展示状态 → 页内触发安装。
+ * 行为：启动时静默检查 → Wi-Fi 下后台下载或 renderer 提醒 → 用户确认安装。
  * Windows 安装时由 NSIS installer 负责关闭旧进程和覆盖安装；这里不等待 server
  * graceful shutdown，避免“重启更新”点击后长时间无反馈。
  * 频道：Stable（allowPrerelease=false）/ Preview（allowPrerelease=true）。
@@ -11,8 +11,14 @@ const { autoUpdater } = require("electron-updater");
 const path = require("path");
 const fs = require("fs");
 const crypto = require("crypto");
+const {
+  createAtomGitFeedConfig,
+  resolveAtomGitReleaseTag,
+  selectAtomGitRelease,
+} = require("./src/shared/update-feed.cjs");
+const { isWifiConnection } = require("./src/shared/wifi-network.cjs");
 
-const CHECK_INTERVAL = 4 * 60 * 60 * 1000; // 4 小时
+const CHECK_INTERVAL = 24 * 60 * 60 * 1000; // 24 小时
 const DIGEST_ASSET_NAME = "release-digest.v1.json";
 const UPDATE_CHANNEL_FILE_NAME = "update-channel.json";
 const UPDATE_CHANNEL_VERSION = 1;
@@ -30,6 +36,7 @@ let _checkTimer = null;
 let _ipcHandlersRegistered = false;
 let _updaterConfigured = false;
 let _installPromise = null;
+let _downloadPromise = null;
 let _digestRequestId = 0;
 
 function trimTrailingSlash(value) {
@@ -168,6 +175,10 @@ function resolveUpdateFeedConfig(env = process.env) {
     };
   }
 
+  if (source === "github") {
+    return { ...createGithubFeedConfig(digestBaseUrl), channelError: null };
+  }
+
   const { record, error: channelError } = readUpdateChannelRecord();
   if (channelError) logUpdate(`update channel override ignored: ${channelError}`);
   if (!channelError
@@ -178,9 +189,9 @@ function resolveUpdateFeedConfig(env = process.env) {
     return createInviteChannelFeedConfig(record.feedUrl, digestBaseUrl);
   }
 
-  // 桌面端更新源固定 GitHub（见 update-source.cjs）。Gitee 镜像已废弃：
-  // 那边没有 channels release，多一次注定失败的请求只会拖慢更新检查。
-  return { ...createGithubFeedConfig(digestBaseUrl), channelError: channelError || null };
+  // 普通安装包默认走 AtomGit；不可达或产物尚未同步时回退 GitHub。
+  // 邀请通道与显式环境变量是运维指令，不做静默回退。
+  return { ...createAtomGitFeedConfig("latest", digestBaseUrl), channelError: channelError || null };
 }
 
 function feedSourceLabel(config) {
@@ -201,10 +212,24 @@ function applyUpdateFeedConfig(config) {
 }
 
 async function checkForUpdatesOnce(source = "manual") {
-  const config = resolveUpdateFeedConfig();
+  const initialConfig = resolveUpdateFeedConfig();
+  let config = initialConfig;
   applyUpdateFeedConfig(config);
   try {
-    return await autoUpdater.checkForUpdates();
+    try {
+      if (config.source.provider === "atomgit") {
+        const tag = await resolveAtomGitReleaseTag({ allowPrerelease: autoUpdater.allowPrerelease });
+        config = createAtomGitFeedConfig(tag, initialConfig.digestBaseUrl);
+        applyUpdateFeedConfig(config);
+      }
+      return await autoUpdater.checkForUpdates();
+    } catch (primaryError) {
+      if (!config.allowGithubFallback) throw primaryError;
+      logUpdate(`AtomGit update check failed; trying GitHub fallback: ${primaryError?.message || String(primaryError)}`);
+      const fallback = createGithubFeedConfig();
+      applyUpdateFeedConfig(fallback);
+      return await autoUpdater.checkForUpdates();
+    }
   } finally {
     logUpdate(`update check finished: source=${source}, activeFeed=${feedSourceLabel(_updateFeedConfig)}`);
   }
@@ -469,6 +494,39 @@ async function hasSufficientDiskSpace(checkPath, minMB) {
   }
 }
 
+/**
+ * 启动下载后立即返回，不让 IPC 在整个安装包下载期间保持 pending。
+ * 下载生命周期由 _downloadPromise 去重，进度仍通过既有事件广播。
+ */
+async function startDownload(source = "manual") {
+  if (["downloading", "downloaded", "installing"].includes(_updateState.status)) return true;
+  if (_updateState.status !== "available") return false;
+  if (_downloadPromise) return true;
+
+  const ok = await hasSufficientDiskSpace(app.getPath("userData"), 500);
+  if (!ok) {
+    logUpdate(`download blocked: insufficient disk space, version=${_updateState.version || "unknown"}`);
+    setState({ status: "error", error: "disk_space_insufficient" });
+    return false;
+  }
+  if (_downloadPromise || _updateState.status !== "available") return Boolean(_downloadPromise);
+
+  logUpdate(`download requested: source=${source}, version=${_updateState.version || "unknown"}`);
+  setState({ status: "downloading", progress: null, error: null });
+  _downloadPromise = Promise.resolve()
+    .then(() => autoUpdater.downloadUpdate())
+    .then(() => true)
+    .catch((err) => {
+      logUpdate(`download failed: ${err?.message || String(err)}`);
+      setState({ status: "error", error: err?.message || String(err), progress: null });
+      return false;
+    })
+    .finally(() => {
+      _downloadPromise = null;
+    });
+  return true;
+}
+
 // ── macOS DMG 挂载检测 ──
 
 function isRunningFromDmg() {
@@ -597,19 +655,13 @@ function setupAutoUpdater() {
     });
     if (info.version) requestReleaseDigest(info.version);
 
-    // 磁盘空间检查
-    const ok = await hasSufficientDiskSpace(app.getPath("userData"), 500);
-    if (!ok) {
-      logUpdate(`download blocked: insufficient disk space, version=${info.version || "unknown"}`);
-      setState({ status: "error", error: "disk_space_insufficient", version: info.version });
-      return;
+    // 自动检查开启时，只在能明确确认 Wi-Fi 的情况下后台下载。
+    // 检测失败/非 Wi-Fi 保留 available 弹窗，用户仍可明确点击手动下载。
+    if (!isAutoCheckEnabled()) return;
+    const wifi = await isWifiConnection();
+    if (wifi && _updateState.status === "available") {
+      await startDownload("wifi");
     }
-
-    // 空间足够，开始静默下载
-    autoUpdater.downloadUpdate().catch((err) => {
-      logUpdate(`download failed: ${err?.message || String(err)}`);
-      setState({ status: "error", error: err?.message || String(err) });
-    });
   });
 
   autoUpdater.on("download-progress", (progress) => {
@@ -787,7 +839,7 @@ function registerIpcHandlers() {
   if (_ipcHandlersRegistered) return;
   _ipcHandlersRegistered = true;
   ipcMain.handle("auto-update-check", async () => {
-    if (_updateState.status === "installing") return getState();
+    if (["downloading", "installing"].includes(_updateState.status)) return getState();
     resetState();
     try {
       await checkForUpdatesOnce("manual");
@@ -800,8 +852,7 @@ function registerIpcHandlers() {
     }
   });
 
-  // 保留 channel 向后兼容，改为空操作（下载由 update-available 自动触发）
-  ipcMain.handle("auto-update-download", async () => true);
+  ipcMain.handle("auto-update-download", async () => startDownload("manual"));
 
   ipcMain.handle("auto-update-install", async () => {
     return installDownloadedUpdate("manual");
@@ -909,6 +960,7 @@ module.exports = {
   getState,
   installDownloadedUpdate,
   resolveUpdateFeedConfig,
+  selectAtomGitRelease,
   buildReleaseDigestUrl,
   normalizeReleaseDigest,
 };

@@ -62,7 +62,7 @@ function resolveDefaultFetchOnce(opts) {
 /**
  * Schedules the recurring background CHECK-ONLY loop (deliberately fixed
  * cadence: first check ~30s after the main window is shown, then every
- * 6h). Never downloads or writes an archive — see `checkOnce`'s doc
+ * 24h). Never downloads or writes an archive — see `checkOnce`'s doc
  * comment in `shared/artifact-core/ota-core.cjs`. Timers are unref'd so
  * they never keep the process alive. Never throws synchronously and the
  * scheduled work never rejects upward.
@@ -87,7 +87,17 @@ function scheduleBackgroundOtaChecks(opts) {
   } = opts || {};
 
   const runOnce = () => {
-    otaCore.checkOnce({ homeDir, keyset, currentShellVersion, platformArch, channel, log, devBypass, fetchOnce: resolveDefaultFetchOnce(opts) })
+    otaCore.checkOnce({
+      homeDir,
+      keyset,
+      currentShellVersion,
+      platformArch,
+      channel,
+      preferredSource: opts?.preferredSource,
+      log,
+      devBypass,
+      fetchOnce: resolveDefaultFetchOnce(opts),
+    })
       .then((result) => {
         log(`[ota] cycle: ${result.outcome}${result.error ? ` (${result.error})` : ""}`);
         if ((result.outcome === "available" || result.outcome === "minshell-blocked") && typeof onAvailable === "function") {

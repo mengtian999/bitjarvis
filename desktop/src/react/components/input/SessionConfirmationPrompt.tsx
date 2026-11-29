@@ -140,12 +140,15 @@ function buildTooltipText(
 }
 
 export function SessionConfirmationPrompt({ block, exiting = false }: SessionConfirmationPromptProps) {
-  const [submission, setSubmission] = useState<{ confirmId: string; action: ConfirmationAction } | null>(null);
+  const [submission, setSubmission] = useState<{ confirmId: string; action: ConfirmationAction; value?: unknown } | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [menuStyle, setMenuStyle] = useState<CSSProperties>({});
   const [switchingMode, setSwitchingMode] = useState(false);
   const [mcpTarget, setMcpTarget] = useState<McpApprovalTarget | null>(null);
   const [missingKeys, setMissingKeys] = useState<ReadonlySet<string>>(() => new Set());
+  // ask_user：单选行选择 + 自定义回答草稿
+  const [askUserSelection, setAskUserSelection] = useState<string | null>(null);
+  const [askUserCustomText, setAskUserCustomText] = useState('');
   const menuAnchorRef = useRef<HTMLDivElement>(null);
   const menuPanelRef = useRef<HTMLDivElement>(null);
   const currentSessionId = useStore((s: any) => s.currentSessionId) as string | null;
@@ -160,6 +163,33 @@ export function SessionConfirmationPrompt({ block, exiting = false }: SessionCon
 
   const pending = block.status === 'pending' && !exiting;
   const submitting = submission?.confirmId === block.confirmId ? submission.action : null;
+  // ask_user：agent 发起的提问。选项来自工具参数（v3 起为 {label, description}，
+  // 兼容旧的纯字符串），点击单选行选中，底部可自定义回答或提交。
+  const askUserOptions = useMemo(() => {
+    if (block.kind !== 'ask_user') return [] as Array<{ label: string; description: string | null }>;
+    const raw = block.payload?.options;
+    if (!Array.isArray(raw)) return [] as Array<{ label: string; description: string | null }>;
+    const options: Array<{ label: string; description: string | null }> = [];
+    for (const item of raw) {
+      const label = typeof item === 'string'
+        ? item.trim()
+        : (item && typeof item === 'object' && typeof (item as { label?: unknown }).label === 'string'
+          ? String((item as { label: string }).label).trim()
+          : '');
+      if (!label) continue;
+      const description = item && typeof item === 'object' && typeof (item as { description?: unknown }).description === 'string'
+        ? String((item as { description: string }).description).trim()
+        : '';
+      options.push({ label, description: description || null });
+    }
+    return options.slice(0, 6);
+  }, [block]);
+  const isAskUser = block.kind === 'ask_user';
+  const askUserQuestion = isAskUser
+    ? (typeof block.payload?.question === 'string' && block.payload.question.trim()
+      ? block.payload.question.trim()
+      : (block.body || ''))
+    : '';
   const confirmLabel = block.actions?.confirmLabel || window.t?.('common.approve') || '同意';
   const rejectLabel = block.actions?.rejectLabel || window.t?.('common.reject') || '拒绝';
   const title = displayTitle(block);
@@ -277,7 +307,7 @@ export function SessionConfirmationPrompt({ block, exiting = false }: SessionCon
     setMenuOpen(false);
   }, [block.confirmId]);
 
-  const submit = useCallback(async (action: ConfirmationAction) => {
+  const submit = useCallback(async (action: ConfirmationAction, optionValue?: string) => {
     if (!pending || submitting) return;
     if (action === 'confirmed' && elicitation) {
       // A required field left blank is the user's omission, not the server's
@@ -289,11 +319,14 @@ export function SessionConfirmationPrompt({ block, exiting = false }: SessionCon
       }
     }
     setMenuOpen(false);
-    setSubmission({ confirmId: block.confirmId, action });
+    setSubmission({ confirmId: block.confirmId, action, value: optionValue ?? null });
     // Only an approval carries answers; a rejection stays a bare decision.
-    const value = elicitation && action === 'confirmed'
-      ? collectElicitationValue(elicitation, fieldValues)
-      : null;
+    // ask_user 的选项点击直接把所选选项作为 value 回传。
+    let value: unknown = null;
+    if (action === 'confirmed') {
+      if (optionValue != null) value = optionValue;
+      else if (elicitation) value = collectElicitationValue(elicitation, fieldValues);
+    }
     try {
       await jarvisFetch(`/api/confirm/${block.confirmId}`, {
         method: 'POST',
@@ -417,6 +450,136 @@ export function SessionConfirmationPrompt({ block, exiting = false }: SessionCon
       document.body,
     )
     : null;
+
+  // ask_user 专用卡片（v3）：标题 + 选项（标题/说明）+ 自定义回答 + 提交，
+  // 不走通用审批卡的布局与菜单。
+  if (isAskUser) {
+    const answeredValue = typeof submission?.value === 'string' ? submission.value : null;
+    const answered = block.status === 'confirmed';
+    const unanswered = block.status === 'timeout' || block.status === 'aborted';
+    return (
+      <div
+        className={`${styles['session-confirmation-prompt']} ${styles['ask-user-prompt']} ${exiting ? styles['session-confirmation-prompt-exiting'] : ''}`}
+        data-confirm-id={block.confirmId}
+        data-status={block.status}
+        data-kind="ask_user"
+      >
+        <div className={styles['ask-user-head']}>
+          <span className={styles['ask-user-head-icon']} aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.2-3 4" />
+              <line x1="12" y1="17.3" x2="12" y2="17.4" />
+            </svg>
+          </span>
+          <span className={styles['ask-user-head-title']}>
+            {textWithFallback('askUser.head', '提问')}
+          </span>
+          {pending && (
+            <button
+              type="button"
+              className={styles['ask-user-reject']}
+              onClick={() => submit('rejected')}
+              disabled={busy}
+            >
+              {rejectLabel}
+            </button>
+          )}
+        </div>
+        {pending ? (
+          <>
+            {askUserQuestion && <div className={styles['ask-user-question']}>{askUserQuestion}</div>}
+            <div
+              className={styles['ask-user-radio-list']}
+              role="radiogroup"
+              aria-label={askUserQuestion || undefined}
+            >
+              {askUserOptions.map((option) => (
+                <button
+                  key={option.label}
+                  type="button"
+                  role="radio"
+                  aria-checked={askUserSelection === option.label}
+                  className={styles['ask-user-radio']}
+                  data-testid="ask-user-option"
+                  onClick={() => {
+                    setAskUserSelection(option.label);
+                    setAskUserCustomText('');
+                  }}
+                  disabled={busy}
+                >
+                  <span className={styles['ask-user-radio-dot']} aria-hidden="true" />
+                  <span className={styles['ask-user-radio-body']}>
+                    <span className={styles['ask-user-radio-title']}>{option.label}</span>
+                    {option.description && (
+                      <span className={styles['ask-user-radio-desc']}>{option.description}</span>
+                    )}
+                  </span>
+                </button>
+              ))}
+            </div>
+            <div className={styles['ask-user-custom']}>
+              <label
+                className={styles['ask-user-custom-label']}
+                htmlFor={`ask-user-custom-${block.confirmId}`}
+              >
+                {textWithFallback('askUser.customLabel', '没有合适的选项？')}
+              </label>
+              <textarea
+                id={`ask-user-custom-${block.confirmId}`}
+                className={styles['ask-user-custom-input']}
+                rows={1}
+                value={askUserCustomText}
+                placeholder={textWithFallback('askUser.customPlaceholder', '输入您的答案…')}
+                onChange={(event) => {
+                  const next = event.target.value;
+                  setAskUserCustomText(next);
+                  // 自定义回答与选项互斥：开始输入时清掉单选状态。
+                  if (next.trim()) setAskUserSelection(null);
+                  const el = event.currentTarget;
+                  el.style.height = 'auto';
+                  el.style.height = `${Math.min(el.scrollHeight, 120)}px`;
+                }}
+                disabled={busy}
+              />
+            </div>
+            <div className={styles['ask-user-foot']}>
+              <button
+                type="button"
+                className={styles['ask-user-submit']}
+                disabled={busy || (!askUserCustomText.trim() && !askUserSelection)}
+                onClick={() => submit('confirmed', askUserCustomText.trim() || askUserSelection || '')}
+              >
+                {textWithFallback('askUser.submit', '提交')}
+              </button>
+            </div>
+          </>
+        ) : (
+          <div className={styles['ask-user-resolved']}>
+            {answered ? (
+              <>
+                <span className={styles['ask-user-resolved-mark']}>✓</span>
+                <span>
+                  {textWithFallback('askUser.selectedPrefix', '已选择：')}
+                  {answeredValue && <b>{answeredValue}</b>}
+                </span>
+              </>
+            ) : unanswered ? (
+              <>
+                <span className={styles['ask-user-resolved-mark-muted']}>–</span>
+                <span>{textWithFallback('askUser.noAnswerLabel', '未回答')}</span>
+              </>
+            ) : (
+              <>
+                <span className={styles['ask-user-resolved-mark-reject']}>✕</span>
+                <span>{textWithFallback('askUser.rejectedLabel', '已拒绝回答')}</span>
+              </>
+            )}
+          </div>
+        )}
+      </div>
+    );
+  }
 
   return (
     <div

@@ -72,6 +72,8 @@
  *   JARVIS_SIGN_KEY       required for a real (non-dry-run) publish — PKCS8 PEM
  *                        private key path, same key the seed build uses
  *   GITHUB_REPOSITORY   "owner/repo"; set automatically inside GitHub Actions
+ *   ATOMGIT_TOKEN       optional but required to mirror train + channels to AtomGit
+ *   ATOMGIT_REPOSITORY  defaults to gcw_KxmcQJPr/bitjarvis
  */
 
 import { execFileSync } from "node:child_process";
@@ -83,6 +85,7 @@ import { createRequire } from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 import { buildSeedManifest } from "./build-server-artifact.mjs";
+import { run as mirrorAtomGitRelease } from "./mirror-release-to-atomgit.mjs";
 
 const require = createRequire(import.meta.url);
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -92,9 +95,9 @@ const manifestModule = require("../shared/artifact-core/manifest.cjs");
 const activation = require("../shared/artifact-core/activation.cjs");
 const { loadPinnedKeyset } = require("../shared/artifact-core/keyset.cjs");
 
-// Matches desktop/src/shared/artifact-ota.cjs's GITHUB_CHANNEL_BASE owner/repo
-// and scripts/mirror-release-to-atomgit.mjs's DEFAULT_GITHUB_REPOSITORY.
+// GitHub 主仓库与 AtomGit 镜像仓库；客户端双源地址都由这两个值派生。
 const DEFAULT_REPO = "mengtian999/Bitjarvis";
+const DEFAULT_ATOMGIT_REPO = "gcw_KxmcQJPr/bitjarvis";
 
 const TRAIN_RELEASE_NOTES =
   "Hot-update train release. Holds one train's signed archives and manifest "
@@ -201,15 +204,6 @@ export function computeNextTrain(existingChannelManifest) {
   return train + 1;
 }
 
-/**
- * AtomGit does not mirror the `train-<channel>-<N>` release tag yet — only the
- * `channels` pointer tag has scheduled mirroring wired up (see the note in
- * desktop/src/shared/artifact-ota.cjs above ATOMGIT_CHANNEL_BASE). GitHub
- * is therefore the only mirror for now; add the AtomGit base here once a
- * `--tag train-<channel>-<N>` mirror job exists.
- * @param {{channel: "stable"|"beta", train: number}} opts
- * @returns {string}
- */
 export function computeTrainReleaseTag({ channel, train }) {
   if (channel !== "stable" && channel !== "beta") {
     throw new Error(`computeTrainReleaseTag: channel must be "stable" or "beta", got ${JSON.stringify(channel)}`);
@@ -221,15 +215,50 @@ export function computeTrainReleaseTag({ channel, train }) {
 }
 
 /**
- * @param {{repo: string, channel: "stable"|"beta", train: number}} opts
+ * @param {{repo: string, channel: "stable"|"beta", train: number, atomgitRepo?: string}} opts
  * @returns {string[]}
  */
-export function computeMirrors({ repo, channel, train }) {
+export function computeMirrors({ repo, channel, train, atomgitRepo = DEFAULT_ATOMGIT_REPO }) {
   if (!repo || !repo.includes("/")) {
     throw new Error(`computeMirrors: repo must be "owner/repo", got ${JSON.stringify(repo)}`);
   }
+  if (!atomgitRepo || !atomgitRepo.includes("/")) {
+    throw new Error(`computeMirrors: atomgitRepo must be "owner/repo", got ${JSON.stringify(atomgitRepo)}`);
+  }
   const trainTag = computeTrainReleaseTag({ channel, train });
-  return [`https://github.com/${repo}/releases/download/${trainTag}`];
+  return [
+    `https://atomgit.com/${atomgitRepo}/releases/download/${trainTag}`,
+    `https://github.com/${repo}/releases/download/${trainTag}`,
+  ];
+}
+
+// ── AtomGit mirror publication ───────────────────────────────────────────
+
+/**
+ * 先镜像物理列车，再镜像 channels 指针，保证 AtomGit 清单出现时产物已完整。
+ * 缺少令牌时保留 GitHub 发布结果并明确提示；之后重跑可补偿同步。
+ */
+export async function syncAtomGitTrainReleases({
+  trainTag,
+  env,
+  log,
+  dryRun = false,
+  mirror = mirrorAtomGitRelease,
+}) {
+  if (dryRun) return;
+  if (!(env.ATOMGIT_TOKEN || env.GITCODE_TOKEN)) {
+    log("[publish-train] ATOMGIT_TOKEN is not set; GitHub publish completed, AtomGit mirror is still pending");
+    return;
+  }
+  const atomgitParts = String(env.ATOMGIT_REPOSITORY || DEFAULT_ATOMGIT_REPO).split("/");
+  if (atomgitParts.length !== 2 || !atomgitParts[0] || !atomgitParts[1]) {
+    throw new Error("publish-train: ATOMGIT_REPOSITORY must be owner/repo");
+  }
+  const [atomgitOwner, atomgitRepo] = atomgitParts;
+  for (const tag of [trainTag, "channels"]) {
+    log(`[publish-train] mirroring ${tag} to AtomGit`);
+    await mirror(["--tag", tag, "--atomgit-owner", atomgitOwner, "--atomgit-repo", atomgitRepo], { env });
+  }
 }
 
 // ── manifest assembly (reuses buildSeedManifest, never a parallel builder) ─
@@ -659,7 +688,12 @@ export async function publishChannel({
 
   const train = computeNextTrain(existingChannelManifest);
   const trainTag = computeTrainReleaseTag({ channel, train });
-  const mirrors = computeMirrors({ repo, channel, train });
+  const mirrors = computeMirrors({
+    repo,
+    channel,
+    train,
+    atomgitRepo: env.ATOMGIT_REPOSITORY || DEFAULT_ATOMGIT_REPO,
+  });
   const rolloutSalt = deps.randomSalt();
   const candidateManifest = assembleTrainManifest({
     version,
@@ -680,6 +714,12 @@ export async function publishChannel({
         `[publish-train] channel=${channel} already points at identical source artifacts `
           + `(train ${existingChannelManifest.train}); no publish needed`,
       );
+      await syncAtomGitTrainReleases({
+        trainTag: computeTrainReleaseTag({ channel, train: existingChannelManifest.train }),
+        env,
+        log,
+        dryRun,
+      });
       return {
         action: "already-published",
         channel,
@@ -755,6 +795,7 @@ export async function publishChannel({
     deps.uploadAssets("channels", pointerFiles);
   }
   log(`[publish-train] channel=${channel} pointer now at train ${train}`);
+  await syncAtomGitTrainReleases({ trainTag, env, log, dryRun });
 
   return { action: resumed ? "resumed" : "created", channel, train, trainTag };
 }

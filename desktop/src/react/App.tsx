@@ -34,6 +34,7 @@ import { AppTitlebar } from './components/app/AppTitlebar';
 import { ChatSidebar } from './components/app/ChatSidebar';
 import { AppPages } from './components/app/AppPages';
 import { SlowBootHintBanner } from './components/SlowBootHintBanner';
+import { ShellUpdatePrompt } from './components/ShellUpdatePrompt';
 
 declare function t(key: string, vars?: Record<string, string | number>): string;
 
@@ -163,6 +164,9 @@ function App() {
       <SelectionQuoteActionSurface />
 
       <SlowBootHintBanner />
+
+      {/* 启动/每日检查发现壳更新时主动提醒；下载由用户确认，完成后再次提醒安装。 */}
+      <ShellUpdatePrompt />
 
       {/* Toast notifications */}
       <ToastContainer />
