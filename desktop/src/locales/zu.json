@@ -1799,11 +1799,11 @@
       "howTo": "Setup Guide",
       "tutorialTitle": "Platform Setup Guide",
       "tutorialTgSteps": [
-        "Search for <code>@BotFather</code> in Telegram and open the chat",
-        "Send <code>/newbot</code> and follow the prompts to set a name and username",
-        "BotFather will reply with a Bot Token (like <code>123456:ABC-DEF...</code>)",
-        "Paste the Token into the input field above and turn on the switch",
-        "Find your Bot in Telegram and send a message to test it"
+        "Sesha <code>@BotFather</code> ku-Telegram bese uvula ingxoxo",
+        "Thumela <code>/newbot</code> bese ulandela imiyalelo ukusetha igama negama lomsebenzisi",
+        "I-BotFather izophendula nge-Bot Token (njenge <code>123456:ABC-DEF...</code>)",
+        "Namathisela i-Token kunkambu yokufaka engenhla bese uvula iswishi",
+        "Thola i-Bot yakho ku-Telegram bese uthumela umlayezo ukuyihlola"
       ],
       "ownerSelect": "Luphi olubheka ngakho",
       "ownerWarning": "Isexwayiso: i-akhawunti ekhethiweyo izokwazi ukufika kukhompyutha yakho, inkumbulo, nemininingwane yobumfihlo. Qinisekisa i-akhawunti iyakho.",
@@ -1814,21 +1814,21 @@
       "ownerConfirmCancel": "Khansela",
       "ownerConfirmSave": "Qinisekisa",
       "tutorialFsSteps": [
-        "Sesha <code>@BotFather</code> kwi-Telegram bese uvula ikhulumekani",
-        "Thumela <code>/newbot</code> bese ulandelela iziqondiso ukubeka igama negama lomsebenzisi",
-        "I-BotFather izophendula nge-Bot Token (isb. <code>123456:ABC-DEF...</code>)",
-        "Faka i-Token ekufakweni kwezinhlelo bese uyivula iswishi",
-        "Sesha i-Bot yakho kwi-Telegram bese uyithumela umyalezo ukuyihlola",
-        "Go to \"Events & Callbacks\" → \"Event Configuration\", change to \"Receive events via long connection\"",
-        "Click \"Add Event\", add <code>im.message.receive_v1</code> (receive messages)",
-        "Important: Go to \"Version Management\", create and publish a version first (long connection config requires a published app)",
-        "Paste the App ID and App Secret into the input fields above and turn on the switch"
+        "Iya ku-<code>open.feishu.cn</code>, ngena bese uvula i-Developer Console",
+        "Chofoza \"Create Enterprise Custom App\", gcwalisa igama le-app nencazelo",
+        "Ekhasini le-\"Credentials & Basic Info\", kopisha <code>App ID</code> ne-<code>App Secret</code>",
+        "Thola i-\"Add App Capabilities\" kumenyu yesobunxele, engeza ikhono le-\"Bot\" bese ulinika igama",
+        "Iya ku-\"Permissions\", sesha futhi unike amandla <code>im:message</code> (thumela futhi wamukele imilayezo)",
+        "Iya ku-\"Events & Callbacks\" → \"Event Configuration\", shintsha ube ngu-\"Receive events via long connection\"",
+        "Chofoza \"Add Event\", engeza <code>im.message.receive_v1</code> (thola imilayezo)",
+        "Okubalulekile: Iya ku-\"Version Management\", dala futhi ushicilele inguqulo kuqala (ukulungiselelwa kwe-long connection kudinga uhlelo olushicilelwe)",
+        "Namathisela i-App ID ne-App Secret kunkambu zokufaka ezingenhla bese uvula iswishi"
       ],
       "tutorialDtSteps": [
         "Hamba ku <code>open.dingtalk.com</code> bese uvula i-console yenjini",
-        "Kopisha Corp ID kusuka ezimweni zenhlangano",
-        "Dala i-app yangasese yenhlangano, bese ukopisha Client ID/AppKey ne-Client Secret/AppSecret kusuka ezimweni ze-app",
-        "Faka ikhono lebhoti ye-app bese ukopisha i-Robot Code kusuka ezimweni zebhoti",
+        "Kopisha <code>Corp ID</code> kusuka ezimweni zenhlangano",
+        "Dala i-app yangasese yenhlangano, bese ukopisha <code>Client ID/AppKey</code> ne-<code>Client Secret/AppSecret</code> kusuka ezimweni ze-app",
+        "Faka ikhono lebhoti ye-app bese ukopisha <code>Robot Code</code> kusuka ezimweni zebhoti",
         "Qinisekisa i-app inezimvume zebhoti ezidingekayo futhi ithangiswe endaweni yenhlangano efanele",
         "Usetshenziswa lwe-API Base URL njengo <code>https://api.dingtalk.com/v1.0</code> ngaphandle kokuzama gateway ehambisanayo",
         "Faka Corp ID, Client ID, Client Secret, Robot Code, ne-API Base URL emadlelweni apezulu. Ukuhlola ukhiye noxhumano lwe-Stream kufanele kuphumelele ngaphambi kokuphendula"
@@ -2213,7 +2213,7 @@
       "I-Markdown files yabo buningi lokho sibhala ukusebenza",
       "Ukuzijabulisa nomsebenzisi, zama ezokulalela!",
       "Izithombe zokwakha nokubuyekeza kuyilandelwe",
-      "Each assistant can have its own workspace; with Patrol on, they'll act on their own there"
+      "Umsizi ngamunye angaba nesikhala sakhe sokusebenza; uma i-Patrol ivuliwe, bazosebenza ngokwabo lapho"
     ]
   },
   "drop": {
