@@ -42,7 +42,7 @@
     "enable": "Yethula",
     "disable": "Vala",
     "newAutomation": "Automation entsha",
-    "promptPlaceholder": "Bhala okufuna {name} akwenze",
+    "promptPlaceholder": "Bhala okufuna {agent} akwenze",
     "promptRequired": "Bhala umsebenzi we-ejenti ngaphambi kokuvula le automation.",
     "createFailed": "Ukudala automation kwehlulekile",
     "agentRequired": "Khetha i-ejenti kuqala",
@@ -429,7 +429,7 @@
       "deleteForever": "Cishe ungaphakade",
       "deleteConfirm": "Cishe ungaphakade le rekodi? Ayibuyiselwa.",
       "deleteFailed": "Ukucisha kwehlulekile",
-      "daysAgo": "Igcinwe izinsuku {n} ezedlule"
+      "daysAgo": "Igcinwe izinsuku {days} ezedlule"
     },
     "rcTakingOver": "{platform} isebenza",
     "subagentRunStateUnrecoverable": "Isimo sokusebenza kwesiseshoni encane yasedlule asibuyiselwa",
@@ -3291,13 +3291,13 @@
     "missingBaseUrl": "I-Base URL inyamalala",
     "llmInvalidJson": "I-LLM ibuyisile i-JSON engafundwa ({status})",
     "llmEmptyResponse": "Imodeli ibuyile impendulo engenalutho",
-    "xlsxParseFailed": "Ifayela alikwazi ukuchazwa: {msg}",
-    "docxParseFailed": "Ifayela alikwazi ukuchazwa: {msg}",
+    "xlsxParseFailed": "Ifayela le-{ext} alikwazi ukuchazwa: {msg}",
+    "docxParseFailed": "Ifayela le-{ext} alikwazi ukuchazwa: {msg}",
     "compatDirCreated": "Amadirekthori {count} ayakhekile adaliwe",
     "compatConfigEmpty": "Ifayela lingenalutho",
     "compatConfigInvalid": "Lokhu akuyona i-YAML",
     "compatConfigCorrupted": "Usanidi wonakele ({msg}), wadalwa kabusha kuthemplete",
-    "compatConfigBackedUp": "Usanidi wonakele ({msg}), ukugcina kwahlukaniswa ku {backup",
+    "compatConfigBackedUp": "Usanidi wonakele ({msg}), ukugcina kwahlukaniswa ku {backup}",
     "compatFactsCorrupted": "Idatabase yezinto inakele yagcina; idatabase engenalutho idalwa kabusha",
     "defaultChannelName": "Iqembu",
     "defaultChannelDesc": "Ishaneli yokusebenzisana ngemisebenzi yansuku zonke.",
@@ -3386,7 +3386,7 @@
       "serverMultipleCrash": "I-Bit Jarvis v{version} iseva yaphuka ngesikhathi ({reason}). Sicela uqalisa kabusha i-app.",
       "serverStartTimeout": "Isikhathi sokuqalisa seva siphele",
       "serverKilledBySignal": "Iseva yabulawa ngesignals ({signal})",
-      "serverExitedWithCode": "Iseva iphume nge-ikodi {code",
+      "serverExitedWithCode": "Iseva iphume nge-ikodi {code}",
       "serverFilesNotReady": "Amafayela amasha avuseleliwe asafika kudiski ({missing} anyamalala). Amezeki {waited} imizuzu yonke ngehlulekile. Sicela uqalisa kabusha i-Bit Jarvis okwamanje.",
       "serverModuleMissing": "Ukuqalisa iseva kwehlulekile: i-Module {module} ayitholakali. Lokhu kungavela emuva kokubuyekezha okuzenzakalela lapho amafayela amasha asalayishwa kudiski. Icebo: linda imizuzu 1-2 bese uqalisa kabusha i-Bit Jarvis. Uma le ndaba iqhubeka, nyaka ku-GitHub.",
       "installFailedTitle": "I-Bit Jarvis Buyekeza",
@@ -3396,7 +3396,7 @@
       "repairArtifactsConfirm": "Lungisa bese uqalisa kabusha",
       "repairArtifactsCancel": "Khansela",
       "trainUpdateApplyFailedBody": "Umthamo we-buyekho Jarvis v{version} kwehlulekile: {error} Sicela uqalisa kabusha i-app.",
-      "repairArtifactsUnavailable": "Ukulungisa izinto akukwazi okwamanje: {reason"
+      "repairArtifactsUnavailable": "Ukulungisa izinto akukwazi okwamanje: {reason}"
     },
     "notification": {
       "ready": "Izaziso zivuliwe",
@@ -3866,7 +3866,7 @@
     "expired": "Idraft yephelile; cela umsizi uyakhe futhi",
     "inFlight": "Kuyasebenza",
     "halfCreated": "Isiseshoni yidaliwe ({id}) kodwa umyalezo wokuqala kwehlulekile; zama futhi noma vula isiseshoni bese uthumela ngesandla",
-    "createdSession": "Isiseshoni yidaliwe {id",
+    "createdSession": "Isiseshoni yidaliwe {id}",
     "sendFailed": "Kuyehlulekile okwamanje {error}",
     "rejectFailed": "Ukuyekisa kwehlulekile {error}",
     "messageField": "Umyalezo"

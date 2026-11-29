@@ -235,7 +235,7 @@
     "hourly": "Штогадзіну",
     "dailyAt": "Штодня ў {hour}:{min}",
     "weeklyAt": "{days} ў {hour}:{min}",
-    "monthlyAt": "Штомесяц {dayга} числа ў {hour}:{min}",
+    "monthlyAt": "Штомесяц {day} числа ў {hour}:{min}",
     "dayNames": [
       "Нд",
       "Пн",

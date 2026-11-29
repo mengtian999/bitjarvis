@@ -98,7 +98,7 @@
       "stats": "{count} आइटम · {size}",
       "cleanup30": "30 दिन से अधिक साफ़ करें",
       "cleanup90": "90 दिन से अधिक सााफ़ करें",
-      "cleanupConfirm": "स्थाायी रूप से {count संग्रह हटाएं ({size} कुल)? इसे पूर्वत नहीं किया जा सकता।",
+      "cleanupConfirm": "स्थायी रूप से {count} संग्रह हटाएं ({size} कुल)? इसे पूर्ववत नहीं किया जा सकता।",
       "cleanupDone": "{count} संग्रह सााफ़ किए गए",
       "cleanupNoMatch": "को ई संग्रह माापदंड से मेल नहीं खााता",
       "restore": "पुनर्स्थाापिापत करें",
@@ -110,7 +110,7 @@
       "deleteFailed": "हटाना विफल",
       "daysAgo": "{days} दिन पहले संग्रहीत"
     },
-    "rcTakingOver": "{platform सक्रि्रिय",
+    "rcTakingOver": "{platform} सक्रिय",
     "subagentRunStateUnrecoverable": "ऐतिाहासििक उप-सत्र रन स्थिित पुनर्प्रााप्त नहीं हो सकती",
     "subagentLinkUnrecoverable": "ऐतिहासििक उप-सत्र लिंक पुनर्प्रााप्त नहीं हो सकता"
   },
@@ -157,7 +157,7 @@
     "screenshotInProgress": "स्क्रीनशॉट लेे रहा है",
     "screenshotProgressPage": "स्क्रीनशॉट लेे रहा है, पेज {current}/{total}",
     "screenshotSaved": "स्क्रीनशॉट आपकी कायिा निर्देशिा में \"JARVIS-Works\" के अधीन सहेजा गया",
-    "screenshotSavedMultiple": "कायिा निर्देशिका में \"JARVIS-Works\" के अधीन {count स्क्रीनशॉ ट खंड सहेजे गए",
+    "screenshotSavedMultiple": "कार्य निर्देशिका में \"JARVIS-Works\" के अधीन {count} स्क्रीनशॉट खंड सहेजे गए",
     "screenshotFailed": "स्क्रीनशॉट सहेजना विफल",
     "selectedCount": "{count} चुने गए",
     "allDone": "सब पूराा",
@@ -221,7 +221,7 @@
   "time": {
     "justNow": "अभी",
     "minutesAgo": "{n} मिन पट पहले",
-    "hoursAgo": "{n घंटे पहले",
+    "hoursAgo": "{n} घंटे पहले",
     "daysAgo": "{n} दिन पहले",
     "dateFormat": "{m}/{d}",
     "today": "आज",
@@ -708,7 +708,7 @@
       "userNameHint": "वे आपको कैसे संबोि्धत करते हैं",
       "userProfile": "उपयोगकर्ताा प्रोफ़ाइल",
       "userProfileHint": "सहायक को आपको जानने में मदद करें: रुचियां, आदतें, प्राथमिकताएं। सिस्टम प्रॉम्प्ट में डाला जाता है",
-      "nameLabel": ""
+      "nameLabel": "नाम"
     },
     "crop": {
       "title": "अवतार समायोजिेित करें",
@@ -722,12 +722,12 @@
       "title": "पंजीकृत प्रोवाइडर",
       "addTitle": "प्रोवाइडर जोड़ें",
       "name": "प्रोवाइडर",
-      "customName": "",
+      "customName": "नाम",
       "customUrl": "बेस URL",
       "apiFormat": "API प्रोटोकॉल",
       "url": "बेस URL",
       "apiKey": "API की",
-      "addBtn": "",
+      "addBtn": "जोड़ें",
       "empty": "अभी को ई प्रोवाइडर पंजीकृत नहीं",
       "fetchModels": " लााएं",
       "delete": " हटाएं",
@@ -737,7 +737,7 @@
       "nameRequired": "प्रोवाइडर नाम आवश्यक है",
       "urlRequired": "बेस URL आवश्यक है",
       "apiRequired": "API प्रोटोकॉल आवश्यक है",
-      "added": "{name जोड़ा गया",
+      "added": "{name} जोड़ा गया",
       "deleted": "{name} हटाया गया",
       "noModels": "अभी को ई मॉडल नहीं",
       "resetModels": "मॉडल रीसेेट करें",
@@ -752,8 +752,8 @@
       "selectHint": " देेखने के लिए प्रोवाइडर चुनें",
       "addCustom": "कस्टम प्रोवाइडर जोड़ें",
       "noKey": "कॉन्फ़िगर नहीं",
-      "remove": "",
-      "deleteConfirm": "प्रोवाइडर {name हटाएं? संबंधिित मॉडल हट जाएंगे।",
+      "remove": "हटाएं",
+      "deleteConfirm": "प्रोवाइडर {name} हटाएं? संबंधिित मॉडल हट जाएंगे।",
       "managedGatewayUrl": "जार्विस बुद्धििमाााान राउटिंग (एन्क्रिप्टेड)",
       "managedGatewayKey": "●●●●●●●● (सिस्टम क्लाउड प्रबंधिेित)"
     },
@@ -984,7 +984,7 @@
       "switched": "{name} पर स्वििच हुआ",
       "switchFailed": "स्विच विफल",
       "deleteBtn": "एजेंट हटाएं",
-      "deleteTitle1": "{name हटाएं?",
+      "deleteTitle1": "{name} हटाएं?",
       "deleteDesc1": "यह सभी कॉन्फ़ाइग, स्मृत्य और बातचीत स्थायी रूप से हटाेागा। इसे पूर्वत नहीं किया जा सकता।",
       "deleteNext": "जाारी रखें",
       "deleteTitle2": "पुष्ट के लिए \"{name}\" टाइप करें",
@@ -1058,8 +1058,8 @@
       "updateAvailable": "नया संस्करण उपलब्ध: v{version}",
       "updateDownload": "डाउनलोड करें",
       "updateChecking": "अपडेट जाांच रहा है…",
-      "updateDownloading": "{agentName नया घर तैयाार कर रहा है",
-      "updateReadyInstall": "v{version इनस्टॉल के लिए तैयाार",
+      "updateDownloading": "{agentName} नया घर तैयाार कर रहा है",
+      "updateReadyInstall": "v{version} इनस्टॉल के लिए तैयाार",
       "updateInstalling": "अपडेट इनस्टॉल कर रहा है। Bit Jarvis स्वतः पुनः आरंभ होगा…",
       "updateInstallManualHint": "अपडेट के लिए पुनः आरंभ पर क्लिक करने के बाद इनस्टॉल करें; बंद करने स स्वतः इनस्टॉल नहीं होगा",
       "updateInstall": "अपडेट के लिए पुनः आरंभ करें",
@@ -1071,7 +1071,7 @@
       "trainStickerApplying": "अपडेट लागू कर रहा है…",
       "shellStickerTitle": "प्लेटफ़ॉर्म अपडेट उपलब्ध, पुनः आरंभ आवश्यक",
       "shellStickerTitleBlocking": "नए संस्करण प्रााप्त करने जाारी रखने के लिए यह अपडेट आवश्यक है",
-      "fallbackStickerTitle": "संस्करण {fromVersion बाार-बाार स्टार्ट होने में विफल रहा और {toVersion} पर वाापस कर दिया गया। समस्याग्रस््त संस्करण संipaारन्ित कर दिया गया और स्वतपुनः प्रयाास नहीं होगा।",
+      "fallbackStickerTitle": "संस्करण {fromVersion} बार-बार स्टार्ट होने में विफल रहा और {toVersion} पर वापस कर दिया गया। समस्याग्रस्त संस्करण संग्रहित कर दिया गया और स्वतः पुनः प्रयास नहीं होगा।",
       "fallbackStickerAckLabel": "समझ गया",
       "updateHistoryTitle": "अपडेट इतिहास",
       "updateHistorySubtitle": "हााल ही के प्रकाशिेत 5 संस्करण",
@@ -1231,7 +1231,7 @@
       "viewArchivedChats": "संग्रहीत बातचीतें देेखें",
       "fileBackup": "फ़ाइल बैकअप",
       "fileBackupDesc": "AI संशोधन या हटााने से पहले मूल फ़ाइल सामग्री स्वतः सहेेजें",
-      "retention": "",
+      "retention": "रिटेंशन",
       "retention1d": "1 दिेन",
       "retention3d": "3 दिेन",
       "retention7d": "7 दिेन",
@@ -1267,30 +1267,30 @@
         "month": "पिछलेे 30 दिन"
       },
       "period": {
-        "week": "",
-        "month": ""
+        "week": "सप्ताह",
+        "month": "महीना"
       },
       "view": {
         "overall": " मिलाेकर",
         "daily": " के अनुसाार",
-        "category": "",
+        "category": "श्रेणी के अनुसार",
         "model": "मॉडल"
       },
       "category": {
-        "session": "",
-        "phone": "",
-        "memory": "",
-        "automation": "",
-        "subagent": "",
-        "compaction": "",
-        "plugin": "",
-        "utility": "",
-        "vision": "",
-        "unknown": ""
+        "session": "सेशन",
+        "phone": "फ़ोन",
+        "memory": "मेमोरी",
+        "automation": "ऑटोमेशन",
+        "subagent": "सब-एजेंट",
+        "compaction": "संपीड़न",
+        "plugin": "प्लगइन",
+        "utility": "यूटिलिटी",
+        "vision": "विज़न",
+        "unknown": "अज्ञात"
       },
       "status": {
-        "ok": "",
-        "error": "",
+        "ok": "ठीक",
+        "error": "त्रुटि",
         "aborted": " गया",
         "usage_missing": " ई उपयोग नहीं"
       }
@@ -1305,13 +1305,13 @@
       "ttsDescription": " के लिए डिफ़ल्ट मॉडल।",
       "ttsEnabled": " चाालू करें",
       "ttsDefaultModel": " ध्वन मॉडल",
-      "ttsVoice": "",
-      "ttsRate": "",
+      "ttsVoice": "आवाज़",
+      "ttsRate": "गति",
       "ttsAutoPlayReplies": " उत्तरों की स्वतः पठन",
       "localEngine": " स्पीच इंजन",
       "localEngineHint": " sherpa-onnx स्पीच इंजन स्थित ि और कॉन्फ़ाइगेेशन",
       "localEngineStatus": " स्थिेतती",
-      "localEngineReady": "",
+      "localEngineReady": "✅ तैयार",
       "localEngineMissing": "डाउनलोड नहीं",
       "localEngineDir": " पथ",
       "localEngineBinary": "बाइनरी",
@@ -1667,7 +1667,7 @@
       "reload": "कौशल रीलोड करें",
       "toggleEnable": "कौशल चाालू करें",
       "toggleDisable": "कौशल बंद करें",
-      "toggleEnableNamed": "{name चाालू करें",
+      "toggleEnableNamed": "{name} चाालू करें",
       "toggleDisableNamed": "{name} बंद करें",
       "compatTitle": "संगत कौशल",
       "compatDesc": "अन्य AI टूलों द्वारा इनस्टॉल किए गए कौशल स्वत खोजें",
@@ -1728,13 +1728,13 @@
       "enableBundleAriaLabel": "{name} चाालू करें",
       "disableBundleAriaLabel": "{name} बंद करें",
       "renameBundleTitle": "बंडल का नाेाम बदलें",
-      "renameBundleAriaLabel": "{name का नाेाम बदलें",
+      "renameBundleAriaLabel": "{name} का नाेाम बदलें",
       "exportBundleTitle": "कौशल बंडल निर्याेात करें",
-      "exportBundleAriaLabel": "{name निर्यात करें",
+      "exportBundleAriaLabel": "{name} निर्यात करें",
       "dissolveBundleTitle": "बंडल भंग करें",
-      "dissolveBundleAriaLabel": "{name भंग करें",
+      "dissolveBundleAriaLabel": "{name} भंग करें",
       "removeFromBundleTitle": "बंडल सेे हटाेाएं, अलग कौशल बनााएं",
-      "removeFromBundleAriaLabel": "बंडल सेे {name हटाेाएं"
+      "removeFromBundleAriaLabel": "बंडल सेे {name} हटाेाएं"
     },
     "plugins": {
       "title": "प्ेेलगइन",
@@ -1757,7 +1757,7 @@
       "pluginsDir": "प्ेेलगइन निर्देेशिका: {path}",
       "needsFullAccess": "इस प्ेेलगइन का उपयोग करने के लिए \"पूर्ण-पहुंच प्ेेलगइन अनुमत ि दें\" चाालू करें",
       "configure": "Configure {name}",
-      "configTitle": "{name सेेटिंग्स",
+      "configTitle": "{name} सेेटिंग्स",
       "configLoadError": "Plugin settings failed to load",
       "sensitiveHint": "संग्रहीत माेान छिेिपाा हुआ है। इसे बदलने के लिए नया माेान दर्ज करें।",
       "invalidJson": "अमान्य JSON",
@@ -1775,7 +1775,7 @@
       "marketBack": "प्ेेलगइन प्रबंधन में वाेापस",
       "marketplaceTitle": "Plugin Marketplace",
       "marketplaceHint": "Browse installable plugins, README files, permissions, and contribution types.",
-      "marketplaceCount": "{count प्ेेलगइन",
+      "marketplaceCount": "{count} प्लगइन",
       "marketplaceNoSource": "No marketplace source",
       "marketplaceEmpty": "ब्राेाउज़ करने के लिए को ई प्ेेलगइन नहीं",
       "marketLoading": "Loading plugin marketplace…",
@@ -1789,9 +1789,9 @@
       "marketIncompatible": "असंगत",
       "marketUpdateAvailable": "Update available",
       "marketInstalledVersion": "Installed v{version}",
-      "marketUpdateFrom": "इनस्टॉल ड v{from}, v{to पर अपडेेट करें",
-      "marketDowngradeTo": "केेवल संगत संस्करण v{version इनस्टॉल किया जा सकता है",
-      "marketDowngradeConfirm": "इनस्टॉल् संस्करण v{from है। v{to पर डाउनग्रेेड करें?",
+      "marketUpdateFrom": "इनस्टॉल ड v{from}, v{to} पर अपडेेट करें",
+      "marketDowngradeTo": "केेवल संगत संस्करण v{version} इनस्टॉल किया जा सकता है",
+      "marketDowngradeConfirm": "इनस्टॉल् संस्करण v{from} है। v{to} पर डाउनग्रेेड करें?",
       "marketReadmeLoading": "लोड हो रहा है…",
       "marketSelectPlugin": "README देेखने के लिए एक प्ेेलगइन चुनें",
       "manageTitle": "प्ेेलगइन प्रबंधिे्रि्त करें",
@@ -1893,7 +1893,7 @@
       "importEmpty": "को ई कनेेक््टर नहीं मिेिला",
       "importPreviewHint": "Confirm what to import. Clear a checkbox to leave that entry out.",
       "importParse": "पार्स करें",
-      "importConfirm": "{count आयात करें",
+      "importConfirm": "{count} आयात करें",
       "importItemOk": "जोड़ा गया",
       "commandRequired": "कमांड अनुपस्थिेित",
       "urlRequired": " एक URL दर्ेज करें",
@@ -2321,9 +2321,9 @@
     "selectedPrefix": "चुना गया",
     "rejectedLabel": "उत्तर देेने सेे इनकाेार किया",
     "noAnswerLabel": "उत्तर नहीं दिया गया",
-    "answer": "उपयोगकर्ता ने {answer चुना।",
+    "answer": "उपयोगकर्ता ने {answer} चुना।",
     "declined": "उपयोगकर्ता ने उत्तर देेने सेे इनकाेार कर दिया। अपनी जानकारी केे आधाेार पर स्वयं तय करें और जाेारी रखें।",
-    "noReply": "प्रश्न का उत्तर नहीं दिया गया ({reason)। अपनी जानकारी केे आधाेार पर स्वयं तय करें और जाेारी रखें।",
+    "noReply": "प्रश्न का उत्तर नहीं दिया गया ({reason})। अपनी जानकारी केे आधाेार पर स्वयं तय करें और जाेारी रखें।",
     "outcomeAborted": "सत्र बाेाधिे्रि्त हुआ",
     "outcomeTimeout": "समय समाप्त",
     "unavailable": "ask_user is unavailable: this conversation cannot reach the user interactively. Decide on your own and continue.",
@@ -2428,10 +2428,10 @@
     "pathsRequired": "paths array is required",
     "tooManyFiles": "Too many files (max {max}, got {n})",
     "pathNotFound": "पथ नहीं मिला",
-    "missingParam": "{param पैरामीटर अनुपस्थिे्रि्त",
+    "missingParam": "{param} पैरामीटर अनुपस्थिे्रि्त",
     "invalidJson": "अनुरोध बॉडी एक JSON ऑब्जे्क्ट होनी चाहिेिए",
     "sessionNotFound": "Session file not found",
-    "stillStreaming": "{name अभी भी उत्तर देे रहा है, कृपया प्रतीक्षाा करें",
+    "stillStreaming": "{name} अभी भी उत्तर देे रहा है, कृपया प्रतीक्षाा करें",
     "agentNameEmpty": "Agent name cannot be empty",
     "agentIdInvalid": "एजेंट आईडी में अमान्य वर्ण हैं",
     "agentAlreadyExists": "एजेंट \"{id}\" पहले सेे मौजूद है",
@@ -2445,7 +2445,7 @@
     "compacting": "संकुचन जारी है",
     "waitForReply": "कृपया संकुचिे्रि्त करने सेे पहले उत्तर पूरा होने की प्रतीक्षाा करें",
     "compactFailed": "संकुचन विफल: {msg}",
-    "maxImages": "अधिकतम {max इमेज की अनुमती है",
+    "maxImages": "अधिकतम {max} इमेज की अनुमती है",
     "maxVideos": "अधिकतम {max} वीडियो की अनुमती है",
     "maxAudios": "Maximum {max} audio files allowed",
     "unsupportedImageFormat": "असमर्थिेित इमेज प्रारूप: {mime}",
@@ -2482,7 +2482,7 @@
     "browserNotRunning": "Browser is not running",
     "browserClosed": "ब्राउज़र बंद हुआ",
     "browserNavigateNeedUrl": "navigate requires url parameter",
-    "browserNavigated": "{title पर नेविगेट हुआ यूआरएल: {url} {snapshot}",
+    "browserNavigated": "{title} पर नेविगेट हुआ\nURL: {url}\n\n{snapshot}",
     "browserClickNeedRef": "click requires ref parameter",
     "browserClicked": "Clicked [{ref}]\n\n{snapshot}",
     "browserTypeNeedText": "type requires text parameter",
@@ -2522,12 +2522,12 @@
     "channelPostNeedParams": "त्रुटी: पोस्ट के लिए चैनल और सामग्री पैरामीटर आवश्यक हैं",
     "channelPosted": "#{channel} को भेेजा गया",
     "channelCreateNeedParams": "त्रुटी: बनाने के लिए नाम और सदस्य पैरामीटर आवश्यक हैं",
-    "channelCreated": "चैनल #{name ({id}) बनाया गया, सदस्य: {members}",
+    "channelCreated": "चैनल #{name} ({id}) बनाया गया, सदस्य: {members}",
     "channelCreateFailed": "बनाना विफल: {msg}",
     "channelNoJoined": "अभी को ई चैनल शामिल नहीं किया गया",
     "unknownAction": "अज्ञात एक्शन: {action}",
     "cannotSelfDm": "Cannot send DM to yourself",
-    "dmSent": "{name को डी एम भेजी गई",
+    "dmSent": "{name} को डी एम भेजी गई",
     "agentNotFoundAvailable": "एजेंट \"{id}\" नहीं मिला। एजेंट की आईडी फ़ील्ड मान का उपयोग करें (प्रदर्शन नाम नहीं)। उपलब्ध: {ids}",
     "noOtherAgents": "को ई अन्य एजेंट वर्तमान में उपलब्ध नहीं।",
     "cronNoJobs": "को ई निर्धारित कार्य नहीं",
@@ -2540,7 +2540,7 @@
     "cronPendingConfirm": "निर्धारित कार्य बनाने के लिए तैयार: {label}, पुष्टि की प्रतीक्षाा में",
     "cronRemoveNeedId": "त्रुटी: हटाने के लिए आईडी पैरामीटर आवश्यक है",
     "cronJobNotFound": "Task {id} not found",
-    "cronRemoved": "कार्य {id हटाया गया",
+    "cronRemoved": "कार्य {id} हटाया गया",
     "cronToggleNeedId": "Error: toggle requires id parameter",
     "cronToggled": "कार्य {id} {state}",
     "cronEnabled": "चालू",
@@ -2552,7 +2552,7 @@
     "pinnedAdded": "याद रखा: {content}",
     "pinnedEmpty": "Pinned memory is empty, nothing to remove.",
     "pinnedNotFound": "\"{keyword}\" वाेाली को ई पिेन की गई स्मृत्य नहीं मिेिली।",
-    "pinnedRemoved": "हटाए गए {count आइटम: {items}",
+    "pinnedRemoved": "हटाए गए {count} आइटम: {items}",
     "expEmpty": "Experience library is empty.",
     "expCategoryNotFound": "No experience found for category \"{category}\".",
     "expEmptyInput": "Category name and experience content cannot be empty.",
@@ -2568,11 +2568,11 @@
     "settingsInvalidToggle": "Toggle settings only accept \"true\" or \"false\".",
     "settingsNotReady": "Settings system not ready",
     "settingsNoAgent": "को ई सक्रिय एजेंट नहीं, यह सेटिंग नहीं बदल सकते",
-    "settingsApplied": "\"{label को {value में बदला गया",
+    "settingsApplied": "\"{label} को {value} में बदला गया",
     "settingsApplyFailed": "सेटिंग्स परिवर्तन विफल: {msg}",
     "settingsCancelled": "उपयोगकर्ता ने \"{label}\" क परिवर्तन रद्द किया",
     "settingsTimeout": "\"{label}\" change confirmation timed out, no changes made",
-    "subagentMaxConcurrent": "{max उप-एजेंट पहलेे सेे चल रहेे हैं, नए शुरू करने सेे पहलेे प्रतीक्षाा करें।",
+    "subagentMaxConcurrent": "{max} उप-एजेंट पहलेे सेे चल रहेे हैं, नए शुरू करने सेे पहलेे प्रतीक्षाा करें।",
     "subagentParentSessionRequired": "subagent requires an active parent session and deferred task store; cannot create a continuable instance in this context.",
     "subagentWriteAccessDenied": "Cannot grant write access: the parent session is in read-only mode, and a subagent's permission may not exceed its parent. Switch the session to an operable mode and retry, or re-dispatch with access:\"read\".",
     "subagentFailed": "सब-एजेंट निष्पादन विफल: {msg}",
@@ -2622,7 +2622,7 @@
     "modelContextTooLarge": "The new model's context window is too small for this conversation. Compact the conversation first, then switch models again.",
     "noUtilityModel": "युटिलिटी मॉडल कॉन्फ़िगर नहीं है कृपया सेटिंग्स में जोड़ें",
     "noUtilityLargeModel": "utility_large model not configured, please add one in settings",
-    "modelNoProvider": "{role मॉडल {model का को ई प्रोवाइडर संबद्ध नहीं",
+    "modelNoProvider": "{role} मॉडल {model} का को ई प्रोवाइडर संबद्ध नहीं",
     "providerMissingApi": "Provider \"{provider}\" missing API protocol config",
     "providerMissingCreds": "Provider \"{provider}\" missing credentials",
     "utilityApiProviderMismatch": "utility_api.provider must match the provider of model \"{model}\"",
@@ -2680,8 +2680,8 @@
     "uploadPartialFail": "कुछ फ़ाइलें आयात नहीं हुईं: {files}",
     "stopTaskNotFound": "Task {taskId} not found — it may have already completed",
     "stopTaskAlready": "कार्य {taskId} पहले से रुकाा हुआ है",
-    "stopTaskNoHandler": "कार्य {taskId रोकन का समर्थन नहीं करता",
-    "stopTaskDone": "कार्य {taskId रोक दिया गया",
+    "stopTaskNoHandler": "कार्य {taskId} रोकन का समर्थन नहीं करता",
+    "stopTaskDone": "कार्य {taskId} रोक दिया गया",
     "detailShow": "विवरण",
     "detailHide": "छिेिपाएं",
     "turnStallWarning": "The reply has been quiet for a while. The model is still responding; you can stop and retry if it stays unresponsive.",
@@ -2876,14 +2876,14 @@
       "failed": "🌐 {name} लहर पकड़ नहीं सका"
     },
     "web_fetch": {
-      "running": "📄 {name वेबपेज झांक रहा है",
+      "running": "📄 {name} वेबपेज झांक रहा है",
       "done": "🌐 {name} को साारा मिल गया",
-      "failed": "📄 {name पेज तक नहीं पहुंच सका"
+      "failed": "📄 {name} पेज तक नहीं पहुंच सका"
     },
     "search_memory": {
-      "running": "💭 {name यााद करने की कोशििश कर रहा है",
-      "done": "💭 {name को यााद आया!",
-      "failed": "💭 {name यााद नहीं कर प ा रहा"
+      "running": "💭 {name} यााद करने की कोशििश कर रहा है",
+      "done": "💭 {name} को यााद आया!",
+      "failed": "💭 {name} यााद नहीं कर प ा रहा"
     },
     "bash": {
       "running": " Desktop {name} आपके कंप्यूटर पर पाज़ से चल रहा है",
@@ -2891,34 +2891,34 @@
       "failed": " Desktop {name} के कंप्यूटर ने सााथ नहीं दिया"
     },
     "read": {
-      "running": "📖 {name फ़ाइल पल%u{ुाट रहा है",
+      "running": "📖 {name} फ़ाइल पलट रहा है",
       "done": "📖 {name} पलना पूराा कर चुका",
-      "failed": "📖 {name को वहां कुछ नहीं मिला"
+      "failed": "📖 {name} को वहां कुछ नहीं मिला"
     },
     "write": {
-      "running": "✏  {name कलम कागज़ पर उताार रहा है",
-      "done": "✏  {name की स्याही उतर गई",
-      "failed": "✏  {name की स्याही खत्म हो गई"
+      "running": "✏  {name} कलम कागज़ पर उताार रहा है",
+      "done": "✏  {name} की स्याही उतर गई",
+      "failed": "✏  {name} की स्याही खत्म हो गई"
     },
     "edit": {
-      "running": "✏  {name संपाादन कर रहा है",
-      "done": "✏  {name सब ठीक कर चुका",
-      "failed": "✏  {name थोड़ाा गड़बड़ाा गया"
+      "running": "✏  {name} संपाादन कर रहा है",
+      "done": "✏  {name} सब ठीक कर चुका",
+      "failed": "✏  {name} थोड़ाा गड़बड़ाा गया"
     },
     "grep": {
-      "running": "🔍 {name फ़ाइलों मे  छाानबीन कर रहा है",
-      "done": "🔍 {name को कुछ मिला",
-      "failed": "🔍 {name ने सब छाानाा, नहीं मिला"
+      "running": "🔍 {name} फ़ाइलों मे  छाानबीन कर रहा है",
+      "done": "🔍 {name} को कुछ मिला",
+      "failed": "🔍 {name} ने सब छाानाा, नहीं मिला"
     },
     "find": {
-      "running": "🔍 {name फ़ाइलें ढूंढ रहा है",
-      "done": "🔍 {name को मिल गईं",
-      "failed": "🔍 {name ने जहां ताका वहां नहीं मिला"
+      "running": "🔍 {name} फ़ाइलें ढूंढ रहा है",
+      "done": "🔍 {name} को मिल गईं",
+      "failed": "🔍 {name} ने जहां ताका वहां नहीं मिला"
     },
     "ls": {
-      "running": "📂 {name फ़ोल्डर के अंदर झांक रहा है",
-      "done": "📂 {name सब देेख चुका",
-      "failed": " 📂 {name यह फ़ोल्डर नहीं खोल सका"
+      "running": "📂 {name} फ़ोल्डर के अंदर झांक रहा है",
+      "done": "📂 {name} सब देेख चुका",
+      "failed": " 📂 {name} यह फ़ोल्डर नहीं खोल सका"
     },
     "stage_files": {
       "running": "📎 फ़ाइल तैयाार हो रही है",
@@ -2941,50 +2941,50 @@
       "failed": "बैकग्राउंड कार्यों न रिपोर्ट नहीं दी"
     },
     "notify": {
-      "running": "सूचना भेज रहा है",
-      "done": "सूचना भेज दी गई",
+      "running": "🔔 {name} सूचना भेज रहा है",
+      "done": "🔔 {name} ने सूचना भेज दी",
       "failed": "सूचना नहीं गई"
     },
     "create_artifact": {
-      "running": "इमेज बना रहा है",
-      "done": "इमे पूरी हुई",
+      "running": "🖼️ {name} इमेज बना रहा है",
+      "done": "🖼️ {name} ने इमेज पूरी की",
       "failed": "इमेज नहीं बनी"
     },
     "dm": {
-      "running": "डायरेक्ट संदेश भेज रहा है",
-      "done": "डायरेक्ट संदेश भेजा गया",
+      "running": "✉️ {name} डायरेक्ट संदेश भेज रहा है",
+      "done": "✉️ {name} ने डायरेक्ट संदेश भेज दिया",
       "failed": "डायरेक्ट संदेश नहीं गया"
     },
     "channel": {
-      "running": "चैनल पर पोस्ट कर रहा है",
-      "done": "चैनल पर पोस्ट कर दिया",
+      "running": "📢 {name} चैनल पर पोस्ट कर रहा है",
+      "done": "📢 {name} ने चैनल पर पोस्ट कर दिया",
       "failed": "संदेश चैनल तक नहीं पहुंचा",
       "heading": "# चैनल",
       "ambiguousName": "चैनल नाम \"{name}\" अद्वितीय नहीं है। कृपया चैनल आईडी का उपयोग करें: {choices}"
     },
     "install_skill": {
-      "running": "कौशल इनस्टॉल कर रहा है",
-      "done": "कौशल इनस्टॉल हो गया",
+      "running": "📥 {name} कौशल इनस्टॉल कर रहा है",
+      "done": "📥 {name} ने कौशल इनस्टॉल कर लिया",
       "failed": "कौशल इनस्टॉल नहीं हुआ"
     },
     "update_settings": {
-      "running": "सेटिंग्स बदल रहा है",
-      "done": "सेटिंग्स बदल दी गईं",
+      "running": "⚙️ {name} सेटिंग्स बदल रहा है",
+      "done": "⚙️ {name} ने सेटिंग्स बदल दीं",
       "failed": "सेटिंग्स नहीं बदलीं"
     },
     "automation": {
-      "running": "ऑटोमेशन सेट कर रहा है",
-      "done": "ऑटोमेशन सेट हो गया",
+      "running": "🤖 {name} ऑटोमेशन सेट कर रहा है",
+      "done": "🤖 {name} ने ऑटोमेशन सेट कर लिया",
       "failed": "ऑटोमेशन सेट नहीं हुआ"
     },
     "computer": {
-      "running": "कंप्यूटर चला रहा है",
-      "done": "कंप्यूटर पर काम पूरा हुआ",
+      "running": "🖥️ {name} कंप्यूटर चला रहा है",
+      "done": "🖥️ {name} ने कंप्यूटर पर काम पूरा किया",
       "failed": "कंप्यूटर ने साथ नहीं दिया"
     },
     "terminal": {
-      "running": "कमांड टाइप कर रहा है",
-      "done": "कमांड टाइपिंग पूरी हुई",
+      "running": "💻 {name} कमांड टाइप कर रहा है",
+      "done": "💻 {name} ने कमांड टाइपिंग पूरी की",
       "failed": "कमांड नहीं चली"
     },
     "current_status": {
@@ -2993,14 +2993,14 @@
       "failed": "क्या हो रहा है पता नहीं चल सका"
     },
     "pin_memory": {
-      "running": "इसे स्मृति में क़ैद कर रहा है",
-      "done": "स्मृति मे क़ैद कर दिया",
-      "failed": "इसे पकड़े नहीं रह सका"
+      "running": "📌 {name} इसे स्मृति में क़ैद कर रहा है",
+      "done": "📌 {name} ने इसे स्मृति में क़ैद कर दिया",
+      "failed": "📌 {name} इसे पकड़े नहीं रह सका"
     },
     "unpin_memory": {
-      "running": "इसे छोड़ रहा है",
-      "done": "अब इसे पकड़े नहीं है",
-      "failed": "इसे छोड़ नहीं सका"
+      "running": "📌 {name} इसे छोड़ रहा है",
+      "done": "📌 {name} अब इसे पकड़े नहीं है",
+      "failed": "📌 {name} इसे छोड़ नहीं सका"
     },
     "recall_experience": {
       "running": "पुराने नोटों को पलट रहा है",
@@ -3008,29 +3008,29 @@
       "failed": "नोटों मे कुछ संबंधित नहीं मिला"
     },
     "record_experience": {
-      "running": "यह नोट कर रहा है",
-      "done": "नोट कर लिया",
+      "running": "🧠 {name} यह नोट कर रहा है",
+      "done": "🧠 {name} ने यह नोट कर लिया",
       "failed": "नोट सहेजा नहीं गया"
     },
     "session_folders": {
-      "running": "फ़ोल्डर पहुंच समायोजि्त कर रहा है",
-      "done": "फ़ोल्डर पहुंच समायोजि्त हो गई",
+      "running": "📁 {name} फ़ोल्डर पहुंच समायोजित कर रहा है",
+      "done": "📁 {name} ने फ़ोल्डर पहुंच समायोजित कर दी",
       "failed": "फ़ोल्डर पहुंच नहीं बदली"
     },
     "stop_task": {
-      "running": "बैकग्राउंड कार्य रोक रहा है",
-      "done": "बैकग्राउंड कार्य रोक दिया गया",
+      "running": "🛑 {name} बैकग्राउंड कार्य रोक रहा है",
+      "done": "🛑 {name} ने बैकग्राउंड कार्य रोक दिया",
       "failed": "बैकग्राउंड कार्य नहीं रुका"
     },
     "todo_write": {
-      "running": "चैकलिस्ट लिख रहा है",
+      "running": "📝 {name} चैकलिस्ट लिख रहा है",
       "done": "चैकलिस्ट तैयार है",
       "failed": "चैकलिस्ट सहेजी नहीं गई"
     },
     "_fallback": {
-      "running": "काम मे लगा हुआ है…",
-      "done": "सब पूरा हो गया",
-      "failed": "यह योजना के अनुसार नहीं गया"
+      "running": "🔧 {name} काम में लगा हुआ है…",
+      "done": "🔧 {name} सब पूरा हो गया",
+      "failed": "🔧 {name} यह योजना के अनुसार नहीं गया"
     },
     "checkDeferred": {
       "storeNotInitialized": "स्थगि्त कार्य स्टोर प्रारंभ नहीं हुआ।",
@@ -3047,8 +3047,8 @@
       "completed": "लू पूरा और बंद हो गया।"
     },
     "workflow": {
-      "running": "वर्कफ़्लो संचालि्त कर रहा है",
-      "done": "वर्कफ़्लो संचालन पूरा हुआ",
+      "running": "🔄 {name} वर्कफ़्लो संचालित कर रहा है",
+      "done": "🔄 {name} ने वर्कफ़्लो संचालन पूरा किया",
       "failed": "वर्कफ़्लो पूरा नहीं हुआ",
       "scriptInvalid": "वर्कफ़्लो स्क्रिप्ट अमान्य: {message}",
       "dispatched": "वर्कफ़्लो \"{summary}\" बैकग्राउंड निष्पादन के लि भेजा गया (कार्य {taskId})। परिणा समाप्त होने पर स्वतः बातचीत मे वाापस आएंगे।",
@@ -3071,17 +3071,17 @@
       "failed": "वह सत्र नहीं खोल सका"
     },
     "subagent_reply": {
-      "running": "सब-एजेंट को नया कार्य सौंप रहा है",
-      "done": "सब-एजेंट को नया कार्य सौंप दिया",
+      "running": "🧭 {name} सब-एजेंट को नया कार्य सौंप रहा है",
+      "done": "🧭 {name} ने सब-एजेंट को नया कार्य सौंप दिया",
       "failed": "कार्य सब-एजेंट तक नहीं पहुंचा"
     },
     "subagent_close": {
-      "running": "सब-एजेंट समेट रहा है",
-      "done": "सब-एजेंट समेट दिया",
+      "running": "🧭 {name} सब-एजेंट समेट रहा है",
+      "done": "🧭 {name} ने सब-एजेंट समेट दिया",
       "failed": "सब-एजेंट बंद नहीं हुआ"
     },
     "loop_control": {
-      "running": "लू क अलार्म सेट कर रहा है",
+      "running": "⏱️ {name} लूप का अलार्म सेट कर रहा है",
       "done": "लू क अलार्म सेट हो गया",
       "failed": "लू क अलार्म सेट नहीं हुआ"
     },
@@ -3096,13 +3096,13 @@
       "failed": "चैनल संदेश लोड नहीं हुए"
     },
     "channel_reply": {
-      "running": "चैनल पर पोस्ट कर रहा है",
-      "done": "चैनल पर पोस्ट कर दिया",
+      "running": "💬 {name} चैनल पर पोस्ट कर रहा है",
+      "done": "💬 {name} ने चैनल पर पोस्ट कर दिया",
       "failed": "संदेश चैनल तक नहीं पहुंचा"
     },
     "channel_pass": {
-      "running": "इस बाार चुप रह रहा है",
-      "done": "पढ़ लिया और इस टर्न चुप रहा",
+      "running": "⏭️ {name} इस बार चुप रह रहा है",
+      "done": "⏭️ {name} ने पढ़ लिया और इस टर्न चुप रहा",
       "failed": "छोड़ना दर्ज नहीं हुआ"
     },
     "jarvis_card_guide": {
@@ -3111,18 +3111,18 @@
       "failed": "कार्ड गााइड नहीं मिला"
     },
     "show_card": {
-      "running": "कार्ड सजाा रहा है",
-      "done": "कार्ड सज गया",
+      "running": "🎴 {name} कार्ड सजा रहा है",
+      "done": "🎴 {name} ने कार्ड सजा दिया",
       "failed": "कार्ड नहीं दििखाा"
     },
     "media_generate-image": {
-      "running": "चित्र बना रहा है",
-      "done": "चित्र पूरा हुआ",
+      "running": "🎨 {name} चित्र बना रहा है",
+      "done": "🎨 {name} ने चित्र पूरा किया",
       "failed": "चित्र नहीं बना"
     },
     "media_generate-video": {
-      "running": "वीडियो बना रहा है",
-      "done": "वीडियो पूरा हुआ",
+      "running": "🎬 {name} वीडियो बना रहा है",
+      "done": "🎬 {name} ने वीडियो पूरा किया",
       "failed": "वीडियो नहीं बना"
     },
     "media_describe-options": {
@@ -3136,13 +3136,13 @@
       "failed": "प्रॉम्प्ट नोट्स नहीं मिले"
     },
     "beautify_create-cover": {
-      "running": "कृती को कवर दे रहा है",
-      "done": "कृती को कवर मिल गया",
+      "running": "🖼️ {name} कृति को कवर दे रहा है",
+      "done": "🖼️ {name} ने कृति को कवर दे दिया",
       "failed": "कवर नहीं लगा"
     },
     "beautify_apply-cover-candidate": {
-      "running": "कवर बदल रहा है",
-      "done": "कवर बदल दिया",
+      "running": "🖼️ {name} कवर बदल रहा है",
+      "done": "🖼️ {name} ने कवर बदल दिया",
       "failed": "कवर नहीं बदला"
     },
     "beautify_get-cover-style-guide": {
@@ -3166,8 +3166,8 @@
       "failed": "दस्तावेज़ नही ं खुला"
     },
     "office_html-to-pdf": {
-      "running": "PDF निर्यात कर रहा है",
-      "done": "PDF निकल गया",
+      "running": "📑 {name} PDF निर्यात कर रहा है",
+      "done": "📑 {name} ने PDF निकाल लिया",
       "failed": "PDF निर्यात नहीं हुआ"
     },
     "office_list-capabilities": {
@@ -3176,8 +3176,8 @@
       "failed": "कौन से दस्तावेज़ संभाले जा सकते हैं नहीं मिला"
     },
     "_plugin": {
-      "running": "प्लगइन से गुज़र रहा है",
-      "done": "प्लगइन का काम पूरा हुआ",
+      "running": "🧩 {name} प्लगइन से गुज़र रहा है",
+      "done": "🧩 {name} ने प्लगइन का काम पूरा किया",
       "failed": "प्लगइन मदद नहीं कर सका"
     },
     "session_send": {
@@ -3252,7 +3252,7 @@
     "workflow": {
       "title": "वर्कफ़्लो",
       "running": "चल रहा है {text}",
-      "agents": "{n एजेंट"
+      "agents": "{n} एजेंट"
     },
     "session": {
       "title": "यह बातचीत",
@@ -3284,7 +3284,7 @@
       },
       "bridgeLoadFailed": "ब्रिज बातचीत लोड करना विफल: {error}",
       "sendSuccess": "{target} को भेेजा गया",
-      "sendFailed": "{target को भेेजना विफल: {error}",
+      "sendFailed": "{target} को भेेजना विफल: {error}",
       "list": "बातचीत फ़ाइल सूची",
       "sort": {
         "label": "Sort conversation files",
@@ -3335,14 +3335,14 @@
       "rename": "नाम बदलें",
       "copyPath": "पथ कॉपी करें",
       "delete": "हटाेाएं",
-      "deleteSelected": "{count आइटम हटाेाएं",
+      "deleteSelected": "{count} आइटम हटाेाएं",
       "deleteN": "{n} आइटम हटाेाएं",
       "newMdFile": "नया मार्कडाउन दस्ताेावेेज़",
       "newFolder": "नया फ़ोल्डर",
       "history": "फ़ाइल इतिहास"
     },
     "deleteConfirm": "\"{name}\" को सिस्टम कचरा-पात्र में डालें?",
-    "deleteSelectedConfirm": "{count चुने गए आइटम सिस्टम कचरा-पात्र में डालें?",
+    "deleteSelectedConfirm": "{count} चुने गए आइटम सिस्टम कचरा-पात्र में डालें?",
     "trashFailed": "आइटम को सिस्टम कचरा-पात्र में ले जाना विफल",
     "createFailed": "बनाेाना विफल",
     "renameInvalid": "File names cannot contain path separators",
@@ -3403,7 +3403,7 @@
     "noSessions": "अभी को ई बातचीत नहीं",
     "noMessages": "अभी को ई संदेेश नहीं",
     "empty": "को ई संदेेश नहीं",
-    "notConfigured": "{platform कॉन्फ़ाइगर नहीं",
+    "notConfigured": "{platform} कॉन्फ़ाइगर नहीं",
     "goToSettings": "सेटिंग्स पर जाेाएं",
     "resetContext": "संदर्भ रीसेेट करें",
     "resetContextTip": "अगला संदेेश नई बातचीत शुरू करेेगा",
@@ -3496,8 +3496,8 @@
     "triggerFailed": "Trigger failed",
     "requestFailed": "अनुरोध विफल",
     "justNow": "अभी",
-    "minutesAgo": "{n मिनट पहले",
-    "hoursAgo": "{n घंटे पहले",
+    "minutesAgo": "{n} मिनट पहले",
+    "hoursAgo": "{n} घंटे पहले",
     "chars": "वर्ण",
     "empty": "खाली",
     "serverConnected": "Server connected (port {port})"
@@ -3696,7 +3696,7 @@
     "opRead": "पठन",
     "opWrite": "लिेिखन",
     "opDelete": "हटाेाना",
-    "denied": "{op अस्वीकृत {path (पहुंच स्तर {level})"
+    "denied": "{op} अस्वीकृत {path} (पहुंच स्तर {level})"
   },
   "subagent": {
     "status": {
@@ -3740,17 +3740,17 @@
       "noProvider": "को ई उपलब्ध इमेज जनरेेशन प्रोवाइडर नहीं",
       "noTaskIdOrFile": "Image generation provider returned neither taskId nor files",
       "unknownError": "अज्ञाेात त्रुटी",
-      "providerUnavailable": "नामिेित इमेज जनरेेशन प्रोवाइडर {providerId अनुपलब्ध है",
-      "providerUnavailableDetail": "नामिेित इमेज जनरेेशन प्रोवाइडर {providerId अनुपलब्ध है {detail}",
-      "modelUnavailable": "नामिेित इमेज जनरेेशन मॉडल {modelId अनुपलब्ध है",
-      "modelUnavailableDetail": "नामिेित इमेज जनरेेशन मॉडल {modelId अनुपलब्ध है {detail}",
+      "providerUnavailable": "नामिेित इमेज जनरेेशन प्रोवाइडर {providerId} अनुपलब्ध है",
+      "providerUnavailableDetail": "नामिेित इमेज जनरेेशन प्रोवाइडर {providerId} अनुपलब्ध है {detail}",
+      "modelUnavailable": "नामिेित इमेज जनरेेशन मॉडल {modelId} अनुपलब्ध है",
+      "modelUnavailableDetail": "नामिेित इमेज जनरेेशन मॉडल {modelId} अनुपलब्ध है {detail}",
       "modePassedAsModel": "\"{modeId}\" एक मोड है, मॉडल नहीं। डिफ़ॉल्ट जनरेशन के लिए model छोड़ दें; यदि वाकई मोड चुनना चाहिए, तो mode फ़ील्ड का उपयोग करें या पहले media_describe-options कॉल करके उपलब्ध मॉडल और मोड की पुष्टि करें।",
       "noConfiguredModel": "no configured image generation model available",
       "modelNotFound": "मॉडल नहीं मिला {modelId}",
       "noRegisteredProtocol": "को ई पंजीकृत प्रोटोकॉल नहीं {protocolId}",
       "multipleProvidersSameModel": "multiple providers have the same model name; please also specify provider",
       "modelNotInMediaProvider": "model not found in any media provider",
-      "referenceImageLimitExceeded": "इमेज जनरेेशन प्रोवाइडर {providerId अधिकतम {max संदर्भ इमेज का समर्थन करता है {count प्राप्त हुईं",
+      "referenceImageLimitExceeded": "इमेज जनरेेशन प्रोवाइडर {providerId} अधिकतम {max} संदर्भ इमेज का समर्थन करता है {count} प्राप्त हुईं",
       "providerNoApiKey": "Provider \"{providerId}\" has no API Key configured. Please configure it in Settings → Providers.",
       "providerNotLoggedIn": "Provider \"{providerId}\" is not logged in. Please log in to OpenAI Codex in Settings → Providers.",
       "apiKeyNotConfigured": "एपीआइ की कॉन्फ़िगर नहीं है",
@@ -3806,7 +3806,7 @@
     "toggle": "प्रिेव्य पैनल",
     "markdownPreview": "प्रिेव्य",
     "exitMarkdownPreview": "संपाेादना में वापस",
-    "markdownEditorStatus": "चुने गए {selected वर्ण · कुल {total वर्ण",
+    "markdownEditorStatus": "चुने गए {selected} वर्ण · कुल {total} वर्ण",
     "coverLayoutSaveFailed": "कवर लेेआउट सहेेजना विफल। फ़ाइल बाेाहरी रूप सेे संशोधिेित हुई हो सकती है।",
     "coverDeleted": "कवर हटाेा दिया गया।",
     "coverDeleteFailed": "कवर हटाेाने में विैफल। फ़ाइल बाेाहरी रूप सेे संशोधिेित हुई हो सकती है।"
@@ -3887,7 +3887,7 @@
     },
     "interlude": {
       "subagent": {
-        "success": "{receiver को {source सेे उत्तर मिला",
+        "success": "{receiver} को {source} सेे उत्तर मिला",
         "failed": "{receiver} received a reply from {source}",
         "aborted": "{receiver} received a reply from {source}"
       },
@@ -3909,7 +3909,7 @@
     "mediaNoDisplayableFiles": "Generation result has no displayable files"
   },
   "sessionCollab": {
-    "messagePrefix": "एजेंट {name का संदेेश उपयोगकर्ता का नहीं",
+    "messagePrefix": "[एजेंट \"{name}\" का संदेश, उपयोगकर्ता का नहीं]",
     "fromAgent": "{name} से message",
     "expand": "विस्तार करें",
     "collapse": "संकुचिेित करें",
@@ -3918,8 +3918,8 @@
     "ignore": "अनदेखा करें",
     "expired": "Draft expired; ask the agent to recreate it",
     "inFlight": "पहलेे सेे ही लाेागू हो रहा है",
-    "halfCreated": "सत्र बनाया गया ({id) पर पहला संदेेश विफल हुआ पुनः प्रयाेास करें या सत्र खोलें और मैनुअली भेेजें",
-    "createdSession": "सत्र {id बनाया गया",
+    "halfCreated": "सत्र बनाया गया ({id}) पर पहला संदेेश विफल हुआ पुनः प्रयाेास करें या सत्र खोलें और मैनुअली भेेजें",
+    "createdSession": "सत्र {id} बनाया गया",
     "sendFailed": "Delivery failed: {error}",
     "rejectFailed": "Failed to ignore: {error}",
     "messageField": "संदेेश"

@@ -794,7 +794,7 @@
     "enable": "Washa",
     "disable": "Zima",
     "newAutomation": "Automation mpya",
-    "promptPlaceholder": "Andika unachotaka {name} afanye",
+    "promptPlaceholder": "Andika unachotaka {agent} afanye",
     "promptRequired": "Andika kazi ya wakali kabla ya kuwasha automation hii.",
     "createFailed": "Kutengeneza automation kumeshindikana",
     "agentRequired": "Chagua wakali kwanza",
@@ -2628,7 +2628,7 @@
       "failed": "🏬 Jalada haikuweza kutumika"
     },
     "beautify_apply-cover-candidate": {
-      "running": "oun{ name} anabadilisha jalada",
+      "running": "🖼️ {name} anabadilisha jalada",
       "done": "finished {name} jalada limebadilika",
       "failed": "ylum Jalada hakuweza kubadilishwa"
     },
@@ -3300,13 +3300,13 @@
     "missingBaseUrl": "Base URL inakosekana",
     "llmInvalidJson": "LLM imerudisha JSON isiyofafanulika ({status})",
     "llmEmptyResponse": "Modeli imerudisha jibu tupu",
-    "xlsxParseFailed": "Faili haiwezi kuparuliwa: {msg}",
-    "docxParseFailed": "Faili haiwezi kuparuliwa: {msg}",
+    "xlsxParseFailed": "Faili ya {ext} haiwezi kusomwa: {msg}",
+    "docxParseFailed": "Faili ya {ext} haiwezi kusomwa: {msg}",
     "compatDirCreated": "Directories {count} zilizokosekana zimeundwa",
     "compatConfigEmpty": "Faili ni tupu",
     "compatConfigInvalid": "Hii haionekani kuwa YAML",
     "compatConfigCorrupted": "Usanidi umeharibiwa ({msg}), umerekwa upya kutoka template",
-    "compatConfigBackedUp": "Usanidi umeharibiwa ({msg}), nakala ya akiba imehifadhiwa kwenye {backup",
+    "compatConfigBackedUp": "Usanidi umeharibiwa ({msg}), nakala ya akiba imehifadhiwa kwenye {backup}",
     "compatFactsCorrupted": "Database ya mambo imeharibiwa na kuhifadhiwa; database tupu inaandikwa upya",
     "defaultChannelName": "Kundi",
     "defaultChannelDesc": "Kituo cha ushirikiano kwa kazi za kila siku.",
@@ -3405,7 +3405,7 @@
       "repairArtifactsConfirm": "Rekebisha na anzisha upya",
       "repairArtifactsCancel": "Ghairi",
       "trainUpdateApplyFailedBody": "Jaribio la sasisho Jarvis v{version} limeshindikana: {error} Tafadhali anzisha upya app.",
-      "repairArtifactsUnavailable": "Kurekebisha vifaa hakiwezi kufanyika sasa: {reason"
+      "repairArtifactsUnavailable": "Kurekebisha vifaa hakiwezi kufanyika sasa: {reason}"
     },
     "notification": {
       "ready": "Taarifa zimewashwa",
@@ -3875,7 +3875,7 @@
     "expired": "Rasimu imeisha; muombe wakali iunde tena",
     "inFlight": "Inatekelezwa",
     "halfCreated": "Kipindi kimeundwa ({id}) lakini ujumbe wa kwanza umeshindikana; jaribu tena au fungua kipindi na tuma kwa mkono",
-    "createdSession": "Kipindi kimeundwa {id",
+    "createdSession": "Kipindi kimeundwa {id}",
     "sendFailed": "Imeshindikana kwa sasa {error}",
     "rejectFailed": "Kupuuzwa kumeshindikana {error}",
     "messageField": "Ujumbe"

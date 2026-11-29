@@ -2364,12 +2364,12 @@
     },
     "web_fetch": {
       "running": "📄 Tá {name} ag Breathnú ar leathanach gréasáin",
-      "done": "📄 Fuarthas gach rud",
+      "done": "📄 Fuarthas gach rud ó {name}",
       "failed": "📄 Ní raibh {name} ábalta an leathanach a fháil"
     },
     "search_memory": {
       "running": "💭 Tá {name} ag iarraidh a mheabhrú",
-      "done": "💭 Mheabhair síad!",
+      "done": "💭 Chuimhnigh {name}!",
       "failed": "💭 Is cosúil nach féidir le {name} a mheabhrú"
     },
     "bash": {
@@ -2379,13 +2379,13 @@
     },
     "read": {
       "running": "📖 Tá {name} ag síniú tríd comhad",
-      "done": "📖 Críochnaithe ag síniú",
-      "failed": "📖 Ní bhfuarthas aon rud ann"
+      "done": "📖 {name} críochnaithe ag léamh",
+      "failed": "📖 Níor fuair {name} aon rud ann"
     },
     "write": {
       "running": "✏️  Tá {name} ag cuir peann ar pháipéar",
-      "done": "✏️  Tá do dhubhadh déanta",
-      "failed": "✏️  Bhí do dhubhadh críochnaithe"
+      "done": "✏️ Críochnaíodh ag {name}",
+      "failed": "✏️ Theip ar {name}"
     },
     "edit": {
       "running": "💸 Tá {name} ag eagarthóireacht",
@@ -2439,7 +2439,7 @@
     },
     "dm": {
       "running": "✉ Tá {name} ag seoladh DM",
-      "done": "✉️ rit DM seoladh",
+      "done": "✉️ Sheol {name} an DM",
       "failed": "💢 Níor sheoladh an DM"
     },
     "channel": {

@@ -90,7 +90,7 @@
     "exportTitle": "រក្សាទុកការជូនដំណឹង",
     "exportAction": "ប្រកាសការជូនដំណឹង",
     "exporting": "រក្សាទុកជាលក្ខណៈអន្តរជាតិ",
-    "exportFailed": "មិនអាចប្រកាសការជូនដំណឹង",
+    "exportFailed": "មិនអាចនាំចេញកំណត់ហេតុពិភាក្សាបានទេ៖ {message}",
     "agentIdle": "ទំនេរ",
     "phoneReceivedNewMessages": "ទទួលបានសារថ្មីការទំនាក់ទំនង",
     "deliveryQueued": "ចែរាលនេះជាប្រពៃណី",
@@ -325,7 +325,7 @@
       "stats": "ធាតុ {count} · {size}",
       "cleanup30": "លុបស្មើរងេធរាល់ថ្ងៃ",
       "cleanup90": "លុបស្មើរងេធរាល់ Sede",
-      "cleanupConfirm": "លុប {count} ធាតុស្មើរងេធ។ មិនអាចប្រែប្រុះ។",
+      "cleanupConfirm": "លុបជាអចិន្ត្រៃយ៍នូវបណ្ណសារ {count} ធាតុ (សរុប {size})? មិនអាចត្រឡប់វិញបានទេ។",
       "cleanupDone": "បានលុប {count} ធាតុ",
       "restore": "ស្រង់ត្រឡប់វិញ",
       "restoreConfirm": "ស្រង់ត្រឡប់សកម្មភាពទីផ្សារទេ?",
@@ -337,7 +337,7 @@
       "restoreConflict": "Original location is occupied; cannot restore",
       "deleteConfirm": "Permanently delete this archive? This cannot be undone."
     },
-    "rcTakingOver": "{platform កំពុងត្រូវប្រើប្រាស់",
+    "rcTakingOver": "{platform} កំពុងដំណើរការ",
     "subagentLinkUnrecoverable": "ទំនាក់ទំនងភ្នាក់ងារតូចមិនអាចប្រុចសន្សនៅឡើយ។",
     "subagentRunStateUnrecoverable": "Historical sub-session run state is unrecoverable"
   },

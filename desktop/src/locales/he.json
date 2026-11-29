@@ -60,7 +60,7 @@
   },
   "session": {
     "untitled": "צ'אט חדש",
-    "messageCount": "{n הודעות",
+    "messageCount": "{n} הודעות",
     "switchFailed": "מעבר הסשן נכשל",
     "createFailed": "יצירת הסשן נכשלה",
     "archiveFailed": "אחסון הסשן נכשל",
