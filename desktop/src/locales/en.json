@@ -591,18 +591,18 @@
   },
   "welcome": {
     "guide": {
-        "title": "Quick start",
-        "itemChat": "Describe your task and the agent will use models and tools to complete it.",
-        "itemModels": "Built-in models work out of the box. You can also connect your own API or local models in Settings.",
-        "itemWorkspace": "Pick a folder as the agent's working directory.",
-        "start": "Get started",
-        "dismiss": "Don't show again",
-        "modelSetupTitle": "Set up a model to start chatting",
-        "modelSetupBody": "The built-in model is not ready yet (offline or gateway unreachable). Retry, connect your own API, or use a local model.",
-        "modelSetupAction": "Open model settings",
-        "modelSetupDismiss": "Got it",
-        "privacyNotice": "Chats are processed by the current model provider. You can change providers in Settings.",
-        "privacyOk": "Got it"
+      "title": "Quick start",
+      "itemChat": "Describe your task and the agent will use models and tools to complete it.",
+      "itemModels": "Built-in models work out of the box. You can also connect your own API or local models in Settings.",
+      "itemWorkspace": "Pick a folder as the agent's working directory.",
+      "start": "Get started",
+      "dismiss": "Don't show again",
+      "modelSetupTitle": "Set up a model to start chatting",
+      "modelSetupBody": "The built-in model is not ready yet (offline or gateway unreachable). Retry, connect your own API, or use a local model.",
+      "modelSetupAction": "Open model settings",
+      "modelSetupDismiss": "Got it",
+      "privacyNotice": "Chats are processed by the current model provider. You can change providers in Settings.",
+      "privacyOk": "Got it"
     },
     "messages": [
       "What do you need? Leave it to {name}",
@@ -637,7 +637,25 @@
       "After spending some time with your assistant, try the diary feature!",
       "Diaries and screenshots are saved in the main assistant's workspace",
       "Each assistant can have its own workspace; with Patrol on, they'll act on their own there"
-    ]
+    ],
+    "intro": {
+      "greeting": "Hi {userName},",
+      "lead": "Here's the gist of what I can do:",
+      "fileLabel": "Files & projects",
+      "fileDesc": "Read, write and edit code and docs, run scripts, build, test, handle PDFs/spreadsheets, and convert HTML to PDF.",
+      "infoLabel": "Information",
+      "infoDesc": "Search the web, fetch pages, read documents; for complex pages I can drive the browser.",
+      "createLabel": "Creation",
+      "createDesc": "Make images and generate videos; write copy, revise, translate, and organize ideas.",
+      "ongoingLabel": "Ongoing help",
+      "ongoingDesc": "Remember what matters, set reminders or recurring automations.",
+      "soul": "I have memory and a personality of my own — I get things done, and I can keep you company too. You can even keep a whole house of agents, each with its own character, memory, and voice: let everyone chat in channels and hand tasks to each other; each has its own desk and sticky notes that it proactively reads and acts on.",
+      "outro": "Got something you want to move forward? Just drop it here.",
+      "notReady": "⚡ Connect a model and I'll get to work — a local model or your own API.",
+      "btnModel": "Set up a model",
+      "btnStart": "Get started",
+      "btnLook": "Look around"
+    }
   },
   "drop": {
     "hint": "Drop to send files to {name}"
@@ -2612,7 +2630,9 @@
     }
   },
   "onboarding": {
-    "providerOnly": { "skip": "Skip for now" },
+    "providerOnly": {
+      "skip": "Skip for now"
+    },
     "error": "Something went wrong. Try again.",
     "welcome": {
       "title": "Hi, I'm {name} ✿",

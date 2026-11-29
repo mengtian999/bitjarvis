@@ -591,18 +591,18 @@
   },
   "welcome": {
     "guide": {
-        "title": "快速上手",
-        "itemChat": "描述你的任务，Agent 会调用模型与工具自动完成。",
-        "itemModels": "内置模型开箱即用，也可在设置中接入自己的 API 或本地模型。",
-        "itemWorkspace": "选择文件夹作为 Agent 的工作目录。",
-        "start": "开始体验",
-        "dismiss": "不再显示",
-        "modelSetupTitle": "配置模型以开始对话",
-        "modelSetupBody": "内置模型暂未就绪（可能离线或网关不可达）。可重试、接入自己的 API，或使用本地模型。",
-        "modelSetupAction": "打开模型设置",
-        "modelSetupDismiss": "知道了",
-        "privacyNotice": "对话由当前模型供应商处理，可在设置中更换供应商。",
-        "privacyOk": "知道了"
+      "title": "快速上手",
+      "itemChat": "描述你的任务，Agent 会调用模型与工具自动完成。",
+      "itemModels": "内置模型开箱即用，也可在设置中接入自己的 API 或本地模型。",
+      "itemWorkspace": "选择文件夹作为 Agent 的工作目录。",
+      "start": "开始体验",
+      "dismiss": "不再显示",
+      "modelSetupTitle": "配置模型以开始对话",
+      "modelSetupBody": "内置模型暂未就绪（可能离线或网关不可达）。可重试、接入自己的 API，或使用本地模型。",
+      "modelSetupAction": "打开模型设置",
+      "modelSetupDismiss": "知道了",
+      "privacyNotice": "对话由当前模型供应商处理，可在设置中更换供应商。",
+      "privacyOk": "知道了"
     },
     "messages": [
       "要做什么，交给 {name} 吧",
@@ -637,7 +637,25 @@
       "和助手相处一段时间后，试试日记功能吧！",
       "日记和截图都保存在主助手的工作目录",
       "不同助手可以设置不同工作台，开启巡检后会在那里自主行动"
-    ]
+    ],
+    "intro": {
+      "greeting": "你好，{userName}。",
+      "lead": "我能做的事挺多的，大概这几类：",
+      "fileLabel": "文件与项目",
+      "fileDesc": "读写、修改代码和文档，跑脚本、构建、测试，处理 PDF / 表格、HTML 转 PDF。",
+      "infoLabel": "信息获取",
+      "infoDesc": "上网搜索、抓取网页内容、读文档；复杂页面还能驱动浏览器。",
+      "createLabel": "生成与创作",
+      "createDesc": "做图、生成视频；写文案、改稿、翻译、整理思路。",
+      "ongoingLabel": "长期协助",
+      "ongoingDesc": "记住重要的事，设定时提醒或周期性的自动化任务。",
+      "soul": "我有记忆，也有自己的性格，能干活，也能陪你聊天。你还能养一屋子各有性格、各有记忆的 Agent，配上不同的声音：让大家在频道里群聊、互相派活；每个还有自己的桌面和便签，会主动读、主动做。",
+      "outro": "手上有想推进的事吗？直接丢过来就行。",
+      "notReady": "⚡ 先把模型接上，我就能开工——本地模型或你自己的 API 都行。",
+      "btnModel": "去配置模型",
+      "btnStart": "开始",
+      "btnLook": "先逛逛"
+    }
   },
   "yuan": {
     "types": {
@@ -2612,7 +2630,9 @@
     }
   },
   "onboarding": {
-    "providerOnly": { "skip": "跳过，稍后再配置" },
+    "providerOnly": {
+      "skip": "跳过，稍后再配置"
+    },
     "error": "操作失败，请重试",
     "welcome": {
       "title": "你好，我是 {name} ✿",

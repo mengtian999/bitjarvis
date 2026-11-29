@@ -637,7 +637,25 @@
       "Après avoir passé du temps avec votre assistant, essayez la fonctionnalité journal !",
       "Les journaux et captures d'écran sont enregistrés dans l'espace de travail de l'assistant principal",
       "Chaque assistant peut avoir son propre espace de travail ; avec la Patrouille activée, il y agira de lui-même"
-    ]
+    ],
+    "intro": {
+      "greeting": "Bonjour {userName},",
+      "lead": "Voici en gros ce que je peux faire :",
+      "fileLabel": "Fichiers & projets",
+      "fileDesc": "Lire, écrire et modifier du code et des documents, lancer des scripts, compiler, tester, traiter des PDF/tableurs, convertir du HTML en PDF.",
+      "infoLabel": "Recherche d'informations",
+      "infoDesc": "Chercher sur le web, récupérer le contenu de pages, lire des documents ; pour les pages complexes, je peux piloter le navigateur.",
+      "createLabel": "Génération & création",
+      "createDesc": "Créer des images, générer des vidéos ; rédiger, réviser, traduire, organiser des idées.",
+      "ongoingLabel": "Aide au long cours",
+      "ongoingDesc": "Retenir ce qui compte, programmer des rappels ou des automatisations récurrentes.",
+      "soul": "J'ai de la mémoire et ma propre personnalité : je sais faire le travail, et je peux aussi te tenir compagnie. Tu peux même héberger toute une maisonnée d'agents, chacun avec son caractère, sa mémoire et sa propre voix : les faire discuter dans des canaux et s'échanger des tâches ; chacun a aussi son bureau et ses post-it, qu'il lit et sur lesquels il agit de lui-même.",
+      "outro": "Quelque chose à faire avancer ? Envoie-le, tout simplement.",
+      "notReady": "⚡ Connecte d'abord un modèle et je m'y mets — un modèle local ou ta propre API.",
+      "btnModel": "Configurer un modèle",
+      "btnStart": "Commencer",
+      "btnLook": "Jeter un œil"
+    }
   },
   "drop": {
     "hint": "Déposez pour envoyer des fichiers à {name}"

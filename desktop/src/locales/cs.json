@@ -404,7 +404,25 @@
       "Po chvíli strávené s asistentem zkuste funkci deníku!",
       "Deníky a snímky obrazovky se ukládají do pracovního prostoru hlavního asistenta",
       "Každý asistent může mít vlastní pracovní prostor; se Zapnutou hlídkou tam jednají sami"
-    ]
+    ],
+    "intro": {
+      "greeting": "Hi {userName},",
+      "lead": "Here's the gist of what I can do:",
+      "fileLabel": "Files & projects",
+      "fileDesc": "Read, write and edit code and docs, run scripts, build, test, handle PDFs/spreadsheets, and convert HTML to PDF.",
+      "infoLabel": "Information",
+      "infoDesc": "Search the web, fetch pages, read documents; for complex pages I can drive the browser.",
+      "createLabel": "Creation",
+      "createDesc": "Make images and generate videos; write copy, revise, translate, and organize ideas.",
+      "ongoingLabel": "Ongoing help",
+      "ongoingDesc": "Remember what matters, set reminders or recurring automations.",
+      "soul": "I have memory and a personality of my own — I get things done, and I can keep you company too. You can even keep a whole house of agents, each with its own character, memory, and voice: let everyone chat in channels and hand tasks to each other; each has its own desk and sticky notes that it proactively reads and acts on.",
+      "outro": "Got something you want to move forward? Just drop it here.",
+      "notReady": "⚡ Connect a model and I'll get to work — a local model or your own API.",
+      "btnModel": "Set up a model",
+      "btnStart": "Get started",
+      "btnLook": "Look around"
+    }
   },
   "drop": {
     "hint": "Pusťte pro odeslání souborů uživateli {name}"

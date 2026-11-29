@@ -637,7 +637,25 @@
       "Nach etwas Zeit mit deinem Assistenten: probier die Tagebuch-Funktion!",
       "Tagebücher und Screenshots werden im Arbeitsbereich des Hauptassistenten gespeichert",
       "Jeder Assistent kann seinen eigenen Arbeitsbereich haben; mit aktivierter Patrouille handelt er dort eigenständig"
-    ]
+    ],
+    "intro": {
+      "greeting": "Hallo {userName},",
+      "lead": "Grob gesagt kann ich das hier:",
+      "fileLabel": "Dateien & Projekte",
+      "fileDesc": "Code und Dokumente lesen, schreiben und ändern, Skripte ausführen, bauen, testen, PDFs/Tabellen verarbeiten, HTML in PDF umwandeln.",
+      "infoLabel": "Informationen beschaffen",
+      "infoDesc": "Im Web suchen, Seiteninhalte abrufen, Dokumente lesen; bei komplexen Seiten kann ich den Browser steuern.",
+      "createLabel": "Erzeugen & Gestalten",
+      "createDesc": "Bilder erstellen, Videos generieren; Texte schreiben, überarbeiten, übersetzen, Gedanken sortieren.",
+      "ongoingLabel": "Langfristige Unterstützung",
+      "ongoingDesc": "Wichtiges merken, Erinnerungen oder wiederkehrende Automatisierungen einrichten.",
+      "soul": "Ich habe ein Gedächtnis und eine eigene Persönlichkeit: Ich erledige Arbeit und leiste dir auch Gesellschaft. Du kannst sogar ein ganzes Haus voller Agenten halten – jeder mit eigenem Charakter, eigenem Gedächtnis und eigener Stimme: Lass sie in Kanälen plaudern und sich gegenseitig Aufgaben übergeben; jeder hat außerdem seinen eigenen Schreibtisch und Haftnotizen, die er von selbst liest und danach handelt.",
+      "outro": "Gibt es etwas, das du voranbringen willst? Schick es einfach her.",
+      "notReady": "⚡ Verbinde zuerst ein Modell, dann lege ich los – ein lokales Modell oder deine eigene API.",
+      "btnModel": "Modell einrichten",
+      "btnStart": "Loslegen",
+      "btnLook": "Erst mal umsehen"
+    }
   },
   "drop": {
     "hint": "Ablegen, um Dateien an {name} zu senden"
