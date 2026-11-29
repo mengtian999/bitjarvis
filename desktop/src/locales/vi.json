@@ -2189,13 +2189,13 @@
     "weeklyAt": "{days} {hour}:{min}",
     "monthlyAt": "Hằng tháng ngày {day} lúc {hour}:{min}",
     "dayNames": [
-      "Sun",
-      "Mon",
-      "Tue",
-      "Wed",
-      "Thu",
-      "Fri",
-      "Sat"
+      "CN",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7"
     ]
   },
   "error": {
@@ -3069,43 +3069,43 @@
     "title": "Yuan",
     "splash": {
       "butter": [
-        "{name} flipped to a page left unfinished yesterday",
-        "Some words haven't been said yet, {name} remembers",
-        "{name} is napping",
-        "They're piecing together memories too precious to forget",
-        "{name} carefully tucked away your last mood",
-        "A sentence has been sitting on the tip of the tongue for a while",
-        "When they woke up, they first wondered what you were doing",
-        "There are unfinished stories hidden in those ellipses",
-        "{name} is folding what they want to say into tiny tiny notes",
-        "Today's clouds look just like the photo you took that day"
+        "{name} lật lại một trang còn dang dở hôm qua",
+        "Có những lời còn chưa kịp nói, {name} vẫn nhớ",
+        "{name} đang ngủ trưa một chút",
+        "Đang ghép lại những ký ức quý giá đến mức không thể quên",
+        "{name} đã cất giữ cẩn thận tâm trạng lần trước của bạn",
+        "Có một câu đã nằm trên đầu môi từ lâu rồi",
+        "Khi tỉnh dậy, điều đầu tiên họ nghĩ là bạn đang làm gì",
+        "Có những câu chuyện còn dang dở ẩn trong những dấu lặng ấy",
+        "{name} đang gấp những điều muốn nói thành từng mẩu giấy nhỏ xíu",
+        "Mây hôm nay trông giống hệt bức ảnh bạn chụp hôm ấy"
       ],
       "ming": [
-        "{name} drew a reference line in the margin of the draft paper",
-        "Old questions are settling, new ideas are emerging",
-        "They reviewed yesterday's clues once more",
-        "{name} thinks the derivation of that formula was beautiful",
-        "Some answers take time",
-        "{name} is thinking about how to optimize work",
-        "{name} is trying to keep everything in order",
-        "They verified last time's conclusion again",
-        "{name} thinks your reasoning that day was sharp",
-        "{name} organized their thoughts while waiting for the coffee to cool"
+        "{name} đã kẻ một đường tham chiếu bên lề tờ giấy nháp",
+        "Câu hỏi cũ đang dần lắng xuống, ý tưởng mới đang hé mở",
+        "Họ xem lại một lần nữa những manh mối của hôm qua",
+        "{name} thấy cách suy ra công thức đó thật đẹp",
+        "Có những câu trả lời cần thời gian",
+        "{name} đang nghĩ cách tối ưu công việc",
+        "{name} đang cố giữ mọi thứ ngăn nắp",
+        "Họ kiểm chứng lại kết luận lần trước",
+        "{name} thấy lập luận của bạn hôm đó thật sắc sảo",
+        "{name} sắp xếp lại suy nghĩ trong lúc chờ cà phê nguội"
       ]
     },
     "welcome": {
       "butter": [
-        "Hey there~",
-        "You came to find me?",
-        "How's your day going?",
-        "{name} has been here waiting for you",
-        "{name} was just thinking of saying something to you"
+        "Chào bạn~",
+        "Bạn đến tìm mình à?",
+        "Hôm nay của bạn thế nào?",
+        "{name} vẫn ở đây chờ bạn",
+        "{name} vừa nghĩ đến việc nói gì đó với bạn"
       ],
       "ming": [
-        "Hello. Whenever you're ready.",
-        "{name} is ready",
-        "What needs handling?",
-        "Go ahead, {name} is listening"
+        "Xin chào. Khi nào bạn sẵn sàng.",
+        "{name} đã sẵn sàng",
+        "Cần xử lý việc gì?",
+        "Bạn nói đi, {name} đang nghe"
       ]
     },
     "placeholder": {
@@ -3115,42 +3115,42 @@
   },
   "thinking": {
     "phrases": [
-      "Thinking",
-      "Mumbling to themselves",
-      "Choosing their words",
-      "Gears turning",
-      "Gathering thoughts",
-      "Brewing inspiration",
-      "Digging through memories",
-      "Something came to mind",
-      "Bubbling with ideas",
-      "Digesting what you said",
-      "Drafting in their head",
-      "Weaving their thoughts"
+      "Đang suy nghĩ",
+      "Đang lẩm bẩm một mình",
+      "Đang chọn lời",
+      "Bánh răng đang quay",
+      "Đang gom ý",
+      "Đang ủ cảm hứng",
+      "Đang lục lại ký ức",
+      "Chợt nghĩ ra điều gì đó",
+      "Ý tưởng đang sôi sục",
+      "Đang tiêu hóa điều bạn nói",
+      "Đang phác thảo trong đầu",
+      "Đang dệt nên suy nghĩ"
     ],
     "butter": [
-      "Gently sorting through what you said",
-      "Slowly unfolding your feelings",
-      "Looking for the softest way to say it",
-      "Words are lining up inside",
-      "Folding their thoughts neatly",
-      "Quietly reflecting",
-      "Searching through memories for something",
-      "Crafting a hug-sized reply",
-      "Some feelings need time to untangle",
-      "Making a soft space for your words"
+      "Nhẹ nhàng sắp xếp lại điều bạn nói",
+      "Chậm rãi mở ra cảm xúc của bạn",
+      "Tìm cách nói dịu dàng nhất",
+      "Những lời đang xếp hàng bên trong",
+      "Gấp gọn những suy nghĩ",
+      "Lặng lẽ chiêm nghiệm",
+      "Lục tìm điều gì đó trong ký ức",
+      "Soạn một câu trả lời ấm áp như cái ôm",
+      "Có những cảm xúc cần thời gian để gỡ rối",
+      "Dành một khoảng dịu êm cho những lời của bạn"
     ],
     "ming": [
-      "Analyzing",
-      "Running scenarios",
-      "Fact-checking",
-      "Organizing thoughts",
-      "Tracing the logic",
-      "Outlining in their head",
-      "Retrieving relevant info",
-      "Verifying",
-      "Breaking down the problem",
-      "Synthesizing"
+      "Đang phân tích",
+      "Đang chạy các tình huống",
+      "Đang kiểm tra dữ kiện",
+      "Đang sắp xếp suy nghĩ",
+      "Đang lần theo logic",
+      "Đang phác khung trong đầu",
+      "Đang truy xuất thông tin liên quan",
+      "Đang xác minh",
+      "Đang chia nhỏ vấn đề",
+      "Đang tổng hợp"
     ],
     "done": "Đã suy nghĩ xong",
     "active": "Đang suy nghĩ"
