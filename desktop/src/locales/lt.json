@@ -2410,7 +2410,7 @@
     "stage_files": {
       "running": "📎 Failas ruošiamas",
       "done": "📎 Failas paruoštas",
-      "failed": "📎 {name} failas nepasiruošė"
+      "failed": "📎 failas nepasiruošė"
     },
     "browser": {
       "running": "🌐  {name} naršo tinkle",
@@ -2555,7 +2555,7 @@
     "session": {
       "running": "💬 Žvelgiama į kitą seansą",
       "done": "💬 Pažvelgta į kitą seansą",
-      "failed": "💬 {name} seanso nepavyko atidaryti"
+      "failed": "💬 seanso nepavyko atidaryti"
     },
     "subagent_reply": {
       "running": "🧭  {name} duoda dalisagentui naują užduotį",

@@ -2554,7 +2554,7 @@
     },
     "session": {
       "running": "💬 Kuchunguza kipindi kingine",
-      "done": "😊 {name} kipindi kingine kimetafutwa",
+      "done": "😊 kipindi kingine kimetafutwa",
       "failed": "📷 Kipindi hakikuweza kufunguliwa"
     },
     "subagent_reply": {
