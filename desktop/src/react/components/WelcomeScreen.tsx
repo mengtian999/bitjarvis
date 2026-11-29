@@ -115,9 +115,9 @@ function WelcomeInner() {
 
   return (
     <div className={styles.welcome}>
-      <WelcomeAvatar info={displayInfo} />
+      {!introVisible && <WelcomeAvatar info={displayInfo} />}
       {!introVisible && <p className={styles.welcomeText}>{greeting}</p>}
-      <AgentIntroBubble onVisibilityChange={setIntroVisible} />
+      <AgentIntroBubble displayInfo={displayInfo} onVisibilityChange={setIntroVisible} />
       {agents.length >= 2 && (
         <AgentChips
           agents={agents}

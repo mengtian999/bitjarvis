@@ -3,6 +3,7 @@ import { jarvisFetch } from '../hooks/use-jarvis-fetch';
 import { useI18n } from '../hooks/use-i18n';
 import { useStore } from '../stores';
 import { openSettingsModal } from '../stores/settings-modal-actions';
+import { AgentAvatar, type AgentDisplayInfo } from '../utils/agent-display';
 import styles from './Welcome.module.css';
 
 interface OnboardingUiState {
@@ -23,14 +24,24 @@ const CATEGORIES: Category[] = [
 ];
 
 /**
- * AgentIntroBubble — 欢迎页/空对话态的「Agent 预置欢迎气泡」（方案甲）。
- * - 以助手聊天气泡样式呈现，但**不是真实消息**，不进会话上下文/记忆。
+ * AgentIntroBubble — 欢迎页/空对话态的「Agent 预置欢迎气泡」。
+ *
+ * B2：以**会话流里的首条 assistant 消息**样式呈现（头像行 + 正文），与真实聊天消息
+ * 的视觉一致，紧贴输入框、位于会话区内，不再是一张把输入框顶出屏幕的悬浮卡片。
+ * 但它**不是真实消息**：纯展示，不进会话上下文 / 记忆。
  * - 仅展示一次：读取 onboardingUi.tutorialSeen，关闭即持久化为 true。
  * - 模型未就绪（provisioning pending）时，内嵌“去配置模型”CTA。
  */
-export function AgentIntroBubble({ onVisibilityChange }: { onVisibilityChange?: (visible: boolean) => void } = {}) {
+export function AgentIntroBubble({
+  onVisibilityChange,
+  displayInfo,
+}: {
+  onVisibilityChange?: (visible: boolean) => void;
+  displayInfo?: AgentDisplayInfo | null;
+} = {}) {
   const { t, locale } = useI18n();
   const userName = useStore(s => s.userName);
+  const storeAgentName = useStore(s => s.agentName);
   const [uiState, setUiState] = useState<OnboardingUiState | null>(null);
   const [provisioningPending, setProvisioningPending] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -76,11 +87,12 @@ export function AgentIntroBubble({ onVisibilityChange }: { onVisibilityChange?: 
 
   if (!visible) return null;
 
+  const agentName = displayInfo?.displayName || storeAgentName || 'Assistant';
   const displayUser = (userName && userName.trim()) || t('common.user');
   const colon = /^(zh|ja|ko)/.test(locale) ? '：' : ': ';
 
   return (
-    <div className={styles.introBubble} role="note">
+    <div className={styles.introMessageWrap} role="note">
       <button
         type="button"
         className={styles.introClose}
@@ -91,42 +103,51 @@ export function AgentIntroBubble({ onVisibilityChange }: { onVisibilityChange?: 
         ×
       </button>
 
-      <p className={styles.introGreeting}>{t('welcome.intro.greeting', { userName: displayUser })}</p>
-      <p className={styles.introLead}>{t('welcome.intro.lead')}</p>
+      <div className={styles.introAvatarRow}>
+        {displayInfo ? (
+          <AgentAvatar info={displayInfo} className={styles.introAvatar} alt={agentName} />
+        ) : null}
+        <span className={styles.introAgentName}>{agentName}</span>
+      </div>
 
-      <ul className={styles.introList}>
-        {CATEGORIES.map(c => (
-          <li key={c.labelKey} className={styles.introItem}>
-            <span className={styles.introEmoji} aria-hidden="true">{c.emoji}</span>
-            <span className={styles.introText}>
-              <b className={styles.introLabel}>{t(c.labelKey)}</b>
-              {colon}
-              {t(c.descKey)}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <div className={styles.introMessageBody}>
+        <p className={styles.introGreeting}>{t('welcome.intro.greeting', { userName: displayUser })}</p>
+        <p className={styles.introLead}>{t('welcome.intro.lead')}</p>
 
-      <p className={styles.introSoul}>{t('welcome.intro.soul')}</p>
-      <p className={styles.introOutro}>{t('welcome.intro.outro')}</p>
+        <ul className={styles.introList}>
+          {CATEGORIES.map(c => (
+            <li key={c.labelKey} className={styles.introItem}>
+              <span className={styles.introEmoji} aria-hidden="true">{c.emoji}</span>
+              <span className={styles.introText}>
+                <b className={styles.introLabel}>{t(c.labelKey)}</b>
+                {colon}
+                {t(c.descKey)}
+              </span>
+            </li>
+          ))}
+        </ul>
 
-      {provisioningPending && <p className={styles.introNotice}>{t('welcome.intro.notReady')}</p>}
+        <p className={styles.introSoul}>{t('welcome.intro.soul')}</p>
+        <p className={styles.introOutro}>{t('welcome.intro.outro')}</p>
 
-      <div className={styles.introCta}>
-        {provisioningPending ? (
-          <>
-            <button type="button" className={styles.introBtnPrimary} onClick={() => openSettingsModal('providers')}>
-              {t('welcome.intro.btnModel')}
+        {provisioningPending && <p className={styles.introNotice}>{t('welcome.intro.notReady')}</p>}
+
+        <div className={styles.introCta}>
+          {provisioningPending ? (
+            <>
+              <button type="button" className={styles.introBtnPrimary} onClick={() => openSettingsModal('providers')}>
+                {t('welcome.intro.btnModel')}
+              </button>
+              <button type="button" className={styles.introBtnGhost} onClick={dismiss}>
+                {t('welcome.intro.btnLook')}
+              </button>
+            </>
+          ) : (
+            <button type="button" className={styles.introBtnPrimary} onClick={dismiss}>
+              {t('welcome.intro.btnStart')}
             </button>
-            <button type="button" className={styles.introBtnGhost} onClick={dismiss}>
-              {t('welcome.intro.btnLook')}
-            </button>
-          </>
-        ) : (
-          <button type="button" className={styles.introBtnPrimary} onClick={dismiss}>
-            {t('welcome.intro.btnStart')}
-          </button>
-        )}
+          )}
+        </div>
       </div>
     </div>
   );

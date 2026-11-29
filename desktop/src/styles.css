@@ -2240,12 +2240,23 @@ html[data-platform="linux"] .tb-toggle-right {
     pointer-events: auto;
 }
 
-/* welcome 模式：让 welcome 内容紧凑、用 padding 定位到原视觉位置，输入框紧跟其后 */
+/* welcome 模式：聊天区可滚动、可收缩，输入框始终钉在底部完整可见；
+   welcome/引导内容作为“空对话态”的会话内容，纵向贴底、超高时自然滚动（不再顶出输入框）。
+   （B2：欢迎气泡改作会话流里的首条 assistant 消息，见 AgentIntroBubble.tsx） */
 .main-content.welcome-mode .chat-area {
-    flex: 0 0 auto;
-    overflow: visible;
-    padding-top: calc(18vh + 1.6em + 1lh);
-    padding-bottom: var(--space-16);
+    flex: 1 1 auto;                 /* 占满剩余高度，必要时可收缩 */
+    min-height: 0;                  /* 允许在视口内收缩 */
+    overflow-y: auto;               /* 内容超高时滚动，不再把输入框顶出屏幕 */
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-24) var(--space-24) var(--space-16);
+}
+
+/* 内容贴底：气泡/引导停在输入框正上方；内容超高时由 auto 外边距归零、从顶部开始滚动（不裁切） */
+.main-content.welcome-mode .chat-area > #welcome {
+    margin-top: auto;
+    flex: 0 0 auto;                 /* 不压缩，避免裁切 */
+    width: 100%;
 }
 
 .main-content.welcome-mode .input-area {

@@ -297,26 +297,56 @@
     object-fit: cover;
 }
 
-/* ===== Agent 预置欢迎气泡（方案甲 · 欢迎页/空态；非真实消息） ===== */
-.introBubble {
+/* ===== Agent 预置欢迎气泡（B2 · 空对话态里作为首条 assistant 消息渲染；
+   视觉上复刻聊天消息的「头像行 + 正文」，不再是悬浮卡片） ===== */
+.introMessageWrap {
     position: relative;
-    width: min(560px, 92vw);
+    width: 100%;
+    max-width: var(--chat-column-width, 720px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-6);
     text-align: left;
-    background: var(--bg-card);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 16px 18px;
-    box-shadow: 0 6px 24px var(--shadow);
     color: var(--text);
-    font-size: 0.9rem;
-    line-height: 1.6;
+    font-size: var(--chat-message-font-size, 0.95rem);
+    line-height: 1.7;
     -webkit-app-region: no-drag;
+}
+
+/* 头像行：复刻 Chat.module.css 的 .avatarRow（32px 圆形头像 + 名称） */
+.introAvatarRow {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.introAvatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.introAgentName {
+    font-size: var(--fs-caption);
+    color: var(--text-muted);
+    letter-spacing: 0.02em;
+}
+
+/* 正文：复刻 .messageAssistant（无卡片、纯文本列） */
+.introMessageBody {
+    width: 100%;
+    max-width: 100%;
+    color: var(--text);
+    word-break: break-word;
 }
 
 .introClose {
     position: absolute;
-    top: 8px;
-    right: 10px;
+    top: 0;
+    right: 0;
     width: 24px;
     height: 24px;
     line-height: 20px;
