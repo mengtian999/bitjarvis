@@ -741,7 +741,7 @@
             "summary": "ໃຫ້ເອເຈັນສ້າງການແຈ້ງເຕືອນຕາມກຳນົດເວລາ ແລະ ການກະທຳຂອງສ່ວນຂະຫຍາຍ"
           },
           "beautify": {
-            "label": "小花美术",
+            "label": "ສະຫວຍດອກນ້ອຍ",
             "summary": "ໃຫ້ເອເຈັນສ້າງໜ້າປົກເອກະສານ ແລະ ປັບປຸງຄວາມສວຍງາມໃຫ້ເອກະສານ"
           },
           "browser": {
@@ -1129,8 +1129,8 @@
       "localEngine": "ເອັນຈິນສຽງທ້ອງຖິ່ນ",
       "localEngineHint": "ສະຖານະ ແລະ ການຕັ້ງຄ່າຂອງເອັນຈິນສຽງ sherpa-onnx ທ້ອງຖິ່ນ",
       "localEngineStatus": "ສະຖານະເອັນຈິນ",
-      "localEngineReady": "✅ Ready",
-      "localEngineMissing": "❌ Not Downloaded",
+      "localEngineReady": "✅ ພ້ອມແລ້ວ",
+      "localEngineMissing": "❌ ຍັງບໍ່ໄດ້ດາວໂຫຼດ",
       "localEngineDir": "ເສັ້ນທາງເອັນຈິນ",
       "localEngineBinary": "ໄຟລ໌ປະຕິບັດງານ",
       "localEngineModels": "ໂມເດນ",
@@ -1198,7 +1198,7 @@
       "previewFailed": "ທົດລອງບໍ່ສຳເລັດ. ກວດສອບການຕັ້ງຄ່າໂມເດນສຽງ",
       "previewFallbackText": "ສະບາຍດີ, ນີ້ແມ່ນການທົດລອງແປງຂໍ້ຄວາມເປັນສຽງ.",
       "localModelsByLanguage": "ໂມເດນທ້ອງຖິ່ນແຍກຕາມພາສາ",
-      "localModelsHint": "🔊/🎧 means local models are ready for that language; other languages use the online engine (network required)"
+      "localModelsHint": "🔊/🎧 ໝາຍເຖິງໂມເດລທ້ອງຖິ່ນພ້ອມແລ້ວສຳລັບພາສານັ້ນ ພາສາອື່ນໃຊ້ເຄື່ອງອອນລາຍ (ຕ້ອງມີເຄື່ອຂ່າຍ)"
     },
     "oauth": {
       "title": "ເຂົ້າສູ່ລະບົບດ່ວນ",
@@ -1464,114 +1464,114 @@
       "learnHint": "ລອງຖາມຜູ້ຊ່ວຍຂອງທ່ານ: ຕິດຕັ້ງຊຸດທັກສະໃນເຄື່ອງນີ້ / ຫາທັກສະປອດໄພ ແລະ ມີປະໂຫຍດຈາກ GitHub ໃຫ້ຂ້ອຍ",
       "reloaded": "ໂຫຼດທັກສະຄືນໃໝ່ແລ້ວ",
       "reload": "ໂຫຼດທັກສະຄືນໃໝ່",
-      "toggleEnable": "Enable Skill",
-      "toggleDisable": "Disable Skill",
-      "toggleEnableNamed": "Enable {name}",
-      "toggleDisableNamed": "Disable {name}",
-      "compatTitle": "Compatible Skills",
-      "compatDesc": "Auto-discover skills installed by other AI tools",
-      "compatNoSkills": "No external skills found",
-      "compatAddPath": "Add directory",
-      "compatRemove": "Remove",
-      "compatAutoDiscovered": "Auto-discovered",
-      "compatNotInstalled": "Not installed",
-      "learnCreate": "Create / install skills",
-      "learnCreateDesc": "Allow the Agent to write new skills or install them from GitHub, server-local paths, or uploaded packages into the shared skill pool, enabled only for the current Agent by default",
-      "fetchRemote": "Fetch skills from GitHub / ClawHub",
-      "fetchRemoteDesc": "When enabled, the Agent will proactively search and install suitable skills for specialized tasks. Use with caution",
-      "safetyReview": "Safety review before install",
-      "safetyReviewDesc": "Use AI to detect prompt injection and other security risks before installing skills",
+      "toggleEnable": "ເປີດໃຊ້ Skill",
+      "toggleDisable": "ປິດໃຊ້ Skill",
+      "toggleEnableNamed": "ເປີດໃຊ້ {name}",
+      "toggleDisableNamed": "ປິດໃຊ້ {name}",
+      "compatTitle": "Skill ທີ່ຮອງຮັບກັນ",
+      "compatDesc": "ຄົ້ນພົບ skill ທີ່ຕິດຕັ້ງໂດຍເຄື່ອງມື AI ອື່ນໂດຍອັດຕະໂນມັດ",
+      "compatNoSkills": "ບໍ່ພົບ skill ຈາກພາຍນອກ",
+      "compatAddPath": "ເພີ່ມໄດເຣັກໂທຣລີ",
+      "compatRemove": "ລຶບອອກ",
+      "compatAutoDiscovered": "ຄົ້ນພົບໂດຍອັດຕະໂນມັດ",
+      "compatNotInstalled": "ຍັງບໍ່ໄດ້ຕິດຕັ້ງ",
+      "learnCreate": "ສ້າງ / ຕິດຕັ້ງ skill",
+      "learnCreateDesc": "ໃຫ້ Agent ຂຽນ skill ໃໝ່ ຫຼື ຕິດຕັ້ງຈາກ GitHub, ເສັ້ນທາງໃນເຄື່ອງແມ່ຂ່າຍ, ຫຼື ແພັກເກັດທີ່ອັບໂຫຼດ ເຂົ້າໃສ່ຄັງ skill ຮ່ວມ ເປີດໃຊ້ສຳລັບ Agent ປັດຈຸບັນເທົ່ານັ້ນເປັນຄ່າເລີ່ມຕົ້ນ",
+      "fetchRemote": "ດຶງ skill ຈາກ GitHub / ClawHub",
+      "fetchRemoteDesc": "ເມື່ອເປີດໃຊ້ Agent ຈະຄົ້ນຫາ ແລະ ຕິດຕັ້ງ skill ທີ່ເໝາະສົມໃຫ້ວຽກສະເພາະຢ່າງຕັ້ງໜ້າ ຄວນໃຊ້ດ້ວຍຄວາມລະມັດລະວັງ",
+      "safetyReview": "ກວດຄວາມປອດໄພກ່ອນຕິດຕັ້ງ",
+      "safetyReviewDesc": "ໃຊ້ AI ກວດຈາບຕາ prompt injection ແລະ ຄວາມສ່ຽງດ້ານຄວາມປອດໄພອື່ນໆກ່ອນຕິດຕັ້ງ skill",
       "fetchWarning": {
-        "title": "About fetching remote skills",
-        "body1": "When enabled, the Agent will proactively search, download and install suitable skills from GitHub and ClawHub during specialized tasks.",
-        "body2": "Although automatic safety review and star-count checks are performed before installation, the following risks remain:",
-        "risk1": "Skill content is not manually reviewed and may contain harmful instructions",
-        "risk2": "The Agent may install skills that don't match expectations",
-        "risk3": "Malicious skills may attempt to manipulate Agent behavior",
-        "confirm": "I understand the risks, enable"
+        "title": "ກ່ຽວກັບການດຶງ skill ຈາກພາຍນອກ",
+        "body1": "ເມື່ອເປີດໃຊ້ Agent ຈະຄົ້ນຫາ ດາວໂຫຼດ ແລະ ຕິດຕັ້ງ skill ທີ່ເໝາະສົມຈາກ GitHub ແລະ ClawHub ໃນລະຫວ່າງວຽກສະເພາະຢ່າງຕັ້ງໜ້າ",
+        "body2": "ເຖິງແມ່ນຈະມີການກວດຄວາມປອດໄພອັດຕະໂນມັດ ແລະ ກວດຈຳນວນດາວກ່ອນຕິດຕັ້ງ ແຕ່ຄວາມສ່ຽງຕໍ່ໄປນີ້ຍັງຄົງມີຢູ່:",
+        "risk1": "ເນື້ອໃນ skill ບໍ່ໄດ້ຜ່ານການກວດໂດຍຄົນ ອາດມີຄຳສັ່ງທີ່ເປັນອັນຕະລາຍ",
+        "risk2": "Agent ອາດຕິດຕັ້ງ skill ທີ່ບໍ່ຕ້ອງຄາດຝັນ",
+        "risk3": "skill ທີ່ເປັນອັນຕະລາຍອາດພະຍາຍາມບິດເບືອນພຶດຕິກຳຂອງ Agent",
+        "confirm": "ຂ້ອຍເຂົ້າໃຈຄວາມສ່ຽງແລ້ວ ເປີດໃຊ້"
       },
       "safetyWarning": {
-        "title": "Disable safety review",
-        "body1": "Safety review detects potentially malicious content before installing skills, including:",
-        "risk1": "Prompt injection (unauthorized instructions)",
-        "risk2": "Overly broad trigger conditions",
-        "risk3": "Social engineering and privilege escalation attempts",
-        "body2": "After disabling, all skills will be installed without review.",
-        "confirm": "I understand the risks, disable review"
+        "title": "ປິດການກວດຄວາມປອດໄພ",
+        "body1": "ການກວດຄວາມປອດໄພຈະກວດຫາເນື້ອໃນທີ່ອາດເປັນອັນຕະລາຍກ່ອນຕິດຕັ້ງ skill ໂດຍລວມມີ:",
+        "risk1": "Prompt injection (ຄຳສັ່ງທີ່ບໍ່ໄດ້ຮັບອະນຸມັດ)",
+        "risk2": "ເງື່ອນໄຂ trigger ທີ່ກວ້າງເກີນໄປ",
+        "risk3": "ຄວາມພະຍາຍາມຫຼອກລື່ນທາງສັງຄົມ ແລະ ຍົກສູງສິດອຳນາດ",
+        "body2": "ຫຼັງຈາກປິດ skill ທັງໝົດຈະຖືກຕິດຕັ້ງໂດຍບໍ່ຜ່ານການກວດ",
+        "confirm": "ຂ້ອຍເຂົ້າໃຈຄວາມສ່ຽງແລ້ວ ປິດການກວດ"
       },
       "bundleDialog": {
-        "createTitle": "Create Bundle",
-        "renameTitle": "Rename Bundle",
-        "dissolveTitle": "Dissolve Bundle",
-        "cancel": "Cancel",
-        "closeAriaLabel": "Cancel",
-        "dissolveConfirm": "The skills in {name} will be kept in the shared library and shown as loose skills.",
-        "bundleNameLabel": "Bundle name",
-        "cancelBtn": "Cancel",
-        "createBtn": "Create",
-        "saveBtn": "Save",
-        "dissolveBtn": "Dissolve"
+        "createTitle": "ສ້າງ Bundle",
+        "renameTitle": "ປ່ຽນຊື່ Bundle",
+        "dissolveTitle": "ຍຸບ Bundle",
+        "cancel": "ຍົກເລີກ",
+        "closeAriaLabel": "ຍົກເລີກ",
+        "dissolveConfirm": "skill ໃນ {name} ຈະຖືກເກັບໄວ້ໃນຄັງຮ່ວມ ແລະ ສະແດງເປັນ skill ແຍກກັນ",
+        "bundleNameLabel": "ຊື່ Bundle",
+        "cancelBtn": "ຍົກເລີກ",
+        "createBtn": "ສ້າງ",
+        "saveBtn": "ບັນທຶກ",
+        "dissolveBtn": "ຍຸບ"
       },
-      "exportedWithSkipped": "Exported {fileName}, skipped {count} missing skills",
-      "exported": "Exported {fileName}",
-      "createBundleBtn": "Create Bundle",
-      "createBundleTitle": "Create Skill Bundle",
-      "createBundleAriaLabel": "Create Skill Bundle",
-      "emptyBundle": "Empty bundle",
-      "skillNotFound": "This skill no longer exists",
-      "noLooseSkills": "No loose skills",
-      "collapseBundleAriaLabel": "Collapse Bundle",
-      "expandBundleAriaLabel": "Expand Bundle",
-      "enableBundleTitle": "Enable entire Bundle",
-      "disableBundleTitle": "Disable entire Bundle",
-      "enableBundleAriaLabel": "Enable {name}",
-      "disableBundleAriaLabel": "Disable {name}",
-      "renameBundleTitle": "Rename Bundle",
-      "renameBundleAriaLabel": "Rename {name}",
-      "exportBundleTitle": "Export Skill Bundle",
-      "exportBundleAriaLabel": "Export {name}",
-      "dissolveBundleTitle": "Dissolve Bundle",
-      "dissolveBundleAriaLabel": "Dissolve {name}",
-      "removeFromBundleTitle": "Remove from bundle, make loose skill",
-      "removeFromBundleAriaLabel": "Remove {name} from bundle"
+      "exportedWithSkipped": "ສົ່ງອອກ {fileName} ແລ້ວ ຂ້າມ {count} skill ທີ່ຫາບໍ່ເຫັນ",
+      "exported": "ສົ່ງອອກ {fileName} ແລ້ວ",
+      "createBundleBtn": "ສ້າງ Bundle",
+      "createBundleTitle": "ສ້າງ Skill Bundle",
+      "createBundleAriaLabel": "ສ້າງ Skill Bundle",
+      "emptyBundle": "Bundle ຫວ່າງເປົ່າ",
+      "skillNotFound": "skill ນີ້ບໍ່ມີຢູ່ແລ້ວ",
+      "noLooseSkills": "ບໍ່ມີ skill ແຍກກັນ",
+      "collapseBundleAriaLabel": "ຫຍໍ້ Bundle",
+      "expandBundleAriaLabel": "ຂະຫຍາຍ Bundle",
+      "enableBundleTitle": "ເປີດໃຊ້ Bundle ທັງໝົດ",
+      "disableBundleTitle": "ປິດໃຊ້ Bundle ທັງໝົດ",
+      "enableBundleAriaLabel": "ເປີດໃຊ້ {name}",
+      "disableBundleAriaLabel": "ປິດໃຊ້ {name}",
+      "renameBundleTitle": "ປ່ຽນຊື່ Bundle",
+      "renameBundleAriaLabel": "ປ່ຽນຊື່ {name}",
+      "exportBundleTitle": "ສົ່ງອອກ Skill Bundle",
+      "exportBundleAriaLabel": "ສົ່ງອອກ {name}",
+      "dissolveBundleTitle": "ຍຸບ Bundle",
+      "dissolveBundleAriaLabel": "ຍຸບ {name}",
+      "removeFromBundleTitle": "ຖອນອອກຈາກ bundle ເປັນ skill ແຍກກັນ",
+      "removeFromBundleAriaLabel": "ຖອນ {name} ອອກຈາກ bundle"
     },
     "plugins": {
       "title": "Plugins",
-      "desc": "Manage community plugins.",
-      "empty": "No plugins installed",
-      "reload": "Reload",
-      "statusLoaded": "loaded",
-      "statusFailed": "failed",
-      "statusDisabled": "disabled",
-      "fullAccessToggle": "Allow full-access plugins",
-      "fullAccessDesc": "When enabled, plugins that declare full-access can use system-level APIs (routes, hooks, providers, etc.)",
-      "devToolsToggle": "Allow Agent plugin dev tools",
-      "devToolsDesc": "When enabled, the Agent can install, reload, enable, disable, and uninstall development plugins. This only affects the development plugin directory, not normally installed plugins.",
-      "dropzone": "Drag plugin folder or .zip here to install, or click to select",
-      "statusRestricted": "needs full access",
-      "deleteConfirm": "Remove plugin \"{name}\"? Plugin data will be preserved.",
-      "installSuccess": "Plugin \"{name}\" installed",
-      "installError": "Plugin install failed",
-      "invalidPlugin": "Not a valid plugin directory",
-      "pluginsDir": "Plugin directory: {path}",
-      "needsFullAccess": "Enable \"Allow full-access plugins\" to use this plugin",
-      "configure": "Configure {name}",
-      "configTitle": "{name} settings",
-      "configLoadError": "Plugin settings failed to load",
-      "sensitiveHint": "Stored value is hidden. Enter a new value to replace it.",
-      "invalidJson": "Invalid JSON",
-      "showDiagnostics": "Show plugin diagnostics",
-      "diagnosticsTitle": "Plugin Diagnostics",
-      "diagnosticsLoadError": "Plugin diagnostics failed to load",
-      "diagnosticsSummary": "Capabilities {capabilities}/{total} · Tasks {tasks} · Schedules {schedules}",
-      "noDiagnostics": "No diagnostics yet",
-      "diagnosticActivation": "Activation: {state}",
-      "diagnosticRoutes": "Pages {pages} · Widgets {widgets} · Settings {settingsTabs}",
-      "diagnosticTools": "Tools {count}",
-      "diagnosticCommands": "Commands {count}",
-      "diagnosticConfig": "Config {count}",
-      "openMarketplace": "Open plugin marketplace",
-      "marketBack": "Back to plugin management",
+      "desc": "ຈັດການ plugin ຈາກຊຸມຊົນ",
+      "empty": "ບໍ່ມີ plugin ທີ່ຕິດຕັ້ງ",
+      "reload": "ໂຫຼດຄືນ",
+      "statusLoaded": "ໂຫຼດແລ້ວ",
+      "statusFailed": "ລົ້ມເຫຼວ",
+      "statusDisabled": "ປິດໃຊ້",
+      "fullAccessToggle": "ອະນຸຍາດ plugin ເຂົ້າເຖິງທຸກຢ່າງ",
+      "fullAccessDesc": "ເມື່ອເປີດໃຊ້ plugin ທີ່ປະກາດເຂົ້າເຖິງທຸກຢ່າງສາມາດໃຊ້ API ລະດັບລະບົບໄດ້ (routes, hooks, providers ໆລໆ)",
+      "devToolsToggle": "ອະນຸຍາດເຄື່ອງມືພັດທະນາ plugin ຂອງ Agent",
+      "devToolsDesc": "ເມື່ອເປີດໃຊ້ Agent ສາມາດຕິດຕັ້ງ ໂຫຼດຄືນ ເປີດ ປິດ ແລະ ຖອນການຕິດຕັ້ງ plugin ພັດທະນາໄດ້ ນີ້ມີຜົນກັບໄດເຣັກໂທຣລີ plugin ພັດທະນາເທົ່ານັ້ນ ບໍ່ກຽວກັບ plugin ທີ່ຕິດຕັ້ງຕາມປົກກະຕິ",
+      "dropzone": "ລາກໂຟນເດີ plugin ຫຼື .zip ມານີ້ເພື່ອຕິດຕັ້ງ ຫຼື ຄິກເພື່ອເລືອກ",
+      "statusRestricted": "ຕ້ອງການສິດເຂົ້າເຖິງທຸກຢ່າງ",
+      "deleteConfirm": "ຖອນ plugin \"{name}\" ອອກບໍ່? ຂໍ້ມູນ plugin ຈະຖືກເກັບໄວ້",
+      "installSuccess": "ຕິດຕັ້ງ plugin \"{name}\" ແລ້ວ",
+      "installError": "ຕິດຕັ້ງ plugin ລົ້ມເຫຼວ",
+      "invalidPlugin": "ບໍ່ແມ່ນໄດເຣັກໂທຣລີ plugin ທີ່ຖືກຕ້ອງ",
+      "pluginsDir": "ໄດເຣັກໂທຣລີ plugin: {path}",
+      "needsFullAccess": "ເປີດ \"ອະນຸຍາດ plugin ເຂົ້າເຖິງທຸກຢ່າງ\" ເພື່ອໃຊ້ plugin ນີ້",
+      "configure": "ຕັ້ງຄ່າ {name}",
+      "configTitle": "ການຕັ້ງຄ່າ {name}",
+      "configLoadError": "ໂຫຼດການຕັ້ງຄ່າ plugin ລົ້ມເຫຼວ",
+      "sensitiveHint": "ຄ່າທີ່ເກັບໄວ້ຖືກເຊື່ອງໄວ້ ປ້ອນຄ່າໃໝ່ເພື່ອປ່ຽນແທນ",
+      "invalidJson": "JSON ບໍ່ຖືກຕ້ອງ",
+      "showDiagnostics": "ສະແດງການວິນິດໄສ plugin",
+      "diagnosticsTitle": "ການວິນິດໄສ Plugin",
+      "diagnosticsLoadError": "ໂຫຼດການວິນິດໄສ plugin ລົ້ມເຫຼວ",
+      "diagnosticsSummary": "ຄວາມສາມາດ {capabilities}/{total} · ວຽກ {tasks} · ຕາຕະລາງ {schedules}",
+      "noDiagnostics": "ຍັງບໍ່ມີການວິນິດໄສ",
+      "diagnosticActivation": "ການເປີດໃຊ້: {state}",
+      "diagnosticRoutes": "ໜ້າ {pages} · Widget {widgets} · ການຕັ້ງຄ່າ {settingsTabs}",
+      "diagnosticTools": "ເຄື່ອງມື {count}",
+      "diagnosticCommands": "ຄຳສັ່ງ {count}",
+      "diagnosticConfig": "ການຕັ້ງຄ່າ {count}",
+      "openMarketplace": "ເປີດຕະຫຼາດ plugin",
+      "marketBack": "ກັບໄປການຈັດການ plugin",
       "marketplaceTitle": "ຕະຫຼາດປລັກອິນ",
       "marketplaceHint": "ເບິ່ງປລັກອິນທີ່ຕິດຕັ້ງໄດ້, ໄຟລ໌ README, ສິດອະນຸຍາດ ແລະ ປະເພດການປະກອບສົມທົບ.",
       "marketplaceCount": "{count} ປລັກອິນ",
@@ -1674,162 +1674,162 @@
       "permissionModeHint": "ໂດຍຄ່າເລີ່ມຕົ້ນ ທຸກການເອີ້ນໃຊ້ຈະຖືກກວດກາ. ຖ້າໃຊ້ລາຍຊື່ອະນຸຍາດ ຈະມີສະເພາະເຄື່ອງມືທີ່ທ່ານອະນຸຍາດທີລະອັນເທົ່ານັ້ນທີ່ຂ້າມການກວດໄດ້.",
       "permissionReviewAll": "ກວດກາທຸກຢ່າງ",
       "permissionAllowlist": "ລາຍຊື່ອະນຸຍາດ",
-      "trustReadOnly": "Trust read-only declarations",
-      "trustReadOnlyHint": "Whether a tool is read-only is the server’s own claim, which Jarvis cannot verify. Once on, tools declared read-only stop being reviewed each time.",
-      "deferTitle": "Deferred loading",
-      "deferScopeNote": "These switches apply to every connector, not only this one.",
-      "deferEnabled": "Allow deferred loading",
-      "deferEnabledHint": "With many tools, give the model a catalog first and fetch the full description of a tool only when it is needed.",
-      "deferBuiltin": "Defer built-in tools too",
-      "deferBuiltinHint": "Built-in tools join the on-demand catalog as well. Eagerly loaded tools keep the model more proactive; turn this on only when context runs tight.",
-      "deferThreshold": "Threshold",
-      "deferThresholdHint": "The catalog is used only above this many enabled tools; below it, every tool is loaded directly.",
-      "agentConnectorEnabled": "Enabled for this agent",
-      "oauthWaiting": "Waiting for authorization in the browser",
-      "oauthWaitingHint": "The authorization page is open in your browser. This updates itself once you finish, and can be cancelled at any time.",
-      "oauthFailed": "Authorization failed",
-      "oauthTimeout": "Timed out waiting for authorization",
-      "importEmpty": "No connectors found",
-      "importPreviewHint": "Confirm what to import. Clear a checkbox to leave that entry out.",
-      "importParse": "Parse",
-      "importConfirm": "Import {count}",
-      "importItemOk": "Added",
-      "commandRequired": "Missing command",
-      "urlRequired": "Enter a URL",
-      "urlInvalid": "This URL cannot be parsed. Include the scheme, e.g. https://",
-      "urlScheme": "Only http and https URLs are supported",
-      "modeSwitchTitle": "Change connection type",
-      "modeSwitchBody": "Local and remote use separate settings. Switching clears the other set of fields, and a running connection is dropped."
+      "trustReadOnly": "ເຊື່ອການປະກາດແບບອ່ານຢາງດຽວ",
+      "trustReadOnlyHint": "ວ່າເຄື່ອງມືເປັນແບບອ່ານຢາງດຽວແມ່ນຄຳຢືນຢັນຂອງເຄື່ອງແມ່ຂ່າຍເອງ ເຊິ່ງ Jarvis ກວດສອບບໍ່ໄດ້ ເມື່ອເປີດແລ້ວ ເຄື່ອງມືທີ່ປະກາດວ່າອ່ານຢາງດຽວຈະບໍ່ຖືກກວດທຸກຄັ້ງອີກຕໍ່ໄປ",
+      "deferTitle": "ການໂຫຼດແບບເລື່ອນຫຼັງ",
+      "deferScopeNote": "ການສະຫຼັບເຫຼົ່ານີ້ມີຜົນກັບ connector ທຸກຕົວ ບໍ່ແມ່ນພຽງຕົວນີ້",
+      "deferEnabled": "ອະນຸຍາດໂຫຼດແບບເລື່ອນຫຼັງ",
+      "deferEnabledHint": "ເມື່ອມີເຄື່ອງມືຫຼາຍຕົວ ຈະໃຫ້ໂມເດລເບິ່ງສາລະບານກ່ອນ ແລະ ດຶງລາຍລະອຽດເຕັມຂອງເຄື່ອງມືເມື່ອຈຳເປັນເທົ່ານັ້ນ",
+      "deferBuiltin": "ເລື່ອນເຄື່ອງມືທີ່ມີຢູ່ແລ້ວນຳ",
+      "deferBuiltinHint": "ເຄື່ອງມືທີ່ມີຢູ່ແລ້ວຈະເຂົ້າຮ່ວມສາລະບານແບບຕາມຄວາມຕ້ອງນຳ ການໂຫຼດລ່ວງໜ້າເຮັດໃຫ້ໂມເດລຕັ້ງໜ້າກວ່າ ເປີດເມື່ອ context ເລີ່ມແໜ້ນເທົ່ານັ້ນ",
+      "deferThreshold": "ເກນ",
+      "deferThresholdHint": "ສາລະບານຈະຖືກໃຊ້ຕໍ່ເມື່ອເຄື່ອງມືທີ່ເປີດໃຊ້ເກີນຈຳນວນນີ້ ຖ້າຕໍ່າກວ່າ ເຄື່ອງມືທຸກຕົວຈະຖືກໂຫຼດໂດຍກົງ",
+      "agentConnectorEnabled": "ເປີດໃຊ້ສຳລັບ agent ນີ້",
+      "oauthWaiting": "ກຳລັງລໍຖ້າການອະນຸມັດໃນ browser",
+      "oauthWaitingHint": "ໜ້າອະນຸມັດເປີດຢູ່ໃນ browser ຂອງເຈົ້າ ມັນຈະອັບເດດເອງເມື່ອເຈົ້າສຳເລັດ ແລະ ຍົກເລີກໄດ້ທຸກເມື່ອ",
+      "oauthFailed": "ການອະນຸມັດລົ້ມເຫຼວ",
+      "oauthTimeout": "ໝົດເວລາລໍຖ້າການອະນຸມັດ",
+      "importEmpty": "ບໍ່ພົບ connector",
+      "importPreviewHint": "ຢືນຢັນສິ່ງທີ່ຈະນຳເຂົ້າ ເອົາເຄື່ອງໝາຍອອກເພື່ອຂ້າມລາຍການນັ້ນ",
+      "importParse": "ວິເຄາະ",
+      "importConfirm": "ນຳເຂົ້າ {count}",
+      "importItemOk": "ເພີ່ມແລ້ວ",
+      "commandRequired": "ຂາດຄຳສັ່ງ",
+      "urlRequired": "ປ້ອນ URL",
+      "urlInvalid": "URL ນີ້ວິເຄາະບໍ່ໄດ້ ຕ້ອງມີ scheme ເຊັ່ນ https://",
+      "urlScheme": "ຮອງຮັບພຽງ URL ແບບ http ແລະ https ເທົ່ານັ້ນ",
+      "modeSwitchTitle": "ປ່ຽນປະເພດການເຊື່ອມຕໍ່",
+      "modeSwitchBody": "ລະບົບທ້ອງຖິ່ນ ແລະ ປາຍທາງໃຊ້ການຕັ້ງຄ່າແຍກກັນ ການສະຫຼັບຈະລຶບຊ່ອງຂໍ້ມູນອີກຊຸດທາງ ແລະ ການເຊື່ອມຕໍ່ທີ່ກຳລັງເຮັດວຽກຈະຖືກຕັດ"
     },
     "screenshot": {
-      "title": "Screenshot Sharing",
-      "desc": "Choose the style and layout for sharing conversation screenshots",
-      "color": "Color",
-      "width": "Width",
-      "font": "Font",
-      "fontLabel": "Screenshot Font",
-      "fontHint": "When no screenshot font is selected, screenshots follow the appearance reading font.",
-      "light": "Light",
-      "dark": "Dark",
-      "sakura": "Sakura",
-      "mobile": "Mobile",
-      "desktop": "Desktop",
-      "mobileTitle": "Mobile Layout",
-      "mobileDesc": "Tall image, ideal for phone sharing",
-      "desktopTitle": "Desktop Layout",
-      "desktopDesc": "Wider, for desktop saving & sharing",
-      "segmentTitle": "Auto Segmentation",
-      "segmentLimitLabel": "Characters per page",
-      "segmentLimitHint": "When visible text exceeds this limit, the next screenshot starts at a full conversation-round boundary. Default is 10000 characters.",
-      "segmentLimitUnit": "chars"
+      "title": "ແບ່ງປັນພາບໜ້າຈໍ",
+      "desc": "ເລືອກຮູບແບບ ແລະ ເລອອຍທ໌ສຳລັບແບ່ງປັນພາບໜ້າຈໍການສົນທະນາ",
+      "color": "ສີ",
+      "width": "ຄວາມກວ້າງ",
+      "font": "ຟອນ",
+      "fontLabel": "ຟອນພາບໜ້າຈໍ",
+      "fontHint": "ເມື່ອບໍ່ໄດ້ເລືອກຟອນພາບໜ້າຈໍ ພາບໜ້າຈໍຈະໃຊ້ຟອນອ່ານຂອງຮູບລັກສະນະ",
+      "light": "ແຈ້ງ",
+      "dark": "ມືດ",
+      "sakura": "ຊາກູຣາ",
+      "mobile": "ມືຖື",
+      "desktop": "ຄອມພິວເຕີ",
+      "mobileTitle": "ເລອອຍທ໌ແບບມືຖື",
+      "mobileDesc": "ຮູບສູງ ເໝາະສຳລັບແບ່ງປັນໃນໂທລະສັບ",
+      "desktopTitle": "ເລອອຍທ໌ແບບຄອມພິວເຕີ",
+      "desktopDesc": "ກວ້າງກວ່າ ເໝາະສຳລັບບັນທຶກ ແລະ ແບ່ງປັນໃນຄອມພິວເຕີ",
+      "segmentTitle": "ແບ່ງອັດຕະໂນມັດ",
+      "segmentLimitLabel": "ຕົວອັກສອນຕໍ່ໜ້າ",
+      "segmentLimitHint": "ເມື່ອຂໍ້ຄວາມທີ່ເຫັນໄດ້ເກີນຂີດຈຳກັດນີ້ ພາບໜ້າຈໍຖັດໄປຈະເລີ່ມຢູ່ຂອບເຂດຮອບສົນທະນາເຕັມ ຄ່າເລີ່ມຕົ້ນແມ່ນ 10000 ຕົວອັກສອນ",
+      "segmentLimitUnit": "ຕົວອັກສອນ"
     },
     "bridge": {
       "agent": "Agent",
       "telegram": "Telegram",
       "telegramToken": "Bot Token",
-      "telegramHint": "Get from @BotFather",
+      "telegramHint": "ຮັບຈາກ @BotFather",
       "feishu": "Feishu",
-      "feishuRegion": "Region",
-      "feishuRegionFeishuCn": "Feishu China",
-      "feishuRegionLarkGlobal": "Lark Global",
+      "feishuRegion": "ພາກພື້ນ",
+      "feishuRegionFeishuCn": "Feishu ຈີນ",
+      "feishuRegionLarkGlobal": "Lark ສາກົນ",
       "feishuAppId": "App ID",
       "feishuAppSecret": "App Secret",
-      "feishuHint": "Get from Feishu Open Platform; events use long connection, no local callback URL needed",
+      "feishuHint": "ຮັບຈາກ Feishu Open Platform; ເຫດການໃຊ້ການເຊື່ອມຕໍ່ແບບຍືນຍາວ ບໍ່ຕ້ອງມີ URL callback ທ້ອງຖິ່ນ",
       "dingtalk": "DingTalk",
       "dingtalkCorpId": "Corp ID",
       "dingtalkClientId": "Client ID / AppKey",
       "dingtalkClientSecret": "Client Secret / AppSecret",
-      "dingtalkRobotCode": "Robot Code",
-      "dingtalkApiBaseUrl": "API Base URL",
-      "dingtalkHint": "Corp ID and app credentials use the current token API; Client ID and Client Secret also open the Stream connection. Robot Code sends replies. API Base URL defaults to https://api.dingtalk.com/v1.0",
+      "dingtalkRobotCode": "ລະຫັດ Robot",
+      "dingtalkApiBaseUrl": "URL ພື້ນຖານ API",
+      "dingtalkHint": "Corp ID ແລະ ຂໍ້ມູນຢືນຢັນຂອງແອັບໃຊ້ token API ປັດຈຸບັນ; Client ID ແລະ Client Secret ຍັງເປີດການເຊື່ອມຕໍ່ Stream ນຳ. ລະຫັດ Robot ໃຊ້ສົ່ງການຕອບກັບ. URL ພື້ນຖານ API ຄ່າເລີ່ມຕົ້ນແມ່ນ https://api.dingtalk.com/v1.0",
       "whatsapp": "WhatsApp",
       "qq": "QQ",
       "qqAppId": "App ID",
       "qqAppSecret": "App Secret",
-      "qqHint": "Get from QQ Bot Open Platform (q.qq.com/qqbot)",
-      "matrix": "IM messages",
+      "qqHint": "ຮັບຈາກ QQ Bot Open Platform (q.qq.com/qqbot)",
+      "matrix": "ຂໍ້ຄວາມ IM",
       "wechat": "WeChat",
-      "wechatHint": "Connect via WeChat iLink protocol",
-      "wechatExclusive": "Each WeChat account can only be bound to one Agent. Binding a new Agent will invalidate the previous one.",
-      "wechatReplyWindowReminder": "Proactive WeChat notifications require a recent incoming message or reply window. If reminders do not arrive, send this Agent a WeChat message to activate that window.",
-      "wechatScan": "Scan to Login",
-      "wechatRescan": "Re-login",
-      "wechatLoggedIn": "Logged in",
-      "wechatNeedScan": "Please scan QR code first",
-      "wechatScanning": "Scan the QR code with WeChat",
-      "wechatScanned": "Scanned, please confirm on your phone",
-      "wechatExpired": "QR code expired",
-      "wechatLoginSuccess": "Login successful",
-      "wechatLoginFailed": "Login failed",
-      "wechatUnbind": "Unbind",
-      "wechatUnbound": "WeChat unbound",
-      "connected": "Connected",
-      "disconnected": "Not connected",
-      "error": "Connection failed",
-      "connectionToggle": "Enable or disable connection",
-      "test": "Test Connection",
-      "testOk": "Connection successful",
-      "dingtalkCredentialTestOk": "Credentials verified; the Stream connection and robot replies are checked after enabling",
-      "testFail": "Test failed",
-      "secretStoredPlaceholder": "Saved. Enter a new value to replace it",
-      "noToken": "Please enter Bot Token first",
-      "noCredentials": "Please enter App ID and App Secret first",
-      "noDingtalkCredentials": "Please enter Corp ID, Client ID, Client Secret, Robot Code, and API Base URL first",
-      "globalSettings": "Global Settings",
+      "wechatHint": "ເຊື່ອມຕໍ່ຜ່ານໂປຣໂຕຄອນ WeChat iLink",
+      "wechatExclusive": "ບັນຊີ WeChat ໜຶ່ງສາມາດຜູກກັບ Agent ໜຶ່ງເທົ່ານັ້ນ. ການຜູກ Agent ໃໝ່ຈະເຮັດໃຫ້ຕົວກ່ອນໜ້ານີ້ໃຊ້ບໍ່ໄດ້.",
+      "wechatReplyWindowReminder": "ການແຈ້ງເຕືອນ WeChat ແບບຮັບເອງຕ້ອງມີຂໍ້ຄວາມຂາເຂົ້າ ຫຼື ໄລຍະຕອບກັບຫຼ້າສຸດ. ຖ້າການແຈ້ງເຕືອນບໍ່ມາຮອດ, ໃຫ້ສົ່ງຂໍ້ຄວາມ WeChat ຫາ Agent ນີ້ເພື່ອເປີດໄລຍະນັ້ນ.",
+      "wechatScan": "ສະແກນເພື່ອເຂົ້າສູ່ລະບົບ",
+      "wechatRescan": "ເຂົ້າສູ່ລະບົບຄືນ",
+      "wechatLoggedIn": "ເຂົ້າສູ່ລະບົບແລ້ວ",
+      "wechatNeedScan": "ກະລຸນາສະແກນ QR code ກ່ອນ",
+      "wechatScanning": "ສະແກນ QR code ດ້ວຍ WeChat",
+      "wechatScanned": "ສະແກນແລ້ວ, ກະລຸນາຢືນຢັນຢູ່ໂທລະສັບຂອງທ່ານ",
+      "wechatExpired": "QR code ໝົດອາຍຸ",
+      "wechatLoginSuccess": "ເຂົ້າສູ່ລະບົບສຳເລັດ",
+      "wechatLoginFailed": "ເຂົ້າສູ່ລະບົບບໍ່ສຳເລັດ",
+      "wechatUnbind": "ຍົກເລີກການຜູກ",
+      "wechatUnbound": "ຍົກເລີກການຜູກ WeChat ແລ້ວ",
+      "connected": "ເຊື່ອມຕໍ່ແລ້ວ",
+      "disconnected": "ບໍ່ໄດ້ເຊື່ອມຕໍ່",
+      "error": "ການເຊື່ອມຕໍ່ລົ້ມເຫລວ",
+      "connectionToggle": "ເປີດ ຫຼື ປິດການເຊື່ອມຕໍ່",
+      "test": "ທົດສອບການເຊື່ອມຕໍ່",
+      "testOk": "ເຊື່ອມຕໍ່ສຳເລັດ",
+      "dingtalkCredentialTestOk": "ຢືນຢັນຂໍ້ມູນຢືນຢັນແລ້ວ; ການເຊື່ອມຕໍ່ Stream ແລະ ການຕອບກັບຂອງ Robot ຈະຖືກກວດສອບຫຼັງເປີດໃຊ້",
+      "testFail": "ການທົດສອບລົ້ມເຫລວ",
+      "secretStoredPlaceholder": "ບັນທຶກແລ້ວ. ພິມຄ່າໃໝ່ເພື່ອປ່ຽນແທນ",
+      "noToken": "ກະລຸນາພິມ Bot Token ກ່ອນ",
+      "noCredentials": "ກະລຸນາພິມ App ID ແລະ App Secret ກ່ອນ",
+      "noDingtalkCredentials": "ກະລຸນາພິມ Corp ID, Client ID, Client Secret, ລະຫັດ Robot ແລະ URL ພື້ນຖານ API ກ່ອນ",
+      "globalSettings": "ການຕັ້ງຄ່າທົ່ວໄປ",
       "agentSettings": "Agents",
-      "permissionMode": "Permission mode",
-      "permissionModeDesc": "Controls whether Bridge bots auto-review tool calls, run with full access, or stay read-only",
-      "permissionModeAuto": "Auto review",
-      "permissionModeOperate": "Full access",
-      "permissionModeReadOnly": "Read-only mode",
-      "receiptEnabled": "Reply receipt",
-      "receiptEnabledDesc": "Send a short \"received and replying\" notice before the actual response",
+      "permissionMode": "ໂໝດສິດອະນຸຍາດ",
+      "permissionModeDesc": "ຄວບຄຸມວ່າ Bot ຂອງ Bridge ຈະກວດສອບການເອີ້ນເຄື່ອງມືແບບອັດຕະໂນມັດ, ເຮັດວຽກແບບເຂົ້າເຖິງໄດ້ທັງໝົດ, ຫຼື ໃຊ້ໄດ້ຢ່າງດຽວຢ່າງອ່ານ",
+      "permissionModeAuto": "ກວດສອບອັດຕະໂນມັດ",
+      "permissionModeOperate": "ເຂົ້າເຖິງໄດ້ທັງໝົດ",
+      "permissionModeReadOnly": "ໂໝດອ່ານຢ່າງດຽວ",
+      "receiptEnabled": "ໃບຢືນຢັນການຕອບກັບ",
+      "receiptEnabledDesc": "ສົ່ງຂໍ້ແຈ້ງສັ້ນໆ \"ໄດ້ຮັບແລ້ວ ກຳລັງຕອບ\" ກ່ອນຄຳຕອບຕົວຈິງ",
       "richStreamingEnabled": "Rich streaming",
-      "richStreamingEnabledDesc": "Use platform rich-text and streaming features by default; turn off to use the legacy compatible delivery path",
-      "readOnly": "Read-only mode",
-      "readOnlyDesc": "Bridge bots can only read files, no writing or command execution",
-      "howTo": "Setup Guide",
-      "tutorialTitle": "Platform Setup Guide",
+      "richStreamingEnabledDesc": "ໃຊ້ຄຸນສົມບັດ rich-text ແລະ streaming ຂອງແພລັດຟອມເປັນຄ່າເລີ່ມຕົ້ນ; ປິດເພື່ອໃຊ້ເສັ້ນທາງສົ່ງແບບເຂົ້າກັນໄດ້ແບບເກົ່າ",
+      "readOnly": "ໂໝດອ່ານຢ່າງດຽວ",
+      "readOnlyDesc": "Bot ຂອງ Bridge ອ່ານໄຟລ໌ໄດ້ຢ່າງດຽວ, ບໍ່ສາມາດຂຽນ ຫຼື ດຳເນີນຄຳສັ່ງ",
+      "howTo": "ຄູ່ມືການຕັ້ງຄ່າ",
+      "tutorialTitle": "ຄູ່ມືການຕັ້ງຄ່າແພລັດຟອມ",
       "tutorialTgSteps": "າ",
-      "ownerSelect": "Which account is you",
-      "ownerWarning": "Warning: The selected account will have access to your computer, memory, and private information. Make sure the account belongs to you.",
-      "ownerNone": "Send a message first to select",
-      "ownerSaved": "Saved",
-      "ownerConfirmTitle": "Set as Owner?",
-      "ownerConfirmText": "The Owner has full Agent access, including memory, tools, and personality. Make sure this is your own account.",
-      "ownerConfirmCancel": "Cancel",
-      "ownerConfirmSave": "Confirm",
+      "ownerSelect": "ບັນຊີໃດແມ່ນຂອງທ່ານ",
+      "ownerWarning": "ຄຳເຕືອນ: ບັນຊີທີ່ເລືອກຈະເຂົ້າເຖິງຄອມພິວເຕີ, ຄວາມຈຳ ແລະ ຂໍ້ມູນສ່ວນຕົວຂອງທ່ານໄດ້. ກະລຸນາກວດຄືນວ່າບັນຊີນັ້ນເປັນຂອງທ່ານ.",
+      "ownerNone": "ສົ່ງຂໍ້ຄວາມກ່ອນເພື່ອເລືອກ",
+      "ownerSaved": "ບັນທຶກແລ້ວ",
+      "ownerConfirmTitle": "ຕັ້ງເປັນ Owner?",
+      "ownerConfirmText": "Owner ຈະມີສິດເຂົ້າເຖິງ Agent ທັງໝົດ ລວມທັງຄວາມຈຳ, ເຄື່ອງມື ແລະ ບຸກຄະລິກກະພາບ. ກະລຸນາກວດຄືນວ່ານີ້ເປັນບັນຊີຂອງທ່ານເອງ.",
+      "ownerConfirmCancel": "ຍົກເລີກ",
+      "ownerConfirmSave": "ຢືນຢັນ",
       "tutorialFsSteps": "າ",
       "tutorialDtSteps": "າ",
-      "whatsappHint": "Coming soon"
+      "whatsappHint": "ໄວໆນີ້ຈະມາ"
     },
     "characterCard": {
-      "exportMemory": "Export memory",
-      "importMemory": "Import memory",
-      "noExportableMemory": "No exportable memory",
-      "noImportableMemory": "No importable memory",
-      "confirm": "Confirm",
-      "exporting": "Exporting",
-      "importing": "Importing",
-      "noDescription": "This character card has no description.",
-      "noIshiki": "No Ishiki provided",
-      "viewDetail": "View character card details",
-      "memoryCount": "{count} memory items, optional {action}",
-      "memoryCountExport": "export",
-      "memoryCountImport": "import",
-      "noMemory": "No memory",
-      "factsSectionTitle": "Key Facts",
-      "todaySectionTitle": "Today",
-      "weekSectionTitle": "Earlier This Week",
-      "longtermSectionTitle": "Long-term Context",
-      "emptySection": "None",
-      "noIdentity": "No Identity provided",
-      "noSkills": "No skills included",
-      "cancel": "Cancel",
-      "readingCard": "Reading character card",
-      "dropOrClick": "Drop a character card or click to open",
-      "readFailed": "Character card read failed",
-      "importFailed": "Character card import failed"
+      "exportMemory": "ສົ່ງອອກຄວາມຈຳ",
+      "importMemory": "ນຳເຂົ້າຄວາມຈຳ",
+      "noExportableMemory": "ບໍ່ມີຄວາມຈຳທີ່ສົ່ງອອກໄດ້",
+      "noImportableMemory": "ບໍ່ມີຄວາມຈຳທີ່ນຳເຂົ້າໄດ້",
+      "confirm": "ຢືນຢັນ",
+      "exporting": "ກຳລັງສົ່ງອອກ",
+      "importing": "ກຳລັງນຳເຂົ້າ",
+      "noDescription": "ບັດຕົວລະຄອນນີ້ບໍ່ມີຄຳອະທິບາຍ.",
+      "noIshiki": "ບໍ່ໄດ້ລະບຸ Ishiki",
+      "viewDetail": "ເບິ່ງລາຍລະອຽດບັດຕົວລະຄອນ",
+      "memoryCount": "ມີ {count} ລາຍການຄວາມຈຳ, ເລືອກໄດ້ {action}",
+      "memoryCountExport": "ສົ່ງອອກ",
+      "memoryCountImport": "ນຳເຂົ້າ",
+      "noMemory": "ບໍ່ມີຄວາມຈຳ",
+      "factsSectionTitle": "ຂໍ້ມູນສຳຄັນ",
+      "todaySectionTitle": "ມື້ນີ້",
+      "weekSectionTitle": "ຕອນຕົ້ນອາທິດນີ້",
+      "longtermSectionTitle": "ບໍລິບົດໄລຍະຍາວ",
+      "emptySection": "ບໍ່ມີ",
+      "noIdentity": "ບໍ່ໄດ້ລະບຸ Identity",
+      "noSkills": "ບໍ່ມີ Skill ລວມມານຳ",
+      "cancel": "ຍົກເລີກ",
+      "readingCard": "ກຳລັງອ່ານບັດຕົວລະຄອນ",
+      "dropOrClick": "ລາກບັດຕົວລະຄອນມາ ຫຼື ກົດເພື່ອເປີດ",
+      "readFailed": "ການອ່ານບັດຕົວລະຄອນລົ້ມເຫລວ",
+      "importFailed": "ການນຳເຂົ້າບັດຕົວລະຄອນລົ້ມເຫລວ"
     },
     "agentPromptLocale": {
       "label": "Agent prompt language",
@@ -1844,34 +1844,34 @@
     }
   },
   "time": {
-    "justNow": "Just now",
-    "today": "Today",
-    "yesterday": "Yesterday",
-    "minutesAgo": "{n}m ago",
-    "hoursAgo": "{n}h ago",
-    "daysAgo": "{n}d ago",
-    "dateFormat": "{m}/{d}",
-    "thisWeek": "This Week",
-    "earlier": "Earlier"
+    "justNow": "ເມື່ອກີນີ້",
+    "today": "ມື້ນີ້",
+    "yesterday": "ມື້ວານນີ້",
+    "minutesAgo": "{n} ນາທີກ່ອນ",
+    "hoursAgo": "{n} ຊົ່ວໂມງກ່ອນ",
+    "daysAgo": "{n} ມື້ກ່ອນ",
+    "dateFormat": "{d}/{m}",
+    "thisWeek": "ອາທິດນີ້",
+    "earlier": "ກ່ອນໜ້ານີ້"
   },
   "model": {
-    "notSelected": "Select a model",
-    "switchFailed": "Failed to switch model",
-    "unknown": "Unknown model",
-    "noneConfigured": "No models configured",
-    "unavailable": "Model unavailable",
-    "removed": "Model removed",
-    "providerNotConfigured": "Provider not configured",
+    "notSelected": "ເລືອກໂມເດລ",
+    "switchFailed": "ປ່ຽນໂມເດລບໍ່ສຳເລັດ",
+    "unknown": "ໂມເດລທີ່ບໍ່ຮູ້ຈັກ",
+    "noneConfigured": "ບໍ່ມີໂມເດລທີ່ຕັ້ງຄ່າໄວ້",
+    "unavailable": "ໂມເດລບໍ່ສາມາດໃຊ້ໄດ້",
+    "removed": "ໂມເດລຖືກລຶບອອກແລ້ວ",
+    "providerNotConfigured": "ຜູ້ໃຫ້ບໍລິການບໍ່ໄດ້ຖືກຕັ້ງຄ່າ",
     "unavailableReason": {
-      "modelRemoved": "This conversation's model has been removed. Choose an available model to continue.",
-      "providerNotConfigured": "This conversation's model provider or credentials are not configured. Complete the setup or choose another model.",
-      "temporarilyUnavailable": "This conversation's model is currently unavailable. Check the provider or choose another model."
+      "modelRemoved": "ໂມເດລຂອງການສົນທະນານີ້ຖືກລຶບອອກແລ້ວ ເລືອກໂມເດລທີ່ໃຊ້ໄດ້ເພື່ອສືບຕໍ່",
+      "providerNotConfigured": "ຜູ້ໃຫ້ບໍລິການ ຫຼື ຂໍ້ມູນຢືນຢັນຂອງໂມເດລໃນການສົນທະນານີ້ບໍ່ໄດ້ຖືກຕັ້ງຄ່າ ຕັ້ງຄ່າໃຫ້ສຳເລັດ ຫຼື ເລືອກໂມເດລອື່ນ",
+      "temporarilyUnavailable": "ໂມເດລຂອງການສົນທະນານີ້ຍັງບໍ່ສາມາດໃຊ້ໄດ້ຕອນນີ້ ກວດສອບຜູ້ໃຫ້ບໍລິການ ຫຼື ເລືອກໂມເດລອື່ນ"
     },
-    "offline": "Offline",
-    "switchWhileStreaming": "Cannot switch models while replying",
+    "offline": "ອອຟລາຍ",
+    "switchWhileStreaming": "ບໍ່ສາມາດປ່ຽນໂມເດລໃນຂະນະກຳລັງຕອບ",
     "adaptation": {
-      "compacted": "Conversation history compacted for new model",
-      "truncated": "Earlier conversation truncated for new model"
+      "compacted": "ປະຫວັດການສົນທະນາຖືກຫຍໍ້ໃຫ້ໂມເດລໃໝ່",
+      "truncated": "ການສົນທະນາກ່ອນໜ້ານີ້ຖືກຕັດໃຫ້ໂມເດລໃໝ່"
     }
   },
   "tts": {
@@ -1881,7 +1881,7 @@
   "cover": {
     "make": "ເພີ່ມໜ້າປົກ",
     "agentGenerate": {
-      "beautifyDisabled": "Enable 小花美术 in the main agent's tool settings first.",
+      "beautifyDisabled": "ກະລຸນາເປີດໃຊ້ Xiaohua Art ໃນການຕັ້ງຄ່າເຄື່ອງມືຂອງ agent ຫຼັກກ່ອນ.",
       "defaultModelMissing": "ຕັ້ງຄ່າໂມເດລສ້າງຮູບເລີ່ມຕົ້ນໃນການຕັ້ງຄ່າກ່ອນ.",
       "defaultModelInvalid": "ໂມເດລສ້າງຮູບເລີ່ມຕົ້ນບໍ່ສາມາດໃຊ້ງານໄດ້ ກະລຸນາຕັ້ງຄ່າໃໝ່ໃນໜ້າຕັ້ງຄ່າ.",
       "imageGenUnavailable": "tool ສ້າງຮູບພາບຍັງປິດຢູ່ ກະລຸນາເປີດໃນໜ້າຕັ້ງຄ່າກ່ອນ.",
@@ -1962,7 +1962,7 @@
     "deleted": "ລຶບຊານເນລແລ້ວ",
     "deleteFailed": "ລຶບຜິດພາດ",
     "warningTitle": "ກ່ຽວກັບຊານເນລ",
-    "warningBody": "I believe letting assistants with different memories and thinking styles interact can spark more inspiration, so I built a place where agents can talk to each other, even when you're away.\n\nPlease note that channels are experimental and may cause:\n1. Higher token usage\n2. Unexpected responses\n3. Memory confusion\n\nUse with caution",
+    "warningBody": "ຂ້ອຍເຊື່ອວ່າການໃຫ້ຜູ້ຊ່ວຍທີ່ມີຄວາມຈຳ ແລະ ວິທີຄິດຕ່າງກັນໄດ້ໂຕ້ຕອບກັນ ຈະກະຕຸ້ນແຮງບັນດານໃຈໄດ້ຫຼາຍ ດັ່ງນັ້ນ ຂ້ອຍຈຶ່ງສ້າງບ່ອນທີ່ agent ຕ່າງໆສາມາດສົນທະນາກັນໄດ້ ເຖິງແມ່ນວ່າທ່ານບໍ່ຢູ່ກໍຕາມ\n\nກະລຸນາຮັບຊາບວ່າ channel ຍັງເປັນຟັງຊັນທົດລອງ ແລະ ອາດກໍ່ໃຫ້ເກີດ:\n1. ການໃຊ້ token ເພີ່ມຂຶ້ນ\n2. ຄຳຕອບທີ່ຄາດບໍ່ຖືງ\n3. ຄວາມຈຳສັບສົນ\n\nກະລຸນາໃຊ້ດ້ວຍຄວາມລະມັດລະວັງ",
     "warningConfirm": "ເປີດຊານເນລ",
     "disabled": "ປິດຊານເນລ",
     "toggleLabel": "ເປີດ/ປິດຊານເນລ",
@@ -2024,42 +2024,42 @@
   },
   "cyberegg": {
     "title": "Cyber Egg",
-    "subtitle": "Free LLM credits and APIs — collected automatically, verified by a human daily",
-    "refresh": "Refresh",
-    "refreshing": "Refreshing…",
-    "updatedAt": "Updated {time}",
-    "stale": "Data may not be up to date ({warning}), showing last successful fetch.",
-    "refreshAgain": "Retry",
-    "claim": "Claim",
-    "claimed": "Claimed",
-    "appliesTo": "Applies to",
-    "details": "Details",
+    "subtitle": "ເຄຣດິດ LLM ແລະ API ຟຣີ — ເກັບອັດຕະໂນມັດ ພິສູດຢືນຢັນໂດຍມະນຸດທຸກມື້",
+    "refresh": "ຣີເຟຣຊ",
+    "refreshing": "ກຳລັງຣີເຟຣຊ…",
+    "updatedAt": "ອັບເດດເມື່ອ {time}",
+    "stale": "ຂໍ້ມູນອາດບໍ່ທັນສົດ ({warning}), ກຳລັງສະແດງຂໍ້ມູນທີ່ດຶງມາສຳເລັດຄັ້ງສຸດທ້າຍ.",
+    "refreshAgain": "ລອງໃໝ່",
+    "claim": "ຮັບເອົາ",
+    "claimed": "ຮັບແລ້ວ",
+    "appliesTo": "ໃຊ້ກັບ",
+    "details": "ລາຍລະອຽດ",
     "section": {
-      "all": "All"
+      "all": "ທັງໝົດ"
     },
     "region": {
       "all": "All regions",
       "cn": "cn",
       "intl": "intl"
     },
-    "regionGroup": "Filter by region",
+    "regionGroup": "ກັ່ນຕອງຕາມພາກພື້ນ",
     "verify": {
-      "verified": "Verified",
-      "stale": "Needs review",
-      "unverified": "Unverified"
+      "verified": "ຢືນຢັນແລ້ວ",
+      "stale": "ຕ້ອງກວດສອບ",
+      "unverified": "ຍັງບໍ່ຢືນຢັນ"
     },
-    "sourceBoth": "Both sources",
-    "sectionGroup": "Group filter",
-    "search": "Search",
-    "searchPlaceholder": "Search platforms, credits, requirements…",
-    "itemsTotal": "items total",
-    "expiredCount": "expired",
-    "loading": "Loading…",
-    "empty": "No matching items, try a different keyword.",
-    "source": "Source:",
+    "sourceBoth": "ແຫຼ່ງທັງສອງ",
+    "sectionGroup": "ກັ່ນຕອງໝວດ",
+    "search": "ຄົ້ນຫາ",
+    "searchPlaceholder": "ຄົ້ນຫາແພລັດຟອມ, ເຄຣດິດ, ເງື່ອນໄຂ…",
+    "itemsTotal": "ລາຍການທັງໝົດ",
+    "expiredCount": "ໝົດອາຍຸ",
+    "loading": "ກຳລັງໂຫຼດ…",
+    "empty": "ບໍ່ມີລາຍການທີ່ຕ້ອງກັນ, ລອງໃຊ້ຄຳສັບອື່ນ.",
+    "source": "ແຫຼ່ງທີ່ມາ:",
     "origin": {
-      "live": "Live",
-      "disk": "Disk",
+      "live": "ສົດ",
+      "disk": "ດິສກ໌",
       "bundled": "ພື້ນຖານ"
     },
     "period": {
@@ -2168,7 +2168,7 @@
     "wordWrap": "ຫໍ່ຂໍ້ຄວາມ"
   },
   "mood": {
-    "label": "✿ MOOD"
+    "label": "✿ ອາຣົມ"
   },
   "xing": {
     "title": "ການໄຕ່ຝິ່ນ",
@@ -2217,179 +2217,179 @@
   },
   "toolGroup": {
     "success": "✿ {name} ສຳເລັດໝົດແລ້ວ ງ່າຍໆ ~ · {n} ຂັ້ນຕອນ",
-    "failed": "⚠ Something seems off · {n} steps",
+    "failed": "⚠ ບາງຢ່າງຄືບໍ່ຄ່ອງຕົວ · {n} ຂັ້ນຕອນ",
     "countWithFail": "ເຄື່ອງມື {total} ອັນ ({fail} ອັນບໍ່ສຳເລັດ)",
     "count": "ເຄື່ອງມື {n} ອັນ",
     "running": "ກຳລັງໃຊ້ເຄື່ອງມື {n} ອັນ"
   },
   "processFold": {
-    "summary": "✨ {name} worked for a while",
+    "summary": "✨ {name} ໄດ້ເຮັດວຽກໄລຍະໜຶ່ງ",
     "tools": "ເຄື່ອງມື {n} ອັນ",
     "thinking": "ຄວາມຄິດ {n} ອັນ",
     "unsuccessful": "ພະຍາຍາມ {n} ຄັ້ງບໍ່ສຳເລັດ"
   },
   "tool": {
     "web_search": {
-      "running": "🌐 {name} is surfing the web",
-      "done": "🌐 {name} is back from surfing",
-      "failed": "🌐 {name} couldn't catch a wave"
+      "running": "🌐 {name} ກຳລັງທ່ອງເວັບ",
+      "done": "🌐 {name} ທ່ອງເວັບກັບມາແລ້ວ",
+      "failed": "🌐 {name} ຈັບຄື້ນບໍ່ທັນ"
     },
     "web_fetch": {
-      "running": "📄 {name} is peeking at a webpage",
-      "done": "📄 {name} got it all",
-      "failed": "📄 {name} couldn't reach the page"
+      "running": "📄 {name} ກຳລັງແອບມອງເວັບເພຈ",
+      "done": "📄 {name} ໄດ້ເນື້ອໃນຄົບແລ້ວ",
+      "failed": "📄 {name} ເຂົ້າເຖິງເວັບເພຈບໍ່ໄດ້"
     },
     "search_memory": {
-      "running": "💭 {name} is trying to remember",
-      "done": "💭 {name} remembered!",
-      "failed": "💭 {name} can't seem to remember"
+      "running": "💭 {name} ກຳລັງພະຍາຍາມນຶກເຖິງ",
+      "done": "💭 {name} ນຶກໄດ້ແລ້ວ!",
+      "failed": "💭 {name} ນຶກບໍ່ອອກຊະນ"
     },
     "bash": {
-      "running": "💻 {name} is tiptoeing through your computer",
-      "done": "💻 {name} is done with the computer",
-      "failed": "💻 {name}'s computer didn't cooperate"
+      "running": "💻 {name} ກຳລັງກາບໂຕ້ໄປທົ່ວຄອມພິວເຕີຂອງທ່ານ",
+      "done": "💻 {name} ເຮັດວຽກກັບຄອມພິວເຕີສຳເລັດແລ້ວ",
+      "failed": "💻 ຄອມພິວເຕີຂອງ {name} ບໍ່ຍອມຮ່ວມມື"
     },
     "read": {
-      "running": "📖 {name} is flipping through a file",
-      "done": "📖 {name} done flipping",
-      "failed": "📖 {name} found nothing there"
+      "running": "📖 {name} ກຳລັງແຜນອ່ານເອກະສານ",
+      "done": "📖 {name} ອ່ານຈົບແລ້ວ",
+      "failed": "📖 {name} ບໍ່ພົບຫຍັງຢູ່ບ່ອນນັ້ນ"
     },
     "write": {
-      "running": "✏️ {name} is putting pen to paper",
-      "done": "✏️ {name} ink's down",
-      "failed": "✏️ {name} ran out of ink"
+      "running": "✏️ {name} ກຳລັງຖືປາກກາຂຽນ",
+      "done": "✏️ {name} ຂຽນສຳເລັດແລ້ວ",
+      "failed": "✏️ ຫມຶກຂອງ {name} ໝົດພໍດີ"
     },
     "edit": {
-      "running": "✏️ {name} is making edits",
-      "done": "✏️ {name} all fixed up",
-      "failed": "✏️ {name} made a bit of a mess"
+      "running": "✏️ {name} ກຳລັງແກ້ໄຂ",
+      "done": "✏️ {name} ແກ້ຄືນຄົບຖ້ວນແລ້ວ",
+      "failed": "✏️ {name} ສ້າງຄວາມວຸ້ນວາຍເລັກໜ້ອຍ"
     },
     "grep": {
-      "running": "🔍 {name} is rummaging through files",
-      "done": "🔍 {name} found something",
-      "failed": "🔍 {name} rummaged through everything, nope"
+      "running": "🔍 {name} ກຳລັງຄື້ນຫາໃນເອກະສານ",
+      "done": "🔍 {name} ພົບບາງຢ່າງແລ້ວ",
+      "failed": "🔍 {name} ຄື້ນຈົບທຸກຢ່າງ ບໍ່ມີເລີຍ"
     },
     "find": {
-      "running": "🔍 {name} is looking for files",
-      "done": "🔍 {name} found them",
-      "failed": "🔍 {name} searched high and low, nothing"
+      "running": "🔍 {name} ກຳລັງຊອກຫາເອກະສານ",
+      "done": "🔍 {name} ພົບແລ້ວ",
+      "failed": "🔍 {name} ຊອກທົ່ວທຸກຖານ ກໍບໍ່ພົບ"
     },
     "ls": {
-      "running": "📂 {name} is peeking inside a folder",
-      "done": "📂 {name} all seen",
-      "failed": "📂 {name} couldn't open this folder"
+      "running": "📂 {name} ກຳລັງແອບມອງໃນໂຟເດີ",
+      "done": "📂 {name} ເຫັນຄົບແລ້ວ",
+      "failed": "📂 {name} ເປີດໂຟເດີນີ້ບໍ່ໄດ້"
     },
     "stage_files": {
-      "running": "📎 Getting the file ready",
-      "done": "📎 File is ready",
-      "failed": "📎 The file wasn't ready"
+      "running": "📎 ກຳລັງຕຽມເອກະສານ",
+      "done": "📎 ເອກະສານພ້ອມແລ້ວ",
+      "failed": "📎 ເອກະສານຍັງບໍ່ພ້ອມ"
     },
     "browser": {
-      "running": "🌐 {name} is browsing the web",
-      "done": "🌐 {name} done with the browser",
-      "failed": "🌐 {name}'s browser wouldn't cooperate"
+      "running": "🌐 {name} ກຳລັງທ່ອງເວັບ",
+      "done": "🌐 {name} ໃຊ້ບຣາວເຊີສຳເລັດແລ້ວ",
+      "failed": "🌐 ບຣາວເຊີຂອງ {name} ບໍ່ຍອມຮ່ວມມື"
     },
     "subagent": {
-      "running": "🧭 The subagent is working",
-      "done": "🧭 The subagent finished",
-      "failed": "🧭 The subagent didn't finish"
+      "running": "🧭 Subagent ກຳລັງເຮັດວຽກ",
+      "done": "🧭 Subagent ເຮັດສຳເລັດແລ້ວ",
+      "failed": "🧭 Subagent ເຮັດບໍ່ສຳເລັດ"
     },
     "check_pending_tasks": {
-      "running": "📋 Checking on the background tasks",
-      "done": "📋 Caught up on the background tasks",
-      "failed": "📋 The background tasks wouldn't report"
+      "running": "📋 ກຳລັງກວດວຽກພື້ນຫຼັງ",
+      "done": "📋 ຕິດຕາມວຽກພື້ນຫຼັງຄົບແລ້ວ",
+      "failed": "📋 ວຽກພື້ນຫຼັງບໍ່ລາຍງານ"
     },
     "notify": {
-      "running": "🔔 {name} is sending a notification",
-      "done": "🔔 {name} sent the notification",
-      "failed": "🔔 The notification didn't go through"
+      "running": "🔔 {name} ກຳລັງສົ່ງການແຈ້ງເຕືອນ",
+      "done": "🔔 {name} ສົ່ງການແຈ້ງເຕືອນແລ້ວ",
+      "failed": "🔔 ການແຈ້ງເຕືອນສົ່ງບໍ່ສຳເລັດ"
     },
     "create_artifact": {
-      "running": "🖼️ {name} is making an image",
-      "done": "🖼️ {name} finished the image",
-      "failed": "🖼️ The image didn't come out"
+      "running": "🖼️ {name} ກຳລັງສ້າງຮູບພາບ",
+      "done": "🖼️ {name} ສ້າງຮູບພາບສຳເລັດແລ້ວ",
+      "failed": "🖼️ ຮູບພາບອອກມາບໍ່ສຳເລັດ"
     },
     "dm": {
-      "running": "✉️ {name} is sending a DM",
-      "done": "✉️ {name} sent the DM",
-      "failed": "✉️ The DM didn't go through"
+      "running": "✉️ {name} ກຳລັງສົ່ງ DM",
+      "done": "✉️ {name} ສົ່ງ DM ແລ້ວ",
+      "failed": "✉️ DM ສົ່ງບໍ່ສຳເລັດ"
     },
     "channel": {
-      "running": "📢 {name} is posting to the channel",
-      "done": "📢 {name} posted to the channel",
-      "failed": "📢 The message didn't reach the channel",
+      "running": "📢 {name} ກຳລັງໂພສໄປ channel",
+      "done": "📢 {name} ໂພສໄປ channel ແລ້ວ",
+      "failed": "📢 ຂໍ້ຄວາມຮອດ channel ບໍ່ໄດ້",
       "heading": "# ຊານເນວ",
       "ambiguousName": "ຊື່ຊານເນວ \"{name}\" ຊ້ຳກັນຫຼາຍອັນ. ກະລຸນາໃຊ້ ID ຊານເນວແທນ: {choices}"
     },
     "install_skill": {
-      "running": "📥 {name} is installing a skill",
-      "done": "📥 {name} installed the skill",
-      "failed": "📥 The skill didn't install"
+      "running": "📥 {name} ກຳລັງຕິດຕັ້ງ Skill",
+      "done": "📥 {name} ຕິດຕັ້ງ Skill ແລ້ວ",
+      "failed": "📥 ຕິດຕັ້ງ Skill ບໍ່ສຳເລັດ"
     },
     "update_settings": {
-      "running": "⚙️ {name} is changing settings",
-      "done": "⚙️ {name} changed the settings",
-      "failed": "⚙️ The settings didn't change"
+      "running": "⚙️ {name} ກຳລັງປ່ຽນການຕັ້ງຄ່າ",
+      "done": "⚙️ {name} ປ່ຽນການຕັ້ງຄ່າແລ້ວ",
+      "failed": "⚙️ ການຕັ້ງຄ່າບໍ່ປ່ຽນ"
     },
     "automation": {
-      "running": "🤖 {name} is setting up an automation",
-      "done": "🤖 {name} set up the automation",
-      "failed": "🤖 The automation didn't get set up"
+      "running": "🤖 {name} ກຳລັງຕັ້ງອັດຕະໂນມັດ",
+      "done": "🤖 {name} ຕັ້ງອັດຕະໂນມັດແລ້ວ",
+      "failed": "🤖 ອັດຕະໂນມັດບໍ່ໄດ້ຖືກຕັ້ງ"
     },
     "computer": {
-      "running": "🖥️ {name} is driving the computer",
-      "done": "🖥️ {name} finished on the computer",
-      "failed": "🖥️ The computer wouldn't cooperate"
+      "running": "🖥️ {name} ກຳລັງຄວບຄຸມຄອມພິວເຕີ",
+      "done": "🖥️ {name} ເຮັດວຽກຢູ່ຄອມພິວເຕີສຳເລັດແລ້ວ",
+      "failed": "🖥️ ຄອມພິວເຕີບໍ່ໃຫ້ຮ່ວມມື"
     },
     "terminal": {
-      "running": "💻 {name} is typing commands",
-      "done": "💻 {name} finished typing commands",
-      "failed": "💻 The command didn't run"
+      "running": "💻 {name} ກຳລັງພິມຄຳສັ່ງ",
+      "done": "💻 {name} ພິມຄຳສັ່ງສຳເລັດແລ້ວ",
+      "failed": "💻 ຄຳສັ່ງບໍ່ເຮັດວຽກ"
     },
     "current_status": {
-      "running": "🕐 Checking what's going on",
-      "done": "🕐 Got the lay of the land",
-      "failed": "🕐 Couldn't tell what's going on"
+      "running": "🕐 ກຳລັງກວດເບິ່ງວ່າມີຫຍັງເກີດຂຶ້ນ",
+      "done": "🕐 ຮູ້ສະຖານະການແລ້ວ",
+      "failed": "🕐 ບໍ່ສາມາດບອກໄດ້ວ່າມີຫຍັງເກີດຂຶ້ນ"
     },
     "pin_memory": {
-      "running": "📌 {name} is committing this to memory",
-      "done": "📌 {name} committed this to memory",
-      "failed": "📌 {name} couldn't hold on to it"
+      "running": "📌 {name} ກຳລັງຈື່ສິ່ງນີ້",
+      "done": "📌 {name} ຈື່ສິ່ງນີ້ແລ້ວ",
+      "failed": "📌 {name} ຈື່ບໍ່ໄດ້"
     },
     "unpin_memory": {
-      "running": "📌 {name} is letting this go",
-      "done": "📌 {name} is no longer holding on to this",
-      "failed": "📌 {name} couldn't let it go"
+      "running": "📌 {name} ກຳລັງປ່ອຍສິ່ງນີ້",
+      "done": "📌 {name} ບໍ່ຖືສິ່ງນີ້ອີກຕໍ່ໄປ",
+      "failed": "📌 {name} ປ່ອຍບໍ່ໄດ້"
     },
     "recall_experience": {
-      "running": "🧠 Flipping through past notes",
-      "done": "🧠 Found something in the notes",
-      "failed": "🧠 Nothing relevant in the notes"
+      "running": "🧠 ກຳລັງຄຶດເບິ່ງໝາຍເຫດກ່ອນໜ້າ",
+      "done": "🧠 ພົບບາງຢ່າງໃນໝາຍເຫດ",
+      "failed": "🧠 ບໍ່ມີຫຍັງກ່ຽວຂ້ອງໃນໝາຍເຫດ"
     },
     "record_experience": {
-      "running": "🧠 {name} is writing this one down",
-      "done": "🧠 {name} wrote this one down",
-      "failed": "🧠 The note didn't get saved"
+      "running": "🧠 {name} ກຳລັງຈົດບັນທຶກສິ່ງນີ້",
+      "done": "🧠 {name} ຈົດບັນທຶກສິ່ງນີ້ແລ້ວ",
+      "failed": "🧠 ບັນທຶກບໍ່ໄດ້ຖືກເກັບໄວ້"
     },
     "session_folders": {
-      "running": "📁 {name} is adjusting folder access",
-      "done": "📁 {name} adjusted folder access",
-      "failed": "📁 Folder access didn't change"
+      "running": "📁 {name} ກຳລັງປັບການເຂົ້າເຖິງໂຟນເດີ",
+      "done": "📁 {name} ປັບການເຂົ້າເຖິງໂຟນເດີແລ້ວ",
+      "failed": "📁 ການເຂົ້າເຖິງໂຟນເດີບໍ່ປ່ຽນ"
     },
     "stop_task": {
-      "running": "🛑 {name} is calling off a background task",
-      "done": "🛑 {name} called off the background task",
-      "failed": "🛑 The background task wouldn't stop"
+      "running": "🛑 {name} ກຳລັງຍົກເລີກວຽກເບື້ອງຫຼັງ",
+      "done": "🛑 {name} ຍົກເລີກວຽກເບື້ອງຫຼັງແລ້ວ",
+      "failed": "🛑 ວຽກເບື້ອງຫຼັງຢຸດບໍ່ໄດ້"
     },
     "todo_write": {
-      "running": "📝 {name} is writing a checklist",
-      "done": "📝 Checklist is ready",
-      "failed": "📝 The checklist didn't save"
+      "running": "📝 {name} ກຳລັງຂຽນລາຍການກວດສອບ",
+      "done": "📝 ລາຍການກວດສອບພ້ອມແລ້ວ",
+      "failed": "📝 ລາຍການກວດສອບບໍ່ໄດ້ຖືກບັນທຶກ"
     },
     "_fallback": {
-      "running": "🔧 {name} is busy working…",
-      "done": "🔧 {name} all done",
-      "failed": "🔧 {name} that didn't go as planned"
+      "running": "🔧 {name} ກຳລັງເຮັດວຽກຢູ່…",
+      "done": "🔧 {name} ສຳເລັດໝົດແລ້ວ",
+      "failed": "🔧 {name} ບໍ່ເປັນຕາມແຜນ"
     },
     "checkDeferred": {
       "storeNotInitialized": "ບ່ອນເກັບວຽກໜ້າຫຼັງຍັງບໍ່ໄດ້ເລີ່ມຕົ້ນ.",
@@ -2406,9 +2406,9 @@
       "completed": "Loop ສຳເລັດແລະປິດແລ້ວ."
     },
     "workflow": {
-      "running": "🔄 {name} is orchestrating a workflow",
-      "done": "🔄 {name} finished orchestrating the workflow",
-      "failed": "🔄 The workflow didn't finish",
+      "running": "🔄 {name} ກຳລັງຈັດການ workflow",
+      "done": "🔄 {name} ຈັດການ workflow ສຳເລັດແລ້ວ",
+      "failed": "🔄 workflow ບໍ່ສຳເລັດ",
       "scriptInvalid": "script ຂອງ workflow ບໍ່ຖືກຕ້ອງ: {message}",
       "dispatched": "Workflow \"{summary}\" ຖືກສົ່ງໄປເຮັດເບື້ອງຫຼັງແລ້ວ (ວຽກ {taskId}). ເມື່ອສຳເລັດ ຜົນລັບຈະຕອບກັບມາທີ່ການສົນທະນາອັດຕະໂນມັດ.",
       "syncComplete": "Workflow \"{name}\" ສຳເລັດແລ້ວ ໂດຍສົ່ງ {count} agent ໄປເຮັດ.\n\nຜົນລັບ:\n{result}",
@@ -2420,134 +2420,134 @@
       "safetyBlocked": "[ນະໂຍບາຍຄວາມປອດໄພ] ການກວດຄວາມປອດໄພຂອງ skill ບໍ່ຜ່ານ. ຖືກຫ້າມການຕິດຕັ້ງ.\nເຫດຜົນ: {reason}\n\nກະລຸນາແຈ້ງໃຫ້ຜູ້ໃຊ້ຮູ້ວ່າ skill ນີ້ບໍ່ຜ່ານການກວດຄວາມປອດໄພ ພ້ອມອະທິບາຍເຫດຜົນສະເພາະ. ຜູ້ໃຊ້ສາມາດປິດການກວດຄວາມປອດໄພໃນການຕັ້ງຄ່າໄດ້ (ບໍ່ແນະນຳ)."
     },
     "file": {
-      "running": "📄 Working with a file",
-      "done": "📄 File sorted out",
-      "failed": "📄 Couldn't sort out the file"
+      "running": "📄 ກຳລັງເຮັດວຽກກັບໄຟລ໌",
+      "done": "📄 ຈັດການໄຟລ໌ສຳເລັດແລ້ວ",
+      "failed": "📄 ຈັດການໄຟລ໌ບໍ່ໄດ້"
     },
     "session": {
-      "running": "💬 Looking into another session",
-      "done": "💬 Looked into another session",
-      "failed": "💬 Couldn't open that session"
+      "running": "💬 ກຳລັງເບິ່ງ session ອື່ນ",
+      "done": "💬 ເບິ່ງ session ອື່ນແລ້ວ",
+      "failed": "💬 ເປີດ session ນັ້ນບໍ່ໄດ້"
     },
     "subagent_reply": {
-      "running": "🧭 {name} is handing the subagent a new task",
-      "done": "🧭 {name} handed the subagent a new task",
-      "failed": "🧭 The task didn't reach the subagent"
+      "running": "🧭 {name} ກຳລັງມອບວຽກໃໝ່ໃຫ້ subagent",
+      "done": "🧭 {name} ມອບວຽກໃໝ່ໃຫ້ subagent ແລ້ວ",
+      "failed": "🧭 ວຽກບໍ່ໄປເຖິງ subagent"
     },
     "subagent_close": {
-      "running": "🧭 {name} is wrapping up the subagent",
-      "done": "🧭 {name} wrapped up the subagent",
-      "failed": "🧭 The subagent wouldn't close"
+      "running": "🧭 {name} ກຳລັງປິດ subagent",
+      "done": "🧭 {name} ປິດ subagent ແລ້ວ",
+      "failed": "🧭 ປິດ subagent ບໍ່ໄດ້"
     },
     "loop_control": {
-      "running": "⏱️ {name} is setting the loop's alarm",
-      "done": "⏱️ The loop's alarm is set",
-      "failed": "⏱️ The loop's alarm didn't get set"
+      "running": "⏱️ {name} ກຳລັງຕັ້ງໂມງປຸກຂອງ loop",
+      "done": "⏱️ ໂມງປຸກຂອງ loop ຖືກຕັ້ງແລ້ວ",
+      "failed": "⏱️ ໂມງປຸກຂອງ loop ບໍ່ໄດ້ຖືກຕັ້ງ"
     },
     "materialize": {
-      "running": "🧲 Pulling the file down locally",
-      "done": "🧲 File is here locally",
-      "failed": "🧲 The file didn't come down"
+      "running": "🧲 ກຳລັງດຶງໄຟລ໌ລົງມາທ້ອງຖິ່ນ",
+      "done": "🧲 ໄຟລ໌ມາເຖິງທ້ອງຖິ່ນແລ້ວ",
+      "failed": "🧲 ໄຟລ໌ບໍ່ມາເຖິງ"
     },
     "channel_read_context": {
-      "running": "💬 Reading the channel",
-      "done": "💬 Caught up on the channel",
-      "failed": "💬 The channel messages wouldn't load"
+      "running": "💬 ກຳລັງອ່ານ channel",
+      "done": "💬 ອ່ານ channel ຈົນຈົບແລ້ວ",
+      "failed": "💬 ຂໍ້ຄວາມໃນ channel ໂຫຼດບໍ່ໄດ້"
     },
     "channel_reply": {
-      "running": "💬 {name} is posting to the channel",
-      "done": "💬 {name} posted to the channel",
-      "failed": "💬 The message didn't reach the channel"
+      "running": "💬 {name} ກຳລັງໂພສຕ໌ໃສ່ channel",
+      "done": "💬 {name} ໂພສຕ໌ໃສ່ channel ແລ້ວ",
+      "failed": "💬 ຂໍ້ຄວາມບໍ່ໄປເຖິງ channel"
     },
     "channel_pass": {
-      "running": "⏭️ {name} is sitting this one out",
-      "done": "⏭️ {name} read them and stayed quiet this turn",
-      "failed": "⏭️ The pass didn't get recorded"
+      "running": "⏭️ {name} ຂ້າມຮອບນີ້ໄປ",
+      "done": "⏭️ {name} ອ່ານແລ້ວແຕ່ງຽບຢູ່ໃນຮອບນີ້",
+      "failed": "⏭️ ການຂ້າມຮອບບໍ່ໄດ້ຖືກບັນທຶກ"
     },
     "jarvis_card_guide": {
-      "running": "🎴 Looking up how cards are made",
-      "done": "🎴 Got how cards are made",
-      "failed": "🎴 Couldn't find the card guide"
+      "running": "🎴 ກຳລັງຄົ້ນເບິ່ງວິທີເຮັດບັດ",
+      "done": "🎴 ຮູ້ວິທີເຮັດບັດແລ້ວ",
+      "failed": "🎴 ຫາຄຳແນະນຳບັດບໍ່ເຫັນ"
     },
     "show_card": {
-      "running": "🎴 {name} is laying out a card",
-      "done": "🎴 {name} laid out the card",
-      "failed": "🎴 The card wouldn't show"
+      "running": "🎴 {name} ກຳລັງວາງບັດ",
+      "done": "🎴 {name} ວາງບັດແລ້ວ",
+      "failed": "🎴 ບັດບໍ່ສະແດງ"
     },
     "media_generate-image": {
-      "running": "🎨 {name} is drawing",
-      "done": "🎨 {name} finished the image",
-      "failed": "🎨 The image didn't come out"
+      "running": "🎨 {name} ກຳລັງວາດພາບ",
+      "done": "🎨 {name} ວາດພາບສຳເລັດແລ້ວ",
+      "failed": "🎨 ພາບບໍ່ອອກມາ"
     },
     "media_generate-video": {
-      "running": "🎬 {name} is making a video",
-      "done": "🎬 {name} finished the video",
-      "failed": "🎬 The video didn't come out"
+      "running": "🎬 {name} ກຳລັງເຮັດວິດີໂອ",
+      "done": "🎬 {name} ເຮັດວິດີໂອສຳເລັດແລ້ວ",
+      "failed": "🎬 ວິດີໂອບໍ່ອອກມາ"
     },
     "media_describe-options": {
-      "running": "🎨 Checking the image options",
-      "done": "🎨 Got the image options",
-      "failed": "🎨 The image options wouldn't load"
+      "running": "🎨 ກຳລັງເບິ່ງຕົວເລືອກພາບ",
+      "done": "🎨 ໄດ້ຕົວເລືອກພາບແລ້ວ",
+      "failed": "🎨 ຕົວເລືອກພາບໂຫຼດບໍ່ໄດ້"
     },
     "media_get-guide": {
-      "running": "🎨 Reading up on image prompts",
-      "done": "🎨 Read up on image prompts",
-      "failed": "🎨 Couldn't find the prompt notes"
+      "running": "🎨 ກຳລັງອ່ານຄຳແນະນຳ prompt ພາບ",
+      "done": "🎨 ອ່ານຄຳແນະນຳ prompt ພາບແລ້ວ",
+      "failed": "🎨 ຫາໝາຍບັນທຶກ prompt ບໍ່ເຫັນ"
     },
     "beautify_create-cover": {
-      "running": "🖼️ {name} is putting a cover on the piece",
-      "done": "🖼️ {name} gave the piece a cover",
-      "failed": "🖼️ The cover wouldn't go on"
+      "running": "🖼️ {name} ກຳລັງໃສ່ປົກໃຫ້ຊິ້ງນີ້",
+      "done": "🖼️ {name} ໃສ່ປົກໃຫ້ຊິ້ງນີ້ແລ້ວ",
+      "failed": "🖼️ ໃສ່ປົກບໍ່ໄດ້"
     },
     "beautify_apply-cover-candidate": {
-      "running": "🖼️ {name} is swapping the cover",
-      "done": "🖼️ {name} swapped the cover",
-      "failed": "🖼️ The cover wouldn't swap"
+      "running": "🖼️ {name} ກຳລັງປ່ຽນປົກ",
+      "done": "🖼️ {name} ປ່ຽນປົກແລ້ວ",
+      "failed": "🖼️ ປ່ຽນປົກບໍ່ໄດ້"
     },
     "beautify_get-cover-style-guide": {
-      "running": "🖼️ Looking up how covers should look",
-      "done": "🖼️ Got how covers should look",
-      "failed": "🖼️ Couldn't find the cover notes"
+      "running": "🖼️ ກຳລັງເບິ່ງວ່າປົກຄວນເປັນແບບໃດ",
+      "done": "🖼️ ຮູ້ວ່າປົກຄວນເປັນແບບໃດແລ້ວ",
+      "failed": "🖼️ ຫາໝາຍບັນທຶກປົກບໍ່ເຫັນ"
     },
     "beautify_get-html-style-guide": {
-      "running": "🖼️ Looking up how the layout should look",
-      "done": "🖼️ Got how the layout should look",
-      "failed": "🖼️ Couldn't find the layout notes"
+      "running": "🖼️ ກຳລັງເບິ່ງວ່າ layout ຄວນເປັນແບບໃດ",
+      "done": "🖼️ ຮູ້ວ່າ layout ຄວນເປັນແບບໃດແລ້ວ",
+      "failed": "🖼️ ຫາໝາຍບັນທຶກ layout ບໍ່ເຫັນ"
     },
     "beautify_list-capabilities": {
-      "running": "🖼️ Checking what can be polished",
-      "done": "🖼️ Got what can be polished",
-      "failed": "🖼️ Couldn't find what can be polished"
+      "running": "🖼️ ກຳລັງກວດວ່າຫຍັງສາມາດຕົກແຕ່ງໄດ້",
+      "done": "🖼️ ໄດ້ສິ່ງທີ່ສາມາດຕົກແຕ່ງແລ້ວ",
+      "failed": "🖼️ ຫາສິ່ງທີ່ສາມາດຕົກແຕ່ງບໍ່ເຫັນ"
     },
     "office_read-document": {
-      "running": "📑 Reading the document",
-      "done": "📑 Finished the document",
-      "failed": "📑 The document wouldn't open"
+      "running": "📑 ກຳລັງອ່ານເອກະສານ",
+      "done": "📑 ອ່ານເອກະສານສຳເລັດແລ້ວ",
+      "failed": "📑 ເອກະສານເປີດບໍ່ໄດ້"
     },
     "office_html-to-pdf": {
-      "running": "📑 {name} is exporting a PDF",
-      "done": "📑 {name} got the PDF out",
-      "failed": "📑 The PDF didn't export"
+      "running": "📑 {name} ກຳລັງສົ່ງອອກ PDF",
+      "done": "📑 {name} ໄດ້ PDF ອອກມາແລ້ວ",
+      "failed": "📑 PDF ສົ່ງອອກບໍ່ໄດ້"
     },
     "office_list-capabilities": {
-      "running": "📑 Checking which documents can be handled",
-      "done": "📑 Got which documents can be handled",
-      "failed": "📑 Couldn't find which documents can be handled"
+      "running": "📑 ກຳລັງກວດວ່າຈັດການເອກະສານໃດໄດ້",
+      "done": "📑 ຮູ້ວ່າຈັດການເອກະສານໃດໄດ້ແລ້ວ",
+      "failed": "📑 ຫາວ່າຈັດການເອກະສານໃດໄດ້ບໍ່ເຫັນ"
     },
     "_plugin": {
-      "running": "🧩 {name} is working through a plugin",
-      "done": "🧩 {name} finished with the plugin",
-      "failed": "🧩 The plugin didn't help"
+      "running": "🧩 {name} ກຳລັງເຮັດວຽກຜ່ານ plugin",
+      "done": "🧩 {name} ເຮັດວຽກກັບ plugin ສຳເລັດແລ້ວ",
+      "failed": "🧩 plugin ບໍ່ໄດ້ຊ່ວຍຫຍັງ"
     },
     "session_send": {
-      "running": "💬 Drafting a message to another session",
-      "done": "💬 Message drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the message"
+      "running": "💬 ກຳລັງຮ່າງຂໍ້ຄວາມໄປຫາ session ອື່ນ",
+      "done": "💬 ຮ່າງຂໍ້ຄວາມແລ້ວ ລໍຖ້າຄວາມຍິນຍອມຂອງເຈົ້າ",
+      "failed": "💬 ຮ່າງຂໍ້ຄວາມບໍ່ໄດ້"
     },
     "session_create": {
-      "running": "💬 Drafting a new session",
-      "done": "💬 New session drafted, waiting for your OK",
-      "failed": "💬 Couldn't draft the new session"
+      "running": "💬 ກຳລັງຮ່າງ session ໃໝ່",
+      "done": "💬 ຮ່າງ session ໃໝ່ແລ້ວ ລໍຖ້າຄວາມຍິນຍອມຂອງເຈົ້າ",
+      "failed": "💬 ຮ່າງ session ໃໝ່ບໍ່ໄດ້"
     }
   },
   "file_output": {
@@ -2693,134 +2693,134 @@
     "empty": "ຍັງບໍ່ມີກິດຈະກຳ. ການເຝົ້າກວດ ແລະ ວຽກທີ່ຕັ້ງເວລາໄວ້ຈະປາກົດຢູ່ນີ້.",
     "back": "ກັບຄືນ",
     "heartbeat": "ການເຝົ້າກວດປະຈຳ",
-    "subagent": "Sub-agent task",
-    "cron": "Scheduled task",
-    "automationRuns": "Custom automations",
-    "patrolRuns": "Patrols",
-    "otherRuns": "Other background work",
-    "agentTabs": "Filter activity by Agent",
-    "previousAgent": "Show previous Agents",
-    "nextAgent": "Show more Agents",
-    "categoryTabs": "Filter by activity type",
-    "emptyForCategory": "No activity in this category yet.",
-    "patrolDone": "Patrol completed",
-    "cronDone": "Scheduled task completed",
-    "error": "Execution error",
-    "viewSession": "Expand run",
-    "expand": "Expand run",
-    "collapse": "Collapse run",
-    "loadingSession": "Loading this background session...",
-    "sessionLoadFailed": "This background session cannot be loaded right now.",
-    "noSessionMessages": "No messages to show for this background session.",
-    "duration": "Took {text}",
-    "promote": "Keep as chat"
+    "subagent": "ວຽກຂອງ Sub-agent",
+    "cron": "ວຽກຕາມຕາຕະລາງ",
+    "automationRuns": "ລະບົບອັດຕະໂນມັດກຳນົດເອງ",
+    "patrolRuns": "ການລາດຕະເວນ",
+    "otherRuns": "ວຽກພື້ນຫຼັງອື່ນໆ",
+    "agentTabs": "ກັ່ນຕອງການເຄື່ອນໄຫວຕາມ Agent",
+    "previousAgent": "ສະແດງ Agent ກ່ອນໜ້ານີ້",
+    "nextAgent": "ສະແດງ Agent ເພີ່ມ",
+    "categoryTabs": "ກັ່ນຕອງຕາມປະເພດການເຄື່ອນໄຫວ",
+    "emptyForCategory": "ຍັງບໍ່ມີການເຄື່ອນໄຫວໃນໝວດນີ້.",
+    "patrolDone": "ການລາດຕະເວນສຳເລັດ",
+    "cronDone": "ວຽກຕາມຕາຕະລາງສຳເລັດ",
+    "error": "ຂໍ້ຜິດພາດໃນການດຳເນີນການ",
+    "viewSession": "ຂະຫຍາຍເບິ່ງການເຮັດວຽກ",
+    "expand": "ຂະຫຍາຍເບິ່ງການເຮັດວຽກ",
+    "collapse": "ຫຍຸບການເຮັດວຽກ",
+    "loadingSession": "ກຳລັງໂຫຼດ session ພື້ນຫຼັງນີ້...",
+    "sessionLoadFailed": "ບໍ່ສາມາດໂຫຼດ session ພື້ນຫຼັງນີ້ໄດ້ໃນຕອນນີ້.",
+    "noSessionMessages": "ບໍ່ມີຂໍ້ຄວາມສະແດງສຳລັບ session ພື້ນຫຼັງນີ້.",
+    "duration": "ໃຊ້ເວລາ {text}",
+    "promote": "ເກັບໄວ້ເປັນແຊັດ"
   },
   "ctx": {
-    "cut": "Cut",
-    "copy": "Copy",
-    "paste": "Paste",
-    "selectAll": "Select All",
-    "undo": "Undo",
-    "redo": "Redo",
-    "bold": "Bold",
-    "italic": "Italic",
-    "strikethrough": "Strikethrough",
-    "inlineCode": "Inline Code",
-    "heading1": "Heading 1",
-    "heading2": "Heading 2",
-    "heading3": "Heading 3",
-    "blockquote": "Blockquote",
-    "codeBlock": "Code Block",
-    "horizontalRule": "Horizontal Rule",
-    "list": "List",
-    "blockActions": "Block actions"
+    "cut": "ຕັດ",
+    "copy": "ສຳເນົາ",
+    "paste": "ວາງ",
+    "selectAll": "ເລືອກທັງໝົດ",
+    "undo": "ຍ້ອນກັບ",
+    "redo": "ທຳຄືນ",
+    "bold": "ຕົວໜາ",
+    "italic": "ຕົວເອຽດ",
+    "strikethrough": "ຂີດຂ້າງກາງ",
+    "inlineCode": "ໂຄດໃນບັນທັດ",
+    "heading1": "ຫົວຂໍ້ 1",
+    "heading2": "ຫົວຂໍ້ 2",
+    "heading3": "ຫົວຂໍ້ 3",
+    "blockquote": "ຂໍ້ຄວາມອົບອາງ",
+    "codeBlock": "ບລັອກໂຄດ",
+    "horizontalRule": "ເສັ້ນຂວາງ",
+    "list": "ລາຍການ",
+    "blockActions": "ການກະທຳຂອງບລັອກ"
   },
   "rightWorkspace": {
     "activity": {
-      "title": "Activity"
+      "title": "ການເຄື່ອນໄຫວ"
     },
     "todo": {
-      "title": "Progress",
-      "waitForOutput": "Wait for output to finish"
+      "title": "ຄວາມຄືບໜ້າ",
+      "waitForOutput": "ລໍຖ້າໃຫ້ຜົນລັບສຳເລັດ"
     },
     "subagent": {
       "title": "Sub-agents"
     },
     "workflow": {
       "title": "Workflow",
-      "running": "Running {text}",
+      "running": "ກຳລັງເຮັດ {text}",
       "agents": "{n} agents"
     },
     "session": {
-      "title": "This Conversation",
+      "title": "ການສົນທະນານີ້",
       "cwd": "Workspace",
       "model": "Model",
-      "files": "Files",
-      "authorizedFolders": "Authorized folders",
-      "addAuthorizedFolder": "Add authorized folder"
+      "files": "ໄຟລ໌",
+      "authorizedFolders": "ໂຟນເດີທີ່ໄດ້ຮັບອະນຸຍາດ",
+      "addAuthorizedFolder": "ເພີ່ມໂຟນເດີທີ່ໄດ້ຮັບອະນຸຍາດ"
     },
     "tabs": {
-      "label": "Right workspace",
-      "sessionFiles": "Conversation Files",
+      "label": "ພື້ນທີ່ເຮັດວຽກຂວາ",
+      "sessionFiles": "ໄຟລ໌ການສົນທະນາ",
       "workspace": "Workspace"
     },
     "sessionFiles": {
-      "title": "Conversation Files",
-      "empty": "This conversation has not created or uploaded any files yet.",
+      "title": "ໄຟລ໌ການສົນທະນາ",
+      "empty": "ການສົນທະນານີ້ຍັງບໍ່ໄດ້ສ້າງ ຫຼື ອັບໂຫຼດໄຟລ໌ໃດໆ.",
       "actions": {
-        "preview": "Preview",
-        "open": "Open",
-        "reveal": "Reveal",
-        "downloadToDevice": "Download to this device",
-        "copyPath": "Copy path",
-        "copySelectedPaths": "Copy {n} paths",
-        "sendToBridge": "Send to...",
-        "sendToBridgeLoading": "Loading Bridge conversations...",
-        "sendToBridgeEmpty": "No Bridge conversation available",
-        "sendToBridgeLoadFailed": "Failed to load Bridge conversations"
+        "preview": "ເບິ່ງກ່ອນ",
+        "open": "ເປີດ",
+        "reveal": "ສະແດງໃນໂຟນເດີ",
+        "downloadToDevice": "ດາວໂຫຼດໄປຍັງອຸປະກອນນີ້",
+        "copyPath": "ສຳເນົາເສັ້ນທາງ",
+        "copySelectedPaths": "ສຳເນົາ {n} ເສັ້ນທາງ",
+        "sendToBridge": "ສົ່ງໄປຫາ...",
+        "sendToBridgeLoading": "ກຳລັງໂຫຼດການສົນທະນາ Bridge...",
+        "sendToBridgeEmpty": "ບໍ່ມີການສົນທະນາ Bridge ທີ່ໃຊ້ໄດ້",
+        "sendToBridgeLoadFailed": "ໂຫຼດການສົນທະນາ Bridge ບໍ່ສຳເລັດ"
       },
-      "bridgeLoadFailed": "Failed to load Bridge conversations: {error}",
-      "sendSuccess": "Sent to {target}",
-      "sendFailed": "Failed to send to {target}: {error}",
-      "list": "Conversation file list",
+      "bridgeLoadFailed": "ໂຫຼດການສົນທະນາ Bridge ບໍ່ສຳເລັດ: {error}",
+      "sendSuccess": "ສົ່ງໄປຫາ {target} ແລ້ວ",
+      "sendFailed": "ສົ່ງໄປຫາ {target} ບໍ່ສຳເລັດ: {error}",
+      "list": "ລາຍການໄຟລ໌ການສົນທະນາ",
       "sort": {
-        "label": "Sort conversation files",
-        "timeDesc": "Time ↓",
-        "nameAsc": "Name ↑",
-        "nameDesc": "Name ↓",
-        "typeAsc": "Type ↑"
+        "label": "ຈັດລຳດັບໄຟລ໌ການສົນທະນາ",
+        "timeDesc": "ເວລາ ↓",
+        "nameAsc": "ຊື່ ↑",
+        "nameDesc": "ຊື່ ↓",
+        "typeAsc": "ປະເພດ ↑"
       },
       "status": {
-        "available": "Available",
-        "expired": "Expired"
+        "available": "ໃຊ້ໄດ້",
+        "expired": "ໝົດອາຍຸ"
       }
     },
     "jian": {
-      "collapse": "Collapse Jian",
-      "expand": "Expand Jian"
+      "collapse": "ຫຍຸບ Jian",
+      "expand": "ຂະຫຍາຍ Jian"
     }
   },
   "desk": {
     "title": "Desk",
     "workspaceTitle": "Workspace",
     "skills": "Skills",
-    "cwdSkills": "Project Skills",
-    "cwdSkillsEmpty": "No project skills in this folder",
-    "cwdSkillsHint": "Create a .agents/skills/ directory to get started",
-    "cwdSkillsDesc": "Skills follow workspace",
-    "cwdSkillsDrop": "Drop folder or .zip to install skills",
-    "cwdSkillActive": "Loaded",
-    "cwdSkillInactive": "Not loaded",
-    "cwdSkillShadowed": "Shadowed",
-    "deleteSkill": "Delete Skill",
-    "openInFinder": "Open Folder",
+    "cwdSkills": "Skills ຂອງໂປຣເຈັກ",
+    "cwdSkillsEmpty": "ບໍ່ມີ Skills ຂອງໂປຣເຈັກໃນໂຟນເດີນີ້",
+    "cwdSkillsHint": "ສ້າງໂຟນເດີ .agents/skills/ ເພື່ອເລີ່ມຕົ້ນ",
+    "cwdSkillsDesc": "Skills ຕາມ workspace",
+    "cwdSkillsDrop": "ລາກໂຟນເດີ ຫຼື .zip ມາເພື່ອຕິດຕັ້ງ Skills",
+    "cwdSkillActive": "ໂຫຼດແລ້ວ",
+    "cwdSkillInactive": "ບໍ່ໄດ້ໂຫຼດ",
+    "cwdSkillShadowed": "ຖືກແທນ",
+    "deleteSkill": "ລຶບ Skill",
+    "openInFinder": "ເປີດໂຟນເດີ",
     "jianLabel": "Jian",
-    "jianPlaceholder": "Write something to tell the assistant how to handle files in this folder...",
-    "execLogLabel": "Execution Log",
-    "execLogDelete": "Delete this entry",
-    "emptyTitle": "Desk is empty",
-    "emptyHint": "The desk is the assistant's patrol workspace and the default directory for every chat.\nSet a folder in settings.",
-    "goToSettings": "Go to Settings",
+    "jianPlaceholder": "ພິມບາງຢ່າງເພື່ອບອກຜູ້ຊ່ວຍວ່າຈະຈັດການໄຟລ໌ໃນໂຟນເດີນີ້ແນວໃດ...",
+    "execLogLabel": "ບັນທຶກການດຳເນີນການ",
+    "execLogDelete": "ລຶບລາຍການນີ້",
+    "emptyTitle": "Desk ຫວ່າງເປົ່າ",
+    "emptyHint": "Desk ເປັນພື້ນທີ່ລາດຕະເວນຂອງຜູ້ຊ່ວຍ ແລະ ເປັນໂຟນເດີເລີ່ມຕົ້ນຂອງທຸກໆແຊັດ.\nຕັ້ງໂຟນເດີໃນການຕັ້ງຄ່າ.",
+    "goToSettings": "ໄປທີ່ການຕັ້ງຄ່າ",
     "fileLabel": "ໄຟລ໌",
     "openWithDefault": "ເປີດດ້ວຍແອັບເລີ່ມຕົ້ນ",
     "refresh": "ຣີເຟຣຊ",
@@ -3108,7 +3108,7 @@
     "installSkillNoUtility": "ບໍ່ສາມາດກວດຄວາມປອດໄພໄດ້: ຍັງບໍ່ໄດ້ຕັ້ງຄ່າ utility model. ກະລຸນາໄປຕັ້ງໃນໜ້າຕັ້ງຄ່າ.",
     "installSkillUtilityIncomplete": "ບໍ່ສາມາດກວດຄວາມປອດໄພໄດ້: ການຕັ້ງຄ່າ utility model ຍັງບໍ່ຄົບ (ຂາດ API key ຫຼື base URL). ກະລຸນາຕື່ມໃຫ້ຄົບໃນໜ້າຕັ້ງຄ່າ.",
     "installSkillSafetyPassed": "✓ ຜ່ານການກວດຄວາມປອດໄພ",
-    "installSkillSafetyOverride": "⚠ Safety review failed; installation continued after explicit user confirmation.\nRisk reason: {reason}",
+    "installSkillSafetyOverride": "⚠ ການກວດສອບຄວາມປອດໄພບໍ່ສຳເລັດ; ຕິດຕັ້ງຕໍ່ໄປຫຼັງໄດ້ຮັບການຢືນຢັນຊັດເຈນຈາກຜູ້ໃຊ້.\nເຫດຜົນຄວາມສ່ຽງ: {reason}",
     "installSkillSafetyEmpty": "ການກວດຄວາມປອດໄພສົ່ງຄຳຕອບຫວ່າງເປົ່າກັບມາ",
     "installSkillSafetyUnexpected": "ການກວດຄວາມປອດໄພສົ່ງຮູບແບບທີ່ບໍ່ຄາດຄິ້ງກັບມາ: {reply}",
     "installSkillSafetyTimeout": "ການກວດຄວາມປອດໄພໝົດເວລາ ຫຼື ເຄືອຂ່າຍມີປັນຫາ",
@@ -3484,109 +3484,109 @@
     "blocked": "[ຄວາມປອດໄພ] {reason}\n\nປະຕິບັດການນີ້ຖືກບລັອກໂດຍນະໂຍບາຍຄວາມປອດໄພ sandbox ຂອງ Jarvis. ໝາຍຄວາມວ່າຄຳສັ່ງໄດ້ໄປລື່ນເສັ້ນເຂດຂອງທີ່ຢູ່ ຫຼື ສິດອະນຸຍາດ. ໃຫ້ກວດເບິ່ງພື້ນທີ່ເຮັດວຽກປັດຈຸບັນ ຮູບແບບການຂຽນທີ່ຢູ່ໃຫ້ຖືກຕ້ອງ ແລະ ວ່າໄຟລ໌ເປົ້າໝາຍເປັນຂອງພື້ນທີ່ເຮັດວຽກ ຫຼື ທີ່ຢູ່ເຊດຊັນທີ່ອະນຸຍາດຫຼືບໍ່. ໃຫ້ອະທິບາຍທີ່ຢູ່ທີ່ຖືກບລັອກ ພ້ອມເຫດຜົນໃຫ້ຜູ້ໃຊ້; ຈະສົນທະນາເລື່ອງປັບການຕັ້ງຄ່າ sandbox ກໍຕໍ່ເມື່ອຜູ້ໃຊ້ຕັດສິນໃຈຢ່າງຈະແຈ້ງວ່າຈະເຮັດເທົ່ານັ້ນ.",
     "blockedNeedsEscalation": "[ຄວາມປອດໄພ] {reason}\n\nຄຳສັ່ງນີ້ຖືກບລັອກໃນໂໝດ sandbox. ຖ້າມັນຈຳເປັນສຳລັບໜ້າວຽກປັດຈຸບັນ ແລະ ເປັນການສອບຖາມທີ່ອ່ານແຕ່ຢ່າງດຽວ ໃຫ້ເອີ້ນຄືນດ້ວຍ sandbox_permissions=\"require_escalated\" ພ້ອມເຫດຜົນສັ້ນໆໜຶ່ງປະໂຫຍກ; ຜູ້ໃຊ້ຈະກວດກາມັນກ່ອນທີ່ຄຳສັ່ງຈະເລີ່ມເຮັດວຽກ.",
     "noSudo": "ບໍ່ອະນຸຍາດໃຫ້ໃຊ້ sudo",
-    "noSu": "su user switching is not allowed",
-    "noChmod": "Changing file permissions is not allowed",
-    "noChown": "Changing file ownership is not allowed",
-    "noDelRecursive": "Recursive file deletion (del /s) is not allowed",
-    "noRmdirRecursive": "Recursive directory deletion (rmdir /s) is not allowed",
-    "noRegEdit": "Registry modification is not allowed",
-    "noTakeown": "Taking file ownership is not allowed",
-    "noIcacls": "Modifying file ACL permissions is not allowed",
-    "noNetUser": "User/group management is not allowed",
-    "noSchtasks": "Creating scheduled tasks is not allowed",
-    "noScService": "Operating system services is not allowed",
-    "noPsExecutionBypass": "Bypassing PowerShell execution policy is not allowed",
-    "noFormat": "Formatting disks is not allowed",
-    "noBcdedit": "Modifying boot configuration is not allowed",
-    "noWmic": "WMI commands are not allowed",
-    "restrictedPath": "Command accessed a restricted path: {path}",
-    "writeRestricted": "[Security] File system writes are restricted to allowed workspace and session paths. Check the current workspace and path syntax before asking the user whether to change sandbox settings.",
-    "osRequired": "[sandbox] Standard mode requires OS-level sandbox, but current platform does not support it ({platform}). Please install sandbox-exec (macOS) or bubblewrap (Linux), or switch to full-access mode.",
-    "opRead": "Read",
-    "opWrite": "Write",
-    "opDelete": "Delete",
-    "denied": "{op} denied: {path} (access level: {level})"
+    "noSu": "ບໍ່ອະນຸຍາດໃຫ້ສັບປ່ຽນຜູ້ໃຊ້ດ້ວຍ su",
+    "noChmod": "ບໍ່ອະນຸຍາດໃຫ້ປ່ຽນສິດຂອງໄຟລ໌",
+    "noChown": "ບໍ່ອະນຸຍາດໃຫ້ປ່ຽນເຈົ້າຂອງໄຟລ໌",
+    "noDelRecursive": "ບໍ່ອະນຸຍາດໃຫ້ລຶບໄຟລ໌ແບບຊ້ຳ (del /s)",
+    "noRmdirRecursive": "ບໍ່ອະນຸຍາດໃຫ້ລຶບໂຟນເດີແບບຊ້ຳ (rmdir /s)",
+    "noRegEdit": "ບໍ່ອະນຸຍາດໃຫ້ແກ້ໄຂ Registry",
+    "noTakeown": "ບໍ່ອະນຸຍາດໃຫ້ຍຶດເອົາຄວາມເປັນເຈົ້າຂອງໄຟລ໌",
+    "noIcacls": "ບໍ່ອະນຸຍາດໃຫ້ແກ້ໄຂສິດ ACL ຂອງໄຟລ໌",
+    "noNetUser": "ບໍ່ອະນຸຍາດໃຫ້ຈັດການຜູ້ໃຊ້/ກຸ່ມ",
+    "noSchtasks": "ບໍ່ອະນຸຍາດໃຫ້ສ້າງວຽກຕາມຕາຕະລາງ",
+    "noScService": "ບໍ່ອະນຸຍາດໃຫ້ຄວບຄຸມບໍລິການຂອງລະບົບ",
+    "noPsExecutionBypass": "ບໍ່ອະນຸຍາດໃຫ້ລັອດນະໂຍບາຍການດຳເນີນຄຳສັ່ງຂອງ PowerShell",
+    "noFormat": "ບໍ່ອະນຸຍາດໃຫ້ຟໍແມັດດິສກ໌",
+    "noBcdedit": "ບໍ່ອະນຸຍາດໃຫ້ແກ້ໄຂການຕັ້ງຄ່າບູດ",
+    "noWmic": "ບໍ່ອະນຸຍາດຄຳສັ່ງ WMI",
+    "restrictedPath": "ຄຳສັ່ງເຂົ້າເຖິງເສັ້ນທາງທີ່ຖືກຈຳກັດ: {path}",
+    "writeRestricted": "[ຄວາມປອດໄພ] ການຂຽນລະບົບໄຟລ໌ຖືກຈຳກັດຢູ່ພຽງແຕ່ເສັ້ນທາງ workspace ແລະ session ທີ່ອະນຸຍາດ. ກວດສອບ workspace ປັດຈຸບັນ ແລະ ຮູບແບບເສັ້ນທາງກ່ອນສອບຖາມຜູ້ໃຊ້ວ່າຈະປ່ຽນການຕັ້ງຄ່າ sandbox ຫຼືບໍ່.",
+    "osRequired": "[sandbox] ໂໝດມາດຕະຖານຕ້ອງມີ sandbox ລະດັບ OS ແຕ່ແພລັດຟອມປັດຈຸບັນບໍ່ຮອງຮັບ ({platform}). ກະລຸນາຕິດຕັ້ງ sandbox-exec (macOS) ຫຼື bubblewrap (Linux), ຫຼື ສັບປ່ຽນໄປໂໝດເຂົ້າເຖິງໄດ້ທັງໝົດ.",
+    "opRead": "ອ່ານ",
+    "opWrite": "ຂຽນ",
+    "opDelete": "ລຶບ",
+    "denied": "{op} ຖືກປະຕິເສດ: {path} (ລະດັບເຂົ້າເຖິງ: {level})"
   },
   "action": {
-    "retry": "Retry"
+    "retry": "ລອງໃໝ່"
   },
-  "subagentAbort": "Stop",
-  "subagentAborted": "Stopped",
+  "subagentAbort": "ຢຸດ",
+  "subagentAborted": "ຢຸດແລ້ວ",
   "preview": {
-    "toggle": "Preview panel",
-    "markdownPreview": "Preview",
-    "exitMarkdownPreview": "Back to editing",
-    "markdownEditorStatus": "Selected {selected} chars · Total {total} chars",
-    "markdownAttachmentInsertFailed": "Failed to insert attachment",
-    "fileMovedOrDeleted": "The original draft was moved or deleted",
-    "legacyImageUpgrade": "This image preview has been upgraded. Click to open in the new viewer.",
-    "coverLayoutSaveFailed": "Failed to save cover layout. The file may have been modified externally.",
-    "coverDeleted": "Cover removed.",
-    "coverDeleteFailed": "Failed to remove cover. The file may have been modified externally.",
-    "fileHistory": "File history",
+    "toggle": "ແຜງເບິ່ງກ່ອນ",
+    "markdownPreview": "ເບິ່ງກ່ອນ",
+    "exitMarkdownPreview": "ກັບໄປແກ້ໄຂ",
+    "markdownEditorStatus": "ເລືອກ {selected} ຕົວອັກສອນ · ທັງໝົດ {total} ຕົວອັກສອນ",
+    "markdownAttachmentInsertFailed": "ແຊກໄຟລ໌ແນບບໍ່ສຳເລັດ",
+    "fileMovedOrDeleted": "ຮ່າງຕົ້ນສະບັບຖືກຍ້າຍ ຫຼື ຖືກລຶບໄປແລ້ວ",
+    "legacyImageUpgrade": "ການເບິ່ງຮູບນີ້ຖືກອັບເກຣດແລ້ວ. ກົດເພື່ອເປີດໃນໂປຣແກຣມເບິ່ງຕົວໃໝ່.",
+    "coverLayoutSaveFailed": "ບັນທຶກເລົ້າເຄົ້າຂອງໜ້າປົກບໍ່ສຳເລັດ. ໄຟລ໌ອາດຖືກແກ້ໄຂຈາກພາຍນອກ.",
+    "coverDeleted": "ລຶບໜ້າປົກແລ້ວ.",
+    "coverDeleteFailed": "ລຶບໜ້າປົກບໍ່ສຳເລັດ. ໄຟລ໌ອາດຖືກແກ້ໄຂຈາກພາຍນອກ.",
+    "fileHistory": "ປະຫວັດໄຟລ໌",
     "cover": {
-      "saveImage": "Save image",
-      "regenerateWithPrompt": "Generate image with custom prompt",
-      "deleteCover": "Delete cover"
+      "saveImage": "ບັນທຶກຮູບ",
+      "regenerateWithPrompt": "ສ້າງຮູບດ້ວຍ prompt ກຳນົດເອງ",
+      "deleteCover": "ລຶບໜ້າປົກ"
     }
   },
   "subagent": {
     "status": {
-      "interrupted": "Interrupted",
-      "aborted": "Stopped",
-      "done": "Done",
-      "failed": "Failed",
-      "dispatched": "Dispatched",
-      "preparing": "Preparing...",
-      "thinking": "Thinking...",
-      "callingTool": "Calling {name}...",
-      "executing": "Executing..."
+      "interrupted": "ຖືກຂັດຈັງຫວະ",
+      "aborted": "ຢຸດແລ້ວ",
+      "done": "ສຳເລັດ",
+      "failed": "ລົ້ມເຫລວ",
+      "dispatched": "ສົ່ງວຽກແລ້ວ",
+      "preparing": "ກຳລັງກະກຽມ...",
+      "thinking": "ກຳລັງຄິດ...",
+      "callingTool": "ກຳລັງເອີ້ນ {name}...",
+      "executing": "ກຳລັງດຳເນີນການ..."
     }
   },
   "computerUse": {
     "overlay": {
-      "foregroundTakeover": "Foreground Takeover",
-      "foregroundMessage": "The target app does not support background operation; foreground takeover is active. Press Esc to force quit."
+      "foregroundTakeover": "ຍຶດການຄວບຄຸມໜ້າຈໍ",
+      "foregroundMessage": "ແອັບເປົ້າໝາຍບໍ່ຮອງຮັບການເຮັດວຽກພື້ນຫຼັງ; ການຄວບຄຸມໜ້າຈໍໂດຍກົງກຳລັງເປີດໃຊ້ຢູ່. ກົດ Esc ເພື່ອບັງຄັນປິດ."
     }
   },
   "plugin": {
     "widget": {
-      "loadFailed": "Load failed",
-      "retry": "Retry",
-      "hiddenPlugins": "Hidden plugins",
-      "show": "Show",
+      "loadFailed": "ໂຫຼດບໍ່ສຳເລັດ",
+      "retry": "ລອງໃໝ່",
+      "hiddenPlugins": "Plugins ທີ່ຖືກເຊື່ອງ",
+      "show": "ສະແດງ",
       "desk": "Desk",
-      "hideTitle": "Hide \"{title}\""
+      "hideTitle": "ເຊື່ອງ \"{title}\""
     },
     "page": {
-      "notFound": "Plugin not found",
-      "loadFailed": "Plugin load failed",
-      "retry": "Retry"
+      "notFound": "ບໍ່ພົບ Plugin",
+      "loadFailed": "ໂຫຼດ Plugin ບໍ່ສຳເລັດ",
+      "retry": "ລອງໃໝ່"
     },
     "tab": {
-      "pinToBar": "Pin to tab bar"
+      "pinToBar": "ປັກໄວ້ທີ່ແຖບແທັບ"
     },
     "imageGen": {
-      "notInitialized": "Image generation plugin not initialized",
-      "noSessionPath": "Image generation requires an explicit session context; the current tool call is missing sessionPath",
-      "noProvider": "No available image generation provider",
-      "noTaskIdOrFile": "Image generation provider returned neither taskId nor files",
-      "unknownError": "unknown error",
-      "providerUnavailable": "Specified image generation provider \"{providerId}\" is unavailable",
-      "providerUnavailableDetail": "Specified image generation provider \"{providerId}\" is unavailable: {detail}",
-      "modelUnavailable": "Specified image generation model \"{modelId}\" is unavailable",
-      "modelUnavailableDetail": "Specified image generation model \"{modelId}\" is unavailable: {detail}",
-      "modePassedAsModel": "\"{modeId}\" is a mode, not a model. For default generation, omit model; if you truly need to choose a mode, use the mode field or call media_describe-options first to confirm the available model and mode.",
-      "noConfiguredModel": "no configured image generation model available",
-      "modelNotFound": "model not found: {modelId}",
-      "noRegisteredProtocol": "no registered protocol: {protocolId}",
-      "multipleProvidersSameModel": "multiple providers have the same model name; please also specify provider",
-      "modelNotInMediaProvider": "model not found in any media provider",
-      "referenceImageLimitExceeded": "Image generation provider \"{providerId}\" supports at most {max} reference image(s); received {count}",
-      "providerNoApiKey": "Provider \"{providerId}\" has no API Key configured. Please configure it in Settings → Providers.",
-      "providerNotLoggedIn": "Provider \"{providerId}\" is not logged in. Please log in to OpenAI Codex in Settings → Providers.",
-      "apiKeyNotConfigured": "API Key not configured",
-      "volcengineUnsupportedFormat": "Volcengine Seedream only supports png/jpeg output format, not \"{format}\"",
+      "notInitialized": "Plugin ສ້າງຮູບຍັງບໍ່ໄດ້ເລີ່ມຕົ້ນ",
+      "noSessionPath": "ການສ້າງຮູບຕ້ອງມີບໍລິບົດ session ທີ່ຊັດເຈນ; ການເອີ້ນເຄື່ອງມືປັດຈຸບັນຂາດ sessionPath",
+      "noProvider": "ບໍ່ມີຜູ້ໃຫ້ບໍລິການສ້າງຮູບທີ່ໃຊ້ໄດ້",
+      "noTaskIdOrFile": "ຜູ້ໃຫ້ບໍລິການສ້າງຮູບບໍ່ໄດ້ສົ່ງ taskId ຫຼື ໄຟລ໌ກັບມາ",
+      "unknownError": "ຂໍ້ຜິດພາດບໍ່ຮູ້ສາເຫດ",
+      "providerUnavailable": "ຜູ້ໃຫ້ບໍລິການສ້າງຮູບ \"{providerId}\" ທີ່ລະບຸບໍ່ສາມາດໃຊ້ໄດ້",
+      "providerUnavailableDetail": "ຜູ້ໃຫ້ບໍລິການສ້າງຮູບ \"{providerId}\" ທີ່ລະບຸບໍ່ສາມາດໃຊ້ໄດ້: {detail}",
+      "modelUnavailable": "Model ສ້າງຮູບ \"{modelId}\" ທີ່ລະບຸບໍ່ສາມາດໃຊ້ໄດ້",
+      "modelUnavailableDetail": "Model ສ້າງຮູບ \"{modelId}\" ທີ່ລະບຸບໍ່ສາມາດໃຊ້ໄດ້: {detail}",
+      "modePassedAsModel": "\"{modeId}\" ເປັນໂໝດ ບໍ່ແມ່ນ model. ສຳລັບການສ້າງແບບເລີ່ມຕົ້ນ ໃຫ້ລະບຸ model ອອກ; ຖ້າຕ້ອງການເລືອກໂໝດຢ່າງແທ້ຈິງ ໃຫ້ໃຊ້ຊ່ອງ mode ຫຼື ເອີ້ນ media_describe-options ກ່ອນເພື່ອຢືນຢັນ model ແລະ ໂໝດທີ່ໃຊ້ໄດ້.",
+      "noConfiguredModel": "ບໍ່ມີ model ສ້າງຮູບທີ່ຕັ້ງຄ່າໄວ້ໃຫ້ໃຊ້ໄດ້",
+      "modelNotFound": "ບໍ່ພົບ model: {modelId}",
+      "noRegisteredProtocol": "ບໍ່ມີໂປຣໂຕຄອນທີ່ລົງທະບຽນ: {protocolId}",
+      "multipleProvidersSameModel": "ຫຼາຍຜູ້ໃຫ້ບໍລິການມີຊື່ model ດຽວກັນ; ກະລຸນາລະບຸ provider ນຳ",
+      "modelNotInMediaProvider": "ບໍ່ພົບ model ໃນຜູ້ໃຫ້ບໍລິການ media ໃດໆ",
+      "referenceImageLimitExceeded": "ຜູ້ໃຫ້ບໍລິການສ້າງຮູບ \"{providerId}\" ຮອງຮັບຮູບອ້າງອີງສູງສຸດ {max} ຮູບ; ໄດ້ຮັບ {count}",
+      "providerNoApiKey": "Provider \"{providerId}\" ຍັງບໍ່ໄດ້ຕັ້ງຄ່າ API Key. ກະລຸນາຕັ້ງຄ່າໃນ Settings → Providers.",
+      "providerNotLoggedIn": "Provider \"{providerId}\" ຍັງບໍ່ໄດ້ເຂົ້າສູ່ລະບົບ. ກະລຸນາເຂົ້າສູ່ລະບົບ OpenAI Codex ໃນ Settings → Providers.",
+      "apiKeyNotConfigured": "ຍັງບໍ່ໄດ້ຕັ້ງຄ່າ API Key",
+      "volcengineUnsupportedFormat": "Volcengine Seedream ຮອງຮັບພຽງແຕ່ຮູບແບບຜົນລັບ png/jpeg ບໍ່ຮອງຮັບ \"{format}\"",
       "volcengineAdapterName": "Volcengine Seedream"
     },
     "beautify": {
@@ -3600,32 +3600,32 @@
         "imagery": "Jarvis HTML aesthetics · imagery\n\n- **Icons**: pure inline SVG, stroke-based line style (feather-like), `stroke=\"currentColor\" stroke-width=\"1.5\" fill=\"none\"`. **No emoji**, no solid fill icons.\n- **Decoration**: no piles of floating symbols / stars / bubbles or other cheap AI garnish; a faint-glow motif (soft, never dazzling) may appear sparingly as punctuation.\n- **Image ratios**: hero 16:9, editorial illustration 4:3, grid thumbnails 3:2; `object-fit:cover` + a sensible `object-position`, never stretch.\n- **Corner radius**: images / cards take a small 4px radius (square-leaning); no large pill rounding.\n- **When no real image assets exist**: **never hotlink external image hosts** (unsplash / picsum, etc. — privacy exposure, broken images offline). For placeholders use solid blocks (`#FCFAF5` + hairline border) or self-drawn inline SVG (linear, low saturation, conforming to the color section); prefer whitespace over external links. User-provided local / existing assets are exempt.",
         "motion": "Jarvis HTML aesthetics · motion\n\n- **Quiet**: transitions are soft and brief. Use the three duration steps `0.1 / 0.15 / 0.25`; easing `cubic-bezier(.16,1,.3,1)` for entrances, `cubic-bezier(.7,0,.84,0)` for exits.\n- **Hover is a gentle breath** (slight color / opacity shift), no scaling, no bouncing.\n- **Forbidden**: `:active` scale bounces, flashing, spinning showmanship, auto-carousels grabbing attention.\n- **States are clear and predictable**: focus gets a visible but restrained indicator (see :focus-visible in the components section for the exact values); disabled states lower opacity.\n- Respect `prefers-reduced-motion: reduce` and turn off non-essential motion.",
         "antiPatterns": "Jarvis HTML aesthetics · anti-patterns\n\n| ❌ Avoid | ✅ Use instead |\n|---|---|\n| Material Design feel / ripples | the restraint of a paper journal |\n| glassmorphism frosted glass, blur showmanship | solid grounds + hairlines |\n| large pure-white `#fff` backgrounds | warm paper `#F8F4ED` |\n| pure-black `#000` text | warm ink `#3B3D3F` |\n| cold blue-gray neutrals | warm-toned grays |\n| a second primary / piled-up colors | the single accent `#537D96` |\n| neon, high saturation, gradient backdrops | low saturation, low contrast |\n| heavy drop shadows / glow | the faintest shadow, or hairlines only |\n| large pill rounding | square corners / small 4px radius |\n| emoji as icons / decoration | SVG stroke icons |\n| 600+ bold to pile up hierarchy | size + lightness + 400/500 |\n| bounce / scale / spin animations | soft fades, breathing |\n| piles of floating decorative symbols | whitespace + restrained faint glow |",
-        "mustReadFirst": "Read the required sections before fetching {section}. You have not fetched: {missing}. Fetch those required sections first via beautify_get-html-style-guide (every Jarvis page needs them), then come back for {section}.",
-        "invalidSection": "Unknown section {section}. Valid sections: {valid}. Call without section to get the router."
+        "mustReadFirst": "ອ່ານພາກສ່ວນທີ່ຕ້ອງການກ່ອນດຶງ {section}. ທ່ານຍັງບໍ່ໄດ້ດຶງ: {missing}. ດຶງພາກສ່ວນທີ່ຕ້ອງການນັ້ນກ່ອນຜ່ານ beautify_get-html-style-guide (ທຸກໜ້າ Jarvis ຕ້ອງມີ), ຈາກນັ້ນກັບມາດຶງ {section}.",
+        "invalidSection": "ບໍ່ຮູ້ຈັກພາກສ່ວນ {section}. ພາກສ່ວນທີ່ໃຊ້ໄດ້: {valid}. ເອີ້ນໂດຍບໍ່ລະບຸ section ເພື່ອຮັບ router."
       },
       "themeTone": {
-        "dark": "Dark theme: low illumination, restrained highlights, dark areas still preserving paper fiber and material layers.",
-        "light": "Light theme: soft warm light, low contrast, clean whitespace, visible paper fiber."
+        "dark": "Theme ມືດ: ແສງຕ່ຳ, ຈຸດເນັ້ນອັດງັບ, ເຂດມືດຍັງຄົງຮັກສາເສັ້ນໃຍເຈ້ຍ ແລະ ຊັ້ນວັດສະດຸ.",
+        "light": "Theme ສະຫວ່າງ: ແສງອຸ່ນອ່ອນ, ຄວາມຕັບຕ່ຳ, ພື້ນທີ່ຫວ່າງສະອາດ, ເຫັນເສັ້ນໃຍເຈ້ຍ."
       },
-      "userGuidancePrefix": "User additional direction: {guidance}",
-      "attachmentDirName": "Attachments"
+      "userGuidancePrefix": "ຄຳສັ່ງເພີ່ມເຕີມຂອງຜູ້ໃຊ້: {guidance}",
+      "attachmentDirName": "ໄຟລ໌ແນບ"
     }
   },
   "fileHistory": {
-    "title": "File History",
-    "searchPlaceholder": "Search files…",
-    "deletedGroup": "Deleted files",
-    "empty": "No history yet",
-    "noVersions": "No versions for this file",
-    "selectVersion": "Select a version to see changes",
-    "restore": "Restore this version",
-    "restoreDone": "Restored",
-    "error": "Operation failed",
+    "title": "ປະຫວັດໄຟລ໌",
+    "searchPlaceholder": "ຄົ້ນຫາໄຟລ໌…",
+    "deletedGroup": "ໄຟລ໌ທີ່ຖືກລຶບ",
+    "empty": "ຍັງບໍ່ມີປະຫວັດ",
+    "noVersions": "ໄຟລ໌ນີ້ບໍ່ມີເວີຊັນ",
+    "selectVersion": "ເລືອກເວີຊັນເພື່ອເບິ່ງການປ່ຽນແປງ",
+    "restore": "ກູ້ຄືນເວີຊັນນີ້",
+    "restoreDone": "ກູ້ຄືນແລ້ວ",
+    "error": "ການດຳເນີນການລົ້ມເຫລວ",
     "origin": {
-      "event": "In-app edit",
-      "watcher": "External change",
-      "sweep": "Baseline snapshot",
-      "restore": "Restore"
+      "event": "ແກ້ໄຂໃນແອັບ",
+      "watcher": "ປ່ຽນແປງຈາກພາຍນອກ",
+      "sweep": "ສະພາບພື້ນຖານ",
+      "restore": "ກູ້ຄືນ"
     }
   },
   "mediaViewer": {
