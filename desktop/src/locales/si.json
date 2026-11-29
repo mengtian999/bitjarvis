@@ -187,37 +187,37 @@
     "visionAuxiliary": "දර්ශන සහායක",
     "fileExpired": "ගොනුව කල් ඉකුත් වී ඇත",
     "fileActions": {
-      "more": "More file actions",
-      "revealInFinder": "Reveal in file manager",
+      "more": "තවත් ගොනු ක්‍රියාවන්",
+      "revealInFinder": "ගොනු කළමනාකරු තුළ පෙන්වන්න",
       "copyPath": "ගොනු path පිටපත් කරන්න",
-      "downloadToDevice": "Download to this device"
+      "downloadToDevice": "මෙම උපාංගයට බාගන්න"
     },
     "media": {
-      "kindVideo": "Video",
-      "kindImage": "Image",
-      "generationFailed": "{kind} generation failed",
-      "generationInProgress": "{kind} generating",
-      "retryFailed": "Regeneration failed",
-      "submitting": "Submitting",
-      "retryLabel": "Regenerate {kind}"
+      "kindVideo": "වීඩියෝව",
+      "kindImage": "රූපය",
+      "generationFailed": "{kind} සෑදීම අසාර්ථක විය",
+      "generationInProgress": "{kind} සෑදෙමින් පවතී",
+      "retryFailed": "නැවත සෑදීම අසාර්ථක විය",
+      "submitting": "යවමින් පවතී",
+      "retryLabel": "{kind} නැවත සාදන්න"
     },
     "subagentPreview": {
-      "historyUnrecoverable": "Historical sub-session link is unrecoverable",
-      "noSession": "No openable sub-agent session",
-      "connecting": "Connecting to sub-agent session...",
-      "loadingSession": "Loading session...",
+      "historyUnrecoverable": "ඓතිහාසික උප සැෂන් සම්බන්ධය යථා කළ නොහැක",
+      "noSession": "විවෘත කළ හැකි උප Agent සැෂන් නැත",
+      "connecting": "උප Agent සැෂන් වෙත සම්බන්ධ වෙමින්...",
+      "loadingSession": "සැෂනය පටවමින්...",
       "waitingContent": "Waiting for session content...",
-      "noContent": "No session content"
+      "noContent": "සැෂන් අන්තර්ගතයක් නැත"
     },
     "timeline": {
-      "navAriaLabel": "Turn navigation",
+      "navAriaLabel": "ටර්න් සැරිසරල්",
       "jumpTo": "Jump to {label}",
-      "fallbackUser": "User message",
-      "fallbackAssistant": "Assistant message"
+      "fallbackUser": "භාවිතාකරු පණිවිඩය",
+      "fallbackAssistant": "සහායක පණිවිඩය"
     },
-    "modelSwitching": "Switching model, please wait",
+    "modelSwitching": "Model මාරු වෙමින් පවතී, රැඳෙන්න",
     "continueTaskPrompt": "Please continue the unfinished task from the previous turn. If it is actually already complete, just summarize the result.",
-    "unknownCommand": "[Unknown command] {text}",
+    "unknownCommand": "[නDOREDIT]",
     "workflowInline": {
       "running": "◐ Running",
       "done": "✓ Done",
@@ -1876,12 +1876,12 @@
     }
   },
   "time": {
-    "justNow": "Just now",
-    "today": "Today",
-    "yesterday": "Yesterday",
-    "minutesAgo": "{n}m ago",
-    "hoursAgo": "{n}h ago",
-    "daysAgo": "{n}d ago",
+    "justNow": "දැන් මොහොතකට පෙර",
+    "today": "අද",
+    "yesterday": "ඊයේ",
+    "minutesAgo": "මිනිත්තු {n}කට පෙර",
+    "hoursAgo": "පැය {n}කට පෙර",
+    "daysAgo": "දින {n}කට පෙර",
     "dateFormat": "{m}/{d}",
     "thisWeek": "This Week",
     "earlier": "Earlier"
