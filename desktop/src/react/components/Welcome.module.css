@@ -5,10 +5,9 @@
 .welcome {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;                                   /* 全部左对齐到同一列 */
-    width: 100%;
-    max-width: var(--welcome-chat-input-column-width, 40rem);  /* 与输入框同宽、同一条竖直轴线 */
-    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
     gap: var(--space-8);
 }
 
@@ -255,7 +254,7 @@
 .welcomeAgentSelector {
     display: flex;
     gap: var(--space-8);
-    justify-content: flex-start;
+    justify-content: center;
     flex-wrap: wrap;
     margin-top: var(--space-8);
 }

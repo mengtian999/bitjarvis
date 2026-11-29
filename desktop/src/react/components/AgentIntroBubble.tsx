@@ -92,7 +92,7 @@ export function AgentIntroBubble({
   const colon = /^(zh|ja|ko)/.test(locale) ? '：' : ': ';
 
   return (
-    <div className={styles.introMessageWrap} role="note">
+    <div className={styles.introMessageWrap} role="note" data-agent-intro>
       <button
         type="button"
         className={styles.introClose}
