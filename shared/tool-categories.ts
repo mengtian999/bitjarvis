@@ -104,12 +104,12 @@ const OPTIONAL_TOOL_NAMES_SET = new Set(OPTIONAL_TOOL_NAMES);
  * copy for display defaults; tests/optional-tool-names-drift.test.ts guards the
  * two from drifting.
  *
- * Rationale:
- *   workflow        — deterministic multi-agent orchestration; a heavy fan-out
- *                     capability, opt-in per agent until it has baked.
- *   (beautify 已于 0.375.x 毕业为默认开启。)
+ * 2026-12-02: 默认全开——出厂体验改为所有可选工具启用。用户在设置页手动
+ * 关闭会显式写入 disabled 列表，覆盖这里的默认值。存量 agent 的显式
+ * disabled 残留由 migrations #54 清理（仅清"从未动过工具设置"的场景，
+ * 即 disabled 恰好等于历史默认集）。
  */
-export const DEFAULT_DISABLED_TOOL_NAMES = ["workflow"];
+export const DEFAULT_DISABLED_TOOL_NAMES = [];
 
 export function uniqueToolNames(names) {
   const seen = new Set();

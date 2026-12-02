@@ -46,6 +46,7 @@
  *   能被最终产物验证通过，密钥/keyset 不匹配在构建机上炸，不留到用户首启。
  */
 import { execFileSync } from "child_process";
+import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
@@ -350,6 +351,29 @@ function requireSignKeyPath(env) {
     throw new Error(`[build-server] JARVIS_SIGN_KEY points at a missing file: ${signKeyPath}`);
   }
   return signKeyPath;
+}
+
+/**
+ * 用签名私钥推出公钥，在 keyset 里找到对应条目，返回它的 keyId。
+ * 找不到就硬报错：签名钥不在信任链里，打完也验不过，不如当场停下。
+ * @param {string} signKeyPath
+ * @param {Array<{keyId: string, publicKey: string}>} keyset
+ * @returns {string}
+ */
+export function resolveSignKeyId(signKeyPath, keyset) {
+  const publicKey = crypto
+    .createPublicKey(fs.readFileSync(signKeyPath, "utf8"))
+    .export({ type: "spki", format: "pem" })
+    .trim();
+  const entry = keyset.find((k) => String(k.publicKey).trim() === publicKey);
+  if (!entry) {
+    throw new Error(
+      `[build-server] signing key ${signKeyPath} does not match any keyset entry. `
+        + "Add its public key to shared/artifact-core/pinned-keyset.json, "
+        + "or point JARVIS_SIGN_KEYSET at a keyset that contains it.",
+    );
+  }
+  return entry.keyId;
 }
 
 /**
@@ -672,11 +696,15 @@ export async function packDualKindSeed({
   fs.copyFileSync(rendererPackShared.archivePath, rendererArchiveInSeed);
 
   // ── seed train manifest（schema 1 / train 0 / stable，双 kind）──
+  // keyId 必须跟着「实际签名的那把钥」走，不能取 keyset[0]：
+  // keyset 里可能同时躺着生产钥和本地开发钥，取首项会把 manifest 标成生产
+  // keyId、却用开发钥签，verify 当场失败（2026-12-02 踩过）。
+  const signKeyId = resolveSignKeyId(signKeyPath, keyset);
   const manifest = buildSeedManifest({
     version,
     platform,
     arch,
-    keyId: keyset[0].keyId,
+    keyId: signKeyId,
     releasedAt: new Date().toISOString(),
     renderer: { sha256: rendererPackShared.sha256, size: rendererPackShared.size, archiveName: rendererPackShared.archiveName },
     server: { sha256: serverPack.sha256, size: serverPack.size, archiveName: serverPack.archiveName },

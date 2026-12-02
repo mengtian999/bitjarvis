@@ -1,16 +1,20 @@
 /**
  * Settings > About update history.
  *
- * GitHub Releases is the release source of truth. The installed v2 anthology
- * plays two roles: it fills the permanent gaps of the online scan (releases
- * whose tags predate the `vX.Y.Z` pattern can never be discovered online)
- * beneath the online entries, and it is the explicit offline fallback when
- * the network is unreachable, because older app packages cannot contain
- * releases published after they were built.
+ * 更新源自 2026-12-02 起改为双源：AtomGit（国内可达性优先）→ GitHub 回退。
+ * AtomGit releases API 的字段与 GitHub 基本同构（tag_name/prerelease/draft/
+ * assets[].name），digest 资产走 release download 直链。GitHub 仍是兜底。
+ * The installed v2 anthology plays two roles: it fills the permanent gaps of
+ * the online scan (releases whose tags predate the `vX.Y.Z` pattern can never
+ * be discovered online) beneath the online entries, and it is the explicit
+ * offline fallback when the network is unreachable, because older app
+ * packages cannot contain releases published after they were built.
  */
 
-const DEFAULT_RELEASES_API = "https://api.github.com/repos/mengtian999/Bitjarvis/releases?per_page=20&page=1";
-const DEFAULT_RELEASE_ASSET_BASE = "https://github.com/mengtian999/Bitjarvis/releases/download";
+const ATOMGIT_RELEASES_API = "https://api.atomgit.com/api/v5/repos/gcw_KxmcQJPr/bitjarvis/releases?per_page=20&page=1";
+const ATOMGIT_RELEASE_ASSET_BASE = "https://atomgit.com/gcw_KxmcQJPr/bitjarvis/releases/download";
+const GITHUB_RELEASES_API = "https://api.github.com/repos/mengtian999/Bitjarvis/releases?per_page=20&page=1";
+const GITHUB_RELEASE_ASSET_BASE = "https://github.com/mengtian999/Bitjarvis/releases/download";
 const DIGEST_ASSET_NAME = "release-digest.v1.json";
 const HISTORY_LIMIT = 5;
 const RELEASE_SCAN_LIMIT = 10;
@@ -57,8 +61,8 @@ function hasDigestAsset(release) {
     && release.assets.some((asset) => asset?.name === DIGEST_ASSET_NAME);
 }
 
-function digestUrl(tag) {
-  return `${DEFAULT_RELEASE_ASSET_BASE}/${encodeURIComponent(tag)}/${DIGEST_ASSET_NAME}`;
+function digestUrl(assetBase, tag) {
+  return `${assetBase}/${encodeURIComponent(tag)}/${DIGEST_ASSET_NAME}`;
 }
 
 async function fetchJson(fetchImpl, url, { maxChars, timeoutMs }) {
@@ -67,7 +71,7 @@ async function fetchJson(fetchImpl, url, { maxChars, timeoutMs }) {
   try {
     const response = await fetchImpl(url, {
       headers: {
-        Accept: "application/vnd.github+json",
+        Accept: "application/json",
         "User-Agent": "Jarvis-update-history",
       },
       signal: controller.signal,
@@ -85,13 +89,13 @@ async function fetchJson(fetchImpl, url, { maxChars, timeoutMs }) {
   }
 }
 
-async function loadOnlineEntries({ fetchImpl, normalize, timeoutMs }) {
-  const releases = await fetchJson(fetchImpl, DEFAULT_RELEASES_API, {
+async function loadOnlineEntriesFromSource({ fetchImpl, normalize, timeoutMs }, { releasesApi, assetBase, sourceLabel }) {
+  const releases = await fetchJson(fetchImpl, releasesApi, {
     maxChars: MAX_RELEASES_BODY_CHARS,
     timeoutMs,
   });
   if (!Array.isArray(releases)) {
-    throw new Error("GitHub releases response is not an array");
+    throw new Error(`${sourceLabel} releases response is not an array`);
   }
 
   const candidates = releases
@@ -103,7 +107,7 @@ async function loadOnlineEntries({ fetchImpl, normalize, timeoutMs }) {
     const version = versionFromTag(release.tag_name);
     if (!version) return null;
     try {
-      const payload = await fetchJson(fetchImpl, digestUrl(release.tag_name), {
+      const payload = await fetchJson(fetchImpl, digestUrl(assetBase, release.tag_name), {
         maxChars: MAX_DIGEST_BODY_CHARS,
         timeoutMs,
       });
@@ -114,6 +118,32 @@ async function loadOnlineEntries({ fetchImpl, normalize, timeoutMs }) {
   }));
 
   return settled.filter(Boolean).slice(0, HISTORY_LIMIT);
+}
+
+/**
+ * 双源加载：AtomGit（国内直连优先）→ GitHub 回退。任一源返回至少一条
+ * 有效条目即成功；全部失败时抛出最后一个错误，由调用方落 bundled 兜底。
+ */
+async function loadOnlineEntries({ fetchImpl, normalize, timeoutMs, log = () => {} }) {
+  const sources = [
+    { releasesApi: ATOMGIT_RELEASES_API, assetBase: ATOMGIT_RELEASE_ASSET_BASE, sourceLabel: "AtomGit" },
+    { releasesApi: GITHUB_RELEASES_API, assetBase: GITHUB_RELEASE_ASSET_BASE, sourceLabel: "GitHub" },
+  ];
+  let lastError = null;
+  for (const source of sources) {
+    try {
+      const entries = await loadOnlineEntriesFromSource(
+        { fetchImpl, normalize, timeoutMs },
+        source,
+      );
+      if (entries.length > 0) return entries;
+      lastError = new Error(`${source.sourceLabel} returned no valid release digests`);
+    } catch (error) {
+      lastError = error;
+      log(`update history ${source.sourceLabel} load failed: ${error?.message || String(error)}`);
+    }
+  }
+  throw lastError || new Error("no valid release digests found");
 }
 
 function createUpdateDigestHistoryLoader({
@@ -139,7 +169,7 @@ function createUpdateDigestHistoryLoader({
 
     inFlight = (async () => {
       try {
-        const entries = await loadOnlineEntries({ fetchImpl, normalize, timeoutMs });
+        const entries = await loadOnlineEntries({ fetchImpl, normalize, timeoutMs, log });
         if (entries.length === 0) throw new Error("no valid release digests found");
         const result = {
           entries: mergeWithBundled(entries, readBundledEntries()),

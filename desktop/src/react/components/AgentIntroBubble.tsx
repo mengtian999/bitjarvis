@@ -52,9 +52,11 @@ export function AgentIntroBubble({
       try {
         const res = await jarvisFetch('/api/preferences/onboarding-ui', { throwOnHttpError: false });
         const data = await res.json().catch(() => ({}));
-        if (!cancelled) setUiState(res.ok ? (data?.onboardingUi || {}) : {});
+        // 只有服务端真的读出偏好才判定；请求失败保持 null（不显示），
+        // 否则每次启动只要 server 慢一步，升级用户都会再看到一次首启气泡。
+        if (!cancelled && res.ok) setUiState(data?.onboardingUi || {});
       } catch {
-        if (!cancelled) setUiState({});
+        /* 保持 null：读不到就不猜「没看过教程」 */
       }
       try {
         const res = await jarvisFetch('/api/preferences/provisioning-status', { throwOnHttpError: false });

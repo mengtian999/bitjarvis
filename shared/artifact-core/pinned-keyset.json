@@ -2,5 +2,9 @@
   {
     "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbPcT64hD1wzut1nChKNnXyo+lm0Id0KRF6xzBkas8tg=\n-----END PUBLIC KEY-----\n",
     "keyId": "2026b7eb63"
+  },
+  {
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAFohOOWRisbkqgFjcXqtTmRhQu9K8y059QxuanTSEzmI=\n-----END PUBLIC KEY-----\n",
+    "keyId": "2026f00ae9"
   }
 ]

@@ -33,12 +33,21 @@ const PRUNABLE_DIR_NAMES = new Set([
 
 export function shouldPruneDocFile(fileName) {
   if (PROTECTED_PREFIX_PATTERN.test(fileName)) return false;
+  const ext = path.extname(fileName).toLowerCase();
+  // 只裁文档本体，别把 changelog.js / readme.js 这类真代码一起带走。
+  if (ext !== ".md" && ext !== ".markdown" && ext !== ".txt") return false;
   return DOC_BASENAME_PATTERN.test(fileName);
 }
 
 export function shouldPruneDirName(dirName) {
   return PRUNABLE_DIR_NAMES.has(dirName.toLowerCase());
 }
+
+/**
+ * 编译产物目录：里面有名为 doc/tests/examples 的子目录时，也是真代码
+ * （典型：yaml 的 dist/doc/directives.js），不能当文档裁掉。
+ */
+const CODE_DIR_NAMES = new Set(["dist", "lib", "build", "esm", "cjs", "mjs", "out", "src"]);
 
 function measureTree(rootDir) {
   let files = 0;
@@ -96,7 +105,7 @@ export function pruneRuntimeDeadFiles(nmDir) {
 
   const stripDocsAndTests = process.env.JARVIS_SKIP_NM_STRIP !== "1";
 
-  function walk(dir) {
+  function walk(dir, inCodeDir = false) {
     let entries;
     try {
       entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -107,7 +116,8 @@ export function pruneRuntimeDeadFiles(nmDir) {
     for (const entry of entries) {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) {
-        if (stripDocsAndTests && shouldPruneDirName(entry.name)) {
+        const childInCodeDir = inCodeDir || CODE_DIR_NAMES.has(entry.name.toLowerCase());
+        if (stripDocsAndTests && !inCodeDir && shouldPruneDirName(entry.name)) {
           const stats = measureTree(full);
           try {
             fs.rmSync(full, { recursive: true, force: true });
@@ -118,7 +128,7 @@ export function pruneRuntimeDeadFiles(nmDir) {
           }
           continue;
         }
-        walk(full);
+        walk(full, childInCodeDir);
         try {
           const remaining = fs.readdirSync(full);
           if (remaining.length === 0) fs.rmdirSync(full);

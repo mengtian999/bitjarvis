@@ -633,19 +633,12 @@ let _currentContentVersion = null;
 // 下一次真实发生的崩溃回退会重新赋值。
 let _crashFallbackNotice = null;
 
-let _pendingSlowBootHint = null;
-
 function diagnosticsUiStatePath() {
   return path.join(jarvisHome, "user", "diagnostics-ui.json");
 }
 
-function readSlowBootHintDismissed() {
-  try {
-    return JSON.parse(fs.readFileSync(diagnosticsUiStatePath(), "utf-8")).defenderHintDismissed === true;
-  } catch {
-    return false;
-  }
-}
+// A6′ 慢启动 Defender 提示横幅已于 2026-12-02 移除；dismiss IPC 保留以兼容
+// 旧 renderer 调用（仅写状态文件，无副作用）。
 
 /**
  * 当前产品版本访问器：一切面向用户的版本显示（贴纸、设置页、升级后首启
@@ -682,14 +675,31 @@ function loadPageFromDir(win, distDir, pageName, opts) {
     if (fs.existsSync(built)) {
       win.loadFile(built, opts);
     } else if (app.isPackaged) {
-      // 白屏修复（2026-11-06）：打包布局下 asar 不含可运行的 desktop/src 页面
-      // （src/index.html 是开发源码壳，引用 dev-only 资源，加载必然白屏且
-      // app-ready 永不触发）。绝不再静默回退到它——直接加载目标路径，让
-      // did-fail-load 走 renderer 崩溃回退闭环（重解析/重试）而不是装作加载
-      // 成功；同时 loudly 写诊断。
-      console.error(`[desktop] packaged renderer page missing: ${built} (distDir=${distDir}); NOT falling back to dev src page`);
-      writeDesktopLaunchDiagnostic("renderer-page-missing", { built, distDir, pageName });
-      win.loadFile(built, opts);
+      // 白屏修复（2026-12-02 r2）：等待循环必须每轮重读模块级 `_distRenderer`
+      // ——renderer 半场（解压）完成后它会重指向 JARVIS_HOME 的 artifact 目录，
+      // 而调用时捕获的旧路径（asar 内不含 dist-renderer）永远等不到文件，
+      // 等满 5 分钟也只是白屏超时。最多等 5 分钟；期间 splash 留在前面；
+      // 超时仍加载当前路径，交给 crash sentinel 的 did-fail-load 闭环处理，
+      // 不把白屏当成功。
+      const deadline = Date.now() + 5 * 60_000;
+      const waitForPage = () => {
+        if (!win || win.isDestroyed()) return;
+        const builtNow = path.join(_distRenderer, `${pageName}.html`);
+        if (fs.existsSync(builtNow)) {
+          win.loadFile(builtNow, opts);
+          return;
+        }
+        if (Date.now() >= deadline) {
+          console.error(`[desktop] packaged renderer page still missing after wait: ${builtNow} (distDir=${_distRenderer})`);
+          writeDesktopLaunchDiagnostic("renderer-page-timeout", { built: builtNow, distDir: _distRenderer, pageName });
+          win.loadFile(builtNow, opts);
+          return;
+        }
+        setTimeout(waitForPage, 500);
+      };
+      console.warn(`[desktop] packaged renderer page not ready yet: ${built} (distDir=${distDir}); waiting for artifact extraction`);
+      writeDesktopLaunchDiagnostic("renderer-page-pending", { built, distDir, pageName });
+      waitForPage();
     } else {
       win.loadFile(path.join(__dirname, "src", `${pageName}.html`), opts);
     }
@@ -1603,11 +1613,16 @@ async function resolvePackagedArtifactBoot() {
         + "The installation is broken — please reinstall Jarvis.",
       );
     }
+    // A4：dev 模式（无 seed）立即放行窗口先行等待方——rendererReady 为 null
+    // 表示"没有 renderer artifact 可等"，窗口照常加载 asar/dev renderer。
+    // 白屏修复（2026-12-02）：本赋值原先错位在 hasSeed 早退之后——dev 模式在
+    // 上方 return 根本走不到，实际执行它的是"打包 + 有 seed"路径，导致
+    // waitForRendererBootHandle 立即拿到假句柄、跳过 rendererReady 等待，
+    // 在首启/升级解压完成前就用 asar 旧路径（不含 dist-renderer）建主窗
+    // → 白屏。移回 dev 分支。
+    _rendererBootHandle = { rendererReady: null, rendererDecisionPromise: null };
     return null;
   }
-  // A4：dev 模式（无 seed）立即放行窗口先行等待方——rendererReady 为 null
-  // 表示"没有 renderer artifact 可等"，窗口照常加载 asar/dev renderer。
-  _rendererBootHandle = { rendererReady: null, rendererDecisionPromise: null };
   // 通道只读一次，本次启动全程复用。若各调用点硬编码
   // `artifactBoot.SEED_CHANNEL`，beta 偏好机器的
   // prepareArtifactBoot 用 beta 拆箱激活，GC 却拿 stable 账本清点，把刚
@@ -1637,6 +1652,25 @@ async function resolvePackagedArtifactBoot() {
     },
     log: (msg) => console.log(redactMainLogText(msg)),
   });
+  // A4：把本次 renderer 半场句柄立即（serverPromise resolve 之前）暴露给
+  // whenReady 的窗口先行路径（waitForRendererBootHandle）。白屏修复
+  // （2026-12-02）：原先在函数末尾才赋值，而本函数从进入到这里之间有
+  // `await serverPromise` ——首启/升级场景 server 半场含解压（秒级），
+  // 窗口先行路径的 waitForRendererBootHandle（90s 超时）在句柄出现前
+  // 一直空转轮询，随后 splash 最短预算耗尽即建主窗，抢在 renderer 半场
+  // 完成前用未重指向的 `_distRenderer`（asar 旧路径）加载 → 白屏。
+  // rendererReady 用 Promise.all 组合：任一半场失败（含 prepareArtifactBoot
+  // Deferred 同步段抛错，例如 seed 验签失败）都会让等待方立即收到拒绝，
+  // 走 whenReady 的 catch 弹错误对话框，而不是白窗干等。
+  _rendererBootHandle = {
+    rendererReady: Promise.all([serverPromise, rendererPromise]).then(() => rendererPromise),
+    rendererDecisionPromise,
+  };
+  // onboarding（非窗口先行）路径不 await 句柄的 rendererReady：挂 no-op
+  // catch 防 unhandled rejection（.catch 返回新 promise，不影响原 promise
+  // 的 reject 传递给 early 路径的等待方）。
+  _rendererBootHandle.rendererReady.catch(() => {});
+
   const server = await serverPromise;
   console.log(`[desktop] server artifact resolved: train ${server.train} (${server.version}) slot=${server.slot}${server.activatedSeed ? " [seed activated]" : ""}${server.crashFallback ? " [crash fallback]" : ""}`);
   _rendererBootChannel = artifactBoot.rendererPointerChannel(bootChannel);
@@ -1699,10 +1733,6 @@ async function resolvePackagedArtifactBoot() {
   // 是 startServer 末尾的 await（.catch 返回新 promise，不影响原 promise 的
   // reject 传递）。
   rendererReady.catch(() => {});
-
-  // A4：把本次 renderer 半场句柄暴露给 whenReady 的窗口先行路径
-  // （waitForRendererBootHandle）——必须在 return 前赋值。
-  _rendererBootHandle = { rendererReady, rendererDecisionPromise };
 
   return {
     serverRoot: server.versionDir,
@@ -2187,15 +2217,10 @@ async function _spawnServerOnce(serverInfoPath, artifactBootContext) {
   const spawnToReadyMs = Date.now() - spawnT0;
   console.log(`[desktop] boot-summary: spawnToReadyMs=${spawnToReadyMs}`);
   // A6（docs/SIZE_AND_STARTUP_OPT.md §5）：启动段异常漫长的机器，大概率是
-  // Defender 实时保护在逐文件扫描 server 运行时（#719/#736 根因）。写一条
-  // 可行动的引导进诊断日志（不弹窗、不自动改用户安全配置）。
+  // Defender 实时保护在逐文件扫描 server 运行时（#719/#736 根因）。仅写一条
+  // 日志供排障（2026-12-02 起 UI 横幅已移除，不再向 renderer 推送提示）。
   if (spawnToReadyMs > 20_000) {
     console.warn(`[desktop] slow boot detected (spawnToReadyMs=${spawnToReadyMs}ms). If this machine runs Windows Defender real-time protection, adding the install directory and JARVIS_HOME (${jarvisHome}) to the exclusion list usually removes the delay. See diagnostics/desktop-launch/ logs.`);
-    if (process.platform === "win32" && app.isPackaged && !readSlowBootHintDismissed()) {
-      const installDir = path.dirname(process.execPath);
-      const command = `Add-MpPreference -ExclusionPath "${installDir}", "${jarvisHome}"`;
-      _pendingSlowBootHint = { spawnToReadyMs, installDir, jarvisHome, command };
-    }
   }
 }
 
@@ -5630,7 +5655,6 @@ wrapIpcHandler("slow-boot-hint-dismiss", () => {
   } catch (err) {
     console.warn("[desktop] failed to persist slow-boot hint dismissal:", err?.message || err);
   }
-  _pendingSlowBootHint = null;
   return { ok: true };
 });
 
@@ -6552,10 +6576,8 @@ wrapIpcBestEffortHandler("app-ready", (event) => {
     mainWindow.show();
   }
 
-  if (_pendingSlowBootHint && mainWindow && !mainWindow.isDestroyed()) {
-    mainWindow.webContents.send("diagnostics/slow-boot-hint", _pendingSlowBootHint);
-    _pendingSlowBootHint = null;
-  }
+  // A6′ 慢启动 Defender 提示已于 2026-12-02 移除（用户反馈打扰大于价值）；
+  // 诊断日志里保留 console.warn 一条，不再向 renderer 推送横幅。
 
   // 首次启动时请求通知权限（macOS）
   if (!_startHiddenAtLogin && process.platform === "darwin" && Notification.isSupported()) {

@@ -477,8 +477,14 @@ export class PreferencesManager {
   /** 读取技能安装配置（全局，跨 agent） */
   getLearnSkills() {
     const cfg = this._cache.learn_skills;
-    if (!cfg) return { enabled: true, safety_review: true };
-    return cfg;
+    // 默认全开（2026-12-02）：三项技能安装权限出厂即启用；用户在设置页
+    // 手动关闭后会显式写入 false，覆盖这里的默认值。
+    if (!cfg) return { enabled: true, allow_github_fetch: true, safety_review: true };
+    return {
+      enabled: cfg.enabled !== false,
+      allow_github_fetch: cfg.allow_github_fetch !== false,
+      safety_review: cfg.safety_review !== false,
+    };
   }
 
   /** 合并写入技能安装配置 */
@@ -725,7 +731,8 @@ export class PreferencesManager {
 
   /** 读取是否允许 full-access 社区插件运行 */
   getAllowFullAccessPlugins() {
-    return this._cache.allow_full_access_plugins || false;
+    // 默认开（2026-12-02）：显式写入的 false 优先，缺省视为允许。
+    return this._cache.allow_full_access_plugins !== false;
   }
 
   /** 保存是否允许 full-access 社区插件运行 */
@@ -735,9 +742,10 @@ export class PreferencesManager {
     this.savePreferences(prefs);
   }
 
-  /** 读取 Agent 插件开发工具开关（全局，默认关闭） */
+  /** 读取 Agent 插件开发工具开关（默认开启，2026-12-02） */
   getPluginDevToolsEnabled() {
-    return this._cache.plugin_dev_tools?.enabled === true;
+    // 显式写入的 false 优先；字段缺失（新装/未动过设置）视为开启。
+    return this._cache.plugin_dev_tools?.enabled !== false;
   }
 
   /** 保存 Agent 插件开发工具开关 */

@@ -183,6 +183,8 @@ const migrations = {
   52: migrateClearUserNameOverrides,
   // 标题生成曾直接读注入过信封的首条 user 消息；删掉被信封字面量占满的存量标题
   53: migrateCleanEnvelopeSessionTitles,
+  // 助手工具默认全开：迁移 #33/#34 写入的默认 disabled 残留清掉（用户手动改过的不动）
+  54: migrateOptionalToolsDefaultOn,
 };
 
 // Migration ids are a single monotonic ladder shared across release channels;
@@ -1351,6 +1353,42 @@ function migrateWorkflowDefaultExplicitOff(ctx) {
     if (existing.includes("workflow")) continue;
     saveConfig(cfgPath, { tools: { disabled: [...existing, "workflow"] } });
     log(`[migrations] #34: workflow defaulted to disabled for "${dir.name}"`);
+  }
+}
+
+/**
+ * #54 — 助手工具默认全开
+ *
+ * 出厂体验改为所有可选工具启用（DEFAULT_DISABLED_TOOL_NAMES 清空，见
+ * shared/tool-categories.ts）。迁移 #33/#34 曾给存量 agent 显式写入默认
+ * disabled（beautify / workflow）——那是当时"默认关"策略的落盘。本迁移
+ * 只清"从未被用户动过"的残留：disabled 集合恰好等于历史默认集
+ * （beautify+workflow，或其子集且非空）→ 写回空列表（= 全开）。
+ * 用户手动加过其他工具、或手动关过不在默认集里的工具的 agent
+ * （disabled 含默认集之外的工具名）一律跳过——那是明确的用户选择。
+ */
+function migrateOptionalToolsDefaultOn(ctx) {
+  const { agentsDir, log } = ctx;
+  let dirs;
+  try {
+    dirs = readDirectoryLikeDirentsSync(agentsDir);
+  } catch {
+    return;
+  }
+
+  const HISTORICAL_DEFAULT_DISABLED = new Set(["beautify", "workflow"]);
+  for (const dir of dirs) {
+    const cfgPath = path.join(agentsDir, dir.name, "config.yaml");
+    if (!fs.existsSync(cfgPath)) continue;
+    const config = safeReadYAMLSync(cfgPath, null, YAML);
+    if (!config) continue;
+    const existing = Array.isArray(config.tools?.disabled) ? config.tools.disabled : null;
+    if (!existing || existing.length === 0) continue;
+    // 仅当 disabled 全部落在历史默认集内才视为"默认残留"
+    const isUntouchedDefault = existing.every((name) => HISTORICAL_DEFAULT_DISABLED.has(name));
+    if (!isUntouchedDefault) continue;
+    saveConfig(cfgPath, { tools: { disabled: [] } });
+    log(`[migrations] #54: optional tools re-enabled by default for "${dir.name}"`);
   }
 }
 
