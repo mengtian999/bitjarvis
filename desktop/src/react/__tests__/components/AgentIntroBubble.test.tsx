@@ -56,7 +56,7 @@ describe('AgentIntroBubble', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     setupT();
-    useStore.setState({ userName: 'George', locale: 'en' } as never);
+    useStore.setState({ userName: 'George', locale: 'en', activeServerConnectionId: 'local' } as never);
     server.tutorialSeen = false;
     server.status = 'ready';
     mocks.jarvisFetch.mockImplementation(async (path: string) => {

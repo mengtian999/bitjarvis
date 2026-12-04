@@ -49,6 +49,15 @@ export async function loadModels(): Promise<void> {
         isCurrent: m.id === activeModel.id && m.provider === activeModel.provider,
       }));
     }
+    // 服务端在 gateway 后台同步/重绑 defaultModel 的瞬态窗口里，currentModel 可能
+    // 临时为 null，整个 models 一个 isCurrent 都没有，选择器就退化成「请选择模型」。
+    // 顶层 current 是同一份事实的投影，用它兜底标位，避免这种瞬态把默认模型显示成未选中。
+    if (!models.some((m: any) => m.isCurrent) && data.current) {
+      models = models.map((m: any) => ({
+        ...m,
+        isCurrent: m.id === data.current,
+      }));
+    }
 
     const currentModelObj = models.find((m: any) => m.isCurrent);
     useStore.setState({

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { jarvisFetch } from '../hooks/use-jarvis-fetch';
+import { useStore } from '../stores';
 
 declare function t(key: string): string;
 
@@ -13,21 +14,27 @@ interface OnboardingUiState {
  */
 export function OnboardingGuide() {
   const [uiState, setUiState] = useState<OnboardingUiState | null>(null);
+  // 欢迎页在服务器握手完成前就会挂载（窗口先行路径），此时请求会抛
+  // "server connection not ready"。必须等连接出现再读偏好，否则“没读到”
+  // 会被当成“没看过”，每次启动都再弹一次隐私提示。
+  const activeConnectionId = useStore(s => s.activeServerConnectionId);
 
   useEffect(() => {
+    if (!activeConnectionId) return;
     let cancelled = false;
     (async () => {
       try {
         const res = await jarvisFetch('/api/preferences/onboarding-ui', { throwOnHttpError: false });
         const data = await res.json().catch(() => ({}));
+        // 只有服务端真的读出偏好才判定；请求失败保持 null（不显示），
+        // 不猜“没看过”，否则 server 慢一步就会重复弹出首启提示。
         if (!cancelled && res.ok) setUiState(data?.onboardingUi || {});
-        else if (!cancelled) setUiState({});
       } catch {
-        if (!cancelled) setUiState({});
+        /* 保持 null：读不到就不猜“没看过” */
       }
     })();
     return () => { cancelled = true; };
-  }, []);
+  }, [activeConnectionId]);
 
   const patchState = useCallback((patch: Partial<OnboardingUiState>) => {
     setUiState(prev => ({ ...(prev || {}), ...patch }));

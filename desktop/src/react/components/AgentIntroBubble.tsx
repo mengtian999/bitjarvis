@@ -45,8 +45,12 @@ export function AgentIntroBubble({
   const [uiState, setUiState] = useState<OnboardingUiState | null>(null);
   const [provisioningPending, setProvisioningPending] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+  // 欢迎页在 server 握手完成前就挂载；等连接就绪再读，否则失败后永远不再拉取，
+  // 首启用户就看不到这个气泡。
+  const activeConnectionId = useStore(s => s.activeServerConnectionId);
 
   useEffect(() => {
+    if (!activeConnectionId) return;
     let cancelled = false;
     (async () => {
       try {
@@ -69,7 +73,7 @@ export function AgentIntroBubble({
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [activeConnectionId]);
 
   const visible = !dismissed && !!uiState && uiState.tutorialSeen !== true;
 
