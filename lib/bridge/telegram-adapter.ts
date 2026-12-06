@@ -5,7 +5,7 @@
  * 通过 onMessage 回调将标准化消息交给 BridgeManager。
  */
 
-import TelegramBot from "node-telegram-bot-api";
+import { createRequire } from "node:module";
 import { debugLog } from "../debug-log.ts";
 import { telegramBotOptions } from "../net/outbound-proxy.ts";
 import { createMediaCapabilities } from "./media-capabilities.ts";
@@ -16,6 +16,14 @@ import { formatTelegramMessageChunks } from "./telegram-format.ts";
 import { createModuleLogger } from "../debug-log.ts";
 
 const log = createModuleLogger("telegram");
+
+// SDK 懒加载：冷启动 import 面里去掉 node-telegram-bot-api 及其 request 依赖链。
+// createRequire 对 Rollup 不可见，只有真正启用 Telegram 频道时才解析。
+const nodeRequire = createRequire(import.meta.url);
+function loadTelegramBot(): any {
+  const mod: any = nodeRequire("node-telegram-bot-api");
+  return mod?.default ?? mod;
+}
 
 const MAX_MSG_SIZE = 100_000; // 100KB
 
@@ -109,6 +117,7 @@ function telegramDisplayName(user: Record<string, any> = {}) {
  * @returns {{ sendReply, stop, getMe }}
  */
 export function createTelegramAdapter({ token, agentId, onMessage, onStatus }) {
+  const TelegramBot = loadTelegramBot();
   let bot = new TelegramBot(token, telegramBotOptions({ polling: true }));
   let stopped = false;
   let consecutiveErrors = 0;
@@ -244,7 +253,8 @@ export function createTelegramAdapter({ token, agentId, onMessage, onStatus }) {
         debugLog()?.warn("bridge", `telegram old bot cleanup: ${e.message}`);
       }
       try {
-        bot = new TelegramBot(token, telegramBotOptions({ polling: true }));
+        const Bot = loadTelegramBot();
+        bot = new Bot(token, telegramBotOptions({ polling: true }));
         attachListeners(bot);
         consecutiveErrors = 0;
         debugLog()?.log("bridge", "telegram polling restarted");

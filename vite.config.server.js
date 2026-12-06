@@ -33,15 +33,19 @@ export default defineConfig({
         "node-pty",
 
         // ws: CJS package, Rollup's CJS→ESM interop loses WebSocketServer
-        // named export. Keep external — available as PI SDK transitive dep.
+        // named export. Keep external.
         "ws",
         /^@mariozechner\//,
-        /^@earendil-works\//,
+        // @earendil-works（PI SDK）与 undici 内联进 bundle：冷启动 import 面从
+        // 2909 个文件降到 435（Defender 逐文件扫描是启动慢的主因）。内联后
+        // 代价与坑：pi-ai 的 bedrock 走变量 specifier 动态 import，内联后失效
+        // （产品不用 bedrock）；image-resize 的 worker 找不到会回退主线程；
+        // clipboard/photon 的 createRequire 从 bundle 目录向上找 node_modules，
+        // 对应 native 包仍保持 external。
         "@silvia-odwyer/photon-node",
         "@larksuiteoapi/node-sdk",
         "node-telegram-bot-api",
         "proxy-agent",
-        "undici",
         "exceljs",
         "mammoth",
         // jsdom: CJS package that reads package-local resources via __dirname

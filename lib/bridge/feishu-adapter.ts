@@ -5,7 +5,8 @@
  * 通过 onMessage 回调将标准化消息交给 BridgeManager。
  */
 
-import * as lark from "@larksuiteoapi/node-sdk";
+import type * as LarkSdk from "@larksuiteoapi/node-sdk";
+import { createRequire } from "node:module";
 import { debugLog } from "../debug-log.ts";
 import { downloadMedia, detectMime, formatSize, streamToBuffer } from "./media-utils.ts";
 import { createMediaCapabilities } from "./media-capabilities.ts";
@@ -27,6 +28,18 @@ import type {
 } from "./feishu-outbound-renderer.ts";
 
 const log = createModuleLogger("feishu");
+
+// SDK 懒加载：冷启动 import 面里去掉 @larksuiteoapi 及其 protobufjs 依赖链。
+// createRequire 对 Rollup 不可见，只有真正启用飞书频道时才解析。
+const nodeRequire = createRequire(import.meta.url);
+let larkCache: typeof LarkSdk | null = null;
+function getLark(): typeof LarkSdk {
+  if (!larkCache) {
+    const mod: any = nodeRequire("@larksuiteoapi/node-sdk");
+    larkCache = (mod?.default ?? mod) as typeof LarkSdk;
+  }
+  return larkCache;
+}
 
 export const FEISHU_MEDIA_CAPABILITIES = createMediaCapabilities({
   platform: "feishu",
@@ -83,12 +96,12 @@ const FEISHU_DOMAIN_BY_REGION = Object.freeze({
   feishu_cn: {
     region: "feishu_cn",
     domain: "https://open.feishu.cn",
-    sdkDomain: lark.Domain.Feishu,
+    sdkDomainKey: "Feishu",
   },
   lark_global: {
     region: "lark_global",
     domain: "https://open.larksuite.com",
-    sdkDomain: lark.Domain.Lark,
+    sdkDomainKey: "Lark",
   },
 });
 
@@ -480,7 +493,9 @@ async function bufferFromFeishuDownload(resp: any, label: any) {
  */
 export function createFeishuAdapter({ appId, appSecret, region, agentId, onMessage, onStatus }: Record<string, any>) {
   const feishuDomain = resolveFeishuDomain(region);
-  const client = new lark.Client({ appId, appSecret, domain: feishuDomain.sdkDomain });
+  const lark = getLark();
+  const sdkDomain = lark.Domain[feishuDomain.sdkDomainKey as "Feishu" | "Lark"];
+  const client = new lark.Client({ appId, appSecret, domain: sdkDomain });
 
   /** 用户信息缓存 { [openId]: { name, avatarUrl } }，LRU 上限 200 */
   const userCache = new Map();
@@ -571,7 +586,7 @@ export function createFeishuAdapter({ appId, appSecret, region, agentId, onMessa
   const wsClient = new lark.WSClient({
     appId,
     appSecret,
-    domain: feishuDomain.sdkDomain,
+    domain: sdkDomain,
     loggerLevel: lark.LoggerLevel.warn,
   });
 
