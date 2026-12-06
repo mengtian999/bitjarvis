@@ -164,6 +164,15 @@ console.log("[build-server] resource files copied");
 // plugins/，因此 build-server-open.mjs 不传这份清单。
 const pluginPackageDeps = await collectBundledPluginPackageDependencies({ rootDir: ROOT });
 const pluginNftRoots = await collectBundledPluginNftRoots({ rootDir: ROOT });
+// PI SDK 已内联进 bundle（冷启动不再 import），但 pi-ai 运行时仍会
+// import.meta.resolve("@earendil-works/pi-coding-agent") 读版本号，
+// 以及按包名解析自身资产。这三个包必须装在 node_modules，但不被 bundle
+// 顶层 import，所以只进 extraPackageNames，不进 Vite external。
+const PI_RUNTIME_PACKAGES = [
+  "@earendil-works/pi-coding-agent",
+  "@earendil-works/pi-ai",
+  "@earendil-works/pi-agent-core",
+];
 const { externalPkg, rootPkg } = await resolveAndInstallExternalServerDeps({
   rootDir: ROOT,
   outDir,
@@ -173,7 +182,7 @@ const { externalPkg, rootPkg } = await resolveAndInstallExternalServerDeps({
   isWin,
   runWithTargetNode,
   cachedNpmCli,
-  extraPackageNames: pluginPackageDeps,
+  extraPackageNames: [...pluginPackageDeps, ...PI_RUNTIME_PACKAGES],
 });
 
 // ── 7. @vercel/nft 追踪：只保留运行时实际需要的文件 ──

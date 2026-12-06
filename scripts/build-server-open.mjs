@@ -173,6 +173,8 @@ async function main() {
   console.log("[build-server-open] resource files copied");
 
   // ── 4-6. External dependencies 派生 + 安装 + 校验（不含内置插件包依赖：开源产物不带 plugins/）──
+  // PI SDK 已内联进 bundle，但 pi-ai 需要 import.meta.resolve 读版本号/资产，
+  // 包必须在 node_modules 里但不被顶层 import。
   const { externalPkg, rootPkg } = await resolveAndInstallExternalServerDeps({
     rootDir: ROOT,
     outDir,
@@ -182,7 +184,11 @@ async function main() {
     isWin,
     runWithTargetNode,
     cachedNpmCli,
-    extraPackageNames: [],
+    extraPackageNames: [
+      "@earendil-works/pi-coding-agent",
+      "@earendil-works/pi-ai",
+      "@earendil-works/pi-agent-core",
+    ],
   });
 
   // ── 7. @vercel/nft 追踪 ──
