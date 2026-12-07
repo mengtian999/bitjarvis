@@ -27,7 +27,6 @@ import { fileURLToPath } from "node:url";
 
 import {
   assembleTrainManifest,
-  computeMirrors,
   computeNextTrain,
   computeTrainReleaseTag,
 } from "./publish-train.mjs";
@@ -41,11 +40,13 @@ const manifestModule = require("../shared/artifact-core/manifest.cjs");
 const API = "https://api.atomgit.com/api/v5";
 
 function parseArgs(argv) {
-  const args = { version: null, channel: "stable", dryRun: false };
+  const args = { version: null, channel: "stable", dryRun: false, carrierTag: null, skipInstallerRelease: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === "--version") args.version = argv[++i];
     else if (arg === "--channel") args.channel = argv[++i];
+    else if (arg === "--carrier-tag") args.carrierTag = argv[++i];
+    else if (arg === "--skip-installer-release") args.skipInstallerRelease = true;
     else if (arg === "--dry-run") args.dryRun = true;
     else throw new Error(`Unknown argument: ${arg}`);
   }
@@ -197,8 +198,9 @@ async function main() {
   const installer = path.join(ROOT, "dist", `Bit Jarvis-${version}-Windows-x64.exe`);
   const blockmap = `${installer}.blockmap`;
   const latestYml = path.join(ROOT, "dist", "latest.yml");
-  const serverArchive = path.join(ROOT, "dist-server-artifact", "win-x64", `server-${version}-win32-x64.tar.gz`);
-  const rendererArchive = path.join(ROOT, "dist-renderer-artifact", "win-x64", `renderer-${version}.tar.gz`);
+  const seedArtifactDir = path.join(ROOT, "dist-server-artifact", "win-x64");
+  const serverArchive = path.join(seedArtifactDir, `server-${version}-win32-x64.tar.gz`);
+  const rendererArchive = path.join(seedArtifactDir, `renderer-${version}.tar.gz`);
   const notesPath = path.join(ROOT, "docs", `RELEASE_NOTES_v${version}.md`);
 
   for (const [label, file] of [
@@ -213,6 +215,12 @@ async function main() {
   }
 
   const releaseBody = fs.readFileSync(notesPath, "utf8");
+  const latestYmlText = fs.readFileSync(latestYml, "utf8");
+  const latestPath = /^path:\s*(.+)$/m.exec(latestYmlText)?.[1]?.trim();
+  if (!latestPath) throw new Error(`latest.yml has no path: ${latestYml}`);
+  if (!/^version:\s*([^\s]+)$/m.exec(latestYmlText)?.[1]?.includes(version)) {
+    throw new Error(`latest.yml version does not match --version ${version}`);
+  }
   const keyset = resolveBuildKeyset(env).keyset;
   const keyId = keyset[0]?.keyId;
   if (!keyId) throw new Error("build keyset is empty");
@@ -220,13 +228,13 @@ async function main() {
   const publishedPointer = await fetchPublishedPointer(env, channel, fetchImpl);
   if (publishedPointer) manifestModule.validateManifest(publishedPointer);
   const train = computeNextTrain(publishedPointer);
-  const trainTag = computeTrainReleaseTag({ channel, train });
-  const mirrors = computeMirrors({
-    repo: "mengtian999/Bitjarvis",
-    channel,
-    train,
-    atomgitRepo: `${env.ATOMGIT_OWNER}/${env.ATOMGIT_REPO}`,
-  });
+  // 镜像仓库不允许新建 tag；`--carrier-tag` 允许把列车资产落在已存在的 tag
+  // （例如 channels）下，mirrors 指向那里。后续 tag 同步后可改回 train-*。
+  const trainTag = args.carrierTag || computeTrainReleaseTag({ channel, train });
+  const mirrors = [
+    `https://atomgit.com/${env.ATOMGIT_OWNER}/${env.ATOMGIT_REPO}/releases/download/${trainTag}`,
+    ...(args.carrierTag ? [] : [`https://github.com/mengtian999/Bitjarvis/releases/download/${trainTag}`]),
+  ];
   const releasedAt = new Date().toISOString();
 
   const manifest = assembleTrainManifest({
@@ -269,12 +277,14 @@ async function main() {
   signManifest(pointerPath, signKeyPath);
 
   console.log("[publish] training release...");
-  await upsertRelease(env, {
-    tag: trainTag,
-    name: trainTag,
-    body: "Hot-update train release. Signed archives + train.json for installed clients.",
-    prerelease: false,
-  }, fetchImpl);
+  if (!args.carrierTag) {
+    await upsertRelease(env, {
+      tag: trainTag,
+      name: trainTag,
+      body: "Hot-update train release. Signed archives + train.json for installed clients.",
+      prerelease: false,
+    }, fetchImpl);
+  }
   for (const [name, file, type] of [
     [path.basename(serverArchive), serverArchive, "application/gzip"],
     [path.basename(rendererArchive), rendererArchive, "application/gzip"],
@@ -295,19 +305,21 @@ async function main() {
   await replaceAsset(env, "channels", `${channel}.json.sig`, `${pointerPath}.sig`, "application/octet-stream", fetchImpl);
 
   console.log("[publish] installer release...");
-  await upsertRelease(env, {
-    tag: `v${version}`,
-    name: `Bit Jarvis v${version}`,
-    body: releaseBody,
-    prerelease: false,
-    releaseStatus: "latest",
-  }, fetchImpl);
-  for (const [name, file, type] of [
-    [path.basename(installer), installer, "application/vnd.microsoft.portable-executable"],
-    [path.basename(blockmap), blockmap, "application/octet-stream"],
-    ["latest.yml", latestYml, "text/yaml"],
-  ]) {
-    await replaceAsset(env, `v${version}`, name, file, type, fetchImpl);
+  if (!args.skipInstallerRelease) {
+    await upsertRelease(env, {
+      tag: `v${version}`,
+      name: `Bit Jarvis v${version}`,
+      body: releaseBody,
+      prerelease: false,
+      releaseStatus: "latest",
+    }, fetchImpl);
+    for (const [name, file, type] of [
+      [latestPath, installer, "application/vnd.microsoft.portable-executable"],
+      [`${latestPath}.blockmap`, blockmap, "application/octet-stream"],
+      ["latest.yml", latestYml, "text/yaml"],
+    ]) {
+      await replaceAsset(env, `v${version}`, name, file, type, fetchImpl);
+    }
   }
 
   console.log("[publish] done");
