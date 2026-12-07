@@ -40,11 +40,12 @@ const manifestModule = require("../shared/artifact-core/manifest.cjs");
 const API = "https://api.atomgit.com/api/v5";
 
 function parseArgs(argv) {
-  const args = { version: null, channel: "stable", dryRun: false, carrierTag: null, skipInstallerRelease: false };
+  const args = { version: null, channel: "stable", dryRun: false, carrierTag: null, skipInstallerRelease: false, train: null };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === "--version") args.version = argv[++i];
     else if (arg === "--channel") args.channel = argv[++i];
+    else if (arg === "--train") args.train = Number.parseInt(argv[++i], 10);
     else if (arg === "--carrier-tag") args.carrierTag = argv[++i];
     else if (arg === "--skip-installer-release") args.skipInstallerRelease = true;
     else if (arg === "--dry-run") args.dryRun = true;
@@ -52,6 +53,9 @@ function parseArgs(argv) {
   }
   if (!args.version) throw new Error("--version is required");
   if (args.channel !== "stable" && args.channel !== "beta") throw new Error("--channel must be stable|beta");
+  if (args.train !== null && (!Number.isInteger(args.train) || args.train < 1)) {
+    throw new Error("--train must be a positive integer");
+  }
   return args;
 }
 
@@ -227,7 +231,14 @@ async function main() {
 
   const publishedPointer = await fetchPublishedPointer(env, channel, fetchImpl);
   if (publishedPointer) manifestModule.validateManifest(publishedPointer);
-  const train = computeNextTrain(publishedPointer);
+  const publishedTrain = Number.isInteger(publishedPointer?.train) ? publishedPointer.train : 0;
+  const train = args.train ?? computeNextTrain(publishedPointer);
+  if (train < publishedTrain) {
+    throw new Error(`--train ${train} would roll back published train ${publishedTrain}`);
+  }
+  if (args.train !== null && train === publishedTrain) {
+    console.log(`[publish] re-publishing train ${train} (same number, new carrier/assets)`);
+  }
   // 镜像仓库不允许新建 tag；`--carrier-tag` 允许把列车资产落在已存在的 tag
   // （例如 channels）下，mirrors 指向那里。后续 tag 同步后可改回 train-*。
   const trainTag = args.carrierTag || computeTrainReleaseTag({ channel, train });
