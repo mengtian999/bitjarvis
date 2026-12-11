@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "tag": "v0.0.5",
+  "version": "0.0.5",
+  "previousTag": "v0.0.4",
+  "generatedAt": "2026-12-04T10:30:00.000Z",
+  "noUserFacingChanges": false,
+  "summary": {
+    "zh": "首启零配置，欢迎页有了 Agent 气泡，多语言补齐到六十余种，会话中断可自动续跑。",
+    "en": "Zero-config first run, an agent welcome bubble, 60+ desktop languages, and sessions that resume after being cut off."
+  },
+  "counts": {
+    "feature": 3,
+    "fix": 1,
+    "improvement": 1,
+    "migration": 0
+  },
+  "source": {
+    "owner": "mengtian999",
+    "repo": "Bitjarvis",
+    "commitRange": "v0.0.4..v0.0.5",
+    "releaseUrl": "https://github.com/mengtian999/Bitjarvis/releases/tag/v0.0.5",
+    "releaseNotes": ""
+  },
+  "items": [
+    {
+      "id": "zero-config-first-run",
+      "kind": "feature",
+      "importance": "high",
+      "title": {
+        "zh": "首启零配置",
+        "en": "Zero-config first run"
+      },
+      "summary": {
+        "zh": "省掉完整配置向导，装好进主界面就能用。",
+        "en": "The full setup wizard is gone; after installing you can start using the main screen right away."
+      },
+      "details": [],
+      "sources": [
+        {
+          "type": "release-notes",
+          "ref": "v0.0.5",
+          "title": "Bit Jarvis 0.0.5 release notes"
+        }
+      ]
+    },
+    {
+      "id": "agent-welcome-bubble",
+      "kind": "feature",
+      "importance": "medium",
+      "title": {
+        "zh": "Agent 欢迎气泡",
+        "en": "Agent welcome bubble"
+      },
+      "summary": {
+        "zh": "没有对话时，欢迎页会以首条 assistant 消息展示 Agent 的预置问候，文案带当前 Agent 名字。",
+        "en": "With no conversation open, the welcome screen shows the agent's greeting as the first assistant message, using the current agent's name."
+      },
+      "details": [],
+      "sources": [
+        {
+          "type": "release-notes",
+          "ref": "v0.0.5",
+          "title": "Bit Jarvis 0.0.5 release notes"
+        }
+      ]
+    },
+    {
+      "id": "ask-user-tool",
+      "kind": "feature",
+      "importance": "medium",
+      "title": {
+        "zh": "需要拍板时弹出选项",
+        "en": "Ask-user options"
+      },
+      "summary": {
+        "zh": "新增 ask-user 工具：需要用户选择时直接弹选项，不再干等。",
+        "en": "A new ask-user tool surfaces concrete options when a decision is needed instead of waiting silently."
+      },
+      "details": [],
+      "sources": [
+        {
+          "type": "release-notes",
+          "ref": "v0.0.5",
+          "title": "Bit Jarvis 0.0.5 release notes"
+        }
+      ]
+    },
+    {
+      "id": "more-locales",
+      "kind": "improvement",
+      "importance": "medium",
+      "title": {
+        "zh": "多语言补齐",
+        "en": "More languages"
+      },
+      "summary": {
+        "zh": "桌面端补齐六十余种语言，IM 端 40+ 语言全量补齐，并修复占位符与乱码问题。",
+        "en": "Desktop gains 60+ locales and the IM client fills in 40+ languages, with placeholder and mojibake fixes."
+      },
+      "details": [],
+      "sources": [
+        {
+          "type": "release-notes",
+          "ref": "v0.0.5",
+          "title": "Bit Jarvis 0.0.5 release notes"
+        }
+      ]
+    },
+    {
+      "id": "session-continuation",
+      "kind": "fix",
+      "importance": "medium",
+      "title": {
+        "zh": "会话异常终止自动续跑",
+        "en": "Sessions resume after being cut off"
+      },
+      "summary": {
+        "zh": "会话 turn 因断连或长度截断异常终止时自动续跑一次；同时修复 grep 引导挂死和 edit 参数为空导致的流中断。",
+        "en": "A turn cut off by a disconnect or truncation now resumes once automatically; grep onboarding hangs and empty edit parameters no longer break the stream."
+      },
+      "details": [],
+      "sources": [
+        {
+          "type": "release-notes",
+          "ref": "v0.0.5",
+          "title": "Bit Jarvis 0.0.5 release notes"
+        }
+      ]
+    }
+  ]
+}

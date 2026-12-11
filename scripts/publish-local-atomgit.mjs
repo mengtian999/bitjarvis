@@ -357,6 +357,14 @@ async function main() {
     ]) {
       await replaceAsset(env, `v${version}`, name, file, type, fetchImpl);
     }
+    // 更新历史（设置-关于）只收带 release-digest.v1.json 资产的 release。
+    // digest 放 docs/release-digests/v<version>.json，存在就一并上传。
+    const digestPath = path.join(ROOT, "docs", "release-digests", `v${version}.json`);
+    if (fs.existsSync(digestPath)) {
+      await replaceAsset(env, `v${version}`, "release-digest.v1.json", digestPath, "application/json", fetchImpl);
+    } else {
+      console.warn(`[publish] no digest at ${digestPath}; update history will skip v${version}`);
+    }
   }
 
   console.log("[publish] done");
