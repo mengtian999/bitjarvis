@@ -108,7 +108,7 @@ async function upsertRelease(env, { tag, name, body, prerelease, releaseStatus, 
   const existing = await getRelease(env, tag, fetchImpl);
   const payload = {
     tag_name: tag,
-    target_commitish: targetCommitish || "main",
+    target_commitish: targetCommitish || resolveTagCommitish(env, tag),
     name: name || tag,
     body: body || "",
     draft: false,
@@ -123,7 +123,33 @@ async function upsertRelease(env, { tag, name, body, prerelease, releaseStatus, 
     body: JSON.stringify(payload),
   });
   const release = await readJson(response, `AtomGit ${method} release ${tag}`);
-  return existing?.assets && !release?.assets ? { ...existing, ...release, assets: existing.assets } : release;
+  // AtomGit 偶尔 200 返回但 release 并未真正落库（upload_url 随后 404），
+  // 建完必须回读一次，不信任 POST 的返回体。
+  const verified = await getRelease(env, tag, fetchImpl);
+  if (!verified) {
+    throw new Error(`AtomGit ${method} release ${tag} reported success but the release is absent`);
+  }
+  return verified.assets && !release?.assets ? verified : { ...release, ...verified };
+}
+
+/**
+ * AtomGit 建 release 时 target_commitish 传 "main" 不可靠；解析 tag 实际
+ * 指向的 commit 传进去。annotated tag 取 peeled 的 ^{} 版本。
+ */
+function resolveTagCommitish(env, tag) {
+  const remote = `https://atomgit.com/${env.ATOMGIT_OWNER}/${env.ATOMGIT_REPO}.git`;
+  const out = execFileSync("git", ["ls-remote", remote, `refs/tags/${tag}`, `refs/tags/${tag}^{}`], {
+    encoding: "utf8",
+    timeout: 30_000,
+  });
+  const lines = out.trim().split("\n").filter(Boolean);
+  const peeled = lines.find((line) => line.endsWith("^{}"));
+  const chosen = peeled || lines[0];
+  const sha = chosen?.split("\t")[0]?.trim();
+  if (!sha || !/^[0-9a-f]{40}$/.test(sha)) {
+    throw new Error(`cannot resolve git commit for tag ${tag} on AtomGit`);
+  }
+  return sha;
 }
 
 async function deleteAsset(env, tag, asset, fetchImpl) {
