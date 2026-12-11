@@ -3,6 +3,216 @@
   "entries": [
     {
       "schemaVersion": 1,
+      "tag": "v0.0.6",
+      "version": "0.0.6",
+      "previousTag": "v0.0.5",
+      "generatedAt": "2026-12-07T05:30:00.000Z",
+      "noUserFacingChanges": false,
+      "summary": {
+        "zh": "Windows 冷启动明显变快，首启的隐私提示不再每次弹出。",
+        "en": "Windows cold starts are much faster, and the first-run privacy notice no longer reappears on every launch."
+      },
+      "counts": {
+        "feature": 0,
+        "fix": 1,
+        "improvement": 1,
+        "migration": 0
+      },
+      "source": {
+        "owner": "mengtian999",
+        "repo": "Bitjarvis",
+        "commitRange": "v0.0.5..v0.0.6",
+        "releaseUrl": "https://github.com/mengtian999/Bitjarvis/releases/tag/v0.0.6",
+        "releaseNotes": ""
+      },
+      "items": [
+        {
+          "id": "cold-start-inline",
+          "kind": "improvement",
+          "importance": "high",
+          "title": {
+            "zh": "Windows 启动更快",
+            "en": "Faster startup on Windows"
+          },
+          "summary": {
+            "zh": "Defender 实时保护会逐个扫描 server 的 node_modules，是冷启动慢的主因。本版把大部分纯 JS 依赖内联进 server bundle，飞书、Telegram 的 SDK 改为启用时才加载。",
+            "en": "Defender real-time protection scanned the server's node_modules file by file, which was the main cause of slow cold starts. Most pure-JS dependencies are now inlined into the server bundle, and the Feishu/Telegram SDKs load only when those channels are enabled."
+          },
+          "details": [
+            {
+              "zh": "PI SDK、typebox、yaml、highlight.js、undici 内联进 bundle；server 冷启动要读的模块文件从 2909 个降到 79 个。",
+              "en": "PI SDK, typebox, yaml, highlight.js and undici are inlined; module files read during a cold server start drop from 2909 to 79."
+            },
+            {
+              "zh": "首次启用飞书或 Telegram 会当场加载一次对应 SDK，约 1–2 秒，之后正常。",
+              "en": "The first time Feishu or Telegram is enabled, its SDK is loaded once (about 1–2 seconds); afterwards it is normal."
+            }
+          ],
+          "sources": [
+            {
+              "type": "commit",
+              "ref": "e2a3dac",
+              "title": "perf(server): inline PI SDK/undici, lazy channel SDKs"
+            }
+          ]
+        },
+        {
+          "id": "privacy-notice-once",
+          "kind": "fix",
+          "importance": "medium",
+          "title": {
+            "zh": "首启提示不再每次弹出",
+            "en": "First-run notice no longer repeats"
+          },
+          "summary": {
+            "zh": "主界面那句「对话由当前模型供应商处理」以前每次启动都出现：渲染器在 server 就绪前就去读偏好，失败被当成没看过。现在等连接就绪再读，点过「知道了」之后永久记住。",
+            "en": "The main-screen notice about model providers used to appear on every launch because the renderer read the preference before the server was ready and treated failure as \"never seen\". It now waits for the connection and remembers the acknowledgement."
+          },
+          "details": [],
+          "sources": [
+            {
+              "type": "release-notes",
+              "ref": "v0.0.6",
+              "title": "RELEASE_NOTES_v0.0.6.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "tag": "v0.0.5",
+      "version": "0.0.5",
+      "previousTag": "v0.0.4",
+      "generatedAt": "2026-12-04T10:30:00.000Z",
+      "noUserFacingChanges": false,
+      "summary": {
+        "zh": "首启零配置，欢迎页有了 Agent 气泡，多语言补齐到六十余种，会话中断可自动续跑。",
+        "en": "Zero-config first run, an agent welcome bubble, 60+ desktop languages, and sessions that resume after being cut off."
+      },
+      "counts": {
+        "feature": 3,
+        "fix": 1,
+        "improvement": 1,
+        "migration": 0
+      },
+      "source": {
+        "owner": "mengtian999",
+        "repo": "Bitjarvis",
+        "commitRange": "v0.0.4..v0.0.5",
+        "releaseUrl": "https://github.com/mengtian999/Bitjarvis/releases/tag/v0.0.5",
+        "releaseNotes": ""
+      },
+      "items": [
+        {
+          "id": "zero-config-first-run",
+          "kind": "feature",
+          "importance": "high",
+          "title": {
+            "zh": "首启零配置",
+            "en": "Zero-config first run"
+          },
+          "summary": {
+            "zh": "省掉完整配置向导，装好进主界面就能用。",
+            "en": "The full setup wizard is gone; after installing you can start using the main screen right away."
+          },
+          "details": [],
+          "sources": [
+            {
+              "type": "release-notes",
+              "ref": "v0.0.5",
+              "title": "Bit Jarvis 0.0.5 release notes"
+            }
+          ]
+        },
+        {
+          "id": "agent-welcome-bubble",
+          "kind": "feature",
+          "importance": "medium",
+          "title": {
+            "zh": "Agent 欢迎气泡",
+            "en": "Agent welcome bubble"
+          },
+          "summary": {
+            "zh": "没有对话时，欢迎页会以首条 assistant 消息展示 Agent 的预置问候，文案带当前 Agent 名字。",
+            "en": "With no conversation open, the welcome screen shows the agent's greeting as the first assistant message, using the current agent's name."
+          },
+          "details": [],
+          "sources": [
+            {
+              "type": "release-notes",
+              "ref": "v0.0.5",
+              "title": "Bit Jarvis 0.0.5 release notes"
+            }
+          ]
+        },
+        {
+          "id": "ask-user-tool",
+          "kind": "feature",
+          "importance": "medium",
+          "title": {
+            "zh": "需要拍板时弹出选项",
+            "en": "Ask-user options"
+          },
+          "summary": {
+            "zh": "新增 ask-user 工具：需要用户选择时直接弹选项，不再干等。",
+            "en": "A new ask-user tool surfaces concrete options when a decision is needed instead of waiting silently."
+          },
+          "details": [],
+          "sources": [
+            {
+              "type": "release-notes",
+              "ref": "v0.0.5",
+              "title": "Bit Jarvis 0.0.5 release notes"
+            }
+          ]
+        },
+        {
+          "id": "more-locales",
+          "kind": "improvement",
+          "importance": "medium",
+          "title": {
+            "zh": "多语言补齐",
+            "en": "More languages"
+          },
+          "summary": {
+            "zh": "桌面端补齐六十余种语言，IM 端 40+ 语言全量补齐，并修复占位符与乱码问题。",
+            "en": "Desktop gains 60+ locales and the IM client fills in 40+ languages, with placeholder and mojibake fixes."
+          },
+          "details": [],
+          "sources": [
+            {
+              "type": "release-notes",
+              "ref": "v0.0.5",
+              "title": "Bit Jarvis 0.0.5 release notes"
+            }
+          ]
+        },
+        {
+          "id": "session-continuation",
+          "kind": "fix",
+          "importance": "medium",
+          "title": {
+            "zh": "会话异常终止自动续跑",
+            "en": "Sessions resume after being cut off"
+          },
+          "summary": {
+            "zh": "会话 turn 因断连或长度截断异常终止时自动续跑一次；同时修复 grep 引导挂死和 edit 参数为空导致的流中断。",
+            "en": "A turn cut off by a disconnect or truncation now resumes once automatically; grep onboarding hangs and empty edit parameters no longer break the stream."
+          },
+          "details": [],
+          "sources": [
+            {
+              "type": "release-notes",
+              "ref": "v0.0.5",
+              "title": "Bit Jarvis 0.0.5 release notes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "tag": "v0.0.4",
       "version": "0.0.4",
       "previousTag": "v0.0.3",
