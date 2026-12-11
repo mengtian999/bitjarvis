@@ -110,3 +110,9 @@ desktop/src/locales/*-data-*.cjs
 desktop/src/locales/*-fill.cjs
 desktop/src/locales/check_all.cjs
 im/web/config.json
+
+# MAS local secrets (profile may be committed)
+*.p12
+*.pfx
+build/*.p12
+desktop/mas/*.p12

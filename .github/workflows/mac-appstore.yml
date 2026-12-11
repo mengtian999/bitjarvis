@@ -1,0 +1,123 @@
+# Mac App Store — Universal (arm64+x64) cloud build + optional ASC upload
+# Trigger: Actions → "Mac App Store" → Run workflow
+#
+# Required GitHub Secrets:
+#   MAC_MAS_P12_BASE64           — 3rd Party Mac Developer Application + Installer .p12 (base64)
+#   MAC_MAS_P12_PASSWORD         — .p12 password
+#   KEYCHAIN_PASSWORD            — temp CI keychain password
+#   APP_STORE_CONNECT_KEY_ID     — e.g. CPTT4KYUQY
+#   APP_STORE_CONNECT_ISSUER_ID  — ASC issuer UUID
+#   APP_STORE_CONNECT_API_KEY    — AuthKey_*.p8 contents
+#
+# Provisioning profile is committed at desktop/mas/Bit_Jarvis_Mac_AppStore.provisionprofile
+
+name: Mac App Store
+
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload MAS .pkg to App Store Connect after build"
+        type: boolean
+        default: true
+
+concurrency:
+  group: mac-appstore
+  cancel-in-progress: true
+
+jobs:
+  mas-universal:
+    name: MAS Universal → PKG → Upload
+    runs-on: macos-26
+    timeout-minutes: 240
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.44.9"
+          channel: stable
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Import MAS signing assets
+        env:
+          MAC_MAS_P12_BASE64: ${{ secrets.MAC_MAS_P12_BASE64 }}
+          MAC_MAS_P12_PASSWORD: ${{ secrets.MAC_MAS_P12_PASSWORD }}
+          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PASSWORD }}
+        run: |
+          set -euo pipefail
+          for v in MAC_MAS_P12_BASE64 MAC_MAS_P12_PASSWORD KEYCHAIN_PASSWORD; do
+            [[ -n "${!v}" ]] || { echo "Missing secret: $v"; exit 1; }
+          done
+          CERT_PATH="$RUNNER_TEMP/mas.p12"
+          KEYCHAIN_PATH="$RUNNER_TEMP/mas-signing.keychain-db"
+          echo "$MAC_MAS_P12_BASE64" | base64 --decode > "$CERT_PATH"
+          security create-keychain -p "$KEYCHAIN_PASSWORD" "$KEYCHAIN_PATH"
+          security set-keychain-settings -t 21600 -u "$KEYCHAIN_PATH"
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" "$KEYCHAIN_PATH"
+          security import "$CERT_PATH" -P "$MAC_MAS_P12_PASSWORD" -A -f pkcs12 -k "$KEYCHAIN_PATH"
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" "$KEYCHAIN_PATH"
+          security list-keychain -d user -s "$KEYCHAIN_PATH" $(security list-keychain -d user | sed -e s/\"//g)
+          security default-keychain -s "$KEYCHAIN_PATH"
+          security find-identity -v -p codesigning
+          echo "CSC_LINK=$CERT_PATH" >> "$GITHUB_ENV"
+          echo "CSC_KEY_PASSWORD=$MAC_MAS_P12_PASSWORD" >> "$GITHUB_ENV"
+          echo "CSC_INSTALLER_LINK=$CERT_PATH" >> "$GITHUB_ENV"
+          echo "CSC_INSTALLER_KEY_PASSWORD=$MAC_MAS_P12_PASSWORD" >> "$GITHUB_ENV"
+
+      - name: Build MAS Universal
+        env:
+          MAS_BUILD: "true"
+          SKIP_NOTARIZE: "true"
+          APPLE_TEAM_ID: 4VPXQ6C88H
+        run: npm run dist:mas
+
+      - name: Upload MAS artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BitJarvis-MAS-Universal-PKG
+          path: |
+            dist/*.pkg
+            dist/mas-universal/*.pkg
+          if-no-files-found: error
+
+      - name: Upload to App Store Connect
+        if: ${{ inputs.upload }}
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          APP_STORE_CONNECT_API_KEY: ${{ secrets.APP_STORE_CONNECT_API_KEY }}
+        run: |
+          set -euo pipefail
+          for v in APP_STORE_CONNECT_KEY_ID APP_STORE_CONNECT_ISSUER_ID APP_STORE_CONNECT_API_KEY; do
+            [[ -n "${!v}" ]] || { echo "Missing secret: $v"; exit 1; }
+          done
+          mkdir -p "$HOME/.appstoreconnect/private_keys"
+          printf '%s' "$APP_STORE_CONNECT_API_KEY" \
+            > "$HOME/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
+          PKG=$(ls dist/*.pkg dist/mas-universal/*.pkg 2>/dev/null | head -1)
+          [[ -n "$PKG" ]] || { echo "No .pkg found"; exit 1; }
+          echo "Uploading $PKG"
+          set +e
+          OUT=$(mktemp)
+          xcrun altool --upload-app -f "$PKG" -t macos \
+            --apiKey "$APP_STORE_CONNECT_KEY_ID" \
+            --apiIssuer "$APP_STORE_CONNECT_ISSUER_ID" \
+            --verbose 2>&1 | tee "$OUT"
+          EC=${PIPESTATUS[0]}
+          set -e
+          if [[ $EC -ne 0 ]] || grep -qE 'Failed to upload|ENTITY_ERROR|ERROR: \[altool' "$OUT"; then
+            echo "ASC upload failed (exit=$EC)"
+            exit 1
+          fi
+          echo "ASC upload succeeded"

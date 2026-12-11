@@ -1,0 +1,38 @@
+# Mac App Store Universal overlay — does not change direct-distribution DMG/ZIP.
+# Usage: electron-builder --mac mas-universal --config electron-builder.mas.yml
+
+appId: com.bitjarvis.app
+productName: Bit Jarvis
+# Store marketing version stays 1.0 (ASC Mac version row); build number tracks release train.
+buildVersion: "6"
+
+mac:
+  target:
+    - target: mas-universal
+      arch:
+        - universal
+  category: public.app-category.productivity
+  icon: desktop/src/icon.icns
+  artifactName: ${productName}-${version}-macOS-mas-universal.${ext}
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  entitlements: desktop/entitlements.mas.plist
+  entitlementsInherit: desktop/entitlements.mas.inherit.plist
+  # No computer-use helper in MAS (sandbox policy — see docs/mas/SANDBOX.md)
+  extraResources: []
+  protocols:
+    - name: Jarvis
+      schemes:
+        - jarvis
+        - im.bitjarvis
+
+mas:
+  type: distribution
+  category: public.app-category.productivity
+  entitlements: desktop/entitlements.mas.plist
+  entitlementsInherit: desktop/entitlements.mas.inherit.plist
+  provisioningProfile: desktop/mas/Bit_Jarvis_Mac_AppStore.provisionprofile
+  hardenedRuntime: false
+
+# Skip Developer ID notarization for MAS packages.
+afterSign: null
