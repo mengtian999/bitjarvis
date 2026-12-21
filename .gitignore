@@ -5,6 +5,8 @@ node_modules/
 build/
 dist/
 dist-renderer-artifact/
+dist-channel/
+dist-content/
 dist-sandbox/
 dist-server/
 dist-server-artifact/
