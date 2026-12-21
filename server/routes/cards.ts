@@ -26,7 +26,7 @@ const CARD_CONTENT_SECURITY_POLICY = [
   "style-src 'unsafe-inline'",
   "img-src data: blob:",
   "font-src data:",
-  "media-src data: blob:",
+  "media-src data: blob: https:",
   "connect-src 'none'",
   "object-src 'none'",
   "frame-src 'none'",
@@ -77,7 +77,9 @@ export function createCardsRoute(_engine: unknown) {
   });
 
   // 提供卡片 HTML。iframe src 指向这里。
-  // 卡片保留内联脚本/样式能力，但 CSP 禁止联网、子框架、表单提交与导航。
+  // 卡片保留内联脚本/样式能力；脚本仍禁止联网（connect-src 'none'），
+  // 唯一出口是媒体/图片的原生资源加载（media-src 的 https:，被动拉流，
+  // 不可被脚本用作 fetch 通道）。子框架、表单提交与导航仍禁。
   // 因此 show_card 的影响被限制在当前会话内的沙箱渲染。
   route.get("/cards/:cardId", (c) => {
     const cardId = c.req.param("cardId");
