@@ -139,7 +139,12 @@ function findSeedFile(seedDir, prefix, suffix) {
       .filter(entry => entry.isFile() && entry.name.startsWith(prefix) && entry.name.endsWith(suffix))
       .map(entry => entry.name)
       .sort();
-    return entries.length > 0 ? path.join(seedDir, entries[0]) : null;
+    if (entries.length === 0) return null;
+    // Universal MAS packages may ship both darwin-arm64 and darwin-x64 seed
+    // kits in the same directory. Prefer the kit that matches this process.
+    const archHint = `-${process.arch}`;
+    const preferred = entries.find((name) => name.includes(archHint));
+    return path.join(seedDir, preferred || entries[0]);
   } catch {
     return null;
   }
@@ -187,7 +192,7 @@ function findArtifactActivationEvidence(jarvisHome) {
  * process.windowsStore 置为 true。
  */
 function isStoreManagedBuild() {
-  return process.windowsStore === true;
+  return process.windowsStore === true || process.mas === true;
 }
 
 function buildWindowsInstallSurfaceChecks({ execPath, resourcesPath, jarvisHome = "", storeManaged = isStoreManagedBuild() } = {}) {

@@ -129,7 +129,8 @@ process.on("unhandledRejection", (reason) => {
 let jarvisHome = null;
 try {
   const { resolveJarvisHome } = require("../shared/jarvis-runtime-paths.cjs");
-  jarvisHome = resolveJarvisHome(process.env.JARVIS_HOME || process.env.JARVIS_HOME);
+  const homeDir = process.mas === true ? app.getPath("home") : os.homedir();
+  jarvisHome = resolveJarvisHome(process.env.JARVIS_HOME || process.env.JARVIS_HOME, homeDir);
   process.env.JARVIS_HOME = jarvisHome;
   process.env.JARVIS_HOME = jarvisHome;
   diagnosticsDir = path.join(jarvisHome, "diagnostics", "desktop-launch");

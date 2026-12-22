@@ -169,7 +169,10 @@ function safeReadJSON(filePath, fallback = null) {
   }
 }
 
-const jarvisHome = resolveJarvisHome(process.env.JARVIS_HOME);
+const jarvisHome = resolveJarvisHome(
+  process.env.JARVIS_HOME,
+  process.mas === true ? app.getPath("home") : os.homedir(),
+);
 process.env.JARVIS_HOME = jarvisHome;
 
 const keepAwakeManager = createKeepAwakeManager({ powerSaveBlocker });

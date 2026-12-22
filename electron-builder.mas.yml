@@ -1,25 +1,117 @@
-# Mac App Store Universal overlay — does not change direct-distribution DMG/ZIP.
-# Usage: electron-builder --mac mas-universal --config electron-builder.mas.yml
+# Mac App Store overlay. `--config` replaces package.json "build", so this file
+# must carry the full packaging contract (files, seed extraResources, afterPack).
+# Usage: electron-builder --mac mas --universal --config electron-builder.mas.yml
 
 appId: com.bitjarvis.app
 productName: Bit Jarvis
-# Store marketing version stays 1.0 (ASC Mac version row); build number tracks release train.
-buildVersion: "6"
+buildVersion: "9"
+copyright: Copyright © 2026 Xuancheng Bit Technology Co., Ltd.
+
+asar: true
+npmRebuild: false
+electronLanguages:
+  - en-US
+  - zh-CN
+afterPack: ./scripts/fix-modules.cjs
+afterSign: null
+
+extraMetadata:
+  main: desktop/bootstrap.cjs
+  version: "1.0"
+
+files:
+  - desktop/main.bundle.cjs
+  - desktop/bootstrap.cjs
+  - desktop/src/office-pdf-helper.cjs
+  - desktop/src/office-pdf-fonts.cjs
+  - desktop/src/shared/launch-integrity.cjs
+  - desktop/src/shared/windows-system-ca.cjs
+  - shared/jarvis-runtime-paths.cjs
+  - desktop/preload.bundle.cjs
+  - desktop/dist-splash/**
+  - desktop/src/**/*.{html,icns,ico,png,svg,json}
+  - desktop/src/assets/**
+  - package.json
+  - LICENSE
+  - NOTICE
+  - release-digest.v1.json
+  - release-digest.v2.json
+  - "!packages/**"
+  - "!**/node_modules/**"
+  - node_modules/ws/**
+
+# Seed + runtime assets. Do NOT ship computer-use helpers on MAS.
+# Universal packs both arches into one app, so both signed seed kits must be
+# present and identical in the x64/arm64 temp apps; runtime picks by process.arch.
+extraResources:
+  - from: dist-server-artifact/mac-arm64/
+    to: seed/
+  - from: dist-server-artifact/mac-x64/
+    to: seed/
+  - from: desktop/src/screenshot-themes/
+    to: screenshot-themes/
+  - from: desktop/src/assets/
+    to: assets/
+  - from: vendor/sherpa-onnx/
+    to: sherpa-onnx/
+    filter:
+      - "**/*"
+      - "!**/lib/*.lib"
+      - "!**/lib/onnxruntime.dll"
+      - "!**/lib/sherpa-onnx-c-api.dll"
+      - "!**/models/asr/**"
+      - "!**/models/tts/**"
+      - "!**/models/tts/ko/**"
+      - "!**/models/tts/kokoro-multi/**"
+      - "!**/bin/sherpa-onnx-keyword-spotter.exe"
+      - "!**/bin/sherpa-onnx-offline-speaker-diarization.exe"
+      - "!**/bin/sherpa-onnx-offline-language-identification.exe"
+      - "!**/bin/sherpa-onnx-offline-denoiser.exe"
+      - "!**/bin/sherpa-onnx-offline-audio-tagging.exe"
+      - "!**/bin/sherpa-onnx-offline-source-separation.exe"
+      - "!**/bin/sherpa-onnx-online-denoiser.exe"
+      - "!**/bin/sherpa-onnx-vad.exe"
+      - "!**/bin/sherpa-onnx-online-punctuation.exe"
+      - "!**/bin/sherpa-onnx-offline-diacritization.exe"
+      - "!**/bin/sherpa-onnx-offline-punctuation.exe"
+      - "!**/bin/sherpa-onnx-version.exe"
+      - "!**/bin/sherpa-onnx-online-websocket-client.exe"
+      - "!**/bin/sherpa-onnx-online-websocket-server.exe"
+      - "!**/bin/sherpa-onnx-offline-parallel.exe"
+      - "!**/bin/sherpa-onnx.exe"
+  - from: im/build/web/
+    to: im-web/
+    filter:
+      - "**/*"
 
 mac:
+  bundleShortVersion: "1.0"
   target:
-    - target: mas-universal
+    - target: mas
       arch:
         - universal
   category: public.app-category.productivity
   icon: desktop/src/icon.icns
-  artifactName: ${productName}-${version}-macOS-mas-universal.${ext}
+  artifactName: ${productName}-${version}-macOS-mas-${arch}.${ext}
   hardenedRuntime: false
   gatekeeperAssess: false
   entitlements: desktop/entitlements.mas.plist
   entitlementsInherit: desktop/entitlements.mas.inherit.plist
-  # No computer-use helper in MAS (sandbox policy — see docs/mas/SANDBOX.md)
+  # Team qualifier matches both Apple Distribution and Mac Installer cert names.
+  identity: "Xuancheng Bit Technology Co., Ltd. (4VPXQ6C88H)"
   extraResources: []
+  signIgnore:
+    - "\\.pak$"
+    - "\\.tar\\.gz$"
+    - "\\.json$"
+    - "\\.sig$"
+    - "\\.png$"
+    - "\\.icns$"
+    - "\\.html$"
+    - "\\.css$"
+    - "\\.svg$"
+    - "\\.woff2?$"
+    - "/\\.lproj/"
   protocols:
     - name: Jarvis
       schemes:
@@ -28,11 +120,22 @@ mac:
 
 mas:
   type: distribution
+  bundleShortVersion: "1.0"
   category: public.app-category.productivity
   entitlements: desktop/entitlements.mas.plist
   entitlementsInherit: desktop/entitlements.mas.inherit.plist
   provisioningProfile: desktop/mas/Bit_Jarvis_Mac_AppStore.provisionprofile
   hardenedRuntime: false
-
-# Skip Developer ID notarization for MAS packages.
-afterSign: null
+  identity: "Xuancheng Bit Technology Co., Ltd. (4VPXQ6C88H)"
+  signIgnore:
+    - "\\.pak$"
+    - "\\.tar\\.gz$"
+    - "\\.json$"
+    - "\\.sig$"
+    - "\\.png$"
+    - "\\.icns$"
+    - "\\.html$"
+    - "\\.css$"
+    - "\\.svg$"
+    - "\\.woff2?$"
+    - "/\\.lproj/"

@@ -7,7 +7,23 @@
  * 频道：Stable（allowPrerelease=false）/ Preview（allowPrerelease=true）。
  */
 const { ipcMain, app, BrowserWindow } = require("electron");
-const { autoUpdater } = require("electron-updater");
+// Mac App Store builds must not load electron-updater at require-time:
+// AppUpdater parses app.getVersion() as semver, and MAS marketing versions
+// like "1.0" are not valid semver. Updates are delivered by the Mac App Store.
+const isMacAppStoreBuild = process.mas === true;
+const autoUpdater = isMacAppStoreBuild
+  ? {
+      autoDownload: false,
+      autoInstallOnAppQuit: false,
+      allowPrerelease: false,
+      disableDifferentialDownload: true,
+      setFeedURL() {},
+      async checkForUpdates() { return null; },
+      async downloadUpdate() {},
+      quitAndInstall() {},
+      on() { return this; },
+    }
+  : require("electron-updater").autoUpdater;
 const path = require("path");
 const fs = require("fs");
 const crypto = require("crypto");
@@ -897,6 +913,10 @@ function isWindowsStoreBuild() {
   return process.windowsStore === true;
 }
 
+function isStoreManagedBuild() {
+  return isWindowsStoreBuild() || process.mas === true;
+}
+
 function initAutoUpdater(mainWindow, {
   setIsUpdating, jarvisHome,
 } = {}) {
@@ -912,9 +932,11 @@ function initAutoUpdater(mainWindow, {
   // 商店托管包：更新由 Microsoft Store 推送，壳侧彻底退出自动更新。
   // IPC handlers 仍然注册（渲染端照常调用 auto-update-state 拿到 storeManaged），
   // 只是不再配置 feed、不再轮询、不再下载。
-  if (isWindowsStoreBuild()) {
+  if (isStoreManagedBuild()) {
     setState({ status: "idle", storeManaged: true });
-    logUpdate("windows store package detected; auto-update delegated to Microsoft Store");
+    logUpdate(process.mas === true
+      ? "mac app store package detected; auto-update delegated to Mac App Store"
+      : "windows store package detected; auto-update delegated to Microsoft Store");
     return;
   }
 
@@ -936,7 +958,7 @@ function initAutoUpdater(mainWindow, {
 }
 
 async function checkForUpdatesAuto() {
-  if (!app.isPackaged || isRunningFromDmg() || isWindowsStoreBuild()) return;
+  if (!app.isPackaged || isRunningFromDmg() || isStoreManagedBuild()) return;
   // 用户关了自动检查开关：启动时也不自动 check
   if (!isAutoCheckEnabled()) return;
   try {

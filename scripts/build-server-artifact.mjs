@@ -236,12 +236,23 @@ export function buildCodesignArgs({ identity, file, entitlementsPath }) {
  */
 async function defaultSignMachOFiles(outDir, log, env = process.env) {
   const identity = env.JARVIS_MACHO_SIGN_IDENTITY;
+  const masBuild = env.MAS_BUILD === "true";
   // Developer ID 模式下 hardened runtime 文件必须携带 JIT entitlements
   //（缺了它 node 在 arm64 上启动即崩，见 buildCodesignArgs 注释）。plist
   // 缺失必须硬报错——静默退回"无 entitlements 签名"正是当初的事故。
+  // MAS 构建改用沙盒 inherit 权限，否则审核机上看不到本地服务监听。
+  if (masBuild && !identity) {
+    throw new Error(
+      "[build-server] MAS_BUILD requires JARVIS_MACHO_SIGN_IDENTITY. "
+        + "Ad-hoc signed seed node cannot listen under the Mac App Store sandbox; "
+        + "refusing to pack an unsigned/ad-hoc seed into a MAS build.",
+    );
+  }
   let entitlementsPath;
   if (identity) {
-    entitlementsPath = path.join(ROOT, "build", "server-macho-entitlements.plist");
+    entitlementsPath = masBuild
+      ? path.join(ROOT, "desktop", "entitlements.mas.server.plist")
+      : path.join(ROOT, "build", "server-macho-entitlements.plist");
     if (!fs.existsSync(entitlementsPath)) {
       throw new Error(
         `[build-server] server Mach-O entitlements plist missing: ${entitlementsPath}. `
@@ -254,7 +265,9 @@ async function defaultSignMachOFiles(outDir, log, env = process.env) {
   for (const file of machoFiles) {
     execFileSync("codesign", buildCodesignArgs({ identity, file, entitlementsPath }), { stdio: "pipe" });
   }
-  const mode = identity ? "Developer ID (JARVIS_MACHO_SIGN_IDENTITY)" : "ad-hoc";
+  const mode = identity
+    ? (masBuild ? "Mac App Store (MAS_BUILD)" : "Developer ID (JARVIS_MACHO_SIGN_IDENTITY)")
+    : "ad-hoc";
   log(`[build-server] seed: ${mode} signed ${machoFiles.length} Mach-O file(s) before packing`);
 }
 

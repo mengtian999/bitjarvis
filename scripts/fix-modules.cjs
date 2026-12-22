@@ -31,18 +31,22 @@ const path = require("path");
  * @param {string} seedDir
  * @returns {string|null}
  */
-function findSeedManifestPath(seedDir) {
+function findSeedManifestPaths(seedDir) {
   let entries;
   try {
     entries = fs.readdirSync(seedDir, { withFileTypes: true });
   } catch {
-    return null;
+    return [];
   }
-  const names = entries
+  return entries
     .filter((entry) => entry.isFile() && entry.name.startsWith("seed-train-") && entry.name.endsWith(".json"))
-    .map((entry) => entry.name)
+    .map((entry) => path.join(seedDir, entry.name))
     .sort();
-  return names.length > 0 ? path.join(seedDir, names[0]) : null;
+}
+
+function findSeedManifestPath(seedDir) {
+  const paths = findSeedManifestPaths(seedDir);
+  return paths.length > 0 ? paths[0] : null;
 }
 
 /**
@@ -52,15 +56,7 @@ function findSeedManifestPath(seedDir) {
  * 构建配置错误。
  * @param {string} resourcesDir
  */
-function assertSeedResourcesReady(resourcesDir) {
-  const seedDir = path.join(resourcesDir, "seed");
-  const manifestPath = findSeedManifestPath(seedDir);
-  if (!manifestPath) {
-    throw new Error(
-      `[fix-modules] seed manifest missing from packaged resources: ${path.join(seedDir, "seed-train-<platform>-<arch>.json")}. `
-        + "Run npm run build:server (with JARVIS_SIGN_KEY) before electron-builder.",
-    );
-  }
+function assertSeedManifestReady(seedDir, manifestPath) {
   const sigPath = `${manifestPath}.sig`;
   if (!fs.existsSync(sigPath)) {
     throw new Error(`[fix-modules] seed manifest signature missing: ${sigPath}`);
@@ -93,6 +89,20 @@ function assertSeedResourcesReady(resourcesDir) {
     throw new Error(
       `[fix-modules] renderer seed archive referenced by the manifest is missing: ${rendererEntry.path} (expected at ${rendererArchivePath})`,
     );
+  }
+}
+
+function assertSeedResourcesReady(resourcesDir) {
+  const seedDir = path.join(resourcesDir, "seed");
+  const manifestPaths = findSeedManifestPaths(seedDir);
+  if (manifestPaths.length === 0) {
+    throw new Error(
+      `[fix-modules] seed manifest missing from packaged resources: ${path.join(seedDir, "seed-train-<platform>-<arch>.json")}. `
+        + "Run npm run build:server (with JARVIS_SIGN_KEY) before electron-builder.",
+    );
+  }
+  for (const manifestPath of manifestPaths) {
+    assertSeedManifestReady(seedDir, manifestPath);
   }
 }
 
@@ -130,8 +140,10 @@ function removeNodeModulesBinDirs(nodeModulesDir) {
 
 exports.default = async function (context) {
   const platformName = context.packager.platform.name;
+  const isAppleBundle = platformName === "mac" || platformName === "mas";
+  const skipComputerUse = platformName === "mas" || process.env.MAS_BUILD === "true";
   const arch = context.arch === 1 ? "x64" : context.arch === 3 ? "arm64" : "x64";
-  const appDir = platformName === "mac"
+  const appDir = isAppleBundle
     ? path.join(context.appOutDir, context.packager.appInfo.productFilename + ".app",
         "Contents", "Resources", "app")
     : path.join(context.appOutDir, "resources", "app");
@@ -141,11 +153,11 @@ exports.default = async function (context) {
   // ── server runtime deps 重建 ──
   // electron-builder 的 extraResources 会过滤 node_modules，
   // 这里手动把 build-server 产出的 node_modules 复制到 server 目录
-  const resourcesDir = platformName === "mac"
+  const resourcesDir = isAppleBundle
     ? path.join(context.appOutDir, context.packager.appInfo.productFilename + ".app",
         "Contents", "Resources")
     : path.join(context.appOutDir, "resources");
-  if (platformName === "mac") {
+  if (isAppleBundle && !skipComputerUse) {
     const computerUseHelper = path.join(resourcesDir, "computer-use", "macos", "jarvis-computer-use-helper");
     if (!fs.existsSync(computerUseHelper)) {
       throw new Error(
@@ -157,6 +169,12 @@ exports.default = async function (context) {
     if ((mode & 0o111) === 0) {
       throw new Error(`[fix-modules] Computer Use helper is not executable: ${computerUseHelper}`);
     }
+  } else if (skipComputerUse) {
+    const computerUseDir = path.join(resourcesDir, "computer-use");
+    if (fs.existsSync(computerUseDir)) {
+      throw new Error(`[fix-modules] MAS build must not ship computer-use helper: ${computerUseDir}`);
+    }
+    console.log("[fix-modules] MAS build: computer-use helper omitted");
   }
   // ── seed 四件套校验（renderer + server 树以签名归档进箱，双 artifact 管线）──
   assertSeedResourcesReady(resourcesDir);
