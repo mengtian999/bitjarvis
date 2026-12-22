@@ -16,7 +16,7 @@ on:
       - ci/seed-kit
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   seed:
@@ -82,7 +82,30 @@ jobs:
           node scripts/build-server.mjs darwin ${{ matrix.arch }}
           node scripts/verify-seed-kit.mjs darwin ${{ matrix.arch }}
 
-      - name: Upload seed kit
+      - name: Pack seed kit
+        run: |
+          set -euo pipefail
+          tar -czf "$RUNNER_TEMP/seed-kit-darwin-${{ matrix.arch }}.tar.gz" \
+            -C dist-server-artifact mac-${{ matrix.arch }}
+          ls -lh "$RUNNER_TEMP/seed-kit-darwin-${{ matrix.arch }}.tar.gz"
+
+      # 直接挂到 release：Actions artifact 需要额外权限才能用 API 取，
+      # release asset 用 Contents 权限就够了。
+      - name: Upload seed kit to ci-seed-kit release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ASSET="seed-kit-darwin-${{ matrix.arch }}.tar.gz"
+          gh release view ci-seed-kit --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            || gh release create ci-seed-kit --repo "$GITHUB_REPOSITORY" \
+                 --title "CI seed kits" \
+                 --notes "macOS seed kits consumed by scripts/release-channel.mjs" \
+                 --prerelease
+          gh release delete-asset ci-seed-kit "$ASSET" --repo "$GITHUB_REPOSITORY" -y >/dev/null 2>&1 || true
+          gh release upload ci-seed-kit "$RUNNER_TEMP/$ASSET" --repo "$GITHUB_REPOSITORY"
+
+      - name: Upload seed kit artifact
         uses: actions/upload-artifact@v4
         with:
           name: seed-kit-darwin-${{ matrix.arch }}
