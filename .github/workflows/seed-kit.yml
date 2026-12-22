@@ -22,7 +22,7 @@ permissions:
   contents: write
 
 jobs:
-  seed:
+  seed-darwin:
     name: Seed darwin (arm64 + x64)
     runs-on: macos-26
     timeout-minutes: 180
@@ -99,10 +99,71 @@ jobs:
           gh release view ci-seed-kit --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
             || gh release create ci-seed-kit --repo "$GITHUB_REPOSITORY" \
                  --title "CI seed kits" \
-                 --notes "macOS seed kits consumed by scripts/release-channel.mjs" \
+                 --notes "Seed kits consumed by scripts/release-channel.mjs" \
                  --prerelease
           for arch in arm64 x64; do
             ASSET="seed-kit-darwin-$arch.tar.gz"
             gh release delete-asset ci-seed-kit "$ASSET" --repo "$GITHUB_REPOSITORY" -y >/dev/null 2>&1 || true
             gh release upload ci-seed-kit "$RUNNER_TEMP/$ASSET" --repo "$GITHUB_REPOSITORY"
           done
+
+  seed-linux:
+    name: Seed linux (x64)
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Write seed signing key
+        env:
+          JARVIS_SIGN_KEY_CONTENT: ${{ secrets.JARVIS_SIGN_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${JARVIS_SIGN_KEY_CONTENT}" ]]; then
+            echo "Missing secret: JARVIS_SIGN_KEY"
+            exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/jarvis-ci"
+          printf '%s' "$JARVIS_SIGN_KEY_CONTENT" > "$RUNNER_TEMP/jarvis-ci/sign-key.pem"
+          chmod 600 "$RUNNER_TEMP/jarvis-ci/sign-key.pem"
+          echo "JARVIS_SIGN_KEY=$RUNNER_TEMP/jarvis-ci/sign-key.pem" >> "$GITHUB_ENV"
+
+      - name: Build renderer
+        run: |
+          npm run build:renderer
+          npm run build:theme
+
+      - name: Stage sherpa models
+        run: npm run stage:sherpa
+
+      - name: Build seed
+        run: |
+          set -euo pipefail
+          node scripts/build-computer-use-helper.mjs x64
+          node scripts/build-server.mjs linux x64
+          node scripts/verify-seed-kit.mjs linux x64
+          ls -lh dist-server-artifact
+
+      - name: Pack and upload seed kit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tar -czf "$RUNNER_TEMP/seed-kit-linux-x64.tar.gz" -C dist-server-artifact linux-x64
+          gh release view ci-seed-kit --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            || gh release create ci-seed-kit --repo "$GITHUB_REPOSITORY" \
+                 --title "CI seed kits" \
+                 --notes "Seed kits consumed by scripts/release-channel.mjs" \
+                 --prerelease
+          gh release delete-asset ci-seed-kit seed-kit-linux-x64.tar.gz --repo "$GITHUB_REPOSITORY" -y >/dev/null 2>&1 || true
+          gh release upload ci-seed-kit "$RUNNER_TEMP/seed-kit-linux-x64.tar.gz" --repo "$GITHUB_REPOSITORY"
