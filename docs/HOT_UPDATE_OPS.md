@@ -150,13 +150,29 @@ adb logcat -s ContentPack
 
 ### 2.2 发布前准备
 
-- 4 平台 seed 齐全（缺平台会导致该平台客户端拿不到自己的 server 包）：
+- 4 平台 seed 齐全（缺平台会导致该平台客户端拿不到自己的 server 包，直接报 `manifest missing needed kind(s)`）：
 
 ```
 dist-server-artifact\win32-x64\seed-train-win32-x64.json (+ .sig)
-dist-server-artifact\darwin-x64\seed-train-darwin-x64.json (+ .sig)
-dist-server-artifact\darwin-arm64\seed-train-darwin-arm64.json (+ .sig)
+dist-server-artifact\mac-x64\seed-train-darwin-x64.json (+ .sig)
+dist-server-artifact\mac-arm64\seed-train-darwin-arm64.json (+ .sig)
 dist-server-artifact\linux-x64\seed-train-linux-x64.json (+ .sig)
+```
+
+- Windows 能在本机 `npm run build:server` 出；darwin / linux 走 GitHub Actions `Seed kit` 工作流（`ci/seed-kit` 分支或手动触发），产物挂到 release `ci-seed-kit`：
+
+```
+seed-kit-darwin-arm64.tar.gz （解到 dist-server-artifact/，解出 mac-arm64/）
+seed-kit-darwin-x64.tar.gz   （解出 mac-x64/）
+seed-kit-linux-x64.tar.gz    （解出 linux-x64/）
+```
+
+  本地取用：
+
+```powershell
+$env:GITHUB_TOKEN = "<fine-grained PAT>"
+node -e "..."   # 或直接 curl 带 Accept: application/octet-stream 拉 release asset
+tar -xzf seed-kit-darwin-arm64.tar.gz -C dist-server-artifact
 ```
 
 - 签名钥：`JARVIS_SIGN_KEY` 或 `--key`。本机 dev 钥：
@@ -181,12 +197,13 @@ node scripts/release-channel.mjs            # 或 npm run release:channel
 
 ```powershell
 $env:GITHUB_TOKEN = "<fine-grained PAT>"
+$env:ATOMGIT_TOKEN = "<AtomGit token>"
 node scripts/release-channel.mjs --publish --percent 5   # 或 npm run release:channel:publish
 ```
 
 - 常见参数：`--channel stable|beta`、`--percent N`、`--salt`、`--min-shell`、`--urgent`、`--only <platform-arch>`、`--allow-partial`（仅自测）、`--note`、`--prev-train`。
-- 上传内容：先归档（`renderer-<ver>.tar.gz`、`server-<ver>-<platform>.tar.gz`），最后覆盖 `stable.json` + `stable.json.sig`，全部进 GitHub `channels` release。
-- 脚本会从 GitHub `channels` 读上一列车：train = prev + 1，serial 续号；不能回退 train。
+- 上传内容：先归档（`renderer-<ver>.tar.gz`、`server-<ver>-<platform>.tar.gz`），最后覆盖 `stable.json` + `stable.json.sig`。设了 `ATOMGIT_TOKEN` 就同时上 AtomGit `bitjarvis` 的 `channels` release，并把 `mirrors` 写成 `[AtomGit, GitHub]`。
+- 脚本会读 **两个货架**（GitHub + AtomGit）取最大 train：train = max + 1，serial 续号；不能回退 train。
 - 存档在 `dist-channel\` 和 `dist-content\`，已被 `.gitignore`。
 
 **放量**：用更大 `--percent` 再发一列车（train+1）。已经装上的用户内容 sha 一致 → 判 up-to-date，不会重装。
@@ -227,7 +244,9 @@ node scripts/mirror-release-to-atomgit.mjs --tag channels
 
 ---
 
-## 3. 移动端 APK 更新通道（不是热更）
+## 3. 客户端更新通道（Android APK / macOS / iOS）
+
+### 3.1 Android APK
 
 | 渠道 | 包 | 更新方式 | 代码入口 |
 | --- | --- | --- | --- |
@@ -242,6 +261,29 @@ node scripts/mirror-release-to-atomgit.mjs --tag channels
 2. 官网包：`fullRelease` 构建 → GitHub release `vX.Y.Z` → workflow 同步到 AtomGit `jarvis` / Gitee。
 3. Play 包：`playRelease` 构建后传 Play Console。
 4. 已知：`UpdateChecker` 的 AtomGit 源走 `api.atomgit.com` 匿名拉 releases 会被 401/429，实际回退 GitHub / Gitee。
+
+### 3.2 macOS
+
+和 Windows 共用同一个桌面壳、同一条列车。壳更新走 electron-updater（GitHub `mengtian999/Bitjarvis`）；内容热更需要 `darwin-x64` + `darwin-arm64` 两个 seed（见 2.2），缺了 Mac 客户端会报 `manifest missing needed kind(s)`。
+
+列车 2（`0.0.6.1`）起四个平台都在：`win32-x64 / darwin-x64 / darwin-arm64 / linux-x64`。
+
+### 3.3 iOS
+
+iOS 是原生 App，`src/ios/Agent/Update/ContentPack.swift` 是和 Android 同一份清单、同一把 ECDSA P-256 公钥的 Swift 实现：
+
+- 清单源：AtomGit jarvis → GitHub jarvis；文件 `url` → `mirror` 回退
+- 验签：CryptoKit `P256.Signing`（DER 签名，与 `SHA256withECDSA` 一致）
+- 落盘：`Library/MinisChat/content/<version>/` + `current.json`；24h 一次，前台触发
+- skills：`SkillStore.importSkill` + 把附属文件拷到 `skillDirectoryURL(for:)`
+- 读取：`BashismDetector` 先读热更目录，没有回退 bundle
+
+政策边界（写死在 `isAllowedForIOS`）：
+
+- `scripts/` 目录、`.py/.sh/.mjs/.tgz/.zip/...` 一律跳过
+- 只下发 markdown / json / html 这类数据；Apple 2.5.2 不许下载可执行代码
+
+iOS 的壳更新只能走 App Store；编译验证用 workflow `iOS compile check`（模拟器构建，不签名，push 到 `ci/ios-check` 触发）。
 
 ---
 
@@ -272,7 +314,9 @@ node scripts/mirror-release-to-atomgit.mjs --tag channels
 | `rollout-excluded` | 不在灰度桶 | 放量重发新列车 |
 | `quarantined` | 该 train 曾 crash-loop 被拉黑 | 发新 train；本机可删 quarantine 条目 |
 | 发布列车失败 "only N platform seed(s)" | seed 不满 4 平台 | 补齐 seed；`--allow-partial` 仅自测 |
-| GitHub 资产下载超时 | 境内直连 github.com 不稳 | 用 AtomGit 源 / 走 API |
+| Mac 客户端报 `manifest missing needed kind(s): server(darwin-arm64)` | 列车缺 darwin seed | 跑 `Seed kit` 工作流，解到 dist-server-artifact 后重发列车 |
+| macOS runner 排队被取消（`not acquired by Runner`） | GitHub 托管 mac 机容量紧张 | 重推 `ci/seed-kit` / `ci/ios-check` 重试；或错峰 |
+| GitHub 资产下载超时 | 境内直连 github.com 不稳 | 用 AtomGit 源 / 走 API（`Accept: application/octet-stream`） |
 
 ---
 
@@ -287,8 +331,13 @@ node scripts/mirror-release-to-atomgit.mjs --tag channels
 
 **桌面列车发布**
 
-- [ ] 4 平台 seed 齐，`npm run verify:seed-kit` 过（或 `release-channel.mjs` 干跑过）
+- [ ] 4 平台 seed 齐（win32-x64 / darwin-x64 / darwin-arm64 / linux-x64），`npm run verify:seed-kit` 过（或 `release-channel.mjs` 干跑过）
 - [ ] 干跑看 `train` / 内容版本 / `percent` / `minShell`
-- [ ] `--publish` 后 GitHub `channels` 的 `stable.json` + `.sig` 已覆盖
-- [ ] 同步到 AtomGit `bitjarvis` 的 `channels`（train 1 同理）
+- [ ] `--publish` 后两个源（GitHub + AtomGit）的 `channels/stable.json` + `.sig` 都是新的
+- [ ] 验签通过，`mirrors` 第一个是 AtomGit，归档大小与清单一致
 - [ ] 灰度 → 观察 → 放量（再发一列车）
+
+**iOS**
+
+- [ ] 改了 `ContentPack.swift` 后用 `iOS compile check` 编译验证
+- [ ] 客户端日志 tag `ContentPack` 能看到版本/拒绝原因
