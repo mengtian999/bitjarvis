@@ -42,6 +42,20 @@ const REPO = { owner: "mengtian999", repo: "Bitjarvis" };
 const GITHUB_ASSET_BASE = `https://github.com/${REPO.owner}/${REPO.repo}/releases/download/channels`;
 const SEED_ROOT = path.join(ROOT, "dist-server-artifact");
 
+/**
+ * AtomGit 是主分发源。桌面客户端先拉 AtomGit 的 channels 清单，失败再回退 GitHub；
+ * 归档也从 mirrors 第一个地址开始试，两个源要放同一批字节。
+ *
+ * 注意：bitjarvis 仍是 Pull 镜像仓库，不能新建 release/tag，但 channels release
+ * 早就存在，往已有 release 传附件可以。
+ */
+const ATOMGIT = {
+  owner: "gcw_KxmcQJPr",
+  repo: "bitjarvis",
+  api: "https://api.atomgit.com/api/v5",
+  assetBase: "https://atomgit.com/gcw_KxmcQJPr/bitjarvis/releases/download/channels",
+};
+
 // ── args ───────────────────────────────────────────────────────────────────
 
 function parseArgs(argv) {
@@ -261,6 +275,81 @@ function uploadAsset(token, releaseId, filePath) {
   });
 }
 
+// ── atomgit transport ─────────────────────────────────────────────────
+
+function atomgitHeaders(token) {
+  return {
+    Accept: "application/json",
+    "Content-Type": "application/json",
+    ...(token ? { Authorization: `Bearer ${token}`, "PRIVATE-TOKEN": token } : {}),
+  };
+}
+
+async function atomgitJson(method, urlPath, body, token) {
+  const res = await fetch(`${ATOMGIT.api}${urlPath}`, {
+    method,
+    headers: atomgitHeaders(token),
+    ...(body ? { body: JSON.stringify(body) } : {}),
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`atomgit ${method} ${urlPath} -> ${res.status} ${text.slice(0, 300)}`);
+  return text ? JSON.parse(text) : null;
+}
+
+/** channels release 已存在（镜像仓库不能新建），不存在就直接报人话。 */
+async function ensureAtomGitChannelsRelease(token) {
+  const base = `/repos/${ATOMGIT.owner}/${ATOMGIT.repo}`;
+  try {
+    return await atomgitJson("GET", `${base}/releases/tags/channels`, null, token);
+  } catch (err) {
+    if (!/-> 404/.test(err.message)) throw err;
+    throw new Error(
+      "AtomGit bitjarvis 没有 channels release。镜像仓库不能新建 release，" +
+      "需要在 AtomGit 网页上先建一次 `channels` release（或把仓库转为普通仓库）。",
+    );
+  }
+}
+
+async function atomgitDeleteAsset(token, release, name) {
+  const existing = (release.assets || []).find((a) => a.name === name);
+  if (!existing || existing.id === undefined) return;
+  await atomgitJson(
+    "DELETE",
+    `/repos/${ATOMGIT.owner}/${ATOMGIT.repo}/releases/channels/attach_files/${existing.id}`,
+    null,
+    token,
+  );
+}
+
+async function atomgitUpload(token, name, filePath) {
+  const target = await atomgitJson(
+    "GET",
+    `/repos/${ATOMGIT.owner}/${ATOMGIT.repo}/releases/channels/upload_url?file_name=${encodeURIComponent(name)}`,
+    null,
+    token,
+  );
+  const uploadUrl = target.url || target.upload_url || target.href;
+  if (!uploadUrl) throw new Error(`atomgit upload_url missing for ${name}`);
+  const bytes = fs.readFileSync(filePath);
+  const res = await fetch(uploadUrl, {
+    method: "PUT",
+    headers: {
+      "Content-Length": String(bytes.length),
+      "Content-Type": "application/octet-stream",
+      ...(target.headers || {}),
+    },
+    body: bytes,
+  });
+  if (!res.ok) throw new Error(`atomgit upload ${name} -> ${res.status} ${(await res.text()).slice(0, 200)}`);
+}
+
+/** 读 AtomGit 货架，只为拿上一列车的 train/serial（历史 train 可能只在 AtomGit）。 */
+async function readAtomGitShelf(channel) {
+  const res = await fetch(`${ATOMGIT.assetBase}/${channel}.json`, { redirect: "follow" });
+  if (!res.ok) return null;
+  return res.json();
+}
+
 // ── main ───────────────────────────────────────────────────────────────────
 
 async function main() {
@@ -277,6 +366,7 @@ async function main() {
   }
   const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
   if (args.publish && !token) throw new Error("--publish needs GITHUB_TOKEN");
+  const atomToken = process.env.ATOMGIT_TOKEN || process.env.GITCODE_TOKEN || null;
 
   const keyset = loadPinnedKeyset();
   const keyId = resolveKeyId(args.key, keyset);
@@ -287,6 +377,7 @@ async function main() {
     throw new Error(`only ${seeds.length} platform seed(s) present; publishing a partial manifest breaks every other platform. `
       + "Use --allow-partial only for self-testing.");
   }
+  log(`seeds: ${seeds.map((s) => s.platformArch).join(", ")}`);
 
   // 上一列车次：发布前从货架取，干跑时允许显式传 --prev-train。
   let prevTrain = args.prevTrain;
@@ -305,8 +396,17 @@ async function main() {
         const prev = await res.json();
         prevTrain = Math.max(prevTrain ?? -1, prev.train);
         prevVersion = prev.version ?? prev.artifacts?.renderer?.version ?? null;
-        log(`shelf ${args.channel}: train ${prev.train}, version ${prevVersion ?? "?"}`);
+        log(`shelf github/${args.channel}: train ${prev.train}, version ${prevVersion ?? "?"}`);
       }
+    }
+    // AtomGit 货架不能不看：主分发源可能比 GitHub 新（历史列车可能只在 AtomGit 上）。
+    const atomPrev = await readAtomGitShelf(args.channel).catch(() => null);
+    if (atomPrev) {
+      if (atomPrev.train > (prevTrain ?? -1)) {
+        prevTrain = atomPrev.train;
+        prevVersion = atomPrev.version ?? atomPrev.artifacts?.renderer?.version ?? prevVersion;
+      }
+      log(`shelf atomgit/${args.channel}: train ${atomPrev.train}, version ${atomPrev.version ?? "?"}`);
     }
   }
   const train = (prevTrain === null ? 0 : prevTrain) + 1;
@@ -360,7 +460,7 @@ async function main() {
       },
       server: serverEntries,
     },
-    mirrors: [GITHUB_ASSET_BASE],
+    mirrors: [...(atomToken ? [ATOMGIT.assetBase] : []), GITHUB_ASSET_BASE],
   };
   if (args.note) manifest.note = args.note;
 
@@ -393,7 +493,24 @@ async function main() {
     log(`uploading ${name}`);
     await uploadAsset(token, release.id, path.join(outDir, name));
   }
-  log(`published train ${train} (${contentVersion}) at ${GITHUB_ASSET_BASE}/${args.channel}.json`);
+
+  // AtomGit 主源：同一批字节再上一份，mirrors 第一个地址指向它。
+  if (atomToken) {
+    const atomRelease = await ensureAtomGitChannelsRelease(atomToken);
+    for (const name of archives) {
+      await atomgitDeleteAsset(atomToken, atomRelease, name);
+      log(`uploading ${name} (atomgit)`);
+      await atomgitUpload(atomToken, name, path.join(outDir, name));
+    }
+    for (const name of [`${args.channel}.json`, `${args.channel}.json.sig`]) {
+      await atomgitDeleteAsset(atomToken, atomRelease, name);
+      log(`uploading ${name} (atomgit)`);
+      await atomgitUpload(atomToken, name, path.join(outDir, name));
+    }
+  } else {
+    log("atomgit: ATOMGIT_TOKEN not set — only GitHub shelf updated");
+  }
+  log(`published train ${train} (${contentVersion}) at ${(atomToken ? ATOMGIT.assetBase : GITHUB_ASSET_BASE)}/${args.channel}.json`);
 }
 
 main().catch((err) => {
