@@ -240,7 +240,10 @@ async function defaultSignMachOFiles(outDir, log, env = process.env) {
   // Developer ID 模式下 hardened runtime 文件必须携带 JIT entitlements
   //（缺了它 node 在 arm64 上启动即崩，见 buildCodesignArgs 注释）。plist
   // 缺失必须硬报错——静默退回"无 entitlements 签名"正是当初的事故。
-  // MAS 构建改用沙盒 inherit 权限，否则审核机上看不到本地服务监听。
+  // MAS 构建必须用发行证书签 seed Mach-O。抽出后的 node 由沙盒父进程拉起，
+  // 会继承父应用沙盒；若给这个独立二进制写入 app-sandbox/inherit，
+  // libsecinit 会在 V8 启动前直接崩溃，审核机也就看不到 14500 监听。
+  // 因此 MAS seed 使用 JIT + network entitlements，而不是 inherit 沙盒。
   if (masBuild && !identity) {
     throw new Error(
       "[build-server] MAS_BUILD requires JARVIS_MACHO_SIGN_IDENTITY. "
